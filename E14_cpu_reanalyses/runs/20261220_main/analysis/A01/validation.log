@@ -1,0 +1,250 @@
+E14 A01 2026-12-20T05:07:31.483447+00:00; source <REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_other_models; labels <REPRO_ROOT>/labels_dorn_corrected
+analysed pairs: 2938 ({'python': 1000, 'cuda': 1000, 'java': 938})
+== Qwen2.5-VL-7B (qwen)
+  raw_qwen: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['cc594898137f460bfe9f0759e9844b3ce807cfb5']; session status ['complete']
+  strict parse failures: 0 of 102000
+  lenient parse failures: 0 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 0
+  strict: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+  lenient: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+== Gemma4-12B (gemma4)
+  raw_gemma4: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7']; session status ['complete']
+  strict parse failures: 609 of 102000
+  lenient parse failures: 43 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 43
+  strict: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+  lenient: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+== InternVL3.5-8B (internvl3_5)
+  raw_internvl3_5: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['741a7d03020411e666c6109218ab71e08151ef86']; session status ['complete']
+  strict parse failures: 13 of 102000
+  lenient parse failures: 13 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 13
+  strict: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+  lenient: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+== Gemma-3-12B (gemma)
+  raw_gemma: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['96b6f1eccf38110c56df3a15bffe176da04bfd80']; session status ['complete']
+  strict parse failures: 0 of 102000
+  lenient parse failures: 0 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 0
+  strict: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+  lenient: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+== Qwen3-VL-8B (qwen3)
+  raw: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb']; revisions ['0c351dd01ed87e9c1b53cbc748cba10e6187ff3b']; session status ['complete']
+  strict parse failures: 0 of 102000
+  lenient parse failures: 0 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 0
+  strict: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+  lenient: per condition x language correct/accepted counts vs analysis_dornfix/condition_metrics.csv: 51 rows, mismatches 0
+== archived four-judge series (Qwen2.5 full grid; Gemma-3, InternVL3.5, Gemma4 reduced grid + extensions)
+  Qwen2.5-VL-7B: archived conditions 17
+  Gemma-3-12B: archived conditions 10
+  InternVL3.5-8B: archived conditions 10
+  Gemma4-12B: archived conditions 10
+  agreement rows also in analysis_dornfix/replication_checks.csv (Qwen2.5, Gemma4): 81, same_chosen_snippet mismatches 0
+
+-- wrap-60 (monokai/20px/60col vs baseline), pooled 2,938 pairs; S/E/D deltas strict, equal-weight language mean
+         model  changed_lenient  net_correct_lenient  net_deferred_lenient  changed_strict  net_correct_strict  net_deferred_strict  dS_pp  dS_lo  dS_hi  dS_holm_p  dE_pp   dE_lo  dE_hi  dE_holm_p  dD_pp  dD_lo  dD_hi  dD_holm_p
+ Qwen2.5-VL-7B              659                   44                   -50             659                  44                  -50 -1.700 -5.256  1.772      1.000  1.509  -1.494  4.583      1.000  0.470 -1.873  2.878        1.0
+    Gemma4-12B              885                   21                   -14             914                  10                    2  0.071 -3.063  3.274      1.000  0.377  -2.782  3.480      1.000  0.970 -2.214  4.095        1.0
+InternVL3.5-8B              949                 -193                   281             949                -193                  281  9.558  5.304 13.706      0.003 -6.528 -10.099 -2.915      0.006 -0.157 -3.294  2.995        1.0
+   Gemma-3-12B             1020                  -10                    82            1020                 -10                   82  2.769 -0.976  6.513      1.000 -0.336  -3.888  3.242      1.000  1.703 -1.902  5.366        1.0
+   Qwen3-VL-8B              988                  -65                   129             988                 -65                  129  4.437  0.618  8.233      0.246 -2.193  -5.627  1.165      1.000  0.598 -2.674  3.832        1.0
+
+-- anchored transitions, strict parser, pooled: changed / net correct / net deferred
+model                                                 Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+label                                                                                                                    
+monokai_dark/20px/80col -> friendly_light/20px/60col         1009         884             944            687         1020
+monokai_dark/20px/80col -> friendly_light/20px/80col          714         507             477            506          668
+monokai_dark/20px/80col -> friendly_light/24px/60col         1015         880             917            654         1075
+monokai_dark/20px/80col -> friendly_light/24px/80col          718         553             547            602          733
+monokai_dark/20px/80col -> gaussian_sigma_1                   724         488             472            467          653
+monokai_dark/20px/80col -> gaussian_sigma_2                  1038         561             632            575          941
+monokai_dark/20px/80col -> gaussian_sigma_4                  1632         986            1489           1240         1389
+monokai_dark/20px/80col -> mono_light/20px/60col              976         959             977            701         1050
+monokai_dark/20px/80col -> mono_light/20px/80col              729         559             527            539          706
+monokai_dark/20px/80col -> mono_light/24px/60col             1025         963             990            661         1068
+monokai_dark/20px/80col -> mono_light/24px/80col              722         617             588            599          786
+monokai_dark/20px/80col -> monokai_dark/20px/60col           1020         914             949            659          988
+monokai_dark/20px/80col -> monokai_dark/24px/60col           1011         854             905            656         1030
+monokai_dark/20px/80col -> monokai_dark/24px/80col            685         491             483            622          722
+monokai_dark/20px/80col -> no_blank_lines                     784         638             677            523          712
+monokai_dark/20px/80col -> no_indent                          825         712             636            595          808
+model                                                 Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+label                                                                                                                    
+monokai_dark/20px/80col -> friendly_light/20px/60col           17          40            -135            -43          -72
+monokai_dark/20px/80col -> friendly_light/20px/80col           -8          -6              22            -54          -13
+monokai_dark/20px/80col -> friendly_light/24px/60col           47          21            -158            -23          -58
+monokai_dark/20px/80col -> friendly_light/24px/80col           10          13             -11            117           50
+monokai_dark/20px/80col -> gaussian_sigma_1                    12           5               8              4           -9
+monokai_dark/20px/80col -> gaussian_sigma_2                    48           2             -44            -40          -30
+monokai_dark/20px/80col -> gaussian_sigma_4                  -190         -78            -638           -250         -157
+monokai_dark/20px/80col -> mono_light/20px/60col                0          15            -189            -62          -59
+monokai_dark/20px/80col -> mono_light/20px/80col               11          25              -5            -74          -15
+monokai_dark/20px/80col -> mono_light/24px/60col               -7          16            -180            -85         -105
+monokai_dark/20px/80col -> mono_light/24px/80col               49           8             -33            103           37
+monokai_dark/20px/80col -> monokai_dark/20px/60col            -10          10            -193             44          -65
+monokai_dark/20px/80col -> monokai_dark/24px/60col              7          26            -152             11           -9
+monokai_dark/20px/80col -> monokai_dark/24px/80col            -16          -7               2            201           41
+monokai_dark/20px/80col -> no_blank_lines                       0         -24            -126           -101          -74
+monokai_dark/20px/80col -> no_indent                          -24         -34             -67            -32          -36
+model                                                 Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+label                                                                                                                    
+monokai_dark/20px/80col -> friendly_light/20px/60col           34         -35             258             90          190
+monokai_dark/20px/80col -> friendly_light/20px/80col            9          -1              11             74           55
+monokai_dark/20px/80col -> friendly_light/24px/60col           73           2             319             10          111
+monokai_dark/20px/80col -> friendly_light/24px/80col           18          -1              44           -188          -51
+monokai_dark/20px/80col -> gaussian_sigma_1                    57           7             -28             10          -20
+monokai_dark/20px/80col -> gaussian_sigma_2                    28           6              22             51           50
+monokai_dark/20px/80col -> gaussian_sigma_4                   325          89             727            281          276
+monokai_dark/20px/80col -> mono_light/20px/60col               43          -4             303            133          138
+monokai_dark/20px/80col -> mono_light/20px/80col               10         -14              60            115           49
+monokai_dark/20px/80col -> mono_light/24px/60col               32          20             333            131          171
+monokai_dark/20px/80col -> mono_light/24px/80col                9         -24              94           -171           -1
+monokai_dark/20px/80col -> monokai_dark/20px/60col             82           2             281            -50          129
+monokai_dark/20px/80col -> monokai_dark/24px/60col             77         -29             258            -34           59
+monokai_dark/20px/80col -> monokai_dark/24px/80col             75          31              -5           -301          -61
+monokai_dark/20px/80col -> no_blank_lines                      43          11             152            130          136
+monokai_dark/20px/80col -> no_indent                           79          50             105             61           65
+
+-- anchored transitions, lenient parser, pooled: changed / net correct / net deferred
+model                                                 Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+label                                                                                                                    
+monokai_dark/20px/80col -> friendly_light/20px/60col         1009         865             944            687         1020
+monokai_dark/20px/80col -> friendly_light/20px/80col          714         509             477            506          668
+monokai_dark/20px/80col -> friendly_light/24px/60col         1015         872             917            654         1075
+monokai_dark/20px/80col -> friendly_light/24px/80col          718         545             547            602          733
+monokai_dark/20px/80col -> gaussian_sigma_1                   724         488             472            467          653
+monokai_dark/20px/80col -> gaussian_sigma_2                  1038         560             632            575          941
+monokai_dark/20px/80col -> gaussian_sigma_4                  1632         994            1489           1240         1389
+monokai_dark/20px/80col -> mono_light/20px/60col              976         942             977            701         1050
+monokai_dark/20px/80col -> mono_light/20px/80col              729         558             527            539          706
+monokai_dark/20px/80col -> mono_light/24px/60col             1025         953             990            661         1068
+monokai_dark/20px/80col -> mono_light/24px/80col              722         606             588            599          786
+monokai_dark/20px/80col -> monokai_dark/20px/60col           1020         885             949            659          988
+monokai_dark/20px/80col -> monokai_dark/24px/60col           1011         842             905            656         1030
+monokai_dark/20px/80col -> monokai_dark/24px/80col            685         478             483            622          722
+monokai_dark/20px/80col -> no_blank_lines                     784         610             677            523          712
+monokai_dark/20px/80col -> no_indent                          825         701             636            595          808
+model                                                 Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+label                                                                                                                    
+monokai_dark/20px/80col -> friendly_light/20px/60col           17          49            -135            -43          -72
+monokai_dark/20px/80col -> friendly_light/20px/80col           -8           0              22            -54          -13
+monokai_dark/20px/80col -> friendly_light/24px/60col           47          17            -158            -23          -58
+monokai_dark/20px/80col -> friendly_light/24px/80col           10          11             -11            117           50
+monokai_dark/20px/80col -> gaussian_sigma_1                    12          16               8              4           -9
+monokai_dark/20px/80col -> gaussian_sigma_2                    48          16             -44            -40          -30
+monokai_dark/20px/80col -> gaussian_sigma_4                  -190         -67            -638           -250         -157
+monokai_dark/20px/80col -> mono_light/20px/60col                0          19            -189            -62          -59
+monokai_dark/20px/80col -> mono_light/20px/80col               11          28              -5            -74          -15
+monokai_dark/20px/80col -> mono_light/24px/60col               -7          10            -180            -85         -105
+monokai_dark/20px/80col -> mono_light/24px/80col               49          11             -33            103           37
+monokai_dark/20px/80col -> monokai_dark/20px/60col            -10          21            -193             44          -65
+monokai_dark/20px/80col -> monokai_dark/24px/60col              7          23            -152             11           -9
+monokai_dark/20px/80col -> monokai_dark/24px/80col            -16          -6               2            201           41
+monokai_dark/20px/80col -> no_blank_lines                       0         -11            -126           -101          -74
+monokai_dark/20px/80col -> no_indent                          -24         -31             -67            -32          -36
+model                                                 Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+label                                                                                                                    
+monokai_dark/20px/80col -> friendly_light/20px/60col           34         -45             258             90          190
+monokai_dark/20px/80col -> friendly_light/20px/80col            9         -10              11             74           55
+monokai_dark/20px/80col -> friendly_light/24px/60col           73          14             319             10          111
+monokai_dark/20px/80col -> friendly_light/24px/80col           18           2              44           -188          -51
+monokai_dark/20px/80col -> gaussian_sigma_1                    57         -13             -28             10          -20
+monokai_dark/20px/80col -> gaussian_sigma_2                    28         -14              22             51           50
+monokai_dark/20px/80col -> gaussian_sigma_4                   325          63             727            281          276
+monokai_dark/20px/80col -> mono_light/20px/60col               43          -4             303            133          138
+monokai_dark/20px/80col -> mono_light/20px/80col               10         -15              60            115           49
+monokai_dark/20px/80col -> mono_light/24px/60col               32          32             333            131          171
+monokai_dark/20px/80col -> mono_light/24px/80col                9         -25              94           -171           -1
+monokai_dark/20px/80col -> monokai_dark/20px/60col             82         -14             281            -50          129
+monokai_dark/20px/80col -> monokai_dark/24px/60col             77         -19             258            -34           59
+monokai_dark/20px/80col -> monokai_dark/24px/80col             75          31              -5           -301          -61
+monokai_dark/20px/80col -> no_blank_lines                      43          -8             152            130          136
+monokai_dark/20px/80col -> no_indent                           79          48             105             61           65
+
+-- Holm-significant changes against the baseline, strict, equal-weight language mean
+         model metric           condition_label  delta_pp    lo_pp    hi_pp  holm_p
+ Qwen2.5-VL-7B      S friendly_light/24px/80col   -6.4209  -9.7321  -3.1417  0.0032
+ Qwen2.5-VL-7B      S          gaussian_sigma_4    9.6883   4.2033  14.9910  0.0078
+ Qwen2.5-VL-7B      S     mono_light/24px/80col   -5.8498  -9.2032  -2.6726  0.0056
+ Qwen2.5-VL-7B      S   monokai_dark/24px/80col  -10.2801 -13.5718  -7.0368  0.0032
+ Qwen2.5-VL-7B      E friendly_light/24px/80col    4.0080   1.3584   6.7021  0.0196
+ Qwen2.5-VL-7B      E          gaussian_sigma_4   -8.6506 -13.2319  -4.0127  0.0032
+ Qwen2.5-VL-7B      E   monokai_dark/24px/80col    6.8630   4.2111   9.6310  0.0032
+InternVL3.5-8B      S friendly_light/20px/60col    8.7300   4.6289  12.7394  0.0032
+InternVL3.5-8B      S friendly_light/24px/60col   10.8008   6.8150  14.8062  0.0032
+InternVL3.5-8B      S          gaussian_sigma_4   24.5837  19.5536  29.7189  0.0032
+InternVL3.5-8B      S     mono_light/20px/60col   10.2476   6.1080  14.2638  0.0032
+InternVL3.5-8B      S     mono_light/24px/60col   11.2586   6.9677  15.3892  0.0032
+InternVL3.5-8B      S   monokai_dark/20px/60col    9.5584   5.3037  13.7058  0.0032
+InternVL3.5-8B      S   monokai_dark/24px/60col    8.7652   4.8508  12.7011  0.0032
+InternVL3.5-8B      S            no_blank_lines    5.0799   1.5131   8.7326  0.0378
+InternVL3.5-8B      E friendly_light/24px/60col   -5.3372  -8.7867  -1.8619  0.0264
+InternVL3.5-8B      E          gaussian_sigma_4  -21.6522 -26.3376 -16.9044  0.0032
+InternVL3.5-8B      E     mono_light/20px/60col   -6.3903 -10.0586  -2.6509  0.0112
+InternVL3.5-8B      E     mono_light/24px/60col   -6.0771  -9.7698  -2.3250  0.0182
+InternVL3.5-8B      E   monokai_dark/20px/60col   -6.5281 -10.0995  -2.9148  0.0060
+InternVL3.5-8B      E   monokai_dark/24px/60col   -5.1504  -8.5528  -1.7527  0.0330
+InternVL3.5-8B      E            no_blank_lines   -4.2353  -7.1265  -1.3814  0.0360
+InternVL3.5-8B      D          gaussian_sigma_4   -9.9867 -14.6472  -5.1512  0.0032
+   Gemma-3-12B      S          gaussian_sigma_4   11.2982   6.2736  16.3640  0.0032
+   Qwen3-VL-8B      S friendly_light/20px/60col    6.5625   2.7404  10.3927  0.0210
+   Qwen3-VL-8B      S          gaussian_sigma_4    9.6561   4.9476  14.2483  0.0064
+
+-- Holm-significant cells per model (strict; any language row incl. mean): {'Gemma-3-12B': 3, 'InternVL3.5-8B': 30, 'Qwen2.5-VL-7B': 14, 'Qwen3-VL-8B': 5}
+
+-- archive agreement (same chosen snippet, lenient, pooled over languages, % per condition): min / median / max
+                  min  median    max  count
+model                                      
+Gemma-3-12B     91.41   92.74  93.16     10
+Gemma4-12B      94.86   95.36  96.31     10
+InternVL3.5-8B  95.18   97.44  97.86     10
+Qwen2.5-VL-7B   96.22   96.63  97.11     17
+   overall range 91.41 - 97.86
+
+-- anchored transitions, archive vs new grid (lenient): changed and net correct
+         model                                           label_arch  changed_arch  changed_new  net_correct_arch  net_correct_new
+ Qwen2.5-VL-7B   monokai_dark/20px/80col -> monokai_dark/20px/60col           681          659                28               44
+ Qwen2.5-VL-7B   monokai_dark/20px/80col -> monokai_dark/24px/80col           641          622               205              201
+ Qwen2.5-VL-7B   monokai_dark/20px/80col -> monokai_dark/24px/60col           652          656                13               11
+ Qwen2.5-VL-7B monokai_dark/20px/80col -> friendly_light/20px/80col           497          506               -60              -54
+ Qwen2.5-VL-7B monokai_dark/20px/80col -> friendly_light/20px/60col           686          687               -54              -43
+ Qwen2.5-VL-7B monokai_dark/20px/80col -> friendly_light/24px/80col           597          602                98              117
+ Qwen2.5-VL-7B monokai_dark/20px/80col -> friendly_light/24px/60col           655          654               -48              -23
+ Qwen2.5-VL-7B     monokai_dark/20px/80col -> mono_light/20px/80col           529          539               -67              -74
+ Qwen2.5-VL-7B     monokai_dark/20px/80col -> mono_light/20px/60col           704          701               -61              -62
+ Qwen2.5-VL-7B     monokai_dark/20px/80col -> mono_light/24px/80col           601          599               100              103
+ Qwen2.5-VL-7B     monokai_dark/20px/80col -> mono_light/24px/60col           658          661              -101              -85
+ Qwen2.5-VL-7B                 monokai_dark/20px/80col -> no_indent           589          595               -54              -32
+ Qwen2.5-VL-7B            monokai_dark/20px/80col -> no_blank_lines           533          523              -129             -101
+ Qwen2.5-VL-7B          monokai_dark/20px/80col -> gaussian_sigma_1           475          467                 5                4
+ Qwen2.5-VL-7B          monokai_dark/20px/80col -> gaussian_sigma_2           562          575               -38              -40
+ Qwen2.5-VL-7B          monokai_dark/20px/80col -> gaussian_sigma_4          1235         1240              -271             -250
+   Gemma-3-12B   monokai_dark/20px/80col -> monokai_dark/20px/60col          1000         1020               -20              -10
+   Gemma-3-12B   monokai_dark/20px/80col -> monokai_dark/24px/80col           663          685               -24              -16
+   Gemma-3-12B monokai_dark/20px/80col -> friendly_light/20px/80col           697          714               -13               -8
+   Gemma-3-12B     monokai_dark/20px/80col -> mono_light/20px/80col           730          729                 8               11
+   Gemma-3-12B                 monokai_dark/20px/80col -> no_indent           842          825               -72              -24
+   Gemma-3-12B            monokai_dark/20px/80col -> no_blank_lines           811          784               -44                0
+   Gemma-3-12B          monokai_dark/20px/80col -> gaussian_sigma_1           736          724                18               12
+   Gemma-3-12B          monokai_dark/20px/80col -> gaussian_sigma_2          1009         1038                58               48
+   Gemma-3-12B          monokai_dark/20px/80col -> gaussian_sigma_4          1646         1632              -220             -190
+InternVL3.5-8B   monokai_dark/20px/80col -> monokai_dark/20px/60col           946          949              -165             -193
+InternVL3.5-8B   monokai_dark/20px/80col -> monokai_dark/24px/80col           479          483                15                2
+InternVL3.5-8B monokai_dark/20px/80col -> friendly_light/20px/80col           484          477                27               22
+InternVL3.5-8B     monokai_dark/20px/80col -> mono_light/20px/80col           531          527                 7               -5
+InternVL3.5-8B                 monokai_dark/20px/80col -> no_indent           655          636               -65              -67
+InternVL3.5-8B            monokai_dark/20px/80col -> no_blank_lines           687          677              -115             -126
+InternVL3.5-8B          monokai_dark/20px/80col -> gaussian_sigma_1           481          472                30                8
+InternVL3.5-8B          monokai_dark/20px/80col -> gaussian_sigma_2           649          632               -50              -44
+InternVL3.5-8B          monokai_dark/20px/80col -> gaussian_sigma_4          1528         1489              -679             -638
+    Gemma4-12B   monokai_dark/20px/80col -> monokai_dark/20px/60col           865          885                 6               21
+    Gemma4-12B   monokai_dark/20px/80col -> monokai_dark/24px/80col           472          478               -28               -6
+    Gemma4-12B monokai_dark/20px/80col -> friendly_light/20px/80col           525          509               -41                0
+    Gemma4-12B     monokai_dark/20px/80col -> mono_light/20px/80col           555          558                22               28
+    Gemma4-12B                 monokai_dark/20px/80col -> no_indent           699          701               -64              -31
+    Gemma4-12B            monokai_dark/20px/80col -> no_blank_lines           616          610               -50              -11
+    Gemma4-12B          monokai_dark/20px/80col -> gaussian_sigma_1           475          488                 0               16
+    Gemma4-12B          monokai_dark/20px/80col -> gaussian_sigma_2           546          560                -9               16
+    Gemma4-12B          monokai_dark/20px/80col -> gaussian_sigma_4           986          994              -104              -67
+E14_A01_OK

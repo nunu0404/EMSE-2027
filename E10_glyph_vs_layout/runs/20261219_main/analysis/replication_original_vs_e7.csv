@@ -1,0 +1,19 @@
+model,reference,parser,language,presentations,same_chosen_snippet,same_share,S_new,S_ref,E_new,E_ref,D_new,D_ref
+Qwen2.5-VL-7B,"E7 Qwen2.5 run, 2g.48gb (20261217_other_models)",strict,cuda,2000,1965,0.9825,0.382,0.377,0.472,0.471,0.6905,0.6915
+Qwen2.5-VL-7B,"E7 Qwen2.5 run, 2g.48gb (20261217_other_models)",strict,java,2000,1965,0.9825,0.475,0.482,0.341,0.336,0.608,0.6065
+Qwen2.5-VL-7B,"E7 Qwen2.5 run, 2g.48gb (20261217_other_models)",strict,python,2000,1973,0.9865,0.529,0.54,0.357,0.349,0.6785,0.681
+Qwen2.5-VL-7B,"E7 Qwen2.5 run, 2g.48gb (20261217_other_models)",lenient,cuda,2000,1965,0.9825,0.382,0.377,0.472,0.471,0.6905,0.6915
+Qwen2.5-VL-7B,"E7 Qwen2.5 run, 2g.48gb (20261217_other_models)",lenient,java,2000,1965,0.9825,0.475,0.482,0.341,0.336,0.608,0.6065
+Qwen2.5-VL-7B,"E7 Qwen2.5 run, 2g.48gb (20261217_other_models)",lenient,python,2000,1973,0.9865,0.529,0.54,0.357,0.349,0.6785,0.681
+Gemma4-12B,"E7 Gemma4 run, 1g.24gb (20261217_main)",strict,cuda,2000,2000,1.0,0.166,0.166,0.598,0.598,0.68,0.68
+Gemma4-12B,"E7 Gemma4 run, 1g.24gb (20261217_main)",strict,java,2000,2000,1.0,0.126,0.126,0.548,0.548,0.613,0.613
+Gemma4-12B,"E7 Gemma4 run, 1g.24gb (20261217_main)",strict,python,2000,2000,1.0,0.183,0.183,0.552,0.552,0.6615,0.6615
+Gemma4-12B,"E7 Gemma4 run, 1g.24gb (20261217_main)",lenient,cuda,2000,2000,1.0,0.163,0.163,0.599,0.599,0.68,0.68
+Gemma4-12B,"E7 Gemma4 run, 1g.24gb (20261217_main)",lenient,java,2000,2000,1.0,0.121,0.121,0.549,0.549,0.613,0.613
+Gemma4-12B,"E7 Gemma4 run, 1g.24gb (20261217_main)",lenient,python,2000,2000,1.0,0.172,0.172,0.559,0.559,0.6615,0.6615
+Gemma4-12B,"E7 Gemma4 run, 2g.48gb (20261217_other_models)",strict,cuda,2000,1934,0.967,0.166,0.164,0.598,0.601,0.68,0.6825
+Gemma4-12B,"E7 Gemma4 run, 2g.48gb (20261217_other_models)",strict,java,2000,1942,0.971,0.126,0.124,0.548,0.549,0.613,0.613
+Gemma4-12B,"E7 Gemma4 run, 2g.48gb (20261217_other_models)",strict,python,2000,1910,0.955,0.183,0.187,0.552,0.548,0.6615,0.658
+Gemma4-12B,"E7 Gemma4 run, 2g.48gb (20261217_other_models)",lenient,cuda,2000,1936,0.968,0.163,0.162,0.599,0.602,0.68,0.6825
+Gemma4-12B,"E7 Gemma4 run, 2g.48gb (20261217_other_models)",lenient,java,2000,1944,0.972,0.121,0.119,0.549,0.551,0.613,0.613
+Gemma4-12B,"E7 Gemma4 run, 2g.48gb (20261217_other_models)",lenient,python,2000,1914,0.957,0.172,0.178,0.559,0.552,0.6615,0.658

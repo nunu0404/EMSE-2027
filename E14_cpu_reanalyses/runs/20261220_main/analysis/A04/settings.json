@@ -1,0 +1,14 @@
+{
+ "cue_rules": [
+  "mean_nonempty_line_length",
+  "max_line_length",
+  "characters",
+  "line_count",
+  "tokens"
+ ],
+ "rule_direction": "smaller value preferred (shorter / fewer)",
+ "confidence": "|log(v_i / v_j)| for cue rules, |score_i - score_j| for forest and baselines",
+ "ties": "exact cue ties are errors in E8-format tables (E8 baseline rule); 0.5-credit column at full coverage",
+ "bootstrap": "E8: 10,000 replicates, seed 20261216, fresh rng per language; E1-based tables: E1 draws",
+ "runtime_s": 409.3
+}

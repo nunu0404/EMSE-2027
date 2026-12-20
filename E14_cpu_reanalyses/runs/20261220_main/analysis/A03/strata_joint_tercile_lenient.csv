@@ -1,0 +1,241 @@
+model,parser,contrast,condition,kind,rubric,stratum,joint_accepted,reversals,rate_pct,lo,hi,abs_c_range
+Qwen2.5-VL-7B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",low,469,23,4.904051172707889,1.8098866052445077,9.138453526973954,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",mid,386,0,0.0,0.0,0.0,1-1.375
+Qwen2.5-VL-7B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",high,419,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),low,479,17,3.549060542797495,1.1210762331838564,6.924737656571168,0.0625-0.875
+Qwen2.5-VL-7B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),mid,492,0,0.0,0.0,0.0,0.9375-1.375
+Qwen2.5-VL-7B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),high,444,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,low,456,20,4.385964912280701,1.5208506882871589,8.196829733714978,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,mid,388,0,0.0,0.0,0.0,1-1.375
+Qwen2.5-VL-7B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,high,422,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,low,445,4,0.8988764044943821,0.0,2.7833108415885843,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,mid,436,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,high,398,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,433,24,5.542725173210162,2.277541081957686,9.84062701482914,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,389,1,0.2570694087403599,0.0,1.574803149606299,1-1.4375
+Qwen2.5-VL-7B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,369,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,456,12,2.631578947368421,0.5928561405150033,5.609358346820352,0.0625-0.875
+Qwen2.5-VL-7B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,473,0,0.0,0.0,0.0,0.9375-1.375
+Qwen2.5-VL-7B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,437,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,457,22,4.814004376367615,1.874853971962617,8.663448844884487,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,376,0,0.0,0.0,0.0,1-1.375
+Qwen2.5-VL-7B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,413,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,low,437,4,0.9153318077803204,0.0,2.862605176477934,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,mid,418,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,high,387,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,416,26,6.25,2.2123005295518356,11.801311402841371,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,386,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,361,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,455,12,2.6373626373626373,0.5062653445142365,5.781584582441114,0.0625-0.875
+Qwen2.5-VL-7B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,473,0,0.0,0.0,0.0,0.9375-1.375
+Qwen2.5-VL-7B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,431,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,420,20,4.761904761904762,1.6574299669423378,9.045226130653267,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,395,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,366,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,no_indent,no_indent,no_indent,named (indentation),low,444,14,3.153153153153153,0.904977375565611,6.417112299465241,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,no_indent,no_indent,no_indent,named (indentation),mid,410,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,no_indent,no_indent,no_indent,named (indentation),high,392,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),low,440,11,2.5,0.4273504273504274,5.510244255182387,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),mid,413,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),high,393,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,low,469,7,1.4925373134328357,0.0,4.036055745591236,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,mid,419,0,0.0,0.0,0.0,1-1.375
+Qwen2.5-VL-7B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,high,444,0,0.0,0.0,0.0,1.4375-3.3125
+Qwen2.5-VL-7B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,low,446,12,2.690582959641256,0.6507240048454799,5.633889119027892,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,mid,425,0,0.0,0.0,0.0,1-1.4375
+Qwen2.5-VL-7B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,high,389,0,0.0,0.0,0.0,1.5-3.3125
+Qwen2.5-VL-7B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,low,296,69,23.31081081081081,14.69350308930912,33.051189174412244,0.0625-0.9375
+Qwen2.5-VL-7B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,mid,277,23,8.303249097472925,2.980132450331126,15.523465703971121,1-1.4375
+Qwen2.5-VL-7B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,high,286,13,4.545454545454546,0.8436181434599158,10.402840497991566,1.5-3.3125
+Gemma4-12B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",low,731,177,24.21340629274966,18.842676213821875,30.02550748432769,0.875-6.75
+Gemma4-12B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",mid,723,40,5.532503457814661,2.9085872576177287,8.828069659223416,6.78125-9.9375
+Gemma4-12B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",high,715,16,2.237762237762238,0.5830691602904418,4.68101728723404,9.96875-16.3672
+Gemma4-12B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),low,752,35,4.654255319148936,2.3228728784983703,7.5,0.875-6.96875
+Gemma4-12B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),mid,750,0,0.0,0.0,0.0,7-9.9375
+Gemma4-12B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),high,749,0,0.0,0.0,0.0,9.96875-16.3672
+Gemma4-12B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,low,729,158,21.67352537722908,16.56127421943592,27.299561430411572,0.875-6.75
+Gemma4-12B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,mid,728,42,5.769230769230769,3.072564441830834,9.185098423132057,6.78125-9.875
+Gemma4-12B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,high,728,17,2.3351648351648353,0.6877579092159559,4.817603707948763,9.90625-16.3672
+Gemma4-12B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,low,753,38,5.046480743691899,2.583012594831831,8.169497864814915,0.875-6.9375
+Gemma4-12B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,mid,756,1,0.13227513227513227,0.0,0.7863695937090431,6.96875-9.9375
+Gemma4-12B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,high,749,0,0.0,0.0,0.0,9.96875-16.3672
+Gemma4-12B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,736,187,25.407608695652172,19.741459445913776,31.56547710637845,1-6.65625
+Gemma4-12B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,738,54,7.317073170731707,4.1786461350930395,11.126569570412741,6.6875-9.84375
+Gemma4-12B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,734,19,2.588555858310627,0.819672131147541,5.124925413240282,9.875-16.3672
+Gemma4-12B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,750,54,7.199999999999999,4.1778805145177245,10.718925521713318,1.125-6.9375
+Gemma4-12B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,745,3,0.4026845637583893,0.0,1.4176495065331185,6.96875-9.9375
+Gemma4-12B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,748,0,0.0,0.0,0.0,9.96875-16.3672
+Gemma4-12B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,723,165,22.821576763485478,17.557062332541324,28.528084229905172,1.125-6.6875
+Gemma4-12B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,720,49,6.805555555555555,3.8011199980956456,10.443702868504639,6.75-9.875
+Gemma4-12B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,718,18,2.5069637883008355,0.6281357730568068,5.242777938706922,9.90625-16.3672
+Gemma4-12B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,low,750,62,8.266666666666666,4.988625885136663,12.097032370723644,0.875-6.90625
+Gemma4-12B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,mid,751,3,0.3994673768308922,0.0,1.397735047671515,6.9375-9.9375
+Gemma4-12B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,high,748,0,0.0,0.0,0.0,9.96875-16.3672
+Gemma4-12B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,725,192,26.482758620689655,20.607507871395793,32.62036161471241,0.875-6.625
+Gemma4-12B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,724,67,9.25414364640884,5.612226545294377,13.582123341893377,6.65625-9.84375
+Gemma4-12B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,715,31,4.335664335664335,1.9299946498652496,7.680028985507245,9.875-16.3672
+Gemma4-12B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,747,74,9.906291834002676,6.288298712015211,14.048343191613325,0.875-6.875
+Gemma4-12B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,747,5,0.6693440428380187,0.0,1.9381459948320392,6.90625-9.96875
+Gemma4-12B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,743,0,0.0,0.0,0.0,10-16.3672
+Gemma4-12B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,714,196,27.450980392156865,21.628767896490714,33.431174179286735,0.875-6.65625
+Gemma4-12B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,714,61,8.543417366946779,5.138795045045045,12.535221299305807,6.6875-9.84375
+Gemma4-12B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,713,34,4.768583450210379,2.1582505569148744,8.275891192917054,9.875-16.3672
+Gemma4-12B,lenient,no_indent,no_indent,no_indent,named (indentation),low,728,110,15.10989010989011,10.644677661169414,19.973224457496812,0.875-6.9375
+Gemma4-12B,lenient,no_indent,no_indent,no_indent,named (indentation),mid,725,14,1.9310344827586208,0.5277044854881267,3.947498439775326,6.96875-10.0625
+Gemma4-12B,lenient,no_indent,no_indent,no_indent,named (indentation),high,723,1,0.13831258644536654,0.0,0.8391608391608392,10.0938-16.3672
+Gemma4-12B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),low,743,75,10.094212651413189,6.4170961142546386,14.28616636528028,0.875-6.90625
+Gemma4-12B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),mid,742,3,0.40431266846361186,0.0,1.438892103604031,6.9375-9.96875
+Gemma4-12B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),high,741,0,0.0,0.0,0.0,10-16.3672
+Gemma4-12B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,low,757,29,3.830911492734478,1.7350108866034188,6.472102173286215,0.875-6.9375
+Gemma4-12B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,mid,760,0,0.0,0.0,0.0,6.96875-9.9375
+Gemma4-12B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,high,748,0,0.0,0.0,0.0,9.96875-16.3672
+Gemma4-12B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,low,749,53,7.076101468624834,4.194857916102842,10.556476805480328,0.9375-6.96875
+Gemma4-12B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,mid,749,1,0.13351134846461948,0.0,0.796812749003984,7-9.96875
+Gemma4-12B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,high,744,0,0.0,0.0,0.0,10-16.3672
+Gemma4-12B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,low,701,188,26.8188302425107,20.73170731707317,33.16522702558527,0.9375-6.6875
+Gemma4-12B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,mid,707,76,10.74964639321075,6.640598534891599,15.42000743732504,6.75-9.9375
+Gemma4-12B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,high,695,23,3.3093525179856114,1.1851608187134501,6.212121212121212,9.96875-16.3672
+InternVL3.5-8B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",low,498,79,15.863453815261044,10.439482244510707,22.22275031685677,0.1875-2.75
+InternVL3.5-8B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",mid,481,19,3.9501039501039505,1.2711864406779663,7.775604298961469,2.8125-4.25
+InternVL3.5-8B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",high,473,0,0.0,0.0,0.0,4.3125-9.75
+InternVL3.5-8B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),low,617,22,3.565640194489465,1.353631540780886,6.610204510435634,0.125-2.625
+InternVL3.5-8B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),mid,594,2,0.33670033670033667,0.0,1.4085128052264193,2.6875-4.0625
+InternVL3.5-8B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),high,580,0,0.0,0.0,0.0,4.125-9.75
+InternVL3.5-8B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,low,507,62,12.22879684418146,7.5289575289575295,17.675729345065847,0.125-2.75
+InternVL3.5-8B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,mid,485,16,3.2989690721649487,1.0204081632653061,6.412960496562481,2.8125-4.25
+InternVL3.5-8B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,high,484,1,0.2066115702479339,0.0,1.2526096033402923,4.3125-9.75
+InternVL3.5-8B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,low,620,12,1.935483870967742,0.4106565792574141,4.249113958736713,0.125-2.6875
+InternVL3.5-8B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,mid,582,0,0.0,0.0,0.0,2.75-4.0625
+InternVL3.5-8B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,high,578,0,0.0,0.0,0.0,4.125-9.75
+InternVL3.5-8B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,500,70,14.000000000000002,8.791155133928571,20.082054784923635,0.1875-2.75
+InternVL3.5-8B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,484,21,4.338842975206612,1.5021157268357102,8.23972122819749,2.8125-4.25
+InternVL3.5-8B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,479,1,0.20876826722338201,0.0,1.263157894736842,4.3125-9.75
+InternVL3.5-8B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,600,19,3.166666666666667,1.1111111111111112,6.034577979787719,0.125-2.6875
+InternVL3.5-8B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,557,0,0.0,0.0,0.0,2.75-4.0625
+InternVL3.5-8B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,575,0,0.0,0.0,0.0,4.125-9.75
+InternVL3.5-8B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,480,58,12.083333333333334,7.209302325581396,17.939035695792338,0.1875-2.75
+InternVL3.5-8B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,487,15,3.0800821355236137,0.8638843375288598,6.277056277056277,2.8125-4.3125
+InternVL3.5-8B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,471,3,0.6369426751592357,0.0,2.509936406995226,4.375-9.75
+InternVL3.5-8B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,low,593,17,2.866779089376054,0.9207609587708242,5.6439710387078765,0.125-2.6875
+InternVL3.5-8B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,mid,562,0,0.0,0.0,0.0,2.75-4.0625
+InternVL3.5-8B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,high,578,0,0.0,0.0,0.0,4.125-9.75
+InternVL3.5-8B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,497,79,15.895372233400401,10.25093685739919,22.421565208929685,0.1875-2.75
+InternVL3.5-8B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,465,26,5.591397849462366,2.2674881273264025,10.044722957963089,2.8125-4.25
+InternVL3.5-8B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,471,5,1.0615711252653928,0.0,3.149606299212598,4.3125-9.75
+InternVL3.5-8B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,569,24,4.21792618629174,1.733102253032929,7.530683068391037,0.125-2.6875
+InternVL3.5-8B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,569,0,0.0,0.0,0.0,2.75-4.125
+InternVL3.5-8B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,551,0,0.0,0.0,0.0,4.1875-9.75
+InternVL3.5-8B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,486,72,14.814814814814813,9.430231027607288,20.833333333333336,0.1875-2.75
+InternVL3.5-8B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,458,18,3.9301310043668125,1.3574441404468764,7.4074074074074066,2.8125-4.3125
+InternVL3.5-8B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,458,1,0.21834061135371177,0.0,1.3334075723830725,4.375-9.75
+InternVL3.5-8B,lenient,no_indent,no_indent,no_indent,named (indentation),low,563,32,5.683836589698046,2.725290780627561,9.442767457860336,0.125-2.6875
+InternVL3.5-8B,lenient,no_indent,no_indent,no_indent,named (indentation),mid,558,2,0.35842293906810035,0.0,1.5238095238095237,2.75-4.125
+InternVL3.5-8B,lenient,no_indent,no_indent,no_indent,named (indentation),high,544,1,0.1838235294117647,0.0,1.1214953271028036,4.1875-9.75
+InternVL3.5-8B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),low,561,36,6.417112299465241,3.1195671636244473,10.680324295320007,0.125-2.75
+InternVL3.5-8B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),mid,526,3,0.5703422053231939,0.0,2.059973358044711,2.8125-4.1875
+InternVL3.5-8B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),high,536,0,0.0,0.0,0.0,4.25-9.75
+InternVL3.5-8B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,low,611,14,2.2913256955810146,0.5395441277139869,4.7170635967805765,0.1875-2.625
+InternVL3.5-8B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,mid,611,0,0.0,0.0,0.0,2.6875-4.0625
+InternVL3.5-8B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,high,581,0,0.0,0.0,0.0,4.125-9.75
+InternVL3.5-8B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,low,588,46,7.8231292517006805,4.270944424694869,12.054772939323017,0.125-2.6875
+InternVL3.5-8B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,mid,556,3,0.539568345323741,0.0,2.103300795008553,2.75-4.0625
+InternVL3.5-8B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,high,572,1,0.17482517482517482,0.0,1.069566462948815,4.125-9.75
+InternVL3.5-8B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,low,339,115,33.92330383480826,24.184782608695652,44.15584415584416,0.1875-2.5625
+InternVL3.5-8B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,mid,341,58,17.008797653958943,10.028579636272566,25.228033668459197,2.625-4.25
+InternVL3.5-8B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,high,327,21,6.422018348623854,2.3054755043227666,12.378202179688156,4.3125-9.75
+Gemma-3-12B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",low,642,146,22.741433021806852,16.894977168949772,29.302526062550115,0.375-6.375
+Gemma-3-12B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",mid,628,37,5.89171974522293,2.7893247146909856,9.925193242489442,6.5-8.375
+Gemma-3-12B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",high,602,13,2.1594684385382057,0.42311627167802307,4.895400707583445,8.5-11.625
+Gemma-3-12B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),low,664,72,10.843373493975903,6.6389742115883195,15.740839243498817,0.5-6.5
+Gemma-3-12B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),mid,690,7,1.0144927536231882,0.0,2.6240024685578076,6.625-8.375
+Gemma-3-12B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),high,631,1,0.15847860538827258,0.0,0.9302325581395349,8.5-11.625
+Gemma-3-12B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,low,643,131,20.37325038880249,15.007892845996967,26.232437821569754,0.375-6.375
+Gemma-3-12B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,mid,632,47,7.436708860759493,3.9877178305496033,11.77522977184757,6.5-8.375
+Gemma-3-12B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,high,600,10,1.6666666666666667,0.18552016766302482,4.090927689331944,8.5-11.625
+Gemma-3-12B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,low,667,66,9.89505247376312,6.137655670254583,14.414448591231595,0.375-6.375
+Gemma-3-12B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,mid,707,3,0.4243281471004243,0.0,1.526766178830164,6.5-8.375
+Gemma-3-12B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,high,624,0,0.0,0.0,0.0,8.5-11.625
+Gemma-3-12B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,635,139,21.88976377952756,16.05097735753053,28.33606304242245,0.375-6.25
+Gemma-3-12B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,672,53,7.886904761904762,4.34767860303227,12.116794019323313,6.375-8.375
+Gemma-3-12B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,597,9,1.507537688442211,0.1620745542949757,3.8403934774902497,8.5-11.625
+Gemma-3-12B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,671,72,10.730253353204173,6.736488589438985,15.395490581042795,0.375-6.375
+Gemma-3-12B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,695,8,1.1510791366906474,0.0,2.9922158446314024,6.5-8.375
+Gemma-3-12B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,631,0,0.0,0.0,0.0,8.5-11.625
+Gemma-3-12B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,632,147,23.259493670886076,17.49913060278207,29.687609418767508,0.375-6.375
+Gemma-3-12B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,654,44,6.727828746177369,3.3724340175953076,11.028555329403355,6.5-8.375
+Gemma-3-12B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,596,11,1.8456375838926176,0.3129768192488263,4.38259758042783,8.5-11.625
+Gemma-3-12B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,low,673,77,11.441307578008916,7.356791751338405,16.216216216216218,0.5-6.375
+Gemma-3-12B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,mid,696,8,1.1494252873563218,0.1402475436177276,2.7857303785023726,6.5-8.375
+Gemma-3-12B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,high,629,0,0.0,0.0,0.0,8.5-11.625
+Gemma-3-12B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,663,146,22.021116138763198,16.53411682251419,28.011237358793284,0.375-6.375
+Gemma-3-12B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,655,37,5.648854961832061,2.643171806167401,9.615549828178692,6.5-8.375
+Gemma-3-12B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,594,10,1.6835016835016834,0.17792804181968735,4.111894153897401,8.5-11.625
+Gemma-3-12B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,688,68,9.883720930232558,6.232273602273013,14.181566784007323,0.375-6.5
+Gemma-3-12B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,677,3,0.4431314623338257,0.0,1.5338012307634306,6.625-8.375
+Gemma-3-12B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,630,0,0.0,0.0,0.0,8.5-11.625
+Gemma-3-12B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,659,148,22.458270106221548,16.411462763030187,29.256965944272444,0.375-6.375
+Gemma-3-12B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,647,45,6.9551777434312205,3.2980215654623364,11.555555555555555,6.5-8.375
+Gemma-3-12B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,592,10,1.6891891891891893,0.1763668430335097,4.173112848286077,8.5-11.625
+Gemma-3-12B,lenient,no_indent,no_indent,no_indent,named (indentation),low,646,95,14.705882352941178,10.189982728842832,19.838741935483874,0.625-6.375
+Gemma-3-12B,lenient,no_indent,no_indent,no_indent,named (indentation),mid,675,24,3.5555555555555554,1.4473578439668302,6.400098522167487,6.5-8.375
+Gemma-3-12B,lenient,no_indent,no_indent,no_indent,named (indentation),high,612,1,0.16339869281045752,0.0,0.9724867919762566,8.5-11.625
+Gemma-3-12B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),low,679,82,12.076583210603829,7.80331994338265,17.047135519195727,0.375-6.5
+Gemma-3-12B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),mid,659,16,2.4279210925644916,0.6982511790895176,4.942385355330816,6.625-8.375
+Gemma-3-12B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),high,625,5,0.8,0.0,2.42336135640008,8.5-11.625
+Gemma-3-12B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,low,668,68,10.179640718562874,6.265511106009298,14.688640859634921,0.5-6.5
+Gemma-3-12B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,mid,673,7,1.040118870728083,0.0,2.724369891008174,6.625-8.375
+Gemma-3-12B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,high,631,0,0.0,0.0,0.0,8.5-11.625
+Gemma-3-12B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,low,648,142,21.91358024691358,16.12340738420732,27.903319579894976,0.375-6.375
+Gemma-3-12B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,mid,653,46,7.044410413476264,3.761755485893417,11.044019190745646,6.5-8.375
+Gemma-3-12B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,high,596,22,3.691275167785235,1.1008670228853716,7.4516393442622935,8.5-11.625
+Gemma-3-12B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,low,532,220,41.35338345864661,33.604887983706725,49.341040284942274,0.375-6.125
+Gemma-3-12B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,mid,528,140,26.515151515151516,19.304768590482876,34.33159481748247,6.25-8.25
+Gemma-3-12B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,high,514,95,18.482490272373543,11.666586998087954,26.557063784923557,8.375-11.625
+Qwen3-VL-8B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",low,554,123,22.20216606498195,15.936851747825544,29.026980948257197,0.125-7.875
+Qwen3-VL-8B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",mid,543,25,4.6040515653775325,1.8255393020535675,8.266277277039846,8-12.375
+Qwen3-VL-8B,lenient,monokai_dark/20px/60col,monokai_dark__fs20__wrap60__lnon,wrap_width,"named (line breaks, density)",high,539,13,2.411873840445269,0.5033136181006038,5.428099003654329,12.5-21.75
+Qwen3-VL-8B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),low,614,44,7.166123778501629,3.527336860670194,11.702216608553332,0.125-8.25
+Qwen3-VL-8B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),mid,605,6,0.9917355371900827,0.0,3.130155432991906,8.375-12.5
+Qwen3-VL-8B,lenient,monokai_dark/24px/80col,monokai_dark__fs24__wrap80__lnon,font_size,not mentioned (scale),high,590,1,0.1694915254237288,0.0,1.0135135135135136,12.625-21.75
+Qwen3-VL-8B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,low,554,133,24.0072202166065,17.59573815976255,30.95259278088459,0.125-7.875
+Qwen3-VL-8B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,mid,561,34,6.0606060606060606,2.8390607870774325,10.110455052643623,8-12.5
+Qwen3-VL-8B,lenient,monokai_dark/24px/60col,monokai_dark__fs24__wrap60__lnon,mixed (font_size+wrap_width),mixed,high,543,10,1.841620626151013,0.0,5.263389140690034,12.625-21.75
+Qwen3-VL-8B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,low,596,39,6.543624161073826,3.3580526140248477,10.291390878936127,0.125-8.375
+Qwen3-VL-8B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,mid,585,0,0.0,0.0,0.0,8.5-12.5
+Qwen3-VL-8B,lenient,friendly_light/20px/80col,friendly_light__fs20__wrap80__lnon,theme,not mentioned,high,591,0,0.0,0.0,0.0,12.625-21.75
+Qwen3-VL-8B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,539,118,21.89239332096475,15.65377532228361,28.65283579962649,0.125-8
+Qwen3-VL-8B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,524,31,5.916030534351145,2.6548672566371683,10.09009009009009,8.125-12.5
+Qwen3-VL-8B,lenient,friendly_light/20px/60col,friendly_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,523,5,0.9560229445506693,0.0,2.7957365215429726,12.625-21.75
+Qwen3-VL-8B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,604,55,9.105960264900661,4.942339373970346,14.177109391286216,0.125-8.125
+Qwen3-VL-8B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,600,8,1.3333333333333335,0.0,3.4816488158819054,8.25-12.375
+Qwen3-VL-8B,lenient,friendly_light/24px/80col,friendly_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,601,1,0.16638935108153077,0.0,0.9950496521377173,12.5-21.75
+Qwen3-VL-8B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,539,122,22.634508348794064,16.162748027290057,29.809495153732584,0.125-8
+Qwen3-VL-8B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,537,37,6.890130353817504,3.433402778289004,11.284203589807957,8.125-12.5
+Qwen3-VL-8B,lenient,friendly_light/24px/60col,friendly_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,532,15,2.819548872180451,0.5040966386554624,6.443938890239606,12.625-21.6875
+Qwen3-VL-8B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,low,596,35,5.87248322147651,2.802065511242163,9.67741935483871,0.125-8.375
+Qwen3-VL-8B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,mid,575,0,0.0,0.0,0.0,8.5-12.5
+Qwen3-VL-8B,lenient,mono_light/20px/80col,mono_light__fs20__wrap80__lnon,theme,not mentioned,high,583,0,0.0,0.0,0.0,12.625-21.75
+Qwen3-VL-8B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,low,538,133,24.721189591078065,18.083182640144667,32.0717221205269,0.125-7.875
+Qwen3-VL-8B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,mid,545,33,6.055045871559633,2.889129830843314,10.114559509311787,8-12.5
+Qwen3-VL-8B,lenient,mono_light/20px/60col,mono_light__fs20__wrap60__lnon,mixed (theme+wrap_width),mixed,high,529,18,3.402646502835539,0.9765149092348928,7.066924692543086,12.625-21.75
+Qwen3-VL-8B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,low,602,58,9.634551495016613,5.434659649813103,14.551667024141466,0.125-8.375
+Qwen3-VL-8B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,mid,571,9,1.5761821366024518,0.16806722689075632,3.938419427761656,8.5-12.5
+Qwen3-VL-8B,lenient,mono_light/24px/80col,mono_light__fs24__wrap80__lnon,mixed (theme+font_size),mixed,high,582,0,0.0,0.0,0.0,12.625-21.75
+Qwen3-VL-8B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,low,542,115,21.217712177121772,14.851438621305741,28.286399282849,0.125-8
+Qwen3-VL-8B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,mid,511,33,6.457925636007827,2.840909090909091,11.023696895302534,8.125-12.375
+Qwen3-VL-8B,lenient,mono_light/24px/60col,mono_light__fs24__wrap60__lnon,mixed (theme+font_size+wrap_width),mixed,high,523,15,2.8680688336520075,0.6035914280865918,6.410493827160489,12.5-21.6875
+Qwen3-VL-8B,lenient,no_indent,no_indent,no_indent,named (indentation),low,577,70,12.131715771230503,7.508319112627987,17.591487913216216,0.125-8.25
+Qwen3-VL-8B,lenient,no_indent,no_indent,no_indent,named (indentation),mid,571,6,1.0507880910683012,0.0,2.8520573879338187,8.375-12.625
+Qwen3-VL-8B,lenient,no_indent,no_indent,no_indent,named (indentation),high,568,1,0.17605633802816903,0.0,1.0309278350515463,12.75-21.75
+Qwen3-VL-8B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),low,576,62,10.76388888888889,6.475923645320197,15.942091779067136,0.125-8.25
+Qwen3-VL-8B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),mid,580,4,0.6896551724137931,0.0,2.3508137432188065,8.375-12.625
+Qwen3-VL-8B,lenient,no_blank_lines,no_blank_lines,no_blank_lines,named (spacing),high,567,0,0.0,0.0,0.0,12.75-21.75
+Qwen3-VL-8B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,low,611,30,4.909983633387888,2.261691367563391,8.29441903573965,0.125-8.25
+Qwen3-VL-8B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,mid,599,3,0.5008347245409015,0.0,1.740506329113924,8.375-12.375
+Qwen3-VL-8B,lenient,gaussian_sigma_1,gaussian_sigma_1,gaussian_sigma_1,legibility,high,604,0,0.0,0.0,0.0,12.5-21.75
+Qwen3-VL-8B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,low,566,100,17.6678445229682,12.101507306837512,23.946360153256705,0.125-8.25
+Qwen3-VL-8B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,mid,561,19,3.3868092691622103,1.094840652546767,6.6783831282952555,8.375-12.625
+Qwen3-VL-8B,lenient,gaussian_sigma_2,gaussian_sigma_2,gaussian_sigma_2,legibility,high,553,4,0.7233273056057866,0.0,2.3041474654377883,12.75-21.75
+Qwen3-VL-8B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,low,472,155,32.83898305084746,24.836601307189543,41.226262008085754,0.125-8.125
+Qwen3-VL-8B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,mid,465,67,14.408602150537634,8.369976625011239,21.526961245895723,8.25-12.75
+Qwen3-VL-8B,lenient,gaussian_sigma_4,gaussian_sigma_4,gaussian_sigma_4,legibility,high,467,23,4.925053533190578,1.9880087704818024,9.247311827956988,12.875-21.75

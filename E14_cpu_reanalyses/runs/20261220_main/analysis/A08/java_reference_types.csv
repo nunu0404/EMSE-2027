@@ -1,0 +1,58 @@
+pair_set,ref_type,stratum,n_pairs,share_of_java_pct
+RQ1_8809,cross_benchmark,easy,851,
+RQ1_8809,cross_benchmark,hard,476,
+RQ1_8809,cross_benchmark,medium,516,
+RQ1_8809,within_Buse,easy,106,
+RQ1_8809,within_Buse,hard,99,
+RQ1_8809,within_Buse,medium,94,
+RQ1_8809,within_Dorn,easy,128,
+RQ1_8809,within_Dorn,hard,49,
+RQ1_8809,within_Dorn,medium,60,
+RQ1_8809,within_Scalabrino_gap_ge_0.5,easy,159,
+RQ1_8809,within_Scalabrino_gap_ge_0.5,medium,190,
+RQ1_8809,within_Scalabrino_small_gap,hard,81,
+RQ1_8809,cross_benchmark,all,1843,65.61053755784977
+RQ1_8809,within_Buse,all,299,10.64435742257031
+RQ1_8809,within_Dorn,all,237,8.437166251334995
+RQ1_8809,within_Scalabrino_gap_ge_0.5,all,349,12.42435030259879
+RQ1_8809,within_Scalabrino_small_gap,all,81,2.8835884656461372
+RQ1_8809,WEAKER (cross + Scalabrino small gap),all,1924,68.49412602349591
+RQ1_8809,ALL JAVA,all,2809,100.0
+RQ2_2938,cross_benchmark,easy,281,
+RQ2_2938,cross_benchmark,hard,175,
+RQ2_2938,cross_benchmark,medium,162,
+RQ2_2938,within_Buse,easy,38,
+RQ2_2938,within_Buse,hard,26,
+RQ2_2938,within_Buse,medium,35,
+RQ2_2938,within_Dorn,easy,44,
+RQ2_2938,within_Dorn,hard,15,
+RQ2_2938,within_Dorn,medium,17,
+RQ2_2938,within_Scalabrino_gap_ge_0.5,easy,51,
+RQ2_2938,within_Scalabrino_gap_ge_0.5,medium,66,
+RQ2_2938,within_Scalabrino_small_gap,hard,28,
+RQ2_2938,cross_benchmark,all,618,65.88486140724947
+RQ2_2938,within_Buse,all,99,10.554371002132196
+RQ2_2938,within_Dorn,all,76,8.102345415778252
+RQ2_2938,within_Scalabrino_gap_ge_0.5,all,117,12.473347547974413
+RQ2_2938,within_Scalabrino_small_gap,all,28,2.985074626865672
+RQ2_2938,WEAKER (cross + Scalabrino small gap),all,646,68.86993603411514
+RQ2_2938,ALL JAVA,all,938,100.0
+E2_883,cross_benchmark,easy,92,
+E2_883,cross_benchmark,hard,45,
+E2_883,cross_benchmark,medium,46,
+E2_883,within_Buse,easy,12,
+E2_883,within_Buse,hard,9,
+E2_883,within_Buse,medium,8,
+E2_883,within_Dorn,easy,13,
+E2_883,within_Dorn,hard,5,
+E2_883,within_Dorn,medium,6,
+E2_883,within_Scalabrino_gap_ge_0.5,easy,17,
+E2_883,within_Scalabrino_gap_ge_0.5,medium,21,
+E2_883,within_Scalabrino_small_gap,hard,9,
+E2_883,cross_benchmark,all,183,64.66431095406361
+E2_883,within_Buse,all,29,10.247349823321555
+E2_883,within_Dorn,all,24,8.480565371024735
+E2_883,within_Scalabrino_gap_ge_0.5,all,38,13.42756183745583
+E2_883,within_Scalabrino_small_gap,all,9,3.1802120141342756
+E2_883,WEAKER (cross + Scalabrino small gap),all,192,67.84452296819788
+E2_883,ALL JAVA,all,283,100.0

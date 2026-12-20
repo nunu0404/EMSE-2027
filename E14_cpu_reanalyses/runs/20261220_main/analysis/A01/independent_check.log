@@ -1,0 +1,8 @@
+pairs 2938
+Qwen2.5-VL-7B: done (mismatches so far 0)
+Gemma4-12B: done (mismatches so far 0)
+InternVL3.5-8B: done (mismatches so far 0)
+Gemma-3-12B: done (mismatches so far 0)
+Qwen3-VL-8B: done (mismatches so far 0)
+rows checked: {'A01 transition rows': 1600, 'A03 tercile rows': 640, 'A03 joint-tercile rows': 480, 'A03 screening rows': 320}; mismatches 0
+E14_CHECK_A01_A03_OK

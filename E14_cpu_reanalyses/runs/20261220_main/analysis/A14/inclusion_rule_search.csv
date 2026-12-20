@@ -1,0 +1,37 @@
+benchmark,rule,n_dropped,dropped_matching,kept_matching,best_split_accuracy,threshold,direction,majority_baseline,exact_separation
+Buse,undecodable text,1,0.0,0.0,,,,,
+Buse,no rating,1,0.0,0.0,,,,,
+Buse,whitespace-normalised duplicate of a kept snippet,1,0.0,0.0,,,,,
+Buse,member of any exact / ws duplicate group,1,0.0,0.0,,,,,
+Buse,single threshold on mean_rating,1,,,0.99,1.834710743801653,kept_if_at_or_above,0.99,False
+Buse,single threshold on lines,1,,,0.99,4.0,kept_if_at_or_above,0.99,False
+Buse,single threshold on nonempty_lines,1,,,0.99,3.0,kept_if_at_or_above,0.99,False
+Buse,single threshold on chars,1,,,0.99,92.0,kept_if_at_or_above,0.99,False
+Buse,single threshold on max_line_len,1,,,0.99,33.0,kept_if_at_or_above,0.99,False
+Buse,single threshold on mean_nonempty_line_len,1,,,0.99,19.4,kept_if_at_or_above,0.99,False
+Buse,single threshold on n_ratings,1,,,0.99,121.0,kept_if_at_or_above,0.99,False
+Buse,single threshold on file_number,1,,,0.99,1.0,kept_if_at_or_above,0.99,False
+Dorn,undecodable text,31,0.0,0.0,,,,,
+Dorn,no rating,31,0.0,0.0,,,,,
+Dorn,whitespace-normalised duplicate of a kept snippet,31,0.0,0.0,,,,,
+Dorn,member of any exact / ws duplicate group,31,0.0,0.0,,,,,
+Dorn,single threshold on mean_rating,31,,,0.743801652892562,1.9914163090128756,kept_if_at_or_above,0.743801652892562,False
+Dorn,single threshold on lines,31,,,0.743801652892562,8.0,kept_if_at_or_above,0.743801652892562,False
+Dorn,single threshold on nonempty_lines,31,,,0.743801652892562,6.0,kept_if_at_or_above,0.743801652892562,False
+Dorn,single threshold on chars,31,,,0.743801652892562,96.0,kept_if_at_or_above,0.743801652892562,False
+Dorn,single threshold on max_line_len,31,,,0.7603305785123967,97.0,kept_if_below,0.743801652892562,False
+Dorn,single threshold on mean_nonempty_line_len,31,,,0.743801652892562,9.444444444444445,kept_if_at_or_above,0.743801652892562,False
+Dorn,single threshold on n_ratings,31,,,0.743801652892562,162.0,kept_if_at_or_above,0.743801652892562,False
+Dorn,single threshold on file_number,31,,,0.7520661157024794,191.0,kept_if_below,0.743801652892562,False
+Scalabrino,undecodable text,76,0.0,0.0,,,,,
+Scalabrino,no rating,76,0.0,0.0,,,,,
+Scalabrino,whitespace-normalised duplicate of a kept snippet,76,0.0,0.0,,,,,
+Scalabrino,member of any exact / ws duplicate group,76,0.0,2.0,,,,,
+Scalabrino,single threshold on mean_rating,76,,,0.62,1.8888888888888888,kept_if_at_or_above,0.62,False
+Scalabrino,single threshold on lines,76,,,0.62,10.0,kept_if_at_or_above,0.62,False
+Scalabrino,single threshold on nonempty_lines,76,,,0.63,11.0,kept_if_at_or_above,0.62,False
+Scalabrino,single threshold on chars,76,,,0.66,2055.0,kept_if_below,0.62,False
+Scalabrino,single threshold on max_line_len,76,,,0.65,145.0,kept_if_below,0.62,False
+Scalabrino,single threshold on mean_nonempty_line_len,76,,,0.69,56.96551724137931,kept_if_below,0.62,False
+Scalabrino,single threshold on n_ratings,76,,,0.62,9.0,kept_if_at_or_above,0.62,False
+Scalabrino,single threshold on file_number,76,,,0.66,159.0,kept_if_below,0.62,False

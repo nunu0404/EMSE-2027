@@ -1,0 +1,81 @@
+E14 A14 (exploratory/post hoc): snippet-pool provenance; no code text is written
+kept by text hash: {'Buse': {'sum': 99, 'count': 100}, 'Dorn': {'sum': 90, 'count': 121}, 'Scalabrino': {'sum': 124, 'count': 200}}; pool Java snippets matched 313/313; file number = pooled_313 snippet_id: True; archive entry = snippet_locator entry: True
+archive mean rating = corrected pool mean for 313/313 kept Java snippets (max |dev| 8.9e-16)
+Dorn python: archive 119 snippets, pool 119
+Dorn cuda: archive 120 snippets, pool 120
+
+== pool composition
+ benchmark language  archive_snippets  kept  dropped  n_raters_in_matrix                                                     inclusion_rule
+      Buse     java               100    99        1               121.0 unknown (no selection script found; see inclusion_rule_search.csv)
+      Dorn     java               121    90       31              5468.0 unknown (no selection script found; see inclusion_rule_search.csv)
+Scalabrino     java               200   124       76                 9.0 unknown (no selection script found; see inclusion_rule_search.csv)
+      Dorn   python               119   119        0                 NaN                                               all archive snippets
+      Dorn     cuda               120   120        0                 NaN                                               all archive snippets
+
+== inclusion-rule search (rules with any match, and best single thresholds)
+Buse       undecodable text                                   dropped matching 0.0/1; kept matching 0.0
+Buse       no rating                                          dropped matching 0.0/1; kept matching 0.0
+Buse       whitespace-normalised duplicate of a kept snippet  dropped matching 0.0/1; kept matching 0.0
+Buse       member of any exact / ws duplicate group           dropped matching 0.0/1; kept matching 0.0
+Buse       single threshold on mean_rating            best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on lines                  best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on nonempty_lines         best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on chars                  best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on max_line_len           best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on mean_nonempty_line_len best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on n_ratings              best split acc 0.990 (majority 0.990) exact=False
+Buse       single threshold on file_number            best split acc 0.990 (majority 0.990) exact=False
+Dorn       undecodable text                                   dropped matching 0.0/31; kept matching 0.0
+Dorn       no rating                                          dropped matching 0.0/31; kept matching 0.0
+Dorn       whitespace-normalised duplicate of a kept snippet  dropped matching 0.0/31; kept matching 0.0
+Dorn       member of any exact / ws duplicate group           dropped matching 0.0/31; kept matching 0.0
+Dorn       single threshold on mean_rating            best split acc 0.744 (majority 0.744) exact=False
+Dorn       single threshold on lines                  best split acc 0.744 (majority 0.744) exact=False
+Dorn       single threshold on nonempty_lines         best split acc 0.744 (majority 0.744) exact=False
+Dorn       single threshold on chars                  best split acc 0.744 (majority 0.744) exact=False
+Dorn       single threshold on max_line_len           best split acc 0.760 (majority 0.744) exact=False
+Dorn       single threshold on mean_nonempty_line_len best split acc 0.744 (majority 0.744) exact=False
+Dorn       single threshold on n_ratings              best split acc 0.744 (majority 0.744) exact=False
+Dorn       single threshold on file_number            best split acc 0.752 (majority 0.744) exact=False
+Scalabrino undecodable text                                   dropped matching 0.0/76; kept matching 0.0
+Scalabrino no rating                                          dropped matching 0.0/76; kept matching 0.0
+Scalabrino whitespace-normalised duplicate of a kept snippet  dropped matching 0.0/76; kept matching 0.0
+Scalabrino member of any exact / ws duplicate group           dropped matching 0.0/76; kept matching 2.0
+Scalabrino single threshold on mean_rating            best split acc 0.620 (majority 0.620) exact=False
+Scalabrino single threshold on lines                  best split acc 0.620 (majority 0.620) exact=False
+Scalabrino single threshold on nonempty_lines         best split acc 0.630 (majority 0.620) exact=False
+Scalabrino single threshold on chars                  best split acc 0.660 (majority 0.620) exact=False
+Scalabrino single threshold on max_line_len           best split acc 0.650 (majority 0.620) exact=False
+Scalabrino single threshold on mean_nonempty_line_len best split acc 0.690 (majority 0.620) exact=False
+Scalabrino single threshold on n_ratings              best split acc 0.620 (majority 0.620) exact=False
+Scalabrino single threshold on file_number            best split acc 0.660 (majority 0.620) exact=False
+
+== kept vs dropped (mean [median] ; Mann-Whitney p, Holm within benchmark)
+Buse       mean_rating              kept n  99     3.29 [   3.36] | dropped n   1     3.04 [   3.04] | p 0.729 Holm 1 SMD +0.39
+Buse       lines                    kept n  99     7.66 [   7.00] | dropped n   1    10.00 [  10.00] | p 0.373 Holm 1 SMD -0.92
+Buse       nonempty_lines           kept n  99     6.58 [   6.00] | dropped n   1    10.00 [  10.00] | p 0.221 Holm 1 SMD -1.34
+Buse       chars                    kept n  99   277.79 [ 256.00] | dropped n   1   397.00 [ 397.00] | p 0.225 Holm 1 SMD -1.13
+Buse       max_line_len             kept n  99    73.22 [  69.00] | dropped n   1    82.00 [  82.00] | p 0.446 Holm 1 SMD -0.40
+Buse       mean_nonempty_line_len   kept n  99    42.82 [  40.36] | dropped n   1    38.70 [  38.70] | p 0.835 Holm 1 SMD +0.30
+Buse       n_ratings                kept n  99   121.00 [ 121.00] | dropped n   1   121.00 [ 121.00] | p nan Holm nan SMD +nan
+Buse       sd_rating                kept n  99     1.01 [   1.00] | dropped n   1     1.05 [   1.05] | p 0.51 Holm 1 SMD -0.45
+Dorn       mean_rating              kept n  90     3.41 [   3.46] | dropped n  31     3.15 [   3.18] | p 0.00253 Holm 0.0177 SMD +0.60
+Dorn       lines                    kept n  90    28.27 [  30.00] | dropped n  31    34.52 [  30.00] | p 0.0306 Holm 0.123 SMD -0.39
+Dorn       nonempty_lines           kept n  90    22.86 [  23.00] | dropped n  31    28.19 [  25.00] | p 0.0206 Holm 0.123 SMD -0.40
+Dorn       chars                    kept n  90   758.57 [ 703.00] | dropped n  31   925.94 [ 802.00] | p 0.0688 Holm 0.206 SMD -0.33
+Dorn       max_line_len             kept n  90    70.77 [  70.00] | dropped n  31    81.94 [  71.00] | p 0.0239 Holm 0.123 SMD -0.47
+Dorn       mean_nonempty_line_len   kept n  90    31.04 [  30.67] | dropped n  31    31.09 [  30.11] | p 0.789 Holm 0.789 SMD -0.01
+Dorn       n_ratings                kept n  90   216.90 [ 226.00] | dropped n  31   206.81 [ 191.00] | p 0.0845 Holm 0.206 SMD +0.33
+Dorn       sd_rating                kept n  90     1.06 [   1.06] | dropped n  31     1.01 [   1.00] | p 0.000676 Holm 0.00541 SMD +0.59
+Scalabrino mean_rating              kept n 124     3.67 [   3.78] | dropped n  76     3.51 [   3.56] | p 0.0388 Holm 0.155 SMD +0.28
+Scalabrino lines                    kept n 124    25.85 [  25.00] | dropped n  76    28.05 [  30.50] | p 0.142 Holm 0.427 SMD -0.22
+Scalabrino nonempty_lines           kept n 124    24.43 [  24.50] | dropped n  76    25.53 [  27.50] | p 0.331 Holm 0.662 SMD -0.12
+Scalabrino chars                    kept n 124  1035.19 [ 960.50] | dropped n  76  1266.46 [1355.50] | p 0.00583 Holm 0.0291 SMD -0.45
+Scalabrino max_line_len             kept n 124   100.49 [  97.00] | dropped n  76   124.26 [ 114.50] | p 0.000421 Holm 0.00295 SMD -0.54
+Scalabrino mean_nonempty_line_len   kept n 124    42.19 [  40.11] | dropped n  76    48.48 [  47.65] | p 0.00157 Holm 0.00942 SMD -0.41
+Scalabrino n_ratings                kept n 124     9.00 [   9.00] | dropped n  76     9.00 [   9.00] | p nan Holm nan SMD +nan
+Scalabrino sd_rating                kept n 124     0.93 [   0.93] | dropped n  76     0.93 [   0.88] | p 0.765 Holm 0.765 SMD +0.02
+
+single-feature exact separations found: 0
+
+A14_OK

@@ -1,0 +1,16 @@
+[job] 2026-12-20 05:08:22 started on gpusystem, 4 CPUs
+E14_JOB_START probe qwen job=739 host=gpusystem 2026-12-20T05:08:22Z
+qwen 0/9384 0s
+qwen 1000/9384 18s
+qwen 2000/9384 40s
+qwen 3000/9384 63s
+qwen 4000/9384 84s
+qwen 5000/9384 100s
+qwen 6000/9384 122s
+qwen 7000/9384 140s
+qwen 8000/9384 163s
+qwen 9000/9384 182s
+qwen: 9384 images, 188s, median scale_y 0.994
+E14_A10_PROBE_OK qwen
+E14_JOB_END probe qwen exit=0 2026-12-20T05:11:36Z
+[job] 2026-12-20 05:11:36 finished (exit code 0)

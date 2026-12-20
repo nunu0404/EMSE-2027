@@ -1,0 +1,16 @@
+[job] 2026-12-20 05:08:24 started on gpusystem, 4 CPUs
+E14_JOB_START probe internvl3_5 job=743 host=gpusystem 2026-12-20T05:08:24Z
+internvl3_5 0/9384 0s
+internvl3_5 1000/9384 26s
+internvl3_5 2000/9384 53s
+internvl3_5 3000/9384 82s
+internvl3_5 4000/9384 112s
+internvl3_5 5000/9384 136s
+internvl3_5 6000/9384 162s
+internvl3_5 7000/9384 186s
+internvl3_5 8000/9384 215s
+internvl3_5 9000/9384 240s
+internvl3_5: 9384 images, 250s, median scale_y 1.490
+E14_A10_PROBE_OK internvl3_5
+E14_JOB_END probe internvl3_5 exit=0 2026-12-20T05:12:39Z
+[job] 2026-12-20 05:12:39 finished (exit code 0)

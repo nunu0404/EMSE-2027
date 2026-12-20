@@ -1,0 +1,406 @@
+[job] 2026-12-20 05:11:50 started on gpusystem, 4 CPUs
+E14_JOB_START a12_analyze.py job=750 host=gpusystem 2026-12-20T05:11:50Z
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+  return pt, bn / bd
+== 1a. Jaccard of accepted pair sets, baseline vs sigma=1 (pooled; [95% CI]) ==
+model                                            Gemma-3-12B                        Gemma4-12B                    InternVL3.5-8B                     Qwen2.5-VL-7B                       Qwen3-VL-8B
+parser  policy                                                                                                                                                                                      
+lenient margin_top_25       0.536 [0.469, 0.600] (dec 0.536)  0.713 [0.652, 0.770] (dec 0.713)  0.691 [0.631, 0.747] (dec 0.691)  0.703 [0.644, 0.757] (dec 0.703)  0.629 [0.561, 0.692] (dec 0.629)
+        margin_top_50       0.651 [0.601, 0.699] (dec 0.651)  0.785 [0.745, 0.822] (dec 0.785)  0.785 [0.744, 0.822] (dec 0.785)  0.757 [0.714, 0.796] (dec 0.757)  0.719 [0.671, 0.764] (dec 0.719)
+        margin_top_75       0.746 [0.708, 0.781] (dec 0.722)  0.821 [0.789, 0.849] (dec 0.819)  0.836 [0.805, 0.864] (dec 0.834)  0.804 [0.770, 0.836] (dec 0.799)  0.794 [0.762, 0.825] (dec 0.782)
+        margin_top_matched  0.762 [0.726, 0.796] (dec 0.730)  0.852 [0.826, 0.877] (dec 0.840)  0.839 [0.809, 0.866] (dec 0.839)  0.761 [0.720, 0.798] (dec 0.761)  0.785 [0.750, 0.819] (dec 0.774)
+        strict              0.752 [0.715, 0.787] (dec 0.704)  0.831 [0.804, 0.857] (dec 0.812)  0.797 [0.763, 0.829] (dec 0.786)  0.743 [0.700, 0.781] (dec 0.737)  0.745 [0.708, 0.781] (dec 0.722)
+strict  margin_top_25       0.536 [0.469, 0.600] (dec 0.536)  0.713 [0.652, 0.770] (dec 0.713)  0.691 [0.631, 0.747] (dec 0.691)  0.703 [0.644, 0.757] (dec 0.703)  0.629 [0.561, 0.692] (dec 0.629)
+        margin_top_50       0.651 [0.601, 0.699] (dec 0.651)  0.785 [0.745, 0.822] (dec 0.785)  0.785 [0.744, 0.822] (dec 0.785)  0.757 [0.714, 0.796] (dec 0.757)  0.719 [0.671, 0.764] (dec 0.719)
+        margin_top_75       0.746 [0.708, 0.781] (dec 0.722)  0.821 [0.789, 0.849] (dec 0.819)  0.836 [0.805, 0.864] (dec 0.834)  0.804 [0.770, 0.836] (dec 0.799)  0.794 [0.762, 0.825] (dec 0.782)
+        margin_top_matched  0.762 [0.726, 0.796] (dec 0.730)  0.852 [0.826, 0.877] (dec 0.840)  0.839 [0.809, 0.866] (dec 0.839)  0.761 [0.720, 0.798] (dec 0.761)  0.785 [0.750, 0.819] (dec 0.774)
+        strict              0.752 [0.715, 0.787] (dec 0.704)  0.830 [0.802, 0.856] (dec 0.810)  0.797 [0.763, 0.829] (dec 0.786)  0.743 [0.700, 0.781] (dec 0.737)  0.745 [0.708, 0.781] (dec 0.722)
+
+== Jaccard (pairs) at every contrast, strict parser ==
+condition                          friendly_light__fs20__wrap60__lnon  friendly_light__fs20__wrap80__lnon  friendly_light__fs24__wrap60__lnon  friendly_light__fs24__wrap80__lnon  gaussian_sigma_1  gaussian_sigma_2  gaussian_sigma_4  mono_light__fs20__wrap60__lnon  mono_light__fs20__wrap80__lnon  mono_light__fs24__wrap60__lnon  mono_light__fs24__wrap80__lnon  monokai_dark__fs20__wrap60__lnon  monokai_dark__fs24__wrap60__lnon  monokai_dark__fs24__wrap80__lnon  no_blank_lines  no_indent
+policy             model                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+margin_top_25      Gemma-3-12B                                  0.367                               0.517                               0.381                               0.542             0.536             0.386             0.204                           0.384                           0.517                           0.377                           0.517                             0.386                             0.389                             0.562           0.506      0.461
+                   Gemma4-12B                                   0.438                               0.697                               0.439                               0.653             0.713             0.649             0.394                           0.402                           0.657                           0.395                           0.640                             0.442                             0.446                             0.715           0.642      0.590
+                   InternVL3.5-8B                               0.459                               0.680                               0.467                               0.664             0.691             0.585             0.248                           0.424                           0.670                           0.443                           0.637                             0.461                             0.483                             0.687           0.590      0.603
+                   Qwen2.5-VL-7B                                0.536                               0.659                               0.568                               0.601             0.703             0.620             0.300                           0.536                           0.613                           0.544                           0.603                             0.542                             0.584                             0.626           0.657      0.578
+                   Qwen3-VL-8B                                  0.427                               0.613                               0.389                               0.563             0.629             0.467             0.298                           0.391                           0.597                           0.377                           0.550                             0.410                             0.416                             0.594           0.590      0.540
+margin_top_50      Gemma-3-12B                                  0.507                               0.639                               0.528                               0.628             0.651             0.520             0.372                           0.517                           0.641                           0.517                           0.651                             0.530                             0.519                             0.678           0.626      0.586
+                   Gemma4-12B                                   0.545                               0.760                               0.537                               0.742             0.785             0.734             0.498                           0.516                           0.717                           0.518                           0.715                             0.543                             0.541                             0.786           0.722      0.653
+                   InternVL3.5-8B                               0.561                               0.761                               0.570                               0.739             0.785             0.693             0.394                           0.541                           0.750                           0.550                           0.713                             0.554                             0.569                             0.768           0.685      0.700
+                   Qwen2.5-VL-7B                                0.636                               0.728                               0.644                               0.704             0.757             0.697             0.428                           0.636                           0.716                           0.634                           0.692                             0.645                             0.651                             0.731           0.731      0.686
+                   Qwen3-VL-8B                                  0.525                               0.695                               0.504                               0.656             0.719             0.583             0.437                           0.520                           0.678                           0.498                           0.645                             0.525                             0.525                             0.693           0.683      0.625
+margin_top_75      Gemma-3-12B                                  0.673                               0.744                               0.668                               0.744             0.746             0.677             0.609                           0.681                           0.737                           0.672                           0.742                             0.667                             0.668                             0.756           0.723      0.699
+                   Gemma4-12B                                   0.690                               0.812                               0.678                               0.802             0.821             0.796             0.660                           0.674                           0.782                           0.658                           0.775                             0.676                             0.687                             0.825           0.757      0.742
+                   InternVL3.5-8B                               0.689                               0.816                               0.696                               0.805             0.836             0.768             0.626                           0.677                           0.818                           0.681                           0.794                             0.695                             0.696                             0.828           0.755      0.757
+                   Qwen2.5-VL-7B                                0.721                               0.792                               0.739                               0.767             0.804             0.762             0.642                           0.725                           0.780                           0.729                           0.760                             0.739                             0.730                             0.776           0.788      0.760
+                   Qwen3-VL-8B                                  0.681                               0.775                               0.670                               0.746             0.794             0.709             0.631                           0.667                           0.762                           0.680                           0.728                             0.674                             0.682                             0.749           0.751      0.740
+margin_top_matched Gemma-3-12B                                  0.711                               0.771                               0.715                               0.762             0.762             0.710             0.655                           0.719                           0.761                           0.708                           0.757                             0.703                             0.712                             0.780           0.741      0.737
+                   Gemma4-12B                                   0.764                               0.832                               0.768                               0.831             0.852             0.820             0.756                           0.759                           0.818                           0.756                           0.810                             0.763                             0.763                             0.846           0.806      0.789
+                   InternVL3.5-8B                               0.651                               0.813                               0.656                               0.791             0.839             0.746             0.555                           0.633                           0.793                           0.638                           0.777                             0.652                             0.660                             0.809           0.734      0.746
+                   Qwen2.5-VL-7B                                0.650                               0.737                               0.662                               0.713             0.761             0.699             0.466                           0.659                           0.728                           0.661                           0.697                             0.656                             0.668                             0.728           0.749      0.694
+                   Qwen3-VL-8B                                  0.664                               0.765                               0.650                               0.730             0.785             0.691             0.606                           0.660                           0.741                           0.651                           0.720                             0.660                             0.657                             0.744           0.741      0.716
+strict             Gemma-3-12B                                  0.702                               0.756                               0.698                               0.758             0.752             0.696             0.572                           0.709                           0.756                           0.698                           0.754                             0.694                             0.695                             0.766           0.742      0.733
+                   Gemma4-12B                                   0.776                               0.827                               0.767                               0.817             0.830             0.813             0.746                           0.760                           0.817                           0.758                           0.803                             0.756                             0.771                             0.830           0.794      0.785
+                   InternVL3.5-8B                               0.632                               0.793                               0.631                               0.766             0.797             0.747             0.437                           0.623                           0.773                           0.609                           0.750                             0.630                             0.641                             0.796           0.718      0.735
+                   Qwen2.5-VL-7B                                0.643                               0.718                               0.663                               0.698             0.743             0.691             0.431                           0.633                           0.699                           0.648                           0.698                             0.667                             0.666                             0.700           0.709      0.682
+                   Qwen3-VL-8B                                  0.647                               0.738                               0.641                               0.730             0.745             0.673             0.551                           0.651                           0.723                           0.635                           0.709                             0.664                             0.660                             0.729           0.727      0.701
+
+== 1b. strict display reversals screened out by margin-top-k (strict parser; selected contrasts) ==
+model                                                                  Gemma-3-12B                    Gemma4-12B               InternVL3.5-8B                Qwen2.5-VL-7B                  Qwen3-VL-8B
+condition                          margin_policy                                                                                                                                                       
+friendly_light__fs20__wrap80__lnon margin_top_25          69/69 100% ; m-rev 0/500      38/38 100% ; m-rev 0/603     12/12 100% ; m-rev 0/594       4/4 100% ; m-rev 0/583     39/39 100% ; m-rev 0/558
+                                   margin_top_50         69/69 100% ; m-rev 0/1145     38/38 100% ; m-rev 0/1269    12/12 100% ; m-rev 0/1270      4/4 100% ; m-rev 0/1238    39/39 100% ; m-rev 0/1205
+                                   margin_top_75         40/69 58% ; m-rev 41/1881      34/38 89% ; m-rev 4/1976      9/12 75% ; m-rev 6/1981       3/4 75% ; m-rev 4/1948    31/39 79% ; m-rev 16/1925
+                                   margin_top_matched    31/69 45% ; m-rev 53/2024     23/38 61% ; m-rev 21/2246    12/12 100% ; m-rev 2/1810      4/4 100% ; m-rev 0/1330    32/39 82% ; m-rev 13/1833
+gaussian_sigma_1                   margin_top_25          75/75 100% ; m-rev 0/512      29/29 100% ; m-rev 0/611     14/14 100% ; m-rev 0/600       7/7 100% ; m-rev 0/606     33/33 100% ; m-rev 0/567
+                                   margin_top_50          74/75 99% ; m-rev 1/1159     29/29 100% ; m-rev 0/1292    14/14 100% ; m-rev 0/1292      7/7 100% ; m-rev 0/1266    33/33 100% ; m-rev 0/1229
+                                   margin_top_75         43/75 57% ; m-rev 35/1883      27/29 93% ; m-rev 2/1987     12/14 86% ; m-rev 3/2007       4/7 57% ; m-rev 7/1965    22/33 67% ; m-rev 17/1951
+                                   margin_top_matched    38/75 51% ; m-rev 49/2011     14/29 48% ; m-rev 18/2275    14/14 100% ; m-rev 0/1841      7/7 100% ; m-rev 0/1354    22/33 67% ; m-rev 15/1860
+gaussian_sigma_4                   margin_top_25        425/455 93% ; m-rev 30/249    278/279 100% ; m-rev 1/415   182/194 94% ; m-rev 12/292    92/105 88% ; m-rev 13/339   245/245 100% ; m-rev 0/337
+                                   margin_top_50       321/455 71% ; m-rev 135/796    266/279 95% ; m-rev 13/977  112/194 58% ; m-rev 117/830    64/105 61% ; m-rev 82/880   187/245 76% ; m-rev 62/893
+                                   margin_top_75       90/455 20% ; m-rev 466/1669  129/279 46% ; m-rev 159/1753  23/194 12% ; m-rev 449/1697  15/105 14% ; m-rev 324/1723  57/245 23% ; m-rev 282/1705
+                                   margin_top_matched  67/455 15% ; m-rev 530/1841   51/279 18% ; m-rev 285/2129  42/194 22% ; m-rev 329/1441   56/105 53% ; m-rev 100/996  68/245 28% ; m-rev 242/1595
+monokai_dark__fs20__wrap60__lnon   margin_top_25         194/196 99% ; m-rev 2/409    226/226 100% ; m-rev 0/450     98/98 100% ; m-rev 0/463     23/23 100% ; m-rev 0/516   161/161 100% ; m-rev 0/427
+                                   margin_top_50       174/196 89% ; m-rev 22/1018    217/226 96% ; m-rev 9/1034     90/98 92% ; m-rev 8/1047    23/23 100% ; m-rev 0/1152  141/161 88% ; m-rev 26/1011
+                                   margin_top_75       70/196 36% ; m-rev 158/1764   135/226 60% ; m-rev 95/1778    46/98 47% ; m-rev 99/1807    13/23 57% ; m-rev 32/1873  70/161 43% ; m-rev 154/1775
+                                   margin_top_matched  54/196 28% ; m-rev 199/1919   46/226 20% ; m-rev 206/2140    57/98 58% ; m-rev 59/1593    23/23 100% ; m-rev 1/1242  79/161 49% ; m-rev 135/1681
+monokai_dark__fs24__wrap80__lnon   margin_top_25          80/80 100% ; m-rev 0/528      34/34 100% ; m-rev 0/612     24/24 100% ; m-rev 0/598     17/17 100% ; m-rev 0/565     51/51 100% ; m-rev 0/547
+                                   margin_top_50          75/80 94% ; m-rev 5/1187     34/34 100% ; m-rev 0/1293    24/24 100% ; m-rev 0/1276    17/17 100% ; m-rev 0/1241     49/51 96% ; m-rev 2/1203
+                                   margin_top_75         47/80 59% ; m-rev 37/1898      30/34 88% ; m-rev 4/1993     23/24 96% ; m-rev 2/1997    13/17 76% ; m-rev 12/1926    39/51 76% ; m-rev 20/1887
+                                   margin_top_matched    34/80 42% ; m-rev 60/2037     22/34 65% ; m-rev 16/2266     23/24 96% ; m-rev 1/1805    17/17 100% ; m-rev 0/1320    40/51 78% ; m-rev 18/1804
+no_blank_lines                     margin_top_25        103/103 100% ; m-rev 0/493      73/73 100% ; m-rev 0/574     39/39 100% ; m-rev 0/545     11/11 100% ; m-rev 0/582     66/66 100% ; m-rev 0/545
+                                   margin_top_50         96/103 93% ; m-rev 7/1131     73/73 100% ; m-rev 0/1232    39/39 100% ; m-rev 0/1194    11/11 100% ; m-rev 0/1241     65/66 98% ; m-rev 2/1192
+                                   margin_top_75        53/103 51% ; m-rev 70/1849     65/73 89% ; m-rev 10/1899    27/39 69% ; m-rev 28/1897     10/11 91% ; m-rev 8/1943    47/66 71% ; m-rev 32/1890
+                                   margin_top_matched   37/103 36% ; m-rev 91/1979     35/73 48% ; m-rev 48/2207    31/39 79% ; m-rev 15/1708    11/11 100% ; m-rev 0/1342    49/66 74% ; m-rev 28/1800
+no_indent                          margin_top_25        120/120 100% ; m-rev 0/463    124/124 100% ; m-rev 0/545     35/35 100% ; m-rev 0/552     14/14 100% ; m-rev 0/538     77/77 100% ; m-rev 0/515
+                                   margin_top_50        115/120 96% ; m-rev 5/1086    122/124 98% ; m-rev 2/1161     34/35 97% ; m-rev 1/1210    14/14 100% ; m-rev 0/1195     74/77 96% ; m-rev 3/1130
+                                   margin_top_75        53/120 44% ; m-rev 76/1814    90/124 73% ; m-rev 34/1878    21/35 60% ; m-rev 19/1899     12/14 86% ; m-rev 6/1903    37/77 48% ; m-rev 67/1875
+                                   margin_top_matched   35/120 29% ; m-rev 96/1973   37/124 30% ; m-rev 103/2181    27/35 77% ; m-rev 10/1724    14/14 100% ; m-rev 0/1284    47/77 61% ; m-rev 47/1764
+
+-- summed over the 16 contrasts (strict parser) --
+                                   strict_reversals  screened_out  margin_reversals  margin_jointly_kept  strict_jointly_accepted  share_screened_out  strict_rev_rate  margin_rev_rate
+model          margin_policy                                                                                                                                                           
+Gemma-3-12B    margin_top_25                   2531          2485                46                 7098                    30655               0.982            0.083            0.006
+               margin_top_50                   2531          2238               294                16977                    30655               0.884            0.083            0.017
+               margin_top_75                   2531           950              1927                29027                    30655               0.375            0.083            0.066
+               margin_top_matched              2531           702              2407                31414                    30655               0.277            0.083            0.077
+Gemma4-12B     margin_top_25                   2310          2308                 2                 8308                    34869               0.999            0.066            0.000
+               margin_top_50                   2310          2219                91                18301                    34869               0.961            0.066            0.005
+               margin_top_75                   2310          1439               914                29938                    34869               0.623            0.066            0.031
+               margin_top_matched              2310           616              1985                35045                    34869               0.267            0.066            0.057
+InternVL3.5-8B margin_top_25                    974           962                12                 8227                    25203               0.988            0.039            0.001
+               margin_top_50                    974           830               189                18316                    25203               0.852            0.039            0.010
+               margin_top_75                    974           434              1122                30082                    25203               0.446            0.039            0.037
+               margin_top_matched               974           569               716                26912                    25203               0.584            0.039            0.027
+Qwen2.5-VL-7B  margin_top_25                    334           321                13                 8566                    19925               0.961            0.017            0.002
+               margin_top_50                    334           292                87                18795                    19925               0.874            0.017            0.005
+               margin_top_75                    334           183               613                30227                    19925               0.548            0.017            0.020
+               margin_top_matched               334           283               109                20298                    19925               0.847            0.017            0.005
+Qwen3-VL-8B    margin_top_25                   1813          1810                 3                 7658                    26908               0.998            0.067            0.000
+               margin_top_50                   1813          1599               244                17437                    26908               0.882            0.067            0.014
+               margin_top_75                   1813           843              1634                29371                    26908               0.465            0.067            0.056
+               margin_top_matched              1813           926              1415                27794                    26908               0.511            0.067            0.051
+
+== 2. RQ2a gain on the 800 Brown pairs (pp; averaged score minus random completion) ==
+         model  parser  accepted  accepted_agree  score_ties  random_completion_pct  averaged_ties_half_pct  averaged_ties_error_pct  gain_ties_half_pp  gain_ties_error_pp  participant_gain_half_min  participant_gain_half_median  participant_gain_half_max  participants_gain_half_positive  lomo_gain_half_min  lomo_gain_half_max
+   Gemma-3-12B lenient       631             422           3                  63.31                   65.06                    64.88               1.75                1.56                      -6.25                          0.62                       8.75                               10                1.41                2.05
+   Gemma-3-12B  strict       631             422           3                  63.31                   65.06                    64.88               1.75                1.56                      -6.25                          0.62                       8.75                               10                1.41                2.05
+    Gemma4-12B lenient       688             447           1                  62.88                   63.31                    63.25               0.44                0.37                      -3.75                          0.00                       6.25                                7                0.13                0.70
+    Gemma4-12B  strict       688             447           1                  62.88                   63.31                    63.25               0.44                0.37                      -3.75                          0.00                       6.25                                7                0.13                0.70
+InternVL3.5-8B lenient       301             192          17                  55.19                   58.94                    57.88               3.75                2.69                     -10.00                          3.75                      17.50                               13                3.14                4.29
+InternVL3.5-8B  strict       301             192          17                  55.19                   58.94                    57.88               3.75                2.69                     -10.00                          3.75                      17.50                               13                3.14                4.29
+ Qwen2.5-VL-7B lenient       544             351          29                  59.88                   62.31                    60.50               2.44                0.62                      -3.75                          2.50                      10.00                               12                2.05                2.82
+ Qwen2.5-VL-7B  strict       544             351          29                  59.88                   62.31                    60.50               2.44                0.62                      -3.75                          2.50                      10.00                               12                2.05                2.82
+   Qwen3-VL-8B lenient       492             308           2                  57.75                   60.62                    60.50               2.87                2.75                      -6.25                          1.88                      13.75                               12                2.50                3.34
+   Qwen3-VL-8B  strict       492             308           2                  57.75                   60.62                    60.50               2.87                2.75                      -6.25                          1.88                      13.75                               12                2.50                3.34
+anchors (ties as errors): Qwen2.5 +0.62 (reported +0.6), InternVL3.5 +2.69 (reported +2.7)
+Not computed: the optional leave-one-out Bradley-Terry reference on the 800 votes.
+E14_A12_OK
+E14_JOB_END a12_analyze.py exit=0 2026-12-20T05:12:44Z
+[job] 2026-12-20 05:12:44 finished (exit code 0)

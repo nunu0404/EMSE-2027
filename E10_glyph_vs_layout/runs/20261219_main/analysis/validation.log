@@ -1,0 +1,121 @@
+E10 analysis 2026-12-20T08:19:13.517228+00:00 raw raw
+== Qwen2.5-VL-7B (qwen)
+  qwen: 18000 calls (3 screens x 6,000), ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb']; slices ['<mig-uuid>', '<mig-uuid>']; revisions ['cc594898137f460bfe9f0759e9844b3ce807cfb5']; session status ['complete']
+    original: strict parse failures 0, lenient 0, max_new_tokens reached 0, missing margins 0, lenient verdict != effective argmax 0
+    mask: strict parse failures 0, lenient 0, max_new_tokens reached 0, missing margins 0, lenient verdict != effective argmax 0
+    shuffle: strict parse failures 0, lenient 0, max_new_tokens reached 0, missing margins 0, lenient verdict != effective argmax 0
+  Qwen2.5-VL-7B original screen vs E7 Qwen2.5 run, 2g.48gb (20261217_other_models): identical raw output in 5903 of 6000 calls
+== Gemma4-12B (gemma4)
+  gemma4: 18000 calls (3 screens x 6,000), ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb']; slices ['<mig-uuid>', '<mig-uuid>']; revisions ['707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7']; session status ['complete']
+    original: strict parse failures 34, lenient 2, max_new_tokens reached 2, missing margins 2, lenient verdict != effective argmax 0
+    mask: strict parse failures 110, lenient 2, max_new_tokens reached 2, missing margins 2, lenient verdict != effective argmax 0
+    shuffle: strict parse failures 189, lenient 169, max_new_tokens reached 169, missing margins 169, lenient verdict != effective argmax 0
+  Gemma4-12B original screen vs E7 Gemma4 run, 1g.24gb (20261217_main): identical raw output in 6000 of 6000 calls
+  Gemma4-12B original screen vs E7 Gemma4 run, 2g.48gb (20261217_other_models): identical raw output in 5781 of 6000 calls
+
+-- Qwen2.5-VL-7B strict: equal-weight language mean (%)
+             S  cond_acc     E     D
+screen                              
+original  46.2      72.4  39.0  65.9
+mask      64.9      62.2  21.8  56.8
+shuffle   91.5      74.2   6.2  59.3
+
+-- Qwen2.5-VL-7B lenient: equal-weight language mean (%)
+             S  cond_acc     E     D
+screen                              
+original  46.2      72.4  39.0  65.9
+mask      64.9      62.2  21.8  56.8
+shuffle   91.5      74.2   6.2  59.3
+
+-- Gemma4-12B strict: equal-weight language mean (%)
+             S  cond_acc     E     D
+screen                              
+original  15.8      67.3  56.6  65.1
+mask      18.8      57.6  46.8  56.2
+shuffle   30.4      58.2  40.5  56.1
+
+-- Gemma4-12B lenient: equal-weight language mean (%)
+             S  cond_acc     E     D
+screen                              
+original  15.2      67.2  56.9  65.1
+mask      17.0      57.5  47.7  56.2
+shuffle   30.1      58.2  40.7  56.1
+
+-- contrasts, equal-weight mean (pp)
+        model  parser metric           contrast  delta_pp    lo_pp    hi_pp  holm_p
+Qwen2.5-VL-7B  strict      S    mask - original   18.6667  11.9778  25.3142  0.0006
+Qwen2.5-VL-7B  strict      S shuffle - original   45.3333  39.5518  50.6679  0.0006
+Qwen2.5-VL-7B  strict      S     mask - shuffle  -26.6667 -31.5244 -21.8792  0.0006
+Qwen2.5-VL-7B  strict      E    mask - original  -17.1667 -22.8724 -11.3971  0.0006
+Qwen2.5-VL-7B  strict      E shuffle - original  -32.8333 -37.7667 -27.6129  0.0006
+Qwen2.5-VL-7B  strict      E     mask - shuffle   15.6667  11.8384  19.6318  0.0006
+Qwen2.5-VL-7B  strict      D    mask - original   -9.1000 -14.3409  -3.6556  0.0006
+Qwen2.5-VL-7B  strict      D shuffle - original   -6.5667 -11.6133  -1.4017  0.0212
+Qwen2.5-VL-7B  strict      D     mask - shuffle   -2.5333  -7.3815   2.4901  0.3272
+Qwen2.5-VL-7B lenient      S    mask - original   18.6667  11.9778  25.3142  0.0006
+Qwen2.5-VL-7B lenient      S shuffle - original   45.3333  39.5518  50.6679  0.0006
+Qwen2.5-VL-7B lenient      S     mask - shuffle  -26.6667 -31.5244 -21.8792  0.0006
+Qwen2.5-VL-7B lenient      E    mask - original  -17.1667 -22.8724 -11.3971  0.0006
+Qwen2.5-VL-7B lenient      E shuffle - original  -32.8333 -37.7667 -27.6129  0.0006
+Qwen2.5-VL-7B lenient      E     mask - shuffle   15.6667  11.8384  19.6318  0.0006
+Qwen2.5-VL-7B lenient      D    mask - original   -9.1000 -14.3409  -3.6556  0.0006
+Qwen2.5-VL-7B lenient      D shuffle - original   -6.5667 -11.6133  -1.4017  0.0212
+Qwen2.5-VL-7B lenient      D     mask - shuffle   -2.5333  -7.3815   2.4901  0.3272
+   Gemma4-12B  strict      S    mask - original    2.9333  -0.7812   6.5818  0.1230
+   Gemma4-12B  strict      S shuffle - original   14.6000  10.1888  18.9246  0.0006
+   Gemma4-12B  strict      S     mask - shuffle  -11.6667 -16.1758  -7.0315  0.0006
+   Gemma4-12B  strict      E    mask - original   -9.8333 -15.0183  -4.5296  0.0012
+   Gemma4-12B  strict      E shuffle - original  -16.1333 -21.8667 -10.5369  0.0006
+   Gemma4-12B  strict      E     mask - shuffle    6.3000   0.2700  12.3525  0.0404
+   Gemma4-12B  strict      D    mask - original   -8.9167 -13.8893  -3.8996  0.0020
+   Gemma4-12B  strict      D shuffle - original   -9.0333 -14.2796  -3.8560  0.0018
+   Gemma4-12B  strict      D     mask - shuffle    0.1167  -5.3479   5.8906  0.9607
+   Gemma4-12B lenient      S    mask - original    1.8000  -1.9008   5.4285  0.3428
+   Gemma4-12B lenient      S shuffle - original   14.9000  10.4947  19.1871  0.0006
+   Gemma4-12B lenient      S     mask - shuffle  -13.1000 -17.6323  -8.5552  0.0006
+   Gemma4-12B lenient      E    mask - original   -9.1667 -14.4003  -3.7694  0.0020
+   Gemma4-12B lenient      E shuffle - original  -16.2000 -21.9480 -10.6284  0.0006
+   Gemma4-12B lenient      E     mask - shuffle    7.0333   1.0059  13.1388  0.0238
+   Gemma4-12B lenient      D    mask - original   -8.9167 -13.8893  -3.8996  0.0020
+   Gemma4-12B lenient      D shuffle - original   -9.0333 -14.2796  -3.8560  0.0018
+   Gemma4-12B lenient      D     mask - shuffle    0.1167  -5.3479   5.8906  0.9607
+
+-- flips between screens, equal-weight mean (%)
+        model  parser             screens                                measure  value_pct    lo    hi
+Qwen2.5-VL-7B  strict    original vs mask                       fixed_order_flip      31.63 28.91 34.39
+Qwen2.5-VL-7B  strict    original vs mask accepted_in_both_but_different_snippet      32.30 23.28 42.00
+Qwen2.5-VL-7B  strict    original vs mask             accepted_under_exactly_one      49.27 45.56 52.84
+Qwen2.5-VL-7B  strict original vs shuffle                       fixed_order_flip      28.43 25.93 30.94
+Qwen2.5-VL-7B  strict original vs shuffle accepted_in_both_but_different_snippet      32.02 17.21 50.25
+Qwen2.5-VL-7B  strict original vs shuffle             accepted_under_exactly_one      52.53 48.00 56.87
+Qwen2.5-VL-7B  strict     mask vs shuffle                       fixed_order_flip      18.47 16.03 20.91
+Qwen2.5-VL-7B  strict     mask vs shuffle accepted_in_both_but_different_snippet      21.61  9.89 37.86
+Qwen2.5-VL-7B  strict     mask vs shuffle             accepted_under_exactly_one      33.87 29.58 38.12
+Qwen2.5-VL-7B lenient    original vs mask                       fixed_order_flip      31.63 28.91 34.39
+Qwen2.5-VL-7B lenient    original vs mask accepted_in_both_but_different_snippet      32.30 23.28 42.00
+Qwen2.5-VL-7B lenient    original vs mask             accepted_under_exactly_one      49.27 45.56 52.84
+Qwen2.5-VL-7B lenient original vs shuffle                       fixed_order_flip      28.43 25.93 30.94
+Qwen2.5-VL-7B lenient original vs shuffle accepted_in_both_but_different_snippet      32.02 17.21 50.25
+Qwen2.5-VL-7B lenient original vs shuffle             accepted_under_exactly_one      52.53 48.00 56.87
+Qwen2.5-VL-7B lenient     mask vs shuffle                       fixed_order_flip      18.47 16.03 20.91
+Qwen2.5-VL-7B lenient     mask vs shuffle accepted_in_both_but_different_snippet      21.61  9.89 37.86
+Qwen2.5-VL-7B lenient     mask vs shuffle             accepted_under_exactly_one      33.87 29.58 38.12
+   Gemma4-12B  strict    original vs mask                       fixed_order_flip      38.55 35.11 42.14
+   Gemma4-12B  strict    original vs mask accepted_in_both_but_different_snippet      34.08 29.24 39.05
+   Gemma4-12B  strict    original vs mask             accepted_under_exactly_one      27.33 24.50 30.28
+   Gemma4-12B  strict original vs shuffle                       fixed_order_flip      41.37 37.85 44.75
+   Gemma4-12B  strict original vs shuffle accepted_in_both_but_different_snippet      36.87 31.43 42.29
+   Gemma4-12B  strict original vs shuffle             accepted_under_exactly_one      35.53 32.28 38.69
+   Gemma4-12B  strict     mask vs shuffle                       fixed_order_flip      49.25 45.64 52.72
+   Gemma4-12B  strict     mask vs shuffle accepted_in_both_but_different_snippet      49.76 43.88 55.27
+   Gemma4-12B  strict     mask vs shuffle             accepted_under_exactly_one      35.67 32.51 38.85
+   Gemma4-12B lenient    original vs mask                       fixed_order_flip      38.76 35.32 42.33
+   Gemma4-12B lenient    original vs mask accepted_in_both_but_different_snippet      34.37 29.59 39.29
+   Gemma4-12B lenient    original vs mask             accepted_under_exactly_one      27.07 24.23 30.04
+   Gemma4-12B lenient original vs shuffle                       fixed_order_flip      41.45 37.95 44.83
+   Gemma4-12B lenient original vs shuffle accepted_in_both_but_different_snippet      36.84 31.41 42.26
+   Gemma4-12B lenient original vs shuffle             accepted_under_exactly_one      35.90 32.61 39.08
+   Gemma4-12B lenient     mask vs shuffle                       fixed_order_flip      49.27 45.71 52.70
+   Gemma4-12B lenient     mask vs shuffle accepted_in_both_but_different_snippet      49.94 44.08 55.42
+   Gemma4-12B lenient     mask vs shuffle             accepted_under_exactly_one      36.23 33.08 39.42
+E10_ANALYZE_OK

@@ -1,0 +1,221 @@
+source,text_template,judge,input,language,n,average_accuracy_pct,lo,hi,origin
+E1,E1 (code blocks before the output instruction),Gemma4-12B,text,java,2809,65.53933784264862,60.99386438336685,69.93244731777953,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,text,python,3000,65.76666666666667,59.17685720831663,71.74612656025165,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,text,cuda,3000,61.133333333333326,55.42771025249649,66.73809669822892,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,text,equal_weight_mean,8809,64.14644594754954,60.86450443259164,67.27914326922819,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_rerun,java,2809,68.24492702029193,63.87482282741202,72.40000410073029,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_rerun,python,3000,66.23333333333333,58.751210035240526,72.9826195272516,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_rerun,cuda,3000,67.16666666666666,61.6208388234287,72.35698173885304,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_rerun,equal_weight_mean,8809,67.21497567343064,63.83996866183327,70.46403581551455,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_archive,java,2809,68.42292630829476,64.03443383122907,72.5942243491092,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_archive,python,3000,65.8,58.29785117156145,72.620460841339,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_archive,cuda,3000,67.26666666666667,61.72827985773354,72.50817618329766,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma4-12B,image_archive,equal_weight_mean,8809,67.16319765832047,63.79076368824673,70.46680377392371,reused E1 metrics_by_model_language.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=A],java,283,69.96466431095406,59.057712215320905,79.80217616439101,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=A],python,300,67.66666666666666,55.59466506217409,78.89694544585848,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=A],cuda,300,66.33333333333333,55.48161018043506,76.45053946933832,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=A],equal_weight_mean,883,67.98822143698469,61.5415700682052,74.10493232448721,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=A],java,283,65.7243816254417,54.98154981549816,75.72027643585615,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=A],python,300,69.66666666666667,59.73436311216114,78.45682876627873,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=A],cuda,300,62.33333333333333,51.16279069767442,72.7946530553969,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=A],equal_weight_mean,883,65.90812720848056,59.97614006567473,71.61254164962928,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=B],java,283,68.19787985865725,57.14285714285714,78.18958520227262,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=B],python,300,66.0,53.77350757810083,77.28621673311939,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=B],cuda,300,67.66666666666666,55.95921746181916,78.37837837837837,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,image[first=B],equal_weight_mean,883,67.28818217510798,60.73379882959911,73.6230734733462,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=B],java,283,67.84452296819788,57.66112614269203,77.28970864661655,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=B],python,300,68.0,58.09506302521009,77.02745198028217,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=B],cuda,300,63.33333333333333,52.112380163332936,73.79531965500377,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma4-12B,source_text[first=B],equal_weight_mean,883,66.39261876717707,60.46258813677117,72.02973613821726,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=A],java,283,67.84452296819788,56.80851897777968,78.05645452290204,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=A],python,300,65.33333333333333,53.99948096885813,76.2919660127107,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=A],cuda,300,68.33333333333333,57.957872645372646,78.29196638146438,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=A],equal_weight_mean,883,67.17039654495484,60.89958874687196,73.22480026235132,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=A],java,283,64.31095406360424,53.90070921985816,74.37505560498221,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=A],python,300,68.0,57.52895752895753,77.34644488863508,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=A],cuda,300,61.0,49.16373883765188,72.26078466714732,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=A],equal_weight_mean,883,64.43698468786808,58.10547194151227,70.54727920184423,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=B],java,283,67.13780918727915,56.12226545294376,77.3590521114106,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=B],python,300,65.66666666666666,54.54474653072784,76.56765676567657,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=B],cuda,300,68.66666666666667,58.218776755136986,78.52610153256704,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,image[first=B],equal_weight_mean,883,67.15704750687082,60.88098112617711,73.10944420738383,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=B],java,283,65.7243816254417,55.23465703971119,75.48393372662231,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=B],python,300,68.33333333333333,57.89395595814462,77.62711864406779,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=B],cuda,300,61.66666666666667,50.0,72.82239433419178,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma4-12B,source_text[first=B],equal_weight_mean,883,65.2414605418139,59.129192691806985,71.24123795014968,reused E2 analysis_dornfix/summary.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,text,java,2809,59.23816304734781,54.28566412520064,64.12364788463542,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,text,python,3000,55.00000000000001,47.31872964048253,62.366760539046304,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,text,cuda,3000,57.333333333333336,51.13556000535085,63.48676306360042,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,text,equal_weight_mean,8809,57.19049879356039,53.51693993537696,60.7939887737382,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_rerun,java,2809,64.2933428266287,59.5468639862981,68.84311955634367,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_rerun,python,3000,66.5,58.88269761847581,73.39360048416393,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_rerun,cuda,3000,67.16666666666666,61.94888973668229,72.38349931157389,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_rerun,equal_weight_mean,8809,65.98666983109845,62.4597910307325,69.26139059388423,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_archive,java,2809,64.72054111783552,59.97752679238959,69.23376194362949,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_archive,python,3000,66.76666666666667,59.25319461082567,73.56364415337123,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_archive,cuda,3000,67.16666666666666,62.00242204912457,72.34549000701261,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen2.5-VL-7B,image_archive,equal_weight_mean,8809,66.2179581503896,62.71777757936927,69.48586576058611,reused E1 metrics_by_model_language.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],java,283,66.07773851590106,55.74901771814071,75.71926094719036,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],python,300,69.33333333333334,57.66866053169734,79.50854641078722,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],cuda,300,71.0,61.82553753300641,79.7153024911032,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],equal_weight_mean,883,68.80369061641147,62.76148198432576,74.37469451977708,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],java,283,57.59717314487632,47.0963976402661,68.01375827237896,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],python,300,59.0,47.839804467711446,69.84126984126983,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],cuda,300,56.66666666666666,45.01634804657525,67.84594625631603,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],equal_weight_mean,883,57.754613270514334,51.34732319287415,64.11834319953218,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],java,283,34.98233215547703,25.555352798053526,45.11290853396116,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],python,300,32.0,22.11838006230529,42.85714285714285,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],cuda,300,29.0,19.45245876647197,39.62281621243885,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],equal_weight_mean,883,31.99411071849234,26.410948545446203,38.07541268008252,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],java,283,51.23674911660777,40.29823902072372,61.83745583038869,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],python,300,62.0,50.17664744901122,73.31192176434617,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],cuda,300,61.0,50.47014619283391,70.8185053380783,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],equal_weight_mean,883,58.07891637220259,51.67825939215313,64.21117339689333,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],java,283,66.78445229681978,56.91633263034401,76.12467909364885,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],python,300,70.0,59.21001393671093,79.8138049090773,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],cuda,300,65.66666666666666,55.97447832062976,74.92180871491216,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=A],equal_weight_mean,883,67.48370632116215,61.61052476396687,72.97796817332744,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],java,283,60.7773851590106,50.17667844522968,70.87780414150129,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],python,300,63.66666666666667,51.338916154210025,74.82764485104387,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],cuda,300,63.0,52.27926458595893,73.09988681380871,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=A],equal_weight_mean,883,62.48135060855908,56.04373316616228,68.65319605412682,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],java,283,53.003533568904594,42.80431734317343,63.12534215328466,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],python,300,62.33333333333333,51.19453924914675,72.95310633213857,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],cuda,300,57.333333333333336,46.263345195729535,68.16724786015126,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,image[first=B],equal_weight_mean,883,57.55673341185709,51.346880548816046,63.65343574298983,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],java,283,63.25088339222616,53.12474385245902,73.10344827586206,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],python,300,63.66666666666667,52.73280951812977,73.86768011689334,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],cuda,300,59.66666666666667,50.0,69.13613081166271,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen2.5-VL-7B,source_text[first=B],equal_weight_mean,883,62.19473890851983,56.17971453014589,67.90129604989086,reused E2 analysis_dornfix/summary.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,text,java,2809,61.62335350658598,56.84917157725569,66.21058809835068,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,text,python,3000,57.96666666666667,50.89343327503072,64.58771253772683,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,text,cuda,3000,58.73333333333333,52.8183599770373,64.71027741286206,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,text,equal_weight_mean,8809,59.441117835528665,55.95943459300488,62.8518736747473,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_rerun,java,2809,66.10893556425775,61.71975325671656,70.41153586333986,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_rerun,python,3000,65.9,58.85160699334982,72.33689911837237,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_rerun,cuda,3000,62.866666666666674,57.21491071659611,68.35490486359292,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_rerun,equal_weight_mean,8809,64.9585340769748,61.6165002342882,68.23207207941545,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_archive,java,2809,66.0377358490566,61.65661073843445,70.27206541707649,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_archive,python,3000,65.86666666666666,58.74483276359867,72.38108470202947,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_archive,cuda,3000,62.8,57.200359015708464,68.30773473588391,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),InternVL3.5-8B,image_archive,equal_weight_mean,8809,64.90146750524109,61.54409951820356,68.18670731400245,reused E1 metrics_by_model_language.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=A],java,283,69.25795053003534,59.090559440559446,78.70036101083032,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=A],python,300,64.0,52.47933884297521,74.61849076108024,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=A],cuda,300,62.66666666666667,52.18978102189781,72.56985007788161,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=A],equal_weight_mean,883,65.308205732234,59.2466816833353,71.08461333329966,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=A],java,283,64.31095406360424,54.16666666666666,74.19354838709677,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=A],python,300,62.33333333333333,50.67114093959732,73.09966091699837,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=A],cuda,300,61.66666666666667,51.056048980449866,72.07809416731676,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=A],equal_weight_mean,883,62.77031802120141,56.57808958373174,68.79210861531648,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=B],java,283,63.60424028268551,53.0464436210404,73.52941176470588,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=B],python,300,57.99999999999999,47.077897102897104,68.49831271091114,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=B],cuda,300,56.66666666666666,46.15327380952381,66.88535555677394,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,image[first=B],equal_weight_mean,883,59.42363564978406,53.38887136706257,65.39899599030906,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=B],java,283,63.25088339222616,53.03628389154705,73.19616806068858,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=B],python,300,61.33333333333333,50.0,71.72432070183989,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=B],cuda,300,61.33333333333333,50.89605734767025,71.62642028025228,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),InternVL3.5-8B,source_text[first=B],equal_weight_mean,883,61.97251668629761,55.92886371391815,68.0122208960055,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=A],java,283,71.02473498233216,60.992675270317406,79.85617866131123,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=A],python,300,64.0,52.38095238095239,74.54545454545455,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=A],cuda,300,66.0,55.793878473006544,75.70436419780512,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=A],equal_weight_mean,883,67.00824499411073,60.99713043325768,72.65842086932956,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=A],java,283,68.90459363957598,58.97435897435898,77.94691775695338,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=A],python,300,61.33333333333333,49.793924200765545,72.07553295760843,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=A],cuda,300,62.66666666666667,51.98380696364568,73.30836133742717,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=A],equal_weight_mean,883,64.30153121319199,58.07759466750165,70.23075313567882,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=B],java,283,72.79151943462897,63.03610026495608,81.48148148148148,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=B],python,300,63.66666666666667,52.36486486486487,74.09492947430334,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=B],cuda,300,65.0,54.788966981477415,74.83034931764116,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,image[first=B],equal_weight_mean,883,67.15272870043188,61.24532176286225,72.80985873157339,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=B],java,283,68.19787985865725,58.30618892508144,77.39470162179184,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=B],python,300,63.33333333333333,52.43047127831716,73.61111111111111,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=B],cuda,300,59.0,48.47405207059235,69.5516304347826,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),InternVL3.5-8B,source_text[first=B],equal_weight_mean,883,63.51040439733019,57.472746007314974,69.4043749020412,reused E2 analysis_dornfix/summary.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,text,java,2809,64.64934140263439,59.928056950423816,69.14793419932018,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,text,python,3000,59.03333333333334,51.58919354212753,66.2572482119263,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,text,cuda,3000,59.23333333333333,52.91616841765605,65.42150372637484,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,text,equal_weight_mean,8809,60.97200268976703,57.39809481690472,64.52081086070145,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_rerun,java,2809,66.71413314346742,62.49988003838772,70.7614275558438,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_rerun,python,3000,60.83333333333333,53.25086995195714,67.95588566918481,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_rerun,cuda,3000,62.0,56.45006639455077,67.2891201913223,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_rerun,equal_weight_mean,8809,63.18248882560025,59.69941750718371,66.47133878874284,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_archive,java,2809,66.96333214667142,62.82495067856245,70.9722774867541,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_archive,python,3000,62.33333333333333,54.65766722339061,69.51138913008393,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_archive,cuda,3000,62.93333333333333,57.57174489297746,68.13338114754099,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Gemma-3-12B,image_archive,equal_weight_mean,8809,64.0766662711127,60.58383660931182,67.31994604816653,reused E1 metrics_by_model_language.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=A],java,283,65.37102473498233,54.752851711026615,75.08896797153025,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=A],python,300,63.66666666666667,51.5139176784128,74.75091225968085,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=A],cuda,300,62.33333333333333,52.17391304347826,72.31868101809428,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=A],equal_weight_mean,883,63.79034157832745,57.52769365297014,69.82257383348694,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=A],java,283,65.01766784452296,54.27304964539007,75.0,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=A],python,300,63.33333333333333,51.62285631035632,74.23118729096988,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=A],cuda,300,62.66666666666667,51.85084541062802,73.11185676786687,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=A],equal_weight_mean,883,63.67255594817433,57.29687884638948,69.72037785585644,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=B],java,283,56.18374558303887,45.57777164920022,66.35039521881625,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=B],python,300,47.66666666666667,36.14854689026376,59.05808423913043,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=B],cuda,300,50.66666666666667,39.21536056282979,61.70886075949367,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,image[first=B],equal_weight_mean,883,51.50569297212407,44.99457813007013,57.7174993626783,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=B],java,283,66.78445229681978,56.75610706860707,76.13646331738437,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=B],python,300,64.0,52.64797507788161,74.46170212765956,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=B],cuda,300,62.0,51.11093585699263,72.58714739141784,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Gemma-3-12B,source_text[first=B],equal_weight_mean,883,64.26148409893993,58.07098439169691,70.23623638823523,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=A],java,283,65.7243816254417,54.77693791791104,75.72022407764219,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=A],python,300,64.33333333333333,52.72727272727272,75.0,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=A],cuda,300,64.66666666666666,54.849472990777336,74.24242424242425,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=A],equal_weight_mean,883,64.90812720848056,58.75398448285132,70.78191532527188,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=A],java,283,66.07773851590106,55.84773978742477,75.73229448683239,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=A],python,300,64.33333333333333,52.86195286195287,74.85507971449535,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=A],cuda,300,61.66666666666667,50.948360184119686,71.9298245614035,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=A],equal_weight_mean,883,64.02591283863369,57.786294268238805,70.01499014788573,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=B],java,283,67.13780918727915,56.79001322751322,76.92307692307693,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=B],python,300,62.66666666666667,51.26542721518987,73.50178619926044,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=B],cuda,300,65.66666666666666,56.08303592910418,75.08666598062797,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,image[first=B],equal_weight_mean,883,65.15704750687084,59.04312297160261,71.00669381987906,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=B],java,283,66.07773851590106,55.4306027349534,76.02753877504811,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=B],python,300,64.0,52.707581227436826,74.50347357486041,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=B],cuda,300,63.0,52.68411633109619,72.98409171179657,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Gemma-3-12B,source_text[first=B],equal_weight_mean,883,64.35924617196702,58.18374732568578,70.32587120210985,reused E2 analysis_dornfix/summary.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,text,java,2809,59.98576005695977,54.97447061336752,64.69369575841128,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,text,python,3000,57.03333333333334,50.18905544517841,63.57830338169139,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,text,cuda,3000,59.63333333333334,53.586755611223566,65.63735549676696,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,text,equal_weight_mean,8809,58.884142241208814,55.40044193065242,62.257182016677966,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_rerun,java,2809,62.94054823780705,58.30652636106602,67.51447269042481,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_rerun,python,3000,59.766666666666666,52.9484241008899,66.30615736528486,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_rerun,cuda,3000,59.9,54.16215547204362,65.64513851699728,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_rerun,equal_weight_mean,8809,60.86907163482457,57.49328729516018,64.22276789495476,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_archive,java,2809,63.33214667141331,58.80132981824124,67.78863536155204,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_archive,python,3000,59.73333333333334,52.95119270201968,66.31788369585266,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_archive,cuda,3000,60.53333333333333,54.71696501115567,66.32935132839384,reused E1 metrics_by_model_language.csv
+E1,E1 (code blocks before the output instruction),Qwen3-VL-8B,image_archive,equal_weight_mean,8809,61.19960444602666,57.88496682639596,64.53186701963766,reused E1 metrics_by_model_language.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=A],java,283,65.37102473498233,54.68275116829039,75.0,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=A],python,300,60.66666666666667,49.629490392648286,71.20018575851394,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=A],cuda,300,60.0,49.39759036144578,70.20699086404902,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=A],equal_weight_mean,883,62.01256380054967,55.90286601930263,68.06812212860514,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],java,283,66.07773851590106,56.06030058651026,75.61841106211489,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],python,300,64.0,52.73419744318182,74.657649944465,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],cuda,300,60.66666666666667,50.0,71.17495306867521,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],equal_weight_mean,883,63.58146839418925,57.35871313341011,69.52007929154841,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=B],java,283,65.01766784452296,54.28547932330827,74.73328079400066,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=B],python,300,62.0,51.24966872791519,72.49093866171003,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=B],cuda,300,62.66666666666667,51.84015959073028,72.9324548996253,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,image[first=B],equal_weight_mean,883,63.22811150372988,57.104942138940885,69.1638963298086,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],java,283,65.37102473498233,55.01812267657992,75.10391885661595,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],python,300,63.0,51.83915932399248,73.20949058839014,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],cuda,300,64.33333333333333,53.64119378435701,74.83675545689974,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0 source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],equal_weight_mean,883,64.2347860227719,58.03060355119971,70.2968669878094,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=A],java,283,65.37102473498233,54.79438933501286,75.1572827785122,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=A],python,300,60.0,48.82943143812709,70.83333333333334,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=A],cuda,300,60.333333333333336,49.01292854896205,71.37687406296851,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=A],equal_weight_mean,883,61.90145268943855,55.6653349493896,68.14877926710298,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],java,283,66.07773851590106,55.93174776745033,75.6581140350877,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],python,300,61.66666666666667,50.98794853909944,71.83544303797468,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],cuda,300,58.333333333333336,47.19442894993725,69.38127368211128,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=A],equal_weight_mean,883,62.02591283863369,55.90622851481516,67.97781444949197,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=B],java,283,64.66431095406361,54.16629061371841,74.61544342507645,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=B],python,300,61.33333333333333,50.858959923999855,71.48658587839729,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=B],cuda,300,63.33333333333333,52.10305420711975,74.41898095883194,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,image[first=B],equal_weight_mean,883,63.11032587357676,56.99774713329392,69.12258578628379,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],java,283,63.25088339222616,52.97579887218045,73.33333333333333,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],python,300,57.333333333333336,47.27272727272727,67.16429149433554,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],cuda,300,58.66666666666666,47.96735224405536,69.23136645962731,reused E2 analysis_dornfix/summary.csv
+E2,E2 P0+ source route (instruction before the code),Qwen3-VL-8B,source_text[first=B],equal_weight_mean,883,59.75029446407538,53.71098654195945,65.71387276545298,reused E2 analysis_dornfix/summary.csv

@@ -1,0 +1,6 @@
+check_a06: 148 comparisons, failures so far 0
+check_a08: 57 comparisons, failures so far 0
+check_a09: 30 comparisons, failures so far 0
+check_a14: 15 comparisons, failures so far 0
+250 comparisons, all within tolerance
+E14_CHECK_A06_A14_OK

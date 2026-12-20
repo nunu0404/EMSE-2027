@@ -1,0 +1,70 @@
+design pairs 883; bootstrap reps 10000, seed 20261216
+== reversals among jointly accepted pairs: count/denominator (equal-weight language mean % [95% CI]) ==
+ parser            model                    wrap60                       blur4                        repeat_or_floor                 floor_source   same_hardware_repeat                 floor_flip
+lenient  Claude Opus 5.5  58/714 (8.0 [4.9, 11.8])     39/706 (5.3 [2.7, 8.6])                 2/749 (0.2 [0.0, 1.0])                 base->repeat                          40/1691 (2.4 [1.2, 3.8])
+lenient Claude Haiku 5.5  48/583 (8.3 [4.8, 12.6])   69/588 (11.7 [7.3, 16.9])                 7/632 (1.1 [0.0, 2.8])                 base->repeat                        162/1766 (9.1 [6.8, 11.7])
+lenient      GPT-6.2 Sol 73/728 (10.0 [6.4, 14.3])     32/735 (4.4 [2.1, 7.5])                 0/759 (0.0 [0.0, 0.0])                 base->repeat                          54/1766 (3.1 [1.8, 4.6])
+lenient    Qwen2.5-VL-7B    8/394 (2.1 [0.3, 5.3])   32/245 (13.6 [6.3, 22.9]) not measured (no cross-hardware rerun)                              0/489 (0.0 [0.0, 0.0])                           
+lenient      Gemma-4-12B  63/656 (9.4 [5.7, 13.7])   77/650 (11.8 [7.5, 16.8])                 2/730 (0.3 [0.0, 1.1])  crosshw 48GB vs 24GB: gbase 0/757 (0.0 [0.0, 0.0])   57/1765 (3.2 [1.9, 4.8])
+lenient      Gemma-3-12B  50/561 (9.1 [5.0, 14.3]) 144/470 (30.9 [22.8, 39.4]) not measured (no cross-hardware rerun)                              0/707 (0.0 [0.0, 0.0])                           
+lenient      Qwen3-VL-8B  44/491 (9.1 [4.7, 14.5])  80/418 (19.2 [12.5, 26.8])                 0/597 (0.0 [0.0, 0.0]) repeat(E2 base vs grid base) 0/597 (0.0 [0.0, 0.0])   74/1766 (4.2 [2.7, 5.9])
+lenient   InternVL3.5-8B  32/447 (7.1 [3.5, 11.8])  63/315 (20.5 [12.2, 30.7]) not measured (no cross-hardware rerun)                              0/619 (0.0 [0.0, 0.0])                           
+ strict  Claude Opus 5.5  49/501 (9.0 [5.1, 13.9])     34/534 (5.6 [2.7, 9.4])                 2/637 (0.3 [0.0, 1.1])                 base->repeat                          37/1554 (2.4 [1.2, 3.9])
+ strict Claude Haiku 5.5     3/13 (nan [nan, nan])     2/22 (10.4 [0.0, 35.4])                  0/21 (nan [nan, nan])                 base->repeat                          19/228 (9.5 [3.0, 19.7])
+ strict      GPT-6.2 Sol 73/728 (10.0 [6.4, 14.3])     32/735 (4.4 [2.1, 7.5])                 0/759 (0.0 [0.0, 0.0])                 base->repeat                          54/1766 (3.1 [1.8, 4.6])
+ strict    Qwen2.5-VL-7B    8/394 (2.1 [0.3, 5.3])   32/245 (13.6 [6.3, 22.9]) not measured (no cross-hardware rerun)                              0/489 (0.0 [0.0, 0.0])                           
+ strict      Gemma-4-12B  61/645 (9.3 [5.6, 13.5])   74/642 (11.5 [7.2, 16.5])                 2/726 (0.3 [0.0, 1.1])  crosshw 48GB vs 24GB: gbase 0/754 (0.0 [0.0, 0.0])   56/1756 (3.2 [1.9, 4.7])
+ strict      Gemma-3-12B  50/561 (9.1 [5.0, 14.3]) 144/470 (30.9 [22.8, 39.4]) not measured (no cross-hardware rerun)                              0/707 (0.0 [0.0, 0.0])                           
+ strict      Qwen3-VL-8B  44/491 (9.1 [4.7, 14.5])  80/418 (19.2 [12.5, 26.8])                 0/597 (0.0 [0.0, 0.0]) repeat(E2 base vs grid base) 0/597 (0.0 [0.0, 0.0])   74/1766 (4.2 [2.7, 5.9])
+ strict   InternVL3.5-8B  32/447 (7.1 [3.5, 11.8])  63/315 (20.5 [12.2, 30.7]) not measured (no cross-hardware rerun)                              0/619 (0.0 [0.0, 0.0])                           
+
+== excess over the noise floor (pp) ==
+           model  parser                         measure           target                        floor  excess_pp      lo      hi  bootstrap_p  holm_p
+ Claude Opus 5.5 lenient reversal_among_jointly_accepted     base->wrap60                 base->repeat     7.7452  4.6273 11.5316       0.0002  0.0004
+ Claude Opus 5.5 lenient reversal_among_jointly_accepted      base->blur4                 base->repeat     5.0804  2.4237  8.2982       0.0002  0.0004
+ Claude Opus 5.5 lenient                fixed_order_flip     base->wrap60                 base->repeat    11.0478  7.8328 14.6752       0.0002  0.0004
+ Claude Opus 5.5 lenient                fixed_order_flip      base->blur4                 base->repeat     8.6474  5.7573 11.8970       0.0002  0.0004
+Claude Haiku 5.5 lenient reversal_among_jointly_accepted     base->wrap60                 base->repeat     7.2312  3.6285 11.3798       0.0006  0.0006
+Claude Haiku 5.5 lenient reversal_among_jointly_accepted      base->blur4                 base->repeat    10.5930  6.1567 15.7746       0.0002  0.0004
+Claude Haiku 5.5 lenient                fixed_order_flip     base->wrap60                 base->repeat    12.3693  8.7400 16.1706       0.0002  0.0004
+Claude Haiku 5.5 lenient                fixed_order_flip      base->blur4                 base->repeat    14.2393 10.4514 18.3302       0.0002  0.0004
+     GPT-6.2 Sol lenient reversal_among_jointly_accepted     base->wrap60                 base->repeat    10.0083  6.3522 14.2713       0.0002  0.0004
+     GPT-6.2 Sol lenient reversal_among_jointly_accepted      base->blur4                 base->repeat     4.3882  2.0999  7.4850       0.0002  0.0004
+     GPT-6.2 Sol lenient                fixed_order_flip     base->wrap60                 base->repeat    12.6203  8.9804 16.6058       0.0002  0.0004
+     GPT-6.2 Sol lenient                fixed_order_flip      base->blur4                 base->repeat     7.3812  4.5975 10.4907       0.0002  0.0004
+     Qwen3-VL-8B lenient reversal_among_jointly_accepted gridbase->wrap60 repeat(E2 base vs grid base)     9.1107  4.7457 14.5013       0.0002  0.0004
+     Qwen3-VL-8B lenient reversal_among_jointly_accepted  gridbase->blur4 repeat(E2 base vs grid base)    19.1512 12.4976 26.7690       0.0002  0.0004
+     Qwen3-VL-8B lenient                fixed_order_flip gridbase->wrap60 repeat(E2 base vs grid base)    15.1871 11.6059 19.0544       0.0002  0.0004
+     Qwen3-VL-8B lenient                fixed_order_flip  gridbase->blur4 repeat(E2 base vs grid base)    25.9784 21.7350 30.3894       0.0002  0.0004
+     Gemma-4-12B lenient reversal_among_jointly_accepted gridbase->wrap60  crosshw 48GB vs 24GB: gbase     9.1092  5.3858 13.4976       0.0002  0.0004
+     Gemma-4-12B lenient reversal_among_jointly_accepted  gridbase->blur4  crosshw 48GB vs 24GB: gbase    11.5497  7.2595 16.5140       0.0002  0.0004
+     Gemma-4-12B lenient                fixed_order_flip gridbase->wrap60  crosshw 48GB vs 24GB: gbase    15.6964 11.8634 19.6971       0.0002  0.0004
+     Gemma-4-12B lenient                fixed_order_flip  gridbase->blur4  crosshw 48GB vs 24GB: gbase    17.9836 13.8323 22.3607       0.0002  0.0004
+ Claude Opus 5.5  strict reversal_among_jointly_accepted     base->wrap60                 base->repeat     8.7097  4.8503 13.5611       0.0002  0.0004
+ Claude Opus 5.5  strict reversal_among_jointly_accepted      base->blur4                 base->repeat     5.3276  2.4018  9.0915       0.0002  0.0004
+ Claude Opus 5.5  strict                fixed_order_flip     base->wrap60                 base->repeat    11.5968  8.0927 15.5329       0.0002  0.0004
+ Claude Opus 5.5  strict                fixed_order_flip      base->blur4                 base->repeat     9.0143  5.9256 12.4774       0.0002  0.0004
+Claude Haiku 5.5  strict reversal_among_jointly_accepted     base->wrap60                 base->repeat        NaN     NaN     NaN       1.0000  1.0000
+Claude Haiku 5.5  strict reversal_among_jointly_accepted      base->blur4                 base->repeat        NaN     NaN     NaN       1.0000  1.0000
+Claude Haiku 5.5  strict                fixed_order_flip     base->wrap60                 base->repeat    12.6003 -1.1195 29.3500       0.0703  0.0703
+Claude Haiku 5.5  strict                fixed_order_flip      base->blur4                 base->repeat    16.5459  4.3334 29.3114       0.0110  0.0220
+     GPT-6.2 Sol  strict reversal_among_jointly_accepted     base->wrap60                 base->repeat    10.0083  6.3522 14.2713       0.0002  0.0004
+     GPT-6.2 Sol  strict reversal_among_jointly_accepted      base->blur4                 base->repeat     4.3882  2.0999  7.4850       0.0002  0.0004
+     GPT-6.2 Sol  strict                fixed_order_flip     base->wrap60                 base->repeat    12.6203  8.9804 16.6058       0.0002  0.0004
+     GPT-6.2 Sol  strict                fixed_order_flip      base->blur4                 base->repeat     7.3812  4.5975 10.4907       0.0002  0.0004
+     Qwen3-VL-8B  strict reversal_among_jointly_accepted gridbase->wrap60 repeat(E2 base vs grid base)     9.1107  4.7457 14.5013       0.0002  0.0004
+     Qwen3-VL-8B  strict reversal_among_jointly_accepted  gridbase->blur4 repeat(E2 base vs grid base)    19.1512 12.4976 26.7690       0.0002  0.0004
+     Qwen3-VL-8B  strict                fixed_order_flip gridbase->wrap60 repeat(E2 base vs grid base)    15.1871 11.6059 19.0544       0.0002  0.0004
+     Qwen3-VL-8B  strict                fixed_order_flip  gridbase->blur4 repeat(E2 base vs grid base)    25.9784 21.7350 30.3894       0.0002  0.0004
+     Gemma-4-12B  strict reversal_among_jointly_accepted gridbase->wrap60  crosshw 48GB vs 24GB: gbase     8.9840  5.2775 13.3085       0.0002  0.0004
+     Gemma-4-12B  strict reversal_among_jointly_accepted  gridbase->blur4  crosshw 48GB vs 24GB: gbase    11.2343  6.9172 16.2076       0.0002  0.0004
+     Gemma-4-12B  strict                fixed_order_flip gridbase->wrap60  crosshw 48GB vs 24GB: gbase    15.7027 11.8518 19.7371       0.0002  0.0004
+     Gemma-4-12B  strict                fixed_order_flip  gridbase->blur4  crosshw 48GB vs 24GB: gbase    17.9089 13.7830 22.2863       0.0002  0.0004
+
+== Gemma4 48 GB vs 24 GB raw outputs ==
+                                      scope  calls  identical_raw_output  differ_pct
+                     all 102,000 grid calls 102000                 98304    3.623529
+E13 design presentations, base/wrap60/blur4   5298                  5104    3.661759
+
+check: fixed-order flip rates vs E13 analysis/estimates.csv: 48 values, max abs deviation 5.33e-15
+E14_A11_OK

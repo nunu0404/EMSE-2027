@@ -1,0 +1,110 @@
+E14 A08 (exploratory/post hoc): noise ceiling on labels_dorn_corrected/
+mapping corrected java  /Buse      : 99 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 99/99; max |dev| 0.0000
+mapping original  java  /Buse      : 99 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 99/99; max |dev| 0.0000
+mapping corrected java  /Scalabrino: 124 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 124/124; max |dev| 0.0000
+mapping original  java  /Scalabrino: 124 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 124/124; max |dev| 0.0000
+mapping corrected java  /Dorn      : 90 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 90/90; max |dev| 0.0000
+mapping original  java  /Dorn      : 89 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 0/89; max |dev| 1.4095
+mapping corrected python/Dorn      : 119 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 119/119; max |dev| 0.0000
+mapping original  python/Dorn      : 119 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 119/119; max |dev| 0.0000
+mapping corrected cuda  /Dorn      : 120 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 120/120; max |dev| 0.0000
+mapping original  cuda  /Dorn      : 120 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 120/120; max |dev| 0.0000
+identity run vs original ceiling_by_language_bin.csv (4 dp): max |dev| = 0
+array version vs imported run_split_half_analysis on corrected inputs: max |dev| = 0
+reproduction of E1 Java (all pairs) rejection / K/V / D point + CI from paired.csv: max |dev| = 6.5e-06 pp
+
+== half-vs-all ceiling, old (original inputs) -> new (corrected), %
+python Dorn       easy  : 100.00 (n 1000) -> 100.00 [100.00, 100.00] (n 1000) change +0.00
+python Dorn       medium:  99.97 (n 1000) ->  99.97 [ 99.85, 100.00] (n 1000) change +0.00
+python Dorn       hard  :  96.48 (n 1000) ->  96.48 [ 94.35,  98.15] (n 1000) change +0.00
+python Dorn       pooled:  98.82 (n 3000) ->  98.82 [ 98.07,  99.38] (n 3000) change +0.00
+cuda   Dorn       easy  : 100.00 (n 1000) -> 100.00 [100.00, 100.00] (n 1000) change +0.00
+cuda   Dorn       medium:  99.96 (n 1000) ->  99.96 [ 99.80, 100.00] (n 1000) change +0.00
+cuda   Dorn       hard  :  96.12 (n 1000) ->  96.12 [ 93.90,  97.90] (n 1000) change +0.00
+cuda   Dorn       pooled:  98.69 (n 3000) ->  98.69 [ 97.95,  99.28] (n 3000) change +0.00
+java   Buse       easy  : 100.00 (n 106) -> 100.00 [100.00, 100.00] (n 106) change +0.00
+java   Buse       medium:  99.92 (n 94) ->  99.92 [ 99.47, 100.00] (n 94) change +0.00
+java   Buse       hard  :  94.94 (n 99) ->  94.94 [ 90.91,  97.98] (n 99) change +0.00
+java   Buse       pooled:  98.30 (n 299) ->  98.30 [ 96.99,  99.33] (n 299) change +0.00
+java   Scalabrino easy  :  96.80 (n 159) ->  96.80 [ 94.03,  99.06] (n 159) change +0.00
+java   Scalabrino medium:  75.84 (n 190) ->  75.84 [ 70.26,  80.79] (n 190) change +0.00
+java   Scalabrino hard  :  59.41 (n 81) ->  59.41 [ 54.32,  64.81] (n 81) change +0.00
+java   Scalabrino pooled:  80.49 (n 430) ->  80.49 [ 77.21,  83.60] (n 430) change +0.00
+java   Dorn       easy  : 100.00 (n 77) -> 100.00 [100.00, 100.00] (n 128) change +0.00
+java   Dorn       medium:  99.73 (n 98) ->  99.76 [ 98.33, 100.00] (n 60) change +0.03
+java   Dorn       hard  :  91.00 (n 91) ->  93.46 [ 87.76,  97.96] (n 49) change +2.46
+java   Dorn       pooled:  96.82 (n 266) ->  98.59 [ 97.26,  99.58] (n 237) change +1.77
+
+== combined Java within-benchmark ceilings (corrected)
+within Buse+Dorn (pair-weighted)       easy  : 100.00 [100.00, 100.00] n 234
+within Buse+Dorn (pair-weighted)       medium:  99.86 [ 99.35, 100.00] n 154
+within Buse+Dorn (pair-weighted)       hard  :  94.45 [ 91.22,  96.96] n 148
+within Buse+Dorn (pair-weighted)       pooled:  98.43 [ 97.48,  99.16] n 536
+within Buse+Dorn+Scalabrino (pair-weighted) easy  :  98.70 [ 97.58,  99.62] n 393
+within Buse+Dorn+Scalabrino (pair-weighted) medium:  86.59 [ 83.57,  89.39] n 344
+within Buse+Dorn+Scalabrino (pair-weighted) hard  :  82.06 [ 79.26,  84.50] n 229
+within Buse+Dorn+Scalabrino (pair-weighted) pooled:  90.44 [ 88.92,  91.88] n 966
+Java cross-benchmark pairs (RQ1 corrected): 1843 (ceiling undefined)
+
+== Java reference types (share of Java pairs)
+RQ1_8809  cross_benchmark                           1843  65.6%
+RQ1_8809  within_Buse                                299  10.6%
+RQ1_8809  within_Dorn                                237   8.4%
+RQ1_8809  within_Scalabrino_gap_ge_0.5               349  12.4%
+RQ1_8809  within_Scalabrino_small_gap                 81   2.9%
+RQ1_8809  WEAKER (cross + Scalabrino small gap)     1924  68.5%
+RQ1_8809  ALL JAVA                                  2809 100.0%
+RQ2_2938  cross_benchmark                            618  65.9%
+RQ2_2938  within_Buse                                 99  10.6%
+RQ2_2938  within_Dorn                                 76   8.1%
+RQ2_2938  within_Scalabrino_gap_ge_0.5               117  12.5%
+RQ2_2938  within_Scalabrino_small_gap                 28   3.0%
+RQ2_2938  WEAKER (cross + Scalabrino small gap)      646  68.9%
+RQ2_2938  ALL JAVA                                   938 100.0%
+E2_883    cross_benchmark                            183  64.7%
+E2_883    within_Buse                                 29  10.2%
+E2_883    within_Dorn                                 24   8.5%
+E2_883    within_Scalabrino_gap_ge_0.5                38  13.4%
+E2_883    within_Scalabrino_small_gap                  9   3.2%
+E2_883    WEAKER (cross + Scalabrino small gap)      192  67.8%
+E2_883    ALL JAVA                                   283 100.0%
+
+== judge Java averaged accuracy D (E1 rule) by reference type, %
+subset               all_java  within_Buse_or_Dorn  within_Buse  within_Dorn  within_Scalabrino_all  within_Scalabrino_small_gap  cross_benchmark  excluding_weaker
+model       input                                                                                                                                                  
+gemma       archive      67.0                 66.6         66.2         67.1                   73.7                         60.5             65.5              70.6
+            image        66.7                 67.0         64.9         69.6                   74.2                         56.8             64.9              71.4
+            text         64.6                 61.9         58.2         66.7                   68.8                         56.8             64.5              65.8
+gemma4      archive      68.4                 72.0         71.2         73.0                   72.6                         51.9             66.4              74.1
+            image        68.2                 70.5         69.6         71.7                   73.5                         53.1             66.4              73.6
+            text         65.5                 66.0         64.2         68.4                   67.9                         63.0             64.8              67.2
+internvl3_5 archive      66.0                 65.9         61.9         70.9                   69.3                         51.9             65.3              68.8
+            image        66.1                 65.7         61.9         70.5                   69.1                         51.9             65.5              68.6
+            text         61.6                 61.4         60.5         62.4                   66.3                         51.9             60.6              64.6
+qwen        archive      64.7                 65.1         65.2         65.0                   69.8                         49.4             63.4              68.8
+            image        64.3                 63.8         62.5         65.4                   69.1                         50.6             63.3              67.6
+            text         59.2                 61.4         60.2         62.9                   62.8                         51.9             57.8              62.9
+qwen3       archive      63.3                 63.6         67.2         59.1                   64.0                         43.2             63.1              65.6
+            image        62.9                 62.9         65.9         59.1                   63.0                         43.2             62.9              64.7
+            text         60.0                 59.5         58.2         61.2                   65.6                         55.6             58.8              62.8
+
+== judge Java conditional accuracy K/V by reference type, %
+subset               all_java  within_Buse_or_Dorn  within_Buse  within_Dorn  within_Scalabrino_all  within_Scalabrino_small_gap  cross_benchmark  excluding_weaker
+model       input                                                                                                                                                  
+gemma       archive      69.8                 71.3         69.3         74.3                   78.0                         63.3             67.5              75.3
+            image        69.8                 70.4         67.7         74.3                   77.1                         59.3             67.9              74.6
+            text         68.7                 66.9         61.9         74.3                   71.3                         59.0             68.5              69.9
+gemma4      archive      70.1                 74.3         72.5         76.4                   74.5                         50.8             68.0              76.4
+            image        70.3                 74.1         72.2         76.3                   75.5                         53.7             68.1              76.6
+            text         68.9                 69.1         66.8         71.9                   72.2                         66.7             68.1              70.8
+internvl3_5 archive      70.5                 69.9         66.5         74.3                   75.0                         60.0             70.0              72.2
+            image        70.2                 69.1         66.1         73.0                   75.0                         57.6             69.8              71.8
+            text         65.3                 68.8         68.5         69.2                   68.2                         53.4             63.7              69.9
+qwen        archive      73.4                 73.1         72.8         73.5                   85.7                         68.2             71.8              77.1
+            image        74.6                 73.3         72.1         74.5                   90.0                         84.2             73.0              77.7
+            text         61.9                 63.3         62.5         64.3                   68.0                         60.4             60.2              65.7
+qwen3       archive      67.2                 65.8         71.8         59.3                   70.8                         45.1             66.8              69.7
+            image        66.8                 65.2         70.0         59.7                   69.7                         38.8             66.7              69.2
+            text         62.1                 61.8         60.7         63.2                   68.3                         58.1             60.7              65.3
+
+A08_OK

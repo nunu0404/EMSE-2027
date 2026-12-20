@@ -1,0 +1,24 @@
+# a01_common.py against the source code it reuses.
+# All other loaders/parsers (gold, n_label, load_calls, to_pairs, pair_measures, archive_qwen, compare, simple) and
+# e7_flips.GROUPS/GRID/PERT/RUBRIC/cond are imported unchanged from E7 20261217_other_models/code/dornfix/.
+# The only copied-and-changed function is archive_gemma4 -> archive_reduced (file list chosen per model key;
+# the Gemma4 list is identical to the original). ARCHIVE_FILES holds the lists.
+--- e7b_analyze.py:archive_gemma4 (E7 20261217_other_models/code/dornfix)
++++ a01_common.py:archive_reduced
+@@ -1,7 +1,6 @@
+-def archive_gemma4(g) -> pd.DataFrame:
+-    files = [RQ2 / "reduced_grid_3models/gemma4/raw_calls/gemma4_12b_reduced_raw.jsonl",
+-             RQ2 / "reduced_grid_extensions/blur12_extension/raw_calls/gemma4_blur12_raw.jsonl",
+-             RQ2 / "reduced_grid_extensions/friendly_extension/raw_calls/gemma4_friendly_raw.jsonl"]
++def archive_reduced(key: str, g) -> pd.DataFrame:
++    """copy of e7b_analyze.archive_gemma4() with the file list chosen by model key (diff: a01_common_diff.txt)."""
++    files = ARCHIVE_FILES[key]
+     rows = []
+     for f in files:
+         for x in open(f):
+@@ -11,4 +10,4 @@
+                              margin=r["margin"], raw_output=r["raw_output"], argmax_ok=None))
+     d = pd.DataFrame(rows)
+     assert len(d) == 60000 and not d.duplicated(["condition", "pair_id", "order"]).any()
+-    return pair_measures(to_pairs(d, "lenient"), g)
++    return E.pair_measures(E.to_pairs(d, "lenient"), g)

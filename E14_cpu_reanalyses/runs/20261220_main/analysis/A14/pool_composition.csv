@@ -1,0 +1,6 @@
+benchmark,language,archive_snippets,kept,dropped,n_raters_in_matrix,inclusion_rule
+Buse,java,100,99,1,121.0,unknown (no selection script found; see inclusion_rule_search.csv)
+Dorn,java,121,90,31,5468.0,unknown (no selection script found; see inclusion_rule_search.csv)
+Scalabrino,java,200,124,76,9.0,unknown (no selection script found; see inclusion_rule_search.csv)
+Dorn,python,119,119,0,,all archive snippets
+Dorn,cuda,120,120,0,,all archive snippets

@@ -1,0 +1,55 @@
+{
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "pairs_sha256": "ce2fb868a23ea4fb2a7b7413fccf70ec60a388563553d0b9b97791ae73f29403",
+  "render_metadata_sha256": "7fd0d393410683f64cc7ecf12e9e9d288b0ad57ff4935bf8a4c5528d7704514c",
+  "screens": [
+    "original",
+    "mask",
+    "shuffle"
+  ],
+  "models": [
+    "qwen",
+    "gemma4"
+  ],
+  "pilot_pairs": [
+    "u3_0603",
+    "u3_0353",
+    "u3_0881",
+    "u3_0608",
+    "u3_1727",
+    "u3_1539",
+    "u3_1523",
+    "u3_2325",
+    "u3_2554",
+    "u3_2160"
+  ],
+  "files": {
+    "pilot.jsonl": {
+      "n_calls": 60,
+      "sha256": "7accb855b18957c3713fd8819cdbcb66630d80ab41f45ba5b56f57ba38d5bdb9"
+    },
+    "c0_original.jsonl": {
+      "n_calls": 6000,
+      "sha256": "a489a3f6f8190ce65d53acfd0431cb9c6d2d7acad38595bac05b3301e9f389f7"
+    },
+    "c1_mask.jsonl": {
+      "n_calls": 6000,
+      "sha256": "6e2dfe65f4498cf3afb9658058b0e81392cf8321e3c62268f7615e218ff81fa6"
+    },
+    "c2_shuffle.jsonl": {
+      "n_calls": 6000,
+      "sha256": "22c68c30bf4898d0eec6d00150f8de816d098316fbddbbd07cd2c3b03e908358"
+    }
+  },
+  "queue": [
+    "qwen pilot.jsonl",
+    "gemma4 pilot.jsonl",
+    "qwen c0_original.jsonl",
+    "gemma4 c0_original.jsonl",
+    "qwen c1_mask.jsonl",
+    "gemma4 c1_mask.jsonl",
+    "qwen c2_shuffle.jsonl",
+    "gemma4 c2_shuffle.jsonl"
+  ],
+  "images_verified": 1656
+}

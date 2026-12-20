@@ -1,0 +1,223 @@
+== 1. renderer facts (grid_render_metadata.csv) ==
+         theme  font_px language  n_snippets  width_diff_min  width_diff_max  share_gain_rows  share_softwrap_at_80  share_softwrap_at_60  added_rows_median  added_rows_p90  added_rows_max  any_negative_added
+  monokai_dark       20      all         552             240             240            0.806                 0.469                 0.866                2.0            10.0              26               False
+  monokai_dark       24      all         552             280             280            0.806                 0.469                 0.866                2.0            10.0              26               False
+friendly_light       20      all         552             240             240            0.806                 0.469                 0.866                2.0            10.0              26               False
+friendly_light       24      all         552             280             280            0.806                 0.469                 0.866                2.0            10.0              26               False
+    mono_light       20      all         552             240             240            0.806                 0.469                 0.866                2.0            10.0              26               False
+    mono_light       24      all         552             280             280            0.806                 0.469                 0.866                2.0            10.0              26               False
+       theme  font_px language  n_snippets  width_diff_min  width_diff_max  share_gain_rows  share_softwrap_at_80  share_softwrap_at_60  added_rows_median  added_rows_p90  added_rows_max  any_negative_added
+monokai_dark       20      all         552             240             240            0.806                 0.469                 0.866                2.0            10.0              26               False
+monokai_dark       20     java         313             240             240            0.776                 0.415                 0.837                2.0             9.0              26               False
+monokai_dark       20   python         119             240             240            0.891                 0.336                 0.899                3.0            11.0              17               False
+monokai_dark       20     cuda         120             240             240            0.800                 0.742                 0.908                2.0            11.1              16               False
+
+== 2. effective glyph height at model input (px; rendered 15 px at 20 px font, 18 px at 24 px) ==
+model                               Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+condition                                                                                              
+friendly_light__fs20__wrap60__lnon         20.0        16.1            24.7           15.0         15.0
+friendly_light__fs20__wrap80__lnon         22.1        14.9            22.9           14.9         15.0
+friendly_light__fs24__wrap60__lnon         21.1        17.0            26.2           18.0         18.0
+friendly_light__fs24__wrap80__lnon         23.3        15.2            23.3           17.9         17.9
+gaussian_sigma_1                           22.1        14.9            22.9           14.9         15.0
+gaussian_sigma_2                           22.1        14.9            22.9           14.9         15.0
+gaussian_sigma_4                           22.1        14.9            22.9           14.9         15.0
+mono_light__fs20__wrap60__lnon             20.0        16.1            24.7           15.0         15.0
+mono_light__fs20__wrap80__lnon             22.1        14.9            22.9           14.9         15.0
+mono_light__fs24__wrap60__lnon             21.1        17.0            26.2           18.0         18.0
+mono_light__fs24__wrap80__lnon             23.3        15.2            23.3           17.9         17.9
+monokai_dark__fs20__wrap60__lnon           20.0        16.1            24.7           15.0         15.0
+monokai_dark__fs20__wrap80__lnon           22.1        14.9            22.9           14.9         15.0
+monokai_dark__fs24__wrap60__lnon           21.1        17.0            26.2           18.0         18.0
+monokai_dark__fs24__wrap80__lnon           23.3        15.2            23.3           17.9         17.9
+no_blank_lines                             26.7        15.9            24.0           15.0         15.1
+no_indent                                  22.9        14.9            22.9           14.9         14.9
+model                               Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+condition                                                                                              
+friendly_light__fs20__wrap60__lnon         1.43        1.01            1.76           1.07         0.94
+friendly_light__fs20__wrap80__lnon         1.58        0.93            1.63           1.06         0.93
+friendly_light__fs24__wrap60__lnon         1.51        1.06            1.87           1.29         1.13
+friendly_light__fs24__wrap80__lnon         1.66        0.95            1.66           1.28         1.12
+gaussian_sigma_1                           1.58        0.93            1.63           1.06         0.93
+gaussian_sigma_2                           1.58        0.93            1.63           1.06         0.93
+gaussian_sigma_4                           1.58        0.93            1.63           1.06         0.93
+mono_light__fs20__wrap60__lnon             1.43        1.01            1.76           1.07         0.94
+mono_light__fs20__wrap80__lnon             1.58        0.93            1.63           1.06         0.93
+mono_light__fs24__wrap60__lnon             1.51        1.06            1.87           1.29         1.13
+mono_light__fs24__wrap80__lnon             1.66        0.95            1.66           1.28         1.12
+monokai_dark__fs20__wrap60__lnon           1.43        1.01            1.76           1.07         0.94
+monokai_dark__fs20__wrap80__lnon           1.58        0.93            1.63           1.06         0.93
+monokai_dark__fs24__wrap60__lnon           1.51        1.06            1.87           1.29         1.13
+monokai_dark__fs24__wrap80__lnon           1.66        0.95            1.66           1.28         1.12
+no_blank_lines                             1.91        0.99            1.72           1.07         0.94
+no_indent                                  1.64        0.93            1.63           1.06         0.93
+         model                     from_condition                       to_condition  median_ratio  p10_ratio  p90_ratio  share_smaller  share_larger
+   Gemma-3-12B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs20__wrap60__lnon         0.900      0.785      1.000          0.806         0.000
+   Gemma-3-12B   monokai_dark__fs24__wrap80__lnon   monokai_dark__fs24__wrap60__lnon         0.898      0.783      1.000          0.806         0.000
+   Gemma-3-12B friendly_light__fs20__wrap80__lnon friendly_light__fs20__wrap60__lnon         0.900      0.785      1.000          0.806         0.000
+   Gemma-3-12B friendly_light__fs24__wrap80__lnon friendly_light__fs24__wrap60__lnon         0.898      0.783      1.000          0.806         0.000
+   Gemma-3-12B     mono_light__fs20__wrap80__lnon     mono_light__fs20__wrap60__lnon         0.900      0.785      1.000          0.806         0.000
+   Gemma-3-12B     mono_light__fs24__wrap80__lnon     mono_light__fs24__wrap60__lnon         0.898      0.783      1.000          0.806         0.000
+   Gemma-3-12B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs24__wrap80__lnon         1.054      1.052      1.064          0.000         1.000
+    Gemma4-12B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs20__wrap60__lnon         1.090      1.016      1.178          0.058         0.935
+    Gemma4-12B   monokai_dark__fs24__wrap80__lnon   monokai_dark__fs24__wrap60__lnon         1.092      1.010      1.171          0.074         0.920
+    Gemma4-12B friendly_light__fs20__wrap80__lnon friendly_light__fs20__wrap60__lnon         1.090      1.016      1.178          0.058         0.935
+    Gemma4-12B friendly_light__fs24__wrap80__lnon friendly_light__fs24__wrap60__lnon         1.092      1.010      1.171          0.074         0.920
+    Gemma4-12B     mono_light__fs20__wrap80__lnon     mono_light__fs20__wrap60__lnon         1.090      1.016      1.178          0.058         0.935
+    Gemma4-12B     mono_light__fs24__wrap80__lnon     mono_light__fs24__wrap60__lnon         1.092      1.010      1.171          0.074         0.920
+    Gemma4-12B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs24__wrap80__lnon         1.054      0.991      1.064          0.127         0.871
+InternVL3.5-8B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs20__wrap60__lnon         0.923      0.779      1.500          0.591         0.261
+InternVL3.5-8B   monokai_dark__fs24__wrap80__lnon   monokai_dark__fs24__wrap60__lnon         0.924      0.807      1.453          0.572         0.270
+InternVL3.5-8B friendly_light__fs20__wrap80__lnon friendly_light__fs20__wrap60__lnon         0.923      0.779      1.500          0.591         0.261
+InternVL3.5-8B friendly_light__fs24__wrap80__lnon friendly_light__fs24__wrap60__lnon         0.924      0.807      1.453          0.572         0.270
+InternVL3.5-8B     mono_light__fs20__wrap80__lnon     mono_light__fs20__wrap60__lnon         0.923      0.779      1.500          0.591         0.261
+InternVL3.5-8B     mono_light__fs24__wrap80__lnon     mono_light__fs24__wrap60__lnon         0.924      0.807      1.453          0.572         0.270
+InternVL3.5-8B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs24__wrap80__lnon         1.054      1.052      1.066          0.038         0.962
+ Qwen2.5-VL-7B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs20__wrap60__lnon         1.000      0.980      1.038          0.290         0.467
+ Qwen2.5-VL-7B   monokai_dark__fs24__wrap80__lnon   monokai_dark__fs24__wrap60__lnon         1.000      0.982      1.026          0.301         0.480
+ Qwen2.5-VL-7B friendly_light__fs20__wrap80__lnon friendly_light__fs20__wrap60__lnon         1.000      0.980      1.038          0.290         0.467
+ Qwen2.5-VL-7B friendly_light__fs24__wrap80__lnon friendly_light__fs24__wrap60__lnon         1.000      0.982      1.026          0.301         0.480
+ Qwen2.5-VL-7B     mono_light__fs20__wrap80__lnon     mono_light__fs20__wrap60__lnon         1.000      0.980      1.038          0.290         0.467
+ Qwen2.5-VL-7B     mono_light__fs24__wrap80__lnon     mono_light__fs24__wrap60__lnon         1.000      0.982      1.026          0.301         0.480
+ Qwen2.5-VL-7B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs24__wrap80__lnon         1.202      1.179      1.246          0.000         1.000
+   Qwen3-VL-8B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs20__wrap60__lnon         1.000      0.966      1.046          0.297         0.469
+   Qwen3-VL-8B   monokai_dark__fs24__wrap80__lnon   monokai_dark__fs24__wrap60__lnon         1.000      0.979      1.037          0.303         0.455
+   Qwen3-VL-8B friendly_light__fs20__wrap80__lnon friendly_light__fs20__wrap60__lnon         1.000      0.966      1.046          0.297         0.469
+   Qwen3-VL-8B friendly_light__fs24__wrap80__lnon friendly_light__fs24__wrap60__lnon         1.000      0.979      1.037          0.303         0.455
+   Qwen3-VL-8B     mono_light__fs20__wrap80__lnon     mono_light__fs20__wrap60__lnon         1.000      0.966      1.046          0.297         0.469
+   Qwen3-VL-8B     mono_light__fs24__wrap80__lnon     mono_light__fs24__wrap60__lnon         1.000      0.979      1.037          0.303         0.455
+   Qwen3-VL-8B   monokai_dark__fs20__wrap80__lnon   monokai_dark__fs24__wrap80__lnon         1.207      1.071      1.242          0.000         1.000
+  token check Qwen2.5-VL-7B: probe visual tokens = recorded image-token run length in 12000/12000 image slots (differences: {0: 12000})
+  token check Gemma4-12B: probe visual tokens = recorded image-token run length in 12000/12000 image slots (differences: {0: 12000})
+  token check Gemma-3-12B: probe visual tokens = recorded image-token run length in 12000/12000 image slots (differences: {0: 12000})
+  token check Qwen3-VL-8B: probe visual tokens = recorded image-token run length in 12000/12000 image slots (differences: {0: 12000})
+  token check InternVL3.5-8B: probe visual tokens = recorded image-token run length in 12000/12000 image slots (differences: {0: 12000})
+
+== 3. wrap reversals among jointly accepted pairs (strict; pooled over languages) ==
+-- wrap_anchored, all_pairs
+model                      Gemma-3-12B                 Gemma4-12B           InternVL3.5-8B           Qwen2.5-VL-7B                Qwen3-VL-8B
+subset                                                                                                                                       
+all          196/1872 10.5 [7.5, 13.9]  226/2127 10.6 [8.2, 13.3]   98/1452 6.7 [4.4, 9.7]  23/1274 1.8 [0.7, 3.4]   161/1636 9.8 [6.9, 13.4]
+canvas_only       4/61 6.6 [0.0, 20.0]       1/56 1.8 [0.0, 10.5]     2/66 3.0 [0.0, 12.7]     0/46 0.0 [0.0, 0.0]        1/59 1.7 [0.0, 9.8]
+dose_0            4/61 6.6 [0.0, 20.0]       1/56 1.8 [0.0, 10.5]     2/66 3.0 [0.0, 12.7]     0/46 0.0 [0.0, 0.0]        1/59 1.7 [0.0, 9.8]
+dose_1-2       32/316 10.1 [4.7, 16.9]    33/316 10.4 [4.8, 17.2]   22/271 8.1 [3.0, 14.7]    6/226 2.7 [0.0, 7.1]     22/260 8.5 [3.1, 16.0]
+dose_11-20     45/426 10.6 [5.3, 17.0]    53/531 10.0 [5.9, 14.9]   13/267 4.9 [0.7, 11.4]    4/319 1.3 [0.0, 4.0]    38/364 10.4 [5.0, 17.4]
+dose_21+         8/63 12.7 [0.0, 29.8]     10/83 12.0 [2.1, 27.9]     1/20 5.0 [0.0, 24.0]    1/35 2.9 [0.0, 15.8]      6/50 12.0 [0.0, 34.8]
+dose_3-5       51/491 10.4 [5.9, 16.0]    63/529 11.9 [7.3, 17.5]  47/445 10.6 [6.1, 16.1]    6/306 2.0 [0.0, 5.3]    49/428 11.4 [6.1, 18.1]
+dose_6-10      56/515 10.9 [5.8, 17.2]    66/612 10.8 [6.4, 16.0]    13/383 3.4 [0.8, 7.4]    6/342 1.8 [0.0, 5.2]     45/475 9.5 [5.0, 15.0]
+rows_added   192/1811 10.6 [7.6, 14.1]  225/2071 10.9 [8.4, 13.6]   96/1386 6.9 [4.5, 9.9]  23/1228 1.9 [0.7, 3.5]  160/1577 10.1 [7.1, 13.8]
+-- wrap_anchored, no_softwrap_at_80
+model                    Gemma-3-12B               Gemma4-12B           InternVL3.5-8B          Qwen2.5-VL-7B              Qwen3-VL-8B
+subset                                                                                                                                
+all          63/497 12.7 [7.5, 19.0]  59/541 10.9 [6.3, 16.3]   34/455 7.5 [3.8, 12.1]  12/371 3.2 [0.7, 7.1]  65/519 12.5 [7.2, 19.2]
+canvas_only     2/32 6.2 [0.0, 24.4]      0/29 0.0 [0.0, 0.0]      0/30 0.0 [0.0, 0.0]    0/25 0.0 [0.0, 0.0]      0/28 0.0 [0.0, 0.0]
+dose_0          2/32 6.2 [0.0, 24.4]      0/29 0.0 [0.0, 0.0]      0/30 0.0 [0.0, 0.0]    0/25 0.0 [0.0, 0.0]      0/28 0.0 [0.0, 0.0]
+dose_1-2     16/129 12.4 [3.8, 24.5]  13/123 10.6 [2.4, 22.1]    7/115 6.1 [0.0, 15.2]  4/100 4.0 [0.0, 12.7]  15/117 12.8 [3.5, 26.1]
+dose_11-20    11/70 15.7 [2.6, 34.5]     7/87 8.0 [0.0, 20.6]     3/59 5.1 [0.0, 17.9]   2/55 3.6 [0.0, 15.2]   10/76 13.2 [2.0, 29.9]
+dose_21+       2/15 13.3 [0.0, 50.0]     1/16 6.2 [0.0, 33.3]     1/7 14.3 [0.0, 50.0]   1/11 9.1 [0.0, 39.1]    2/13 15.4 [0.0, 60.0]
+dose_3-5     21/139 15.1 [5.5, 27.6]  20/145 13.8 [5.2, 25.1]  17/141 12.1 [4.2, 22.2]    2/96 2.1 [0.0, 8.7]  18/146 12.3 [3.8, 24.1]
+dose_6-10     11/112 9.8 [1.1, 21.9]  18/141 12.8 [4.0, 23.9]    6/103 5.8 [0.0, 15.5]   3/84 3.6 [0.0, 14.5]  20/139 14.4 [5.4, 26.1]
+rows_added   61/465 13.1 [7.8, 19.8]  59/512 11.5 [6.7, 17.2]   34/425 8.0 [4.0, 12.9]  12/346 3.5 [0.7, 7.6]  65/491 13.2 [7.6, 20.3]
+-- wrap_pooled6, all_pairs
+model                        Gemma-3-12B                    Gemma4-12B            InternVL3.5-8B            Qwen2.5-VL-7B                Qwen3-VL-8B
+subset                                                                                                                                              
+all          1151/11296 10.2 [8.2, 12.5]   1567/12884 12.2 [9.9, 14.6]   538/8584 6.3 [4.6, 8.3]  102/7540 1.4 [0.8, 2.1]   951/9659 9.8 [7.6, 12.5]
+canvas_only       24/370 6.5 [1.2, 15.1]          8/345 2.3 [0.0, 6.1]     14/390 3.6 [0.2, 9.5]     3/294 1.0 [0.0, 4.1]      10/348 2.9 [0.0, 8.1]
+dose_0            24/370 6.5 [1.2, 15.1]          8/345 2.3 [0.0, 6.1]     14/390 3.6 [0.2, 9.5]     3/294 1.0 [0.0, 4.1]      10/348 2.9 [0.0, 8.1]
+dose_1-2        170/1893 9.0 [5.5, 13.3]     234/1935 12.1 [7.1, 18.3]  164/1703 9.6 [5.5, 14.9]   34/1327 2.6 [0.9, 5.1]  161/1572 10.2 [5.8, 16.0]
+dose_11-20     289/2531 11.4 [7.4, 16.4]     345/3195 10.8 [7.3, 15.1]    49/1547 3.2 [0.8, 7.1]   13/1812 0.7 [0.1, 2.0]  219/2171 10.1 [6.2, 15.0]
+dose_21+         43/370 11.6 [3.6, 21.8]       50/475 10.5 [3.8, 21.9]      2/106 1.9 [0.0, 8.3]    5/219 2.3 [0.0, 11.4]    31/279 11.1 [1.0, 28.8]
+dose_3-5        284/2900 9.8 [6.6, 13.7]    468/3205 14.6 [10.5, 19.3]  211/2512 8.4 [5.2, 12.4]   25/1829 1.4 [0.4, 2.9]  296/2412 12.3 [8.1, 17.3]
+dose_6-10      341/3232 10.6 [7.3, 14.4]     462/3729 12.4 [8.7, 16.8]    98/2326 4.2 [2.1, 7.2]   22/2059 1.1 [0.2, 2.6]   234/2877 8.1 [5.5, 11.3]
+rows_added   1127/10926 10.3 [8.2, 12.7]  1559/12539 12.4 [10.1, 14.9]   524/8194 6.4 [4.7, 8.5]   99/7246 1.4 [0.8, 2.2]  941/9311 10.1 [7.8, 12.9]
+-- wrap_pooled6, no_softwrap_at_80
+model                      Gemma-3-12B                  Gemma4-12B            InternVL3.5-8B           Qwen2.5-VL-7B                Qwen3-VL-8B
+subset                                                                                                                                         
+all          379/3027 12.5 [8.7, 17.2]  515/3392 15.2 [10.9, 20.3]  224/2615 8.6 [5.2, 12.7]  53/2219 2.4 [1.0, 4.5]  343/3039 11.3 [7.6, 16.0]
+canvas_only     10/186 5.4 [0.0, 17.9]        3/166 1.8 [0.0, 6.5]     5/176 2.8 [0.0, 11.3]    1/159 0.6 [0.0, 4.3]      4/175 2.3 [0.0, 10.0]
+dose_0          10/186 5.4 [0.0, 17.9]        3/166 1.8 [0.0, 6.5]     5/176 2.8 [0.0, 11.3]    1/159 0.6 [0.0, 4.3]      4/175 2.3 [0.0, 10.0]
+dose_1-2       89/775 11.5 [5.5, 19.5]    132/782 16.9 [8.4, 27.9]   75/704 10.7 [4.4, 18.9]   21/590 3.6 [0.7, 8.8]    92/724 12.7 [5.7, 22.6]
+dose_11-20     80/417 19.2 [7.7, 35.1]     81/552 14.7 [6.4, 25.7]    16/293 5.5 [0.3, 15.8]    3/341 0.9 [0.0, 3.3]     45/463 9.7 [3.3, 19.8]
+dose_21+          4/83 4.8 [0.0, 14.3]        5/94 5.3 [0.0, 20.2]      1/34 2.9 [0.0, 16.7]    5/61 8.2 [0.0, 30.3]      7/69 10.1 [0.0, 40.3]
+dose_3-5      115/821 14.0 [7.3, 22.9]    155/911 17.0 [9.7, 26.3]   83/808 10.3 [4.3, 18.5]   14/572 2.4 [0.0, 7.0]   109/791 13.8 [6.9, 23.6]
+dose_6-10      81/745 10.9 [5.4, 18.5]    139/887 15.7 [8.2, 24.8]    44/600 7.3 [2.0, 16.2]    9/496 1.8 [0.0, 6.7]    86/817 10.5 [5.6, 17.4]
+rows_added   369/2841 13.0 [9.0, 17.9]  512/3226 15.9 [11.3, 21.3]  219/2439 9.0 [5.4, 13.4]  52/2060 2.5 [1.0, 4.8]  339/2864 11.8 [7.9, 16.8]
+-- theme_anchored_reference, all_pairs
+model                    Gemma-3-12B              Gemma4-12B          InternVL3.5-8B          Qwen2.5-VL-7B             Qwen3-VL-8B
+subset                                                                                                                             
+all          154/3996 3.9 [2.6, 5.4]  99/4468 2.2 [1.4, 3.2]  29/3513 0.8 [0.3, 1.6]  8/2521 0.3 [0.0, 0.9]  74/3526 2.1 [1.2, 3.2]
+canvas_only    8/133 6.0 [0.0, 17.4]    1/115 0.9 [0.0, 5.3]    1/132 0.8 [0.0, 4.4]    0/83 0.0 [0.0, 0.0]    2/117 1.7 [0.0, 7.0]
+dose_0         8/133 6.0 [0.0, 17.4]    1/115 0.9 [0.0, 5.3]    1/132 0.8 [0.0, 4.4]    0/83 0.0 [0.0, 0.0]    2/117 1.7 [0.0, 7.0]
+dose_1-2       30/673 4.5 [1.7, 8.4]   14/671 2.1 [0.5, 4.5]    5/640 0.8 [0.0, 2.6]   1/412 0.2 [0.0, 1.5]   15/521 2.9 [0.5, 6.5]
+dose_11-20     26/901 2.9 [1.0, 5.5]  22/1102 2.0 [0.8, 3.8]    5/710 0.7 [0.0, 2.4]   4/633 0.6 [0.0, 2.4]   16/814 2.0 [0.4, 4.5]
+dose_21+      12/146 8.2 [0.0, 20.9]   7/168 4.2 [0.0, 13.3]     1/70 1.4 [0.0, 8.0]    0/80 0.0 [0.0, 0.0]   7/114 6.1 [0.0, 19.6]
+dose_3-5      37/1031 3.6 [1.6, 6.4]  26/1106 2.4 [0.9, 4.4]    9/997 0.9 [0.0, 2.7]   2/606 0.3 [0.0, 1.9]   14/895 1.6 [0.4, 3.2]
+dose_6-10     41/1112 3.7 [1.7, 6.5]  29/1306 2.2 [0.9, 4.0]    8/964 0.8 [0.0, 2.2]   1/707 0.1 [0.0, 0.9]  20/1065 1.9 [0.4, 3.9]
+rows_added   146/3863 3.8 [2.5, 5.3]  98/4353 2.3 [1.5, 3.2]  28/3381 0.8 [0.3, 1.6]  8/2438 0.3 [0.0, 0.9]  72/3409 2.1 [1.2, 3.3]
+-- theme_anchored_reference, no_softwrap_at_80
+model                   Gemma-3-12B              Gemma4-12B          InternVL3.5-8B          Qwen2.5-VL-7B             Qwen3-VL-8B
+subset                                                                                                                            
+all          38/1049 3.6 [1.6, 6.3]  31/1134 2.7 [1.2, 4.9]  11/1030 1.1 [0.1, 3.0]   5/753 0.7 [0.0, 2.2]  36/1059 3.4 [1.4, 6.1]
+canvas_only     1/65 1.5 [0.0, 9.1]    1/55 1.8 [0.0, 11.0]    1/61 1.6 [0.0, 10.0]    0/46 0.0 [0.0, 0.0]     0/57 0.0 [0.0, 0.0]
+dose_0          1/65 1.5 [0.0, 9.1]    1/55 1.8 [0.0, 11.0]    1/61 1.6 [0.0, 10.0]    0/46 0.0 [0.0, 0.0]     0/57 0.0 [0.0, 0.0]
+dose_1-2       9/264 3.4 [0.0, 9.4]    6/269 2.2 [0.0, 6.0]    1/252 0.4 [0.0, 2.4]   1/188 0.5 [0.0, 3.3]   8/221 3.6 [0.0, 10.5]
+dose_11-20    6/156 3.8 [0.0, 11.6]   8/191 4.2 [0.0, 10.7]    2/140 1.4 [0.0, 8.7]  4/121 3.3 [0.0, 12.0]   6/162 3.7 [0.0, 11.7]
+dose_21+       1/30 3.3 [0.0, 33.3]    1/33 3.0 [0.0, 20.0]    1/19 5.3 [0.0, 27.3]    0/20 0.0 [0.0, 0.0]   5/28 17.9 [0.0, 57.1]
+dose_3-5      12/293 4.1 [0.5, 9.9]    9/294 3.1 [0.3, 7.8]    5/315 1.6 [0.0, 6.8]   0/198 0.0 [0.0, 0.0]    9/286 3.1 [0.4, 7.5]
+dose_6-10      9/241 3.7 [0.4, 9.3]    6/292 2.1 [0.0, 5.5]    1/243 0.4 [0.0, 2.3]   0/180 0.0 [0.0, 0.0]    8/305 2.6 [0.0, 7.6]
+rows_added    37/984 3.8 [1.7, 6.6]  30/1079 2.8 [1.2, 5.0]   10/969 1.0 [0.0, 3.0]   5/707 0.7 [0.0, 2.4]  36/1002 3.6 [1.4, 6.4]
+         model parser             contrast_set        population  diff_canvas_only_minus_rows_added_pp       lo      hi  bootstrap_p  holm_p
+ Qwen2.5-VL-7B strict            wrap_anchored         all_pairs                               -1.8730  -3.5427 -0.6782       0.0004  0.0020
+ Qwen2.5-VL-7B strict            wrap_anchored no_softwrap_at_80                               -3.4682  -7.5918 -0.7326       0.0048  0.0096
+ Qwen2.5-VL-7B strict             wrap_pooled6         all_pairs                               -0.3459  -1.8187  2.6995       0.6131  0.7703
+ Qwen2.5-VL-7B strict             wrap_pooled6 no_softwrap_at_80                               -1.8953  -4.5098  1.9643       0.1908  0.3690
+ Qwen2.5-VL-7B strict theme_anchored_reference         all_pairs                               -0.3281  -0.9479  0.0000       0.0922  0.4610
+ Qwen2.5-VL-7B strict theme_anchored_reference no_softwrap_at_80                               -0.7072  -2.3811  0.0000       0.2644  1.0000
+    Gemma4-12B strict            wrap_anchored         all_pairs                               -9.0786 -13.2721 -0.2261       0.0480  0.1920
+    Gemma4-12B strict            wrap_anchored no_softwrap_at_80                              -11.5234 -17.2170 -6.6784       0.0002  0.0010
+    Gemma4-12B strict             wrap_pooled6         all_pairs                              -10.1144 -13.5129 -5.8031       0.0008  0.0040
+    Gemma4-12B strict             wrap_pooled6 no_softwrap_at_80                              -14.0638 -19.9939 -7.7201       0.0006  0.0030
+    Gemma4-12B strict theme_anchored_reference         all_pairs                               -1.3818  -3.0980  2.9239       0.2908  1.0000
+    Gemma4-12B strict theme_anchored_reference no_softwrap_at_80                               -0.9622  -4.6585  8.0267       0.5225  1.0000
+   Gemma-3-12B strict            wrap_anchored         all_pairs                               -4.0445 -12.2550  9.4910       0.4118  0.5419
+   Gemma-3-12B strict            wrap_anchored no_softwrap_at_80                               -6.8683 -18.0126 11.5629       0.3210  0.3210
+   Gemma-3-12B strict             wrap_pooled6         all_pairs                               -3.8284  -9.7546  5.1623       0.2878  0.7703
+   Gemma-3-12B strict             wrap_pooled6 no_softwrap_at_80                               -7.6120 -15.5614  5.4739       0.1742  0.3690
+   Gemma-3-12B strict theme_anchored_reference         all_pairs                                2.2356  -4.1585 13.4819       0.7609  1.0000
+   Gemma-3-12B strict theme_anchored_reference no_softwrap_at_80                               -2.2217  -6.2262  5.6129       0.3332  1.0000
+   Qwen3-VL-8B strict            wrap_anchored         all_pairs                               -8.4509 -13.3203  0.0177       0.0504  0.1920
+   Qwen3-VL-8B strict            wrap_anchored no_softwrap_at_80                              -13.2383 -20.2705 -7.6253       0.0002  0.0010
+   Qwen3-VL-8B strict             wrap_pooled6         all_pairs                               -7.2328 -11.4073 -1.4625       0.0230  0.0920
+   Qwen3-VL-8B strict             wrap_pooled6 no_softwrap_at_80                               -9.5509 -15.8026 -1.0937       0.0376  0.1504
+   Qwen3-VL-8B strict theme_anchored_reference         all_pairs                               -0.4027  -2.9570  4.9071       0.6513  1.0000
+   Qwen3-VL-8B strict theme_anchored_reference no_softwrap_at_80                               -3.5928  -6.4430 -1.4368       0.0002  0.0010
+InternVL3.5-8B strict            wrap_anchored         all_pairs                               -3.8961  -9.1166  5.9448       0.2710  0.5419
+InternVL3.5-8B strict            wrap_anchored no_softwrap_at_80                               -8.0000 -12.9381 -4.0449       0.0002  0.0010
+InternVL3.5-8B strict             wrap_pooled6         all_pairs                               -2.8052  -6.7212  3.1279       0.2568  0.7703
+InternVL3.5-8B strict             wrap_pooled6 no_softwrap_at_80                               -6.1382 -12.2575  3.0978       0.1230  0.3690
+InternVL3.5-8B strict theme_anchored_reference         all_pairs                               -0.0706  -1.4943  3.6468       0.6467  1.0000
+InternVL3.5-8B strict theme_anchored_reference no_softwrap_at_80                                0.6074  -2.7650  9.0618       0.7857  1.0000
+
+== direction: reversed pairs whose wrap-60 choice is the snippet with fewer added rows (strict) ==
+         model parser  contrast_set        population  reversed_with_unequal_added_rows  reversed_toward_fewer_added  share_toward_fewer_pct     lo      hi  stable_with_unequal_added_rows  stable_choice_is_fewer  stable_share_fewer_pct  stable_lo  stable_hi  diff_pp  diff_lo  diff_hi  bootstrap_p_vs_50
+ Qwen2.5-VL-7B strict wrap_anchored         all_pairs                                23                           17                  73.913 35.294 100.000                            1104                     717                  64.946     57.844     71.751    8.967  -30.303   38.243              0.230
+ Qwen2.5-VL-7B strict wrap_anchored no_softwrap_at_80                                12                            9                  75.000 25.000 100.000                             303                     178                  58.746     46.407     70.612   16.254  -36.310   49.397              0.323
+ Qwen2.5-VL-7B strict  wrap_pooled6         all_pairs                                94                           72                  76.596 50.000  95.239                            6537                    4099                  62.705     55.891     69.441   13.891  -13.026   33.975              0.052
+ Qwen2.5-VL-7B strict  wrap_pooled6 no_softwrap_at_80                                51                           44                  86.275 50.630 100.000                            1829                    1026                  56.096     44.393     67.643   30.178   -7.005   51.665              0.050
+    Gemma4-12B strict wrap_anchored         all_pairs                               206                          156                  75.728 64.114  85.973                            1694                    1112                  65.643     60.038     71.031   10.085   -3.041   21.916              0.000
+    Gemma4-12B strict wrap_anchored no_softwrap_at_80                                56                           45                  80.357 61.109  95.556                             417                     273                  65.468     54.929     75.598   14.890   -7.242   33.612              0.004
+    Gemma4-12B strict  wrap_pooled6         all_pairs                              1412                         1048                  74.221 65.305  82.095                           10085                    6583                  65.275     59.928     70.482    8.946   -1.741   18.508              0.000
+    Gemma4-12B strict  wrap_pooled6 no_softwrap_at_80                               466                          376                  80.687 68.024  91.304                            2514                    1660                  66.030     56.110     75.425   14.656   -1.365   29.548              0.000
+   Gemma-3-12B strict wrap_anchored         all_pairs                               177                          135                  76.271 63.068  87.013                            1474                     932                  63.229     57.041     69.368   13.042   -1.743   25.741              0.001
+   Gemma-3-12B strict wrap_anchored no_softwrap_at_80                                55                           47                  85.455 65.957  98.246                             369                     253                  68.564     57.669     78.992   16.891   -4.920   34.309              0.002
+   Gemma-3-12B strict  wrap_pooled6         all_pairs                              1039                          761                  73.244 64.730  80.801                            8965                    5657                  63.101     57.377     68.790   10.143   -0.647   20.038              0.000
+   Gemma-3-12B strict  wrap_pooled6 no_softwrap_at_80                               343                          299                  87.172 75.945  94.583                            2258                    1575                  69.752     59.947     79.053   17.420    3.046   29.963              0.000
+   Qwen3-VL-8B strict wrap_anchored         all_pairs                               151                          111                  73.510 59.027  86.030                            1290                     689                  53.411     46.839     60.152   20.099    3.904   34.200              0.003
+   Qwen3-VL-8B strict wrap_anchored no_softwrap_at_80                                63                           53                  84.127 64.865  98.305                             387                     204                  52.713     41.756     63.913   31.414    9.849   49.505              0.002
+   Qwen3-VL-8B strict  wrap_pooled6         all_pairs                               866                          626                  72.286 61.976  81.579                            7679                    3941                  51.322     45.025     57.717   20.965    8.694   32.571              0.000
+   Qwen3-VL-8B strict  wrap_pooled6 no_softwrap_at_80                               310                          256                  82.581 68.989  93.425                            2305                    1169                  50.716     40.253     61.663   31.865   14.435   47.530              0.000
+InternVL3.5-8B strict wrap_anchored         all_pairs                                92                           56                  60.870 41.176  79.776                            1168                     591                  50.599     43.464     57.774   10.270  -11.253   31.120              0.302
+InternVL3.5-8B strict wrap_anchored no_softwrap_at_80                                33                           21                  63.636 33.333  89.478                             350                     166                  47.429     35.913     59.698   16.208  -17.869   45.811              0.390
+InternVL3.5-8B strict  wrap_pooled6         all_pairs                               480                          350                  72.917 58.874  84.631                            6928                    3692                  53.291     46.490     59.972   19.626    4.014   33.634              0.002
+InternVL3.5-8B strict  wrap_pooled6 no_softwrap_at_80                               198                          147                  74.242 52.709  90.375                            1994                    1012                  50.752     39.890     62.122   23.490   -0.642   43.456              0.028
+E14_A10_OK

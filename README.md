@@ -30,6 +30,7 @@ version; `python3 benchmark_text/bench_text.py check .` reports their state.
 | `E9_self_legibility/` | E9: whether a judge can transcribe the image it judged |
 | `E12_brown_comparisons/` | E12: agreement with the individual comparative judgements of Brown et al. (`20261218_main`: Qwen2.5-VL-7B, InternVL3.5-8B; `20261219_three_models`: Gemma4-12B, Gemma-3-12B, Qwen3-VL-8B, and the five-judge table) |
 | `E13_frontier_api/` | E13: three API models on 883 pairs under six conditions |
+| `E14_cpu_reanalyses/` | E14: reanalyses of existing outputs (noise floors, margin strata, cue references, tie rule, and others; CPU only) |
 | `input_pipeline_audit/` | what each model's image processor passes to the model (CPU only, no model call) |
 | `E2_E6/common/` | shared runner (`run_calls.py`) and statistics (`stats.py`: bootstrap over snippet source groups) |
 | `labels_dorn_corrected/` | the human reference labels used by every analysis (see its README) |
@@ -75,6 +76,7 @@ Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the 
 | `bash E9_self_legibility/runs/20261218_main/code/dornfix/dornfix_job.sh` | E9 | 1 min |
 | `bash E9_self_legibility/runs/20261219_internvl3_5/code/analysis_csvlimit_job.sh` | E9, InternVL3.5-8B | 1 min |
 | `bash E13_frontier_api/runs/20261219_api3/code/analyze_job.sh all` | E13 | < 1 min |
+| `bash E14_cpu_reanalyses/runs/20261220_main/code/run_all.sh` | E14, all 14 reanalyses and their checks | 15 min |
 | see `E12_brown_comparisons/runs/20261218_main/README.md` (downloads the OSF data first) | E12 | 1 min |
 | see `E12_brown_comparisons/runs/20261219_three_models/README.md` (after the main run's data step) | E12, three more judges and five-judge table | 1 min |
 

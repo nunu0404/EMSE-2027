@@ -1,0 +1,8 @@
+qwen: records 60/60 ok=True; elapsed 80 s (model load 11 s) -> 1.32 s/call; peak 16344 MiB
+  original: strict parse failures 0/20, lenient 0/20, max_new_tokens reached 0
+  mask: strict parse failures 0/20, lenient 0/20, max_new_tokens reached 0
+  shuffle: strict parse failures 0/20, lenient 0/20, max_new_tokens reached 0
+gemma4: records 60/60 ok=True; elapsed 67 s (model load 28 s) -> 1.12 s/call; peak 23144 MiB
+  original: strict parse failures 0/20, lenient 0/20, max_new_tokens reached 0
+  mask: strict parse failures 0/20, lenient 0/20, max_new_tokens reached 0
+  shuffle: strict parse failures 0/20, lenient 0/20, max_new_tokens reached 0

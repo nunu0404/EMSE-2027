@@ -1,0 +1,16 @@
+[job] 2026-12-20 05:08:22 started on gpusystem, 4 CPUs
+E14_JOB_START probe gemma job=741 host=gpusystem 2026-12-20T05:08:22Z
+gemma 0/9384 0s
+gemma 1000/9384 14s
+gemma 2000/9384 30s
+gemma 3000/9384 47s
+gemma 4000/9384 63s
+gemma 5000/9384 75s
+gemma 6000/9384 90s
+gemma 7000/9384 103s
+gemma 8000/9384 120s
+gemma 9000/9384 134s
+gemma: 9384 images, 139s, median scale_y 1.445
+E14_A10_PROBE_OK gemma
+E14_JOB_END probe gemma exit=0 2026-12-20T05:10:48Z
+[job] 2026-12-20 05:10:48 finished (exit code 0)

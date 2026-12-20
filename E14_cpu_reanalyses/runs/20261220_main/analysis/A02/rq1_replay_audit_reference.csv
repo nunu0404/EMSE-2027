@@ -1,0 +1,6 @@
+model_key,status,calls,pairs,raw_output_identical,parse_status_identical,verdict_identical,verdict_agreement_pct,verdict_token_id_identical,margins_compared,effective_margin_exact,effective_margin_max_abs_dev,effective_margin_mean_abs_dev,raw_margin_max_abs_dev,margin_sign_changes
+qwen,run,60,30,57,60,57,95.0,57,60,23,0.5,0.1083333333333333,0.5,4
+qwen3,run,60,30,58,60,58,96.67,58,60,10,4.25,0.8791666666666667,4.25,4
+gemma,run,60,30,57,60,57,95.0,57,60,6,8.25,1.1958333333333333,8.25,3
+gemma4,run,60,30,56,60,57,95.0,57,60,3,3.625,0.8760416666666667,13.25,3
+internvl3_5,run,60,30,60,60,60,100.0,60,60,13,1.0,0.1666666666666666,1.0,1

@@ -1,0 +1,4 @@
+verdicts,pairs,accepted_base,accepted_sigma4,correct_base,correct_sigma4,both_accepted,both_accepted_reversed,newly_deferred,newly_accepted
+Gemma4-12B (grid 48 GB),2938,2488,2425,1744,1677,2103,287,385,322
+Gemma4-12B (24 GB run),2938,2489,2422,1749,1675,2095,292,394,327
+InternVL3.5-8B (grid 48 GB),2938,2018,1291,1407,769,1007,194,1011,284

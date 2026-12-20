@@ -1,0 +1,118 @@
+E14 A06 (exploratory/post hoc). Parser primary: strict. Tie rule primary: 0.5 credit.
+weight-stream reproduction of E2 logit accuracy (ties as errors), max |dev| point/CI = 7.11e-15 pp
+
+== averaged / conditional accuracy by label placement (strict; % ; all languages, equal weight)
+P0   Qwen2.5-VL-7B   image  first=A: V/N  55.4 | K/V  77.2 [ 69.8,  83.9] | RC  65.0 | avg(ties err)  68.8 [ 62.8,  74.4] | avg(tie 0.5)  70.3 [ 64.3,  75.7] | ties 26
+P0   Qwen2.5-VL-7B   image  first=B: V/N  40.9 | K/V  36.5 [ 27.3,  46.8] | RC  44.5 | avg(ties err)  32.0 [ 26.4,  38.1] | avg(tie 0.5)  40.9 [ 35.3,  46.7] | ties 157
+P0   Qwen2.5-VL-7B   source first=A: V/N  76.9 | K/V  60.7 [ 53.4,  68.0] | RC  58.1 | avg(ties err)  57.8 [ 51.3,  64.1] | avg(tie 0.5)  59.1 [ 52.8,  65.3] | ties 24
+P0   Qwen2.5-VL-7B   source first=B: V/N   5.7 | K/V  73.0 [ 44.7,  94.6] | RC  51.4 | avg(ties err)  58.1 [ 51.7,  64.2] | avg(tie 0.5)  62.6 [ 56.5,  68.3] | ties 79
+P0   Gemma4-12B      image  first=A: V/N  85.5 | K/V  71.4 [ 64.7,  77.8] | RC  68.3 | avg(ties err)  68.0 [ 61.5,  74.1] | avg(tie 0.5)  68.2 [ 61.8,  74.3] | ties 4
+P0   Gemma4-12B      image  first=B: V/N  80.9 | K/V  71.1 [ 64.0,  77.5] | RC  67.0 | avg(ties err)  67.3 [ 60.7,  73.6] | avg(tie 0.5)  67.4 [ 60.8,  73.7] | ties 2
+P0   Gemma4-12B      source first=A: V/N  80.5 | K/V  69.4 [ 62.8,  75.8] | RC  65.6 | avg(ties err)  65.9 [ 60.0,  71.6] | avg(tie 0.5)  66.0 [ 60.0,  71.7] | ties 1
+P0   Gemma4-12B      source first=B: V/N  70.6 | K/V  70.1 [ 63.0,  76.9] | RC  64.1 | avg(ties err)  66.4 [ 60.5,  72.0] | avg(tie 0.5)  66.5 [ 60.6,  72.1] | ties 2
+P0   Qwen3-VL-8B     image  first=A: V/N  72.0 | K/V  65.8 [ 58.7,  72.7] | RC  61.4 | avg(ties err)  62.0 [ 55.9,  68.1] | avg(tie 0.5)  62.2 [ 56.1,  68.2] | ties 3
+P0   Qwen3-VL-8B     image  first=B: V/N  62.7 | K/V  69.1 [ 61.8,  76.4] | RC  61.9 | avg(ties err)  63.2 [ 57.1,  69.2] | avg(tie 0.5)  63.6 [ 57.6,  69.6] | ties 7
+P0   Qwen3-VL-8B     source first=A: V/N  77.6 | K/V  64.5 [ 57.5,  71.3] | RC  61.3 | avg(ties err)  63.6 [ 57.4,  69.5] | avg(tie 0.5)  63.7 [ 57.5,  69.7] | ties 3
+P0   Qwen3-VL-8B     source first=B: V/N  51.0 | K/V  69.3 [ 60.8,  77.1] | RC  59.9 | avg(ties err)  64.2 [ 58.0,  70.3] | avg(tie 0.5)  64.6 [ 58.4,  70.7] | ties 7
+P0   Gemma-3-12B     image  first=A: V/N  80.1 | K/V  66.9 [ 59.9,  73.6] | RC  63.6 | avg(ties err)  63.8 [ 57.5,  69.8] | avg(tie 0.5)  64.0 [ 57.7,  70.0] | ties 3
+P0   Gemma-3-12B     image  first=B: V/N  41.8 | K/V  56.6 [ 47.1,  65.8] | RC  53.1 | avg(ties err)  51.5 [ 45.0,  57.7] | avg(tie 0.5)  53.3 [ 46.9,  59.3] | ties 31
+P0   Gemma-3-12B     source first=A: V/N  59.5 | K/V  68.5 [ 60.3,  76.0] | RC  60.9 | avg(ties err)  63.7 [ 57.3,  69.7] | avg(tie 0.5)  64.2 [ 58.0,  70.2] | ties 10
+P0   Gemma-3-12B     source first=B: V/N  64.9 | K/V  69.3 [ 61.9,  76.3] | RC  62.5 | avg(ties err)  64.3 [ 58.1,  70.2] | avg(tie 0.5)  64.5 [ 58.3,  70.4] | ties 4
+P0   InternVL3.5-8B  image  first=A: V/N  70.2 | K/V  70.4 [ 63.2,  77.0] | RC  64.3 | avg(ties err)  65.3 [ 59.2,  71.1] | avg(tie 0.5)  65.8 [ 59.7,  71.5] | ties 9
+P0   InternVL3.5-8B  image  first=B: V/N   3.3 | K/V  63.3 [ 33.4,  94.1] | RC  50.6 | avg(ties err)  59.4 [ 53.4,  65.4] | avg(tie 0.5)  62.6 [ 56.7,  68.3] | ties 56
+P0   InternVL3.5-8B  source first=A: V/N  75.3 | K/V  65.6 [ 58.3,  72.4] | RC  61.7 | avg(ties err)  62.8 [ 56.6,  68.8] | avg(tie 0.5)  63.1 [ 56.9,  69.1] | ties 5
+P0   InternVL3.5-8B  source first=B: V/N  52.9 | K/V  68.2 [ 59.5,  75.9] | RC  59.6 | avg(ties err)  62.0 [ 55.9,  68.0] | avg(tie 0.5)  62.4 [ 56.5,  68.4] | ties 8
+P0+  Qwen2.5-VL-7B   image  first=A: V/N  71.8 | K/V  74.2 [ 67.5,  80.5] | RC  67.4 | avg(ties err)  67.5 [ 61.6,  73.0] | avg(tie 0.5)  68.4 [ 62.6,  73.8] | ties 16
+P0+  Qwen2.5-VL-7B   image  first=B: V/N  52.6 | K/V  66.7 [ 58.3,  74.7] | RC  58.9 | avg(ties err)  57.6 [ 51.3,  63.7] | avg(tie 0.5)  62.5 [ 56.6,  68.3] | ties 87
+P0+  Qwen2.5-VL-7B   source first=A: V/N  63.2 | K/V  67.5 [ 59.5,  75.0] | RC  60.9 | avg(ties err)  62.5 [ 56.0,  68.7] | avg(tie 0.5)  63.2 [ 56.9,  69.3] | ties 13
+P0+  Qwen2.5-VL-7B   source first=B: V/N  27.5 | K/V  71.3 [ 59.4,  82.0] | RC  55.3 | avg(ties err)  62.2 [ 56.2,  67.9] | avg(tie 0.5)  65.3 [ 59.6,  70.8] | ties 55
+P0+  Gemma4-12B      image  first=A: V/N  84.5 | K/V  69.4 [ 62.7,  75.7] | RC  66.4 | avg(ties err)  67.2 [ 60.9,  73.2] | avg(tie 0.5)  67.3 [ 61.1,  73.4] | ties 3
+P0+  Gemma4-12B      image  first=B: V/N  78.6 | K/V  68.8 [ 61.8,  75.4] | RC  64.8 | avg(ties err)  67.2 [ 60.9,  73.1] | avg(tie 0.5)  67.3 [ 61.1,  73.2] | ties 2
+P0+  Gemma4-12B      source first=A: V/N  77.9 | K/V  69.1 [ 62.2,  75.8] | RC  64.8 | avg(ties err)  64.4 [ 58.1,  70.5] | avg(tie 0.5)  64.6 [ 58.2,  70.6] | ties 2
+P0+  Gemma4-12B      source first=B: V/N  72.9 | K/V  71.1 [ 64.1,  77.6] | RC  65.3 | avg(ties err)  65.2 [ 59.1,  71.2] | avg(tie 0.5)  65.4 [ 59.3,  71.4] | ties 3
+P0+  Qwen3-VL-8B     image  first=A: V/N  65.0 | K/V  67.7 [ 60.4,  74.8] | RC  61.5 | avg(ties err)  61.9 [ 55.7,  68.1] | avg(tie 0.5)  62.4 [ 56.2,  68.7] | ties 9
+P0+  Qwen3-VL-8B     image  first=B: V/N  75.0 | K/V  66.7 [ 59.8,  73.5] | RC  62.5 | avg(ties err)  63.1 [ 57.0,  69.1] | avg(tie 0.5)  63.3 [ 57.3,  69.3] | ties 4
+P0+  Qwen3-VL-8B     source first=A: V/N  74.4 | K/V  64.1 [ 56.9,  71.0] | RC  60.6 | avg(ties err)  62.0 [ 55.9,  68.0] | avg(tie 0.5)  62.3 [ 56.1,  68.2] | ties 4
+P0+  Qwen3-VL-8B     source first=B: V/N  69.0 | K/V  63.4 [ 55.8,  70.8] | RC  59.4 | avg(ties err)  59.8 [ 53.7,  65.7] | avg(tie 0.5)  60.5 [ 54.5,  66.4] | ties 13
+P0+  Gemma-3-12B     image  first=A: V/N  76.8 | K/V  68.0 [ 60.8,  74.7] | RC  63.9 | avg(ties err)  64.9 [ 58.8,  70.8] | avg(tie 0.5)  65.1 [ 59.0,  70.9] | ties 3
+P0+  Gemma-3-12B     image  first=B: V/N  66.1 | K/V  71.5 [ 64.0,  78.2] | RC  64.2 | avg(ties err)  65.2 [ 59.0,  71.0] | avg(tie 0.5)  65.5 [ 59.5,  71.4] | ties 7
+P0+  Gemma-3-12B     source first=A: V/N  52.7 | K/V  70.8 [ 62.6,  78.3] | RC  60.7 | avg(ties err)  64.0 [ 57.8,  70.0] | avg(tie 0.5)  64.4 [ 58.3,  70.3] | ties 7
+P0+  Gemma-3-12B     source first=B: V/N  72.3 | K/V  69.0 [ 62.1,  75.5] | RC  63.8 | avg(ties err)  64.4 [ 58.2,  70.3] | avg(tie 0.5)  64.8 [ 58.6,  70.6] | ties 7
+P0+  InternVL3.5-8B  image  first=A: V/N  74.9 | K/V  70.9 [ 64.1,  77.2] | RC  65.7 | avg(ties err)  67.0 [ 61.0,  72.7] | avg(tie 0.5)  67.5 [ 61.5,  73.1] | ties 9
+P0+  InternVL3.5-8B  image  first=B: V/N  47.8 | K/V  74.5 [ 66.0,  82.2] | RC  61.8 | avg(ties err)  67.2 [ 61.2,  72.8] | avg(tie 0.5)  67.5 [ 61.7,  73.1] | ties 7
+P0+  InternVL3.5-8B  source first=A: V/N  74.2 | K/V  67.6 [ 60.5,  74.4] | RC  63.0 | avg(ties err)  64.3 [ 58.1,  70.2] | avg(tie 0.5)  64.7 [ 58.5,  70.7] | ties 7
+P0+  InternVL3.5-8B  source first=B: V/N  59.3 | K/V  69.3 [ 61.2,  76.7] | RC  61.7 | avg(ties err)  63.5 [ 57.5,  69.4] | avg(tie 0.5)  64.1 [ 58.1,  69.9] | ties 10
+
+== placement gap, averaged accuracy first=A minus first=B (pp)
+P0   Qwen2.5-VL-7B   image  ties_as_errors A  68.8 B  32.0 gap  +36.8 [ +26.9,  +46.0]
+P0   Qwen2.5-VL-7B   image  tie_half       A  70.3 B  40.9 gap  +29.4 [ +19.9,  +38.3] mapping_followed=False
+P0   Qwen2.5-VL-7B   source ties_as_errors A  57.8 B  58.1 gap   -0.3 [  -6.7,   +6.3]
+P0   Qwen2.5-VL-7B   source tie_half       A  59.1 B  62.6 gap   -3.5 [  -9.5,   +2.6] mapping_followed=True
+P0   Gemma4-12B      image  ties_as_errors A  68.0 B  67.3 gap   +0.7 [  -2.1,   +3.6]
+P0   Gemma4-12B      image  tie_half       A  68.2 B  67.4 gap   +0.8 [  -1.9,   +3.7] mapping_followed=True
+P0   Gemma4-12B      source ties_as_errors A  65.9 B  66.4 gap   -0.5 [  -3.6,   +2.6]
+P0   Gemma4-12B      source tie_half       A  66.0 B  66.5 gap   -0.5 [  -3.6,   +2.5] mapping_followed=True
+P0   Qwen3-VL-8B     image  ties_as_errors A  62.0 B  63.2 gap   -1.2 [  -4.2,   +1.6]
+P0   Qwen3-VL-8B     image  tie_half       A  62.2 B  63.6 gap   -1.4 [  -4.4,   +1.3] mapping_followed=True
+P0   Qwen3-VL-8B     source ties_as_errors A  63.6 B  64.2 gap   -0.7 [  -3.9,   +2.6]
+P0   Qwen3-VL-8B     source tie_half       A  63.7 B  64.6 gap   -0.9 [  -4.1,   +2.4] mapping_followed=True
+P0   Gemma-3-12B     image  ties_as_errors A  63.8 B  51.5 gap  +12.3 [  +5.0,  +19.5]
+P0   Gemma-3-12B     image  tie_half       A  64.0 B  53.3 gap  +10.7 [  +3.5,  +17.8] mapping_followed=False
+P0   Gemma-3-12B     source ties_as_errors A  63.7 B  64.3 gap   -0.6 [  -4.1,   +2.8]
+P0   Gemma-3-12B     source tie_half       A  64.2 B  64.5 gap   -0.2 [  -3.6,   +3.0] mapping_followed=True
+P0   InternVL3.5-8B  image  ties_as_errors A  65.3 B  59.4 gap   +5.9 [  -1.1,  +12.7]
+P0   InternVL3.5-8B  image  tie_half       A  65.8 B  62.6 gap   +3.2 [  -3.5,   +9.8] mapping_followed=True
+P0   InternVL3.5-8B  source ties_as_errors A  62.8 B  62.0 gap   +0.8 [  -1.6,   +3.3]
+P0   InternVL3.5-8B  source tie_half       A  63.1 B  62.4 gap   +0.6 [  -1.7,   +2.9] mapping_followed=True
+P0+  Qwen2.5-VL-7B   image  ties_as_errors A  67.5 B  57.6 gap   +9.9 [  +4.3,  +15.5]
+P0+  Qwen2.5-VL-7B   image  tie_half       A  68.4 B  62.5 gap   +5.9 [  +0.8,  +10.9] mapping_followed=False
+P0+  Qwen2.5-VL-7B   source ties_as_errors A  62.5 B  62.2 gap   +0.3 [  -5.5,   +5.8]
+P0+  Qwen2.5-VL-7B   source tie_half       A  63.2 B  65.3 gap   -2.1 [  -7.5,   +3.1] mapping_followed=True
+P0+  Gemma4-12B      image  ties_as_errors A  67.2 B  67.2 gap   +0.0 [  -2.5,   +2.6]
+P0+  Gemma4-12B      image  tie_half       A  67.3 B  67.3 gap   +0.1 [  -2.4,   +2.6] mapping_followed=True
+P0+  Gemma4-12B      source ties_as_errors A  64.4 B  65.2 gap   -0.8 [  -3.1,   +1.5]
+P0+  Gemma4-12B      source tie_half       A  64.6 B  65.4 gap   -0.9 [  -3.2,   +1.4] mapping_followed=True
+P0+  Qwen3-VL-8B     image  ties_as_errors A  61.9 B  63.1 gap   -1.2 [  -4.5,   +2.1]
+P0+  Qwen3-VL-8B     image  tie_half       A  62.4 B  63.3 gap   -0.9 [  -4.2,   +2.4] mapping_followed=True
+P0+  Qwen3-VL-8B     source ties_as_errors A  62.0 B  59.8 gap   +2.3 [  -1.0,   +5.7]
+P0+  Qwen3-VL-8B     source tie_half       A  62.3 B  60.5 gap   +1.8 [  -1.4,   +5.0] mapping_followed=True
+P0+  Gemma-3-12B     image  ties_as_errors A  64.9 B  65.2 gap   -0.2 [  -3.4,   +2.9]
+P0+  Gemma-3-12B     image  tie_half       A  65.1 B  65.5 gap   -0.5 [  -3.6,   +2.6] mapping_followed=True
+P0+  Gemma-3-12B     source ties_as_errors A  64.0 B  64.4 gap   -0.3 [  -4.3,   +3.5]
+P0+  Gemma-3-12B     source tie_half       A  64.4 B  64.8 gap   -0.3 [  -4.1,   +3.4] mapping_followed=True
+P0+  InternVL3.5-8B  image  ties_as_errors A  67.0 B  67.2 gap   -0.1 [  -3.2,   +2.8]
+P0+  InternVL3.5-8B  image  tie_half       A  67.5 B  67.5 gap   -0.0 [  -2.9,   +2.8] mapping_followed=True
+P0+  InternVL3.5-8B  source ties_as_errors A  64.3 B  63.5 gap   +0.8 [  -2.4,   +4.0]
+P0+  InternVL3.5-8B  source tie_half       A  64.7 B  64.1 gap   +0.6 [  -2.4,   +3.7] mapping_followed=True
+
+== format x position (strict): position effect source / image / image-source (common 8), Holm p
+P0   Qwen2.5-VL-7B   source  +50.9 image   -2.8 image-source  -53.7 [ -59.6,  -48.1] Holm p 0.002 n 883
+P0   Gemma4-12B      source  +18.9 image  -10.9 image-source  -29.8 [ -36.3,  -23.6] Holm p 0.002 n 837
+P0   Qwen3-VL-8B     source  +30.7 image   +9.3 image-source  -21.4 [ -27.7,  -15.3] Holm p 0.002 n 883
+P0   Gemma-3-12B     source  +31.7 image   -9.1 image-source  -40.8 [ -49.3,  -32.0] Holm p 0.002 n 883
+P0   InternVL3.5-8B  source  +33.3 image  +36.4 image-source   +3.2 [  -2.8,   +8.9] Holm p 0.574 n 882
+P0+  Qwen2.5-VL-7B   source  +47.4 image  +13.4 image-source  -33.7 [ -41.0,  -26.2] Holm p 0.002 n 868
+P0+  Gemma4-12B      source  +18.7 image   +4.7 image-source  -14.1 [ -20.2,   -8.0] Holm p 0.002 n 808
+P0+  Qwen3-VL-8B     source  +14.7 image  -10.2 image-source  -24.9 [ -32.2,  -17.6] Holm p 0.002 n 883
+P0+  Gemma-3-12B     source  +24.1 image   -6.8 image-source  -30.9 [ -38.1,  -23.7] Holm p 0.002 n 883
+P0+  InternVL3.5-8B  source  +18.1 image  +22.4 image-source   +4.3 [  -2.7,  +11.1] Holm p 0.395 n 883
+
+== E13 label effects (equal-weight language mean)
+Opus 5.5        strict  primary=False label  -0.04 [ -2.15,  +2.14] Holm p 0.97990200979902 | position  +3.18
+Haiku 5.5       strict  primary=False label  -5.60 [-19.23,  +3.79] Holm p 0.7757201646090535 | position  +4.17
+Sol (GPT-6.2)   strict  primary=False label  -0.72 [ -2.37,  +0.84] Holm p 0.3717628237176282 | position +10.78
+Qwen2.5-VL-7B   strict  primary=False label -40.63 [-46.71, -34.47] Holm p 0.000999900009999 | position  -2.85
+Gemma4-12B      strict  primary=False label  +4.89 [ +2.45,  +7.52] Holm p 0.0015998400159984 | position -10.91
+Qwen3-VL-8B     strict  primary=False label -26.73 [-30.95, -22.63] Holm p 0.000999900009999 | position  +9.28
+Gemma-3-12B     strict  primary=False label +19.90 [+14.26, +25.35] Holm p 0.000999900009999 | position  -9.07
+InternVL3.5-8B  strict  primary=False label -59.60 [-63.24, -56.04] Holm p 0.000999900009999 | position +36.43
+Opus 5.5        lenient primary=True label  +0.15 [ -1.65,  +2.02] Holm p 0.8589141085891411 | position  +3.32
+Haiku 5.5       lenient primary=True label  +9.28 [ +5.82, +12.96] Holm p 0.000999900009999 | position  +2.67
+Sol (GPT-6.2)   lenient primary=True label  -0.72 [ -2.37,  +0.84] Holm p 0.3717628237176282 | position +10.78
+Qwen2.5-VL-7B   lenient primary=True label -40.63 [-46.71, -34.47] Holm p 0.000999900009999 | position  -2.85
+Gemma4-12B      lenient primary=True label  +5.12 [ +2.62,  +7.81] Holm p 0.0015998400159984 | position -10.86
+Qwen3-VL-8B     lenient primary=True label -26.73 [-30.95, -22.63] Holm p 0.000999900009999 | position  +9.28
+Gemma-3-12B     lenient primary=True label +19.90 [+14.26, +25.35] Holm p 0.000999900009999 | position  -9.07
+InternVL3.5-8B  lenient primary=True label -59.60 [-63.24, -56.04] Holm p 0.000999900009999 | position +36.43
+
+A06_OK

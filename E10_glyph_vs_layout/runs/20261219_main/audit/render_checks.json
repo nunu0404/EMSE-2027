@@ -1,0 +1,24 @@
+{
+  "renderer_sha256": "a10adafec4f7ffe23cd674f25ccd7ec5b42cd411055e71c56fc0b96ae5fc0027",
+  "font_sha256": "39c29931201f08dd89fdba4129c76288e6baeecf7c94fe4f6a757f2b50718b1b",
+  "settings": {
+    "style_name": "monokai",
+    "font_size": 20,
+    "wrap_column": 80,
+    "line_numbers": true,
+    "tab_width": 4,
+    "image_pad": 10,
+    "line_gap": 6
+  },
+  "mask_symbol": "U+25A0",
+  "snippets": 552,
+  "identity_byte_identical": 552,
+  "images_written": 1104,
+  "failures": [],
+  "n_failures": 0,
+  "shuffle_nonspace_cells": 372825,
+  "shuffle_cells_changed": 342620,
+  "shuffle_share_cells_changed": 0.9189834372694964,
+  "shuffle_lines_with_two_or_more_distinct_chars": 10145,
+  "shuffle_such_lines_left_unchanged": 160
+}

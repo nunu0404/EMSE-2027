@@ -1,0 +1,124 @@
+OK   archived Gemma4 wrap-60 changed outcomes ('865'): independent 865 vs analysis 865
+OK   Qwen2.5-VL-7B strict wrap-60 anchored changed: independent 659 vs analysis 659
+OK   Qwen2.5-VL-7B strict sigma=1 changed: independent 467 vs analysis 467
+OK   Qwen2.5-VL-7B strict sigma=4 changed: independent 1240 vs analysis 1240
+OK   Qwen2.5-VL-7B strict theme anchored changed (sum of 2): independent 1045 vs analysis 1045
+OK   Gemma4-12B strict wrap-60 anchored changed: independent 914 vs analysis 914
+OK   Gemma4-12B strict sigma=1 changed: independent 488 vs analysis 488
+OK   Gemma4-12B strict sigma=4 changed: independent 986 vs analysis 986
+OK   Gemma4-12B strict theme anchored changed (sum of 2): independent 1066 vs analysis 1066
+OK   InternVL3.5-8B strict wrap-60 anchored changed: independent 949 vs analysis 949
+OK   InternVL3.5-8B strict sigma=1 changed: independent 472 vs analysis 472
+OK   InternVL3.5-8B strict sigma=4 changed: independent 1489 vs analysis 1489
+OK   InternVL3.5-8B strict theme anchored changed (sum of 2): independent 1004 vs analysis 1004
+OK   Gemma-3-12B strict wrap-60 anchored changed: independent 1020 vs analysis 1020
+OK   Gemma-3-12B strict sigma=1 changed: independent 724 vs analysis 724
+OK   Gemma-3-12B strict sigma=4 changed: independent 1632 vs analysis 1632
+OK   Gemma-3-12B strict theme anchored changed (sum of 2): independent 1443 vs analysis 1443
+OK   Qwen3-VL-8B strict wrap-60 anchored changed: independent 988 vs analysis 988
+OK   Qwen3-VL-8B strict sigma=1 changed: independent 653 vs analysis 653
+OK   Qwen3-VL-8B strict sigma=4 changed: independent 1389 vs analysis 1389
+OK   Qwen3-VL-8B strict theme anchored changed (sum of 2): independent 1374 vs analysis 1374
+OK   Gemma4 strict 48 vs 24 GB changed (sum over 17 conditions): independent 3247 vs analysis 3247
+OK   Qwen2.5-VL-7B lenient wrap-60 anchored changed: independent 659 vs analysis 659
+OK   Qwen2.5-VL-7B lenient sigma=1 changed: independent 467 vs analysis 467
+OK   Qwen2.5-VL-7B lenient sigma=4 changed: independent 1240 vs analysis 1240
+OK   Qwen2.5-VL-7B lenient theme anchored changed (sum of 2): independent 1045 vs analysis 1045
+OK   Gemma4-12B lenient wrap-60 anchored changed: independent 885 vs analysis 885
+OK   Gemma4-12B lenient sigma=1 changed: independent 488 vs analysis 488
+OK   Gemma4-12B lenient sigma=4 changed: independent 994 vs analysis 994
+OK   Gemma4-12B lenient theme anchored changed (sum of 2): independent 1067 vs analysis 1067
+OK   InternVL3.5-8B lenient wrap-60 anchored changed: independent 949 vs analysis 949
+OK   InternVL3.5-8B lenient sigma=1 changed: independent 472 vs analysis 472
+OK   InternVL3.5-8B lenient sigma=4 changed: independent 1489 vs analysis 1489
+OK   InternVL3.5-8B lenient theme anchored changed (sum of 2): independent 1004 vs analysis 1004
+OK   Gemma-3-12B lenient wrap-60 anchored changed: independent 1020 vs analysis 1020
+OK   Gemma-3-12B lenient sigma=1 changed: independent 724 vs analysis 724
+OK   Gemma-3-12B lenient sigma=4 changed: independent 1632 vs analysis 1632
+OK   Gemma-3-12B lenient theme anchored changed (sum of 2): independent 1443 vs analysis 1443
+OK   Qwen3-VL-8B lenient wrap-60 anchored changed: independent 988 vs analysis 988
+OK   Qwen3-VL-8B lenient sigma=1 changed: independent 653 vs analysis 653
+OK   Qwen3-VL-8B lenient sigma=4 changed: independent 1389 vs analysis 1389
+OK   Qwen3-VL-8B lenient theme anchored changed (sum of 2): independent 1374 vs analysis 1374
+OK   Gemma4 lenient 48 vs 24 GB changed (sum over 17 conditions): independent 3204 vs analysis 3204
+OK   Qwen2.5-VL-7B E1 image (archive) vs text changed, 8,809 pairs: independent 4672 vs analysis 4672.0
+OK   Qwen2.5-VL-7B E1 archive vs re-run image changed, 8,809 pairs: independent 518 vs analysis 518.0
+OK   Qwen2.5-VL-7B E1 image (archive) vs text changed, 2,938 pairs: independent 1523 vs analysis 1523.0
+OK   Qwen2.5-VL-7B E1 full archive gain, undecided 0.5: independent 4.173506 vs analysis 4.173506
+OK   Qwen2.5-VL-7B E1 full archive gain, undecided as error: independent 2.831041 vs analysis 2.831041
+OK   Qwen2.5-VL-7B E1 full archive exact ties: independent 236 vs analysis 236
+OK   Qwen2.5-VL-7B E1 full text gain, undecided 0.5: independent 0.988199 vs analysis 0.988199
+OK   Qwen2.5-VL-7B E1 full text gain, undecided as error: independent -0.35 vs analysis -0.35
+OK   Qwen2.5-VL-7B E1 full text exact ties: independent 237 vs analysis 237
+OK   Qwen2.5-VL-7B E1 full image gain, undecided 0.5: independent 3.893129 vs analysis 3.893129
+OK   Qwen2.5-VL-7B E1 full image gain, undecided as error: independent 2.555465 vs analysis 2.555465
+OK   Qwen2.5-VL-7B E1 full image exact ties: independent 235 vs analysis 235
+OK   Gemma4-12B E1 image (archive) vs text changed, 8,809 pairs: independent 3525 vs analysis 3525.0
+OK   Gemma4-12B E1 archive vs re-run image changed, 8,809 pairs: independent 755 vs analysis 755.0
+OK   Gemma4-12B E1 image (archive) vs text changed, 2,938 pairs: independent 1181 vs analysis 1181.0
+OK   Gemma4-12B E1 full archive gain, undecided 0.5: independent 0.605888 vs analysis 0.605888
+OK   Gemma4-12B E1 full archive gain, undecided as error: independent 0.403999 vs analysis 0.403999
+OK   Gemma4-12B E1 full archive exact ties: independent 25 vs analysis 25
+OK   Gemma4-12B E1 full text gain, undecided 0.5: independent 0.1336 vs analysis 0.1336
+OK   Gemma4-12B E1 full text gain, undecided as error: independent -0.563111 vs analysis -0.563111
+OK   Gemma4-12B E1 full text exact ties: independent 21 vs analysis 21
+OK   Gemma4-12B E1 full image gain, undecided 0.5: independent 0.654377 vs analysis 0.654377
+OK   Gemma4-12B E1 full image gain, undecided as error: independent 0.494288 vs analysis 0.494288
+OK   Gemma4-12B E1 full image exact ties: independent 19 vs analysis 19
+OK   InternVL3.5-8B E1 image (archive) vs text changed, 8,809 pairs: independent 4077 vs analysis 4077.0
+OK   InternVL3.5-8B E1 archive vs re-run image changed, 8,809 pairs: independent 334 vs analysis 334.0
+OK   InternVL3.5-8B E1 image (archive) vs text changed, 2,938 pairs: independent 1337 vs analysis 1337.0
+OK   InternVL3.5-8B E1 full archive gain, undecided 0.5: independent 2.510597 vs analysis 2.510597
+OK   InternVL3.5-8B E1 full archive gain, undecided as error: independent 2.051909 vs analysis 2.051909
+OK   InternVL3.5-8B E1 full archive exact ties: independent 81 vs analysis 81
+OK   InternVL3.5-8B E1 full text gain, undecided 0.5: independent 0.88771 vs analysis 0.88771
+OK   InternVL3.5-8B E1 full text gain, undecided as error: independent 0.394555 vs analysis 0.394555
+OK   InternVL3.5-8B E1 full text exact ties: independent 83 vs analysis 83
+OK   InternVL3.5-8B E1 full image gain, undecided 0.5: independent 2.468419 vs analysis 2.468419
+OK   InternVL3.5-8B E1 full image gain, undecided as error: independent 2.169819 vs analysis 2.169819
+OK   InternVL3.5-8B E1 full image exact ties: independent 53 vs analysis 53
+OK   Gemma-3-12B E1 image (archive) vs text changed, 8,809 pairs: independent 4414 vs analysis 4414.0
+OK   Gemma-3-12B E1 archive vs re-run image changed, 8,809 pairs: independent 1139 vs analysis 1139.0
+OK   Gemma-3-12B E1 image (archive) vs text changed, 2,938 pairs: independent 1454 vs analysis 1454.0
+OK   Gemma-3-12B E1 full archive gain, undecided 0.5: independent 1.094132 vs analysis 1.094132
+OK   Gemma-3-12B E1 full archive gain, undecided as error: independent 0.809932 vs analysis 0.809932
+OK   Gemma-3-12B E1 full archive exact ties: independent 50 vs analysis 50
+OK   Gemma-3-12B E1 full text gain, undecided 0.5: independent 2.245819 vs analysis 2.245819
+OK   Gemma-3-12B E1 full text gain, undecided as error: independent 1.890153 vs analysis 1.890153
+OK   Gemma-3-12B E1 full text exact ties: independent 63 vs analysis 63
+OK   Gemma-3-12B E1 full image gain, undecided 0.5: independent 0.913977 vs analysis 0.913977
+OK   Gemma-3-12B E1 full image gain, undecided as error: independent 0.664244 vs analysis 0.664244
+OK   Gemma-3-12B E1 full image exact ties: independent 44 vs analysis 44
+OK   Qwen3-VL-8B E1 image (archive) vs text changed, 8,809 pairs: independent 3819 vs analysis 3819.0
+OK   Qwen3-VL-8B E1 archive vs re-run image changed, 8,809 pairs: independent 696 vs analysis 696.0
+OK   Qwen3-VL-8B E1 image (archive) vs text changed, 2,938 pairs: independent 1245 vs analysis 1245.0
+OK   Qwen3-VL-8B E1 full archive gain, undecided 0.5: independent 1.558754 vs analysis 1.558754
+OK   Qwen3-VL-8B E1 full archive gain, undecided as error: independent 1.329354 vs analysis 1.329354
+OK   Qwen3-VL-8B E1 full archive exact ties: independent 40 vs analysis 40
+OK   Qwen3-VL-8B E1 full text gain, undecided 0.5: independent 1.346288 vs analysis 1.346288
+OK   Qwen3-VL-8B E1 full text gain, undecided as error: independent 1.125088 vs analysis 1.125088
+OK   Qwen3-VL-8B E1 full text exact ties: independent 39 vs analysis 39
+OK   Qwen3-VL-8B E1 full image gain, undecided 0.5: independent 1.004488 vs analysis 1.004488
+OK   Qwen3-VL-8B E1 full image gain, undecided as error: independent 0.771043 vs analysis 0.771043
+OK   Qwen3-VL-8B E1 full image exact ties: independent 41 vs analysis 41
+OK   E12 20261218_main internvl3_5 lenient gain 0.5: independent 3.75 vs analysis 3.75
+OK   E12 20261218_main internvl3_5 lenient gain err: independent 2.6875 vs analysis 2.6875
+OK   E12 20261218_main internvl3_5 strict gain 0.5: independent 3.75 vs analysis 3.75
+OK   E12 20261218_main internvl3_5 strict gain err: independent 2.6875 vs analysis 2.6875
+OK   E12 20261218_main qwen lenient gain 0.5: independent 2.4375 vs analysis 2.437500000000007
+OK   E12 20261218_main qwen lenient gain err: independent 0.625 vs analysis 0.625
+OK   E12 20261218_main qwen strict gain 0.5: independent 2.4375 vs analysis 2.437500000000007
+OK   E12 20261218_main qwen strict gain err: independent 0.625 vs analysis 0.625
+OK   E12 20261219_three_models gemma lenient gain 0.5: independent 1.75 vs analysis 1.749999999999993
+OK   E12 20261219_three_models gemma lenient gain err: independent 1.5625 vs analysis 1.562499999999993
+OK   E12 20261219_three_models gemma strict gain 0.5: independent 1.75 vs analysis 1.749999999999993
+OK   E12 20261219_three_models gemma strict gain err: independent 1.5625 vs analysis 1.562499999999993
+OK   E12 20261219_three_models gemma4 lenient gain 0.5: independent 0.4375 vs analysis 0.4375000000000071
+OK   E12 20261219_three_models gemma4 lenient gain err: independent 0.375 vs analysis 0.3749999999999929
+OK   E12 20261219_three_models gemma4 strict gain 0.5: independent 0.4375 vs analysis 0.4375000000000071
+OK   E12 20261219_three_models gemma4 strict gain err: independent 0.375 vs analysis 0.3749999999999929
+OK   E12 20261219_three_models qwen3 lenient gain 0.5: independent 2.875 vs analysis 2.874999999999993
+OK   E12 20261219_three_models qwen3 lenient gain err: independent 2.75 vs analysis 2.75
+OK   E12 20261219_three_models qwen3 strict gain 0.5: independent 2.875 vs analysis 2.874999999999993
+OK   E12 20261219_three_models qwen3 strict gain err: independent 2.75 vs analysis 2.75
+E14_CHECK_A02_A13_OK

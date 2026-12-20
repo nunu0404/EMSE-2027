@@ -1,0 +1,255 @@
+snippet cues: 552 snippets; rules prefer the smaller value; lengths on display text (tab = 4 columns)
+pairs 8809 {'cuda': 3000, 'python': 3000, 'java': 2809}
+layout forest: 45 fits (sklearn 1.9.0); features ['feature_loc_total', 'feature_loc_nonempty', 'feature_blank_line_ratio', 'feature_comment_line_ratio', 'feature_avg_line_length', 'feature_avg_nonempty_line_length', 'feature_max_line_length', 'feature_indent_mean', 'feature_indent_max', 'feature_indent_std']
+E8 reproduction: judge levels max |dev| 1.42e-14; reference-best b-c contrasts (incl. CI, p) max |dev| 3.55e-15
+E8 reproduction: baseline curves max |dev| 1.42e-14
+
+== full coverage accuracy (%), ties = errors (E8 baseline rule); ties_half = 0.5 credit
+language                    cuda  equal_weight_mean   java  pooled  python
+reference                                                                 
+characters                 61.73              58.78  58.03   58.79   56.57
+layout_forest              73.77              67.17  69.24   67.12   58.50
+line_count                 42.47              45.06  49.48   44.97   43.23
+max_line_length            64.50              62.41  61.62   62.42   61.10
+mean_nonempty_line_length  69.67              65.86  64.61   65.89   63.30
+multilayer_perceptron      68.97              67.07  69.31   67.02   62.93
+svr                        75.80              68.81  71.09   68.76   59.53
+tokens                     60.07              59.08  55.54   59.16   61.63
+voting_lr_nb_rf            71.40              67.61  66.75   67.62   64.67
+                reference  accuracy_pct    lo    hi  ties  accuracy_ties_half_pct
+mean_nonempty_line_length         65.86 62.67 68.97     3                   65.88
+          max_line_length         62.41 59.19 65.56   148                   63.25
+               characters         58.78 55.32 62.25     8                   58.82
+               line_count         45.06 41.70 48.45  1223                   51.91
+                   tokens         59.08 55.71 62.47    31                   59.26
+            layout_forest         67.17 64.05 70.13     0                   67.17
+    multilayer_perceptron         67.07 63.87 70.17     0                   67.07
+                      svr         68.81 65.65 71.84     0                   68.81
+          voting_lr_nb_rf         67.61 64.37 70.67     0                   67.61
+
+== accuracy at coverage 25/50/75/100% (equal-weight language mean)
+coverage                                               0.25   0.50   0.75   1.00
+system                    confidence                                            
+characters                abs_difference_sensitivity  70.07  63.91  60.54  58.78
+                          abs_log_ratio               66.64  60.92  60.64  58.78
+layout_forest             abs_score_gap               81.89  76.25  71.51  67.17
+line_count                abs_difference_sensitivity  55.74  54.13  53.09  45.06
+                          abs_log_ratio               54.68  54.23  52.84  45.06
+max_line_length           abs_difference_sensitivity  71.28  68.63  66.64  62.41
+                          abs_log_ratio               71.98  69.19  66.61  62.41
+mean_nonempty_line_length abs_difference_sensitivity  78.80  74.92  69.73  65.86
+                          abs_log_ratio               77.17  74.09  69.46  65.86
+multilayer_perceptron     abs_score_gap               81.44  76.13  71.48  67.07
+svr                       abs_score_gap               81.89  77.79  72.91  68.81
+tokens                    abs_difference_sensitivity  69.75  64.75  61.07  59.08
+                          abs_log_ratio               68.49  62.90  61.13  59.08
+voting_lr_nb_rf           abs_score_gap               80.94  74.77  71.53  67.61
+
+== matched coverage: judge order-averaged top-V by |c| minus reference top-V (b - c), pp; equal-weight mean
+reference       characters  layout_forest  line_count  max_line_length  mean_nonempty_line_length  reference_best  tokens
+judge                                                                                                                    
+Gemma-3-12B           6.66          -3.73       14.76             1.03                      -1.73           -6.93    6.02
+Gemma4-12B            9.95           0.27       18.46             4.60                       1.92           -2.69    9.51
+InternVL3.5-8B        9.67          -2.43       17.11             3.14                      -0.65           -5.58    8.66
+Qwen2.5-VL-7B        15.22           0.85       21.55             7.74                       3.13           -2.40   13.66
+Qwen3-VL-8B           3.94          -7.44       11.56            -2.30                      -5.29          -10.65    3.24
+
+== b - c per language (pp) [Holm within reference, 15 cells]
+         judge                 reference language  diff_pp      lo     hi  bootstrap_p  holm_p_within_reference
+   Gemma-3-12B                characters     java   10.670   4.560 17.023        0.000                    0.006
+   Gemma-3-12B                characters   python    7.126  -6.504 20.526        0.307                    1.000
+   Gemma-3-12B                characters     cuda    2.187  -7.004 11.718        0.644                    1.000
+   Gemma-3-12B             layout_forest     java   -2.276  -7.932  3.438        0.426                    1.000
+   Gemma-3-12B             layout_forest   python    3.379  -8.340 14.799        0.573                    1.000
+   Gemma-3-12B             layout_forest     cuda  -12.284 -20.428 -4.310        0.002                    0.034
+   Gemma-3-12B                line_count     java   17.469  10.752 24.330        0.000                    0.003
+   Gemma-3-12B                line_count   python   12.792  -1.842 26.999        0.086                    0.259
+   Gemma-3-12B                line_count     cuda   14.024   5.093 22.988        0.004                    0.027
+   Gemma-3-12B           max_line_length     java    5.413  -0.203 11.084        0.060                    0.843
+   Gemma-3-12B           max_line_length   python    0.054 -11.768 11.821        0.997                    1.000
+   Gemma-3-12B           max_line_length     cuda   -2.366 -11.073  6.166        0.587                    1.000
+   Gemma-3-12B mean_nonempty_line_length     java    3.241  -2.838  9.340        0.294                    1.000
+   Gemma-3-12B mean_nonempty_line_length   python   -1.024 -13.867 11.174        0.880                    1.000
+   Gemma-3-12B mean_nonempty_line_length     cuda   -7.419 -16.666  1.395        0.102                    1.000
+   Gemma-3-12B            reference_best     java   -2.362  -8.994  4.351        0.484                    1.000
+   Gemma-3-12B            reference_best   python   -4.115 -15.932  7.509        0.493                    1.000
+   Gemma-3-12B            reference_best     cuda  -14.310 -22.698 -6.145        0.001                    0.014
+   Gemma-3-12B                    tokens     java   12.798   6.663 19.117        0.000                    0.003
+   Gemma-3-12B                    tokens   python    0.756 -12.341 13.630        0.918                    1.000
+   Gemma-3-12B                    tokens     cuda    4.498  -4.620 13.419        0.326                    1.000
+    Gemma4-12B                characters     java   11.867   5.642 18.065        0.000                    0.003
+    Gemma4-12B                characters   python   10.808   0.979 20.439        0.030                    0.266
+    Gemma4-12B                characters     cuda    7.169  -1.731 16.133        0.114                    0.682
+    Gemma4-12B             layout_forest     java   -0.284  -5.450  4.814        0.921                    1.000
+    Gemma4-12B             layout_forest   python    8.408  -0.751 17.454        0.073                    0.704
+    Gemma4-12B             layout_forest     cuda   -7.324 -15.551  0.509        0.064                    0.704
+    Gemma4-12B                line_count     java   18.330  11.742 25.071        0.000                    0.003
+    Gemma4-12B                line_count   python   17.810   7.362 27.891        0.002                    0.014
+    Gemma4-12B                line_count     cuda   19.246  10.242 28.071        0.000                    0.003
+    Gemma4-12B           max_line_length     java    6.480   0.748 12.264        0.026                    0.387
+    Gemma4-12B           max_line_length   python    4.789  -4.031 13.931        0.298                    1.000
+    Gemma4-12B           max_line_length     cuda    2.519  -6.553 11.470        0.594                    1.000
+    Gemma4-12B mean_nonempty_line_length     java    4.496  -1.588 10.566        0.143                    1.000
+    Gemma4-12B mean_nonempty_line_length   python    3.845  -6.069 14.258        0.454                    1.000
+    Gemma4-12B mean_nonempty_line_length     cuda   -2.573 -11.486  5.890        0.550                    1.000
+    Gemma4-12B            reference_best     java   -0.324  -6.630  6.159        0.909                    1.000
+    Gemma4-12B            reference_best   python    1.602  -8.342 11.790        0.760                    1.000
+    Gemma4-12B            reference_best     cuda   -9.337 -16.870 -2.028        0.013                    0.161
+    Gemma4-12B                    tokens     java   14.257   8.167 20.508        0.000                    0.003
+    Gemma4-12B                    tokens   python    5.025  -4.965 14.894        0.326                    1.000
+    Gemma4-12B                    tokens     cuda    9.262   0.301 18.011        0.044                    0.392
+InternVL3.5-8B                characters     java   12.502   3.925 21.195        0.004                    0.053
+InternVL3.5-8B                characters   python   13.186  -1.130 27.383        0.071                    0.570
+InternVL3.5-8B                characters     cuda    3.333  -7.243 13.961        0.549                    1.000
+InternVL3.5-8B             layout_forest     java   -2.516  -9.255  4.351        0.454                    1.000
+InternVL3.5-8B             layout_forest   python    8.668  -1.535 18.613        0.091                    0.731
+InternVL3.5-8B             layout_forest     cuda  -13.438 -22.897 -4.435        0.004                    0.055
+InternVL3.5-8B                line_count     java   19.199  10.183 28.184        0.000                    0.003
+InternVL3.5-8B                line_count   python   19.303   4.380 33.679        0.014                    0.068
+InternVL3.5-8B                line_count     cuda   12.825   1.665 23.629        0.024                    0.094
+InternVL3.5-8B           max_line_length     java    6.391  -1.256 14.014        0.104                    1.000
+InternVL3.5-8B           max_line_length   python    5.935  -6.368 18.297        0.345                    1.000
+InternVL3.5-8B           max_line_length     cuda   -2.914 -13.292  7.394        0.573                    1.000
+InternVL3.5-8B mean_nonempty_line_length     java    2.507  -4.589  9.717        0.500                    1.000
+InternVL3.5-8B mean_nonempty_line_length   python    3.564  -7.489 14.574        0.525                    1.000
+InternVL3.5-8B mean_nonempty_line_length     cuda   -8.008 -18.200  2.014        0.114                    1.000
+InternVL3.5-8B            reference_best     java   -2.361  -9.873  5.146        0.529                    1.000
+InternVL3.5-8B            reference_best   python    1.597 -10.407 13.403        0.802                    1.000
+InternVL3.5-8B            reference_best     cuda  -15.985 -24.424 -7.307        0.001                    0.016
+InternVL3.5-8B                    tokens     java   14.418   5.851 22.999        0.000                    0.005
+InternVL3.5-8B                    tokens   python    6.594  -7.241 20.397        0.343                    1.000
+InternVL3.5-8B                    tokens     cuda    4.966  -5.586 15.445        0.361                    1.000
+ Qwen2.5-VL-7B                characters     java   14.943   6.003 23.815        0.000                    0.006
+ Qwen2.5-VL-7B                characters   python   18.575   3.646 33.175        0.016                    0.172
+ Qwen2.5-VL-7B                characters     cuda   12.155   2.256 22.417        0.017                    0.172
+ Qwen2.5-VL-7B             layout_forest     java   -4.020 -11.175  3.020        0.265                    1.000
+ Qwen2.5-VL-7B             layout_forest   python   13.246   0.823 25.513        0.036                    0.427
+ Qwen2.5-VL-7B             layout_forest     cuda   -6.662 -14.894  1.393        0.097                    0.731
+ Qwen2.5-VL-7B                line_count     java   19.615  10.331 28.747        0.000                    0.003
+ Qwen2.5-VL-7B                line_count   python   23.036   7.723 38.066        0.004                    0.027
+ Qwen2.5-VL-7B                line_count     cuda   21.987  11.562 32.263        0.000                    0.003
+ Qwen2.5-VL-7B           max_line_length     java    6.689  -1.553 14.733        0.104                    1.000
+ Qwen2.5-VL-7B           max_line_length   python   11.862  -1.061 24.692        0.072                    0.941
+ Qwen2.5-VL-7B           max_line_length     cuda    4.655  -4.671 14.030        0.335                    1.000
+ Qwen2.5-VL-7B mean_nonempty_line_length     java    2.460  -6.191 11.202        0.581                    1.000
+ Qwen2.5-VL-7B mean_nonempty_line_length   python    7.779  -5.031 20.296        0.232                    1.000
+ Qwen2.5-VL-7B mean_nonempty_line_length     cuda   -0.855 -10.073  8.291        0.855                    1.000
+ Qwen2.5-VL-7B            reference_best     java   -3.884 -12.422  4.705        0.359                    1.000
+ Qwen2.5-VL-7B            reference_best   python    5.980  -6.423 18.136        0.336                    1.000
+ Qwen2.5-VL-7B            reference_best     cuda   -9.296 -17.395 -1.459        0.021                    0.229
+ Qwen2.5-VL-7B                    tokens     java   16.307   7.203 25.115        0.000                    0.003
+ Qwen2.5-VL-7B                    tokens   python   11.862  -2.115 25.864        0.092                    0.739
+ Qwen2.5-VL-7B                    tokens     cuda   12.801   3.073 22.811        0.012                    0.128
+   Qwen3-VL-8B                characters     java    7.867  -0.768 16.293        0.077                    0.570
+   Qwen3-VL-8B                characters   python    3.317  -9.299 15.435        0.601                    1.000
+   Qwen3-VL-8B                characters     cuda    0.650 -10.732 12.194        0.929                    1.000
+   Qwen3-VL-8B             layout_forest     java   -6.633 -13.684  0.453        0.067                    0.704
+   Qwen3-VL-8B             layout_forest   python    1.106  -9.354 11.676        0.832                    1.000
+   Qwen3-VL-8B             layout_forest     cuda  -16.800 -26.988 -6.779        0.000                    0.006
+   Qwen3-VL-8B                line_count     java   14.970   5.986 23.749        0.002                    0.014
+   Qwen3-VL-8B                line_count   python    9.820  -3.626 22.581        0.150                    0.259
+   Qwen3-VL-8B                line_count     cuda    9.900  -1.736 21.307        0.093                    0.259
+   Qwen3-VL-8B           max_line_length     java    2.254  -5.194  9.652        0.555                    1.000
+   Qwen3-VL-8B           max_line_length   python   -3.057 -14.223  8.136        0.572                    1.000
+   Qwen3-VL-8B           max_line_length     cuda   -6.100 -17.032  4.692        0.258                    1.000
+   Qwen3-VL-8B mean_nonempty_line_length     java   -1.233  -8.799  6.312        0.747                    1.000
+   Qwen3-VL-8B mean_nonempty_line_length   python   -3.578 -14.719  7.472        0.526                    1.000
+   Qwen3-VL-8B mean_nonempty_line_length     cuda  -11.050 -21.702 -0.547        0.039                    0.591
+   Qwen3-VL-8B            reference_best     java   -6.333 -14.459  1.719        0.127                    1.000
+   Qwen3-VL-8B            reference_best   python   -6.310 -17.167  4.590        0.265                    1.000
+   Qwen3-VL-8B            reference_best     cuda  -19.300 -28.491 -9.925        0.000                    0.003
+   Qwen3-VL-8B                    tokens     java   10.167   1.635 18.610        0.020                    0.202
+   Qwen3-VL-8B                    tokens   python   -2.147 -13.909  9.728        0.729                    1.000
+   Qwen3-VL-8B                    tokens     cuda    1.700  -9.432 12.980        0.790                    1.000
+
+anchor check (protocol, sanity not target): mean-line rule full 65.89 pooled / 65.86 eqw (CUDA 69.67, Java 64.61, Python 63.30); 25/50/75%: 77.17/74.09/69.46  [protocol: 65.9 (69.7, 64.6, 63.3); 77.2/74.1/69.5]
+
+E1 bootstrap weights built in 1s
+E1 bootstrap reproduction (Qwen2.5 text average accuracy): 57.1905 [53.5169, 60.7940] vs E1 57.1905 [53.5169, 60.7940]
+
+== averaged choice picks the shorter-mean-line snippet (%), equal-weight mean [95% CI]
+input           image_archive  image_rerun  text
+judge                                           
+Gemma-3-12B              56.4         56.4  49.9
+Gemma4-12B               59.2         59.0  51.3
+InternVL3.5-8B           58.6         58.7  51.4
+Qwen2.5-VL-7B            56.1         56.2  48.0
+Qwen3-VL-8B              53.9         53.8  49.4
+
+== image minus text, shorter-line pick (pp), equal-weight mean
+         judge     image_arm          language  image_minus_text_pp   lo    hi
+    Gemma4-12B   image_rerun equal_weight_mean                 7.66 4.59 10.69
+    Gemma4-12B image_archive equal_weight_mean                 7.82 4.72 10.91
+ Qwen2.5-VL-7B   image_rerun equal_weight_mean                 8.16 5.00 11.45
+ Qwen2.5-VL-7B image_archive equal_weight_mean                 8.10 4.91 11.45
+InternVL3.5-8B   image_rerun equal_weight_mean                 7.30 4.42 10.23
+InternVL3.5-8B image_archive equal_weight_mean                 7.20 4.35 10.13
+   Gemma-3-12B   image_rerun equal_weight_mean                 6.46 3.21  9.77
+   Gemma-3-12B image_archive equal_weight_mean                 6.48 3.23  9.78
+   Qwen3-VL-8B   image_rerun equal_weight_mean                 4.38 1.46  7.36
+   Qwen3-VL-8B image_archive equal_weight_mean                 4.53 1.62  7.48
+
+== average accuracy split by whether the mean-line cue is right (%), equal-weight mean
+         judge         input  cue_right_pct  n_cue_right  cue_wrong_pct  n_cue_wrong  right_minus_wrong_pp  diff_lo  diff_hi
+    Gemma4-12B          text          62.23         5804          67.84         3002                 -5.61   -12.30     1.31
+    Gemma4-12B   image_rerun          70.05         5804          62.09         3002                  7.95     1.68    14.25
+    Gemma4-12B image_archive          70.09         5804          61.81         3002                  8.28     1.96    14.72
+ Qwen2.5-VL-7B          text          54.60         5804          62.23         3002                 -7.62   -14.63    -0.51
+ Qwen2.5-VL-7B   image_rerun          67.49         5804          63.01         3002                  4.48    -2.17    11.15
+ Qwen2.5-VL-7B image_archive          67.66         5804          63.36         3002                  4.30    -2.32    10.89
+InternVL3.5-8B          text          58.45         5804          61.59         3002                 -3.14   -10.25     4.20
+InternVL3.5-8B   image_rerun          68.23         5804          59.03         3002                  9.20     2.32    16.06
+InternVL3.5-8B image_archive          68.21         5804          58.88         3002                  9.33     2.45    16.20
+   Gemma-3-12B          text          58.50         5804          65.76         3002                 -7.25   -14.08    -0.30
+   Gemma-3-12B   image_rerun          65.16         5804          60.07         3002                  5.10    -1.39    11.96
+   Gemma-3-12B image_archive          65.86         5804          61.30         3002                  4.56    -1.77    11.39
+   Qwen3-VL-8B          text          56.41         5804          63.85         3002                 -7.44   -14.41    -0.29
+   Qwen3-VL-8B   image_rerun          61.32         5804          60.54         3002                  0.78    -5.63     7.31
+   Qwen3-VL-8B image_archive          61.70         5804          60.81         3002                  0.89    -5.46     7.40
+
+== accepted choices following the cue when it conflicts with the ratings (%), equal-weight mean
+condition      cue_agrees_with_ratings                   cue_conflicts_with_ratings                  
+input                    image_archive image_rerun  text              image_archive image_rerun  text
+judge                                                                                                
+Gemma-3-12B                       68.8        67.7  61.3                       36.6        37.5  28.5
+Gemma4-12B                        73.0        72.9  65.6                       36.5        36.1  28.5
+InternVL3.5-8B                    71.9        71.9  60.3                       35.9        36.5  32.9
+Qwen2.5-VL-7B                     77.0        77.2  56.2                       30.3        30.2  33.1
+Qwen3-VL-8B                       63.5        63.9  57.1                       35.0        35.1  33.3
+
+== logistic model of the averaged choice (snippet i chosen) on the standardised mean-line-length difference (i - j) and human z difference (i - j); per-language fits, equal-weight mean of coefficients
+         judge         input  n_pairs  beta_line_length_diff_per_sd  beta_line_length_diff_per_sd_lo  beta_line_length_diff_per_sd_hi  beta_human_z_diff_per_sd  beta_human_z_diff_per_sd_lo  beta_human_z_diff_per_sd_hi
+    Gemma4-12B          text     8684                         0.275                            0.060                            0.538                     0.934                        0.741                        1.185
+    Gemma4-12B   image_rerun     8781                        -0.157                           -0.358                            0.040                     0.955                        0.744                        1.229
+    Gemma4-12B image_archive     8773                        -0.167                           -0.366                            0.033                     0.976                        0.767                        1.245
+ Qwen2.5-VL-7B          text     8572                         0.231                            0.031                            0.473                     0.532                        0.342                        0.766
+ Qwen2.5-VL-7B   image_rerun     8574                         0.015                           -0.205                            0.235                     0.969                        0.757                        1.249
+ Qwen2.5-VL-7B image_archive     8573                         0.009                           -0.217                            0.232                     0.978                        0.764                        1.258
+InternVL3.5-8B          text     8722                         0.136                           -0.063                            0.373                     0.591                        0.406                        0.815
+InternVL3.5-8B   image_rerun     8756                        -0.159                           -0.374                            0.047                     0.785                        0.589                        1.027
+InternVL3.5-8B image_archive     8728                        -0.164                           -0.379                            0.041                     0.784                        0.589                        1.029
+   Gemma-3-12B          text     8746                         0.295                            0.095                            0.538                     0.728                        0.534                        0.967
+   Gemma-3-12B   image_rerun     8765                        -0.025                           -0.242                            0.194                     0.804                        0.613                        1.041
+   Gemma-3-12B image_archive     8759                        -0.026                           -0.243                            0.198                     0.851                        0.653                        1.097
+   Qwen3-VL-8B          text     8770                         0.258                            0.054                            0.513                     0.606                        0.417                        0.833
+   Qwen3-VL-8B   image_rerun     8768                         0.059                           -0.130                            0.255                     0.625                        0.441                        0.840
+   Qwen3-VL-8B image_archive     8769                         0.060                           -0.126                            0.256                     0.642                        0.461                        0.857
+
+== RQ3a frame, all pairs (%): judges (E8 package image verdicts, D), one-cue rules, layout forest, full-feature baselines
+language                                                        cuda  equal_weight_mean  java  python
+tier                                 system                                                          
+full_feature_baseline_supervised     multilayer_perceptron      69.0               67.1  69.3    62.9
+                                     svr                        75.8               68.8  71.1    59.5
+                                     voting_lr_nb_rf            71.4               67.6  66.7    64.7
+layout_forest_supervised_10_features layout_forest              73.8               67.2  69.2    58.5
+one_cue_rule                         characters                 61.7               58.8  58.0    56.6
+                                     line_count                 42.5               45.1  49.5    43.2
+                                     max_line_length            64.5               62.4  61.6    61.1
+                                     mean_nonempty_line_length  69.7               65.9  64.6    63.3
+                                     tokens                     60.1               59.1  55.5    61.6
+zero_shot_judge_order_averaged_D     Gemma-3-12B                62.9               64.1  67.0    62.3
+                                     Gemma4-12B                 67.3               67.2  68.4    65.8
+                                     InternVL3.5-8B             62.8               64.9  66.0    65.9
+                                     Qwen2.5-VL-7B              67.2               66.2  64.7    66.8
+                                     Qwen3-VL-8B                60.5               61.2  63.3    59.7
+E14_A04_OK

@@ -1,0 +1,160 @@
+E14 A09 (exploratory/post hoc): prompt-variant runs re-scored on labels_dorn_corrected/ (E7 dornfix rule)
+calls loaded: 48000 (P0 rows include only condition monokai_dark__fs20__wrap80__lnon)
+identity run (original labels) vs source summary/*.csv: 32 cells, 72 contrasts, 24 flip rows; max |dev| = 1.42e-14
+corrected pair file: 2938 pairs {'cuda': 1000, 'java': 938, 'python': 1000}
+bootstrap snippets per language (original -> corrected): java 313 -> 313, python 119 -> 119, cuda 120 -> 120
+
+== pooled (equal-weight language mean), corrected labels; old (original labels) in parentheses
+Qwen2.5-VL-7B  P0: S  47.8 [ 43.1,  52.6] ( 47.6) | E  39.9 ( 38.0) | D  66.6 [ 62.6,  70.5] ( 64.7) | D tie0.5  68.0 | K/V  76.3 | RC  63.8
+Qwen2.5-VL-7B  P3: S  43.3 [ 38.9,  48.0] ( 43.2) | E  42.3 ( 40.5) | D  66.1 [ 62.1,  70.0] ( 64.2) | D tie0.5  67.6 | K/V  74.9 | RC  64.0
+Qwen2.5-VL-7B  P1: S  30.9 [ 27.3,  34.6] ( 30.9) | E  51.5 ( 49.2) | D  68.4 [ 64.6,  72.3] ( 66.5) | D tie0.5  69.1 | K/V  74.8 | RC  66.9
+Qwen2.5-VL-7B  P2: S  24.2 [ 21.0,  27.5] ( 24.3) | E  53.4 ( 51.6) | D  66.4 [ 62.4,  70.3] ( 65.0) | D tie0.5  67.2 | K/V  70.4 | RC  65.5
+Gemma4-12B     P0: S  14.5 [ 12.1,  17.0] ( 14.5) | E  60.1 ( 57.6) | D  67.5 [ 63.4,  71.5] ( 64.7) | D tie0.5  67.6 | K/V  70.3 | RC  67.4
+Gemma4-12B     P3: S  22.6 [ 19.6,  25.7] ( 22.6) | E  54.6 ( 51.9) | D  61.3 [ 57.1,  65.3] ( 58.5) | D tie0.5  61.4 | K/V  70.5 | RC  65.9
+Gemma4-12B     P1: S  20.5 [ 17.6,  23.6] ( 20.6) | E  54.8 ( 52.0) | D  66.3 [ 62.1,  70.3] ( 63.3) | D tie0.5  66.4 | K/V  68.9 | RC  65.0
+Gemma4-12B     P2: S  16.0 [ 13.4,  18.8] ( 16.2) | E  59.2 ( 56.6) | D  67.0 [ 63.0,  70.9] ( 64.3) | D tie0.5  67.1 | K/V  70.4 | RC  67.2
+
+== contrasts vs P0, pooled (corrected)
+Qwen2.5-VL-7B  P3 swap_error                     -4.4 [  -6.5,   -2.5]
+Qwen2.5-VL-7B  P3 effective_accuracy             +2.5 [  +0.9,   +4.1]
+Qwen2.5-VL-7B  P3 order_avg_accuracy             -0.5 [  -2.0,   +0.9]
+Qwen2.5-VL-7B  P3 order_avg_accuracy_tie_half    -0.4 [  -1.6,   +0.8]
+Qwen2.5-VL-7B  P1 swap_error                    -16.9 [ -20.8,  -13.1]
+Qwen2.5-VL-7B  P1 effective_accuracy            +11.6 [  +8.8,  +14.6]
+Qwen2.5-VL-7B  P1 order_avg_accuracy             +1.8 [  -0.6,   +4.2]
+Qwen2.5-VL-7B  P1 order_avg_accuracy_tie_half    +1.1 [  -1.2,   +3.4]
+Qwen2.5-VL-7B  P2 swap_error                    -23.6 [ -28.6,  -18.7]
+Qwen2.5-VL-7B  P2 effective_accuracy            +13.5 [ +10.0,  +17.3]
+Qwen2.5-VL-7B  P2 order_avg_accuracy             -0.2 [  -2.1,   +1.7]
+Qwen2.5-VL-7B  P2 order_avg_accuracy_tie_half    -0.7 [  -2.6,   +1.0]
+Gemma4-12B     P3 swap_error                     +8.1 [  +5.0,  +11.4]
+Gemma4-12B     P3 effective_accuracy             -5.6 [  -8.1,   -3.2]
+Gemma4-12B     P3 order_avg_accuracy             -6.2 [  -8.8,   -3.7]
+Gemma4-12B     P3 order_avg_accuracy_tie_half    -6.3 [  -8.9,   -3.8]
+Gemma4-12B     P1 swap_error                     +6.1 [  +2.9,   +9.2]
+Gemma4-12B     P1 effective_accuracy             -5.4 [  -8.1,   -2.9]
+Gemma4-12B     P1 order_avg_accuracy             -1.2 [  -3.7,   +1.2]
+Gemma4-12B     P1 order_avg_accuracy_tie_half    -1.2 [  -3.7,   +1.2]
+Gemma4-12B     P2 swap_error                     +1.5 [  -1.0,   +4.1]
+Gemma4-12B     P2 effective_accuracy             -1.0 [  -3.0,   +1.0]
+Gemma4-12B     P2 order_avg_accuracy             -0.5 [  -2.5,   +1.5]
+Gemma4-12B     P2 order_avg_accuracy_tie_half    -0.5 [  -2.5,   +1.4]
+
+== fixed-order flips vs P0 (corrected pair set), AB / BA / median, %
+Qwen2.5-VL-7B  P3 java     7.1 /   5.1 /   6.1 (excluded 0/0)
+Qwen2.5-VL-7B  P3 python   3.7 /   5.6 /   4.7 (excluded 0/0)
+Qwen2.5-VL-7B  P3 cuda     3.4 /   4.7 /   4.1 (excluded 0/0)
+Qwen2.5-VL-7B  P3 pooled   4.7 /   5.1 /   4.9 (excluded 0/0)
+Qwen2.5-VL-7B  P1 java    19.2 /  11.6 /  15.4 (excluded 0/0)
+Qwen2.5-VL-7B  P1 python  15.6 /  15.5 /  15.6 (excluded 0/0)
+Qwen2.5-VL-7B  P1 cuda    13.7 /  16.0 /  14.9 (excluded 0/0)
+Qwen2.5-VL-7B  P1 pooled  16.2 /  14.4 /  15.3 (excluded 0/0)
+Qwen2.5-VL-7B  P2 java    31.1 /  24.7 /  27.9 (excluded 0/0)
+Qwen2.5-VL-7B  P2 python  24.0 /  25.0 /  24.5 (excluded 0/0)
+Qwen2.5-VL-7B  P2 cuda    23.7 /  22.4 /  23.1 (excluded 0/0)
+Qwen2.5-VL-7B  P2 pooled  26.3 /  24.0 /  25.2 (excluded 0/0)
+Gemma4-12B     P3 java     6.2 /   6.2 /   6.2 (excluded 4/4)
+Gemma4-12B     P3 python   7.6 /   6.1 /   6.8 (excluded 74/51)
+Gemma4-12B     P3 cuda     7.0 /   7.2 /   7.1 (excluded 106/96)
+Gemma4-12B     P3 pooled   6.9 /   6.5 /   6.7 (excluded 184/151)
+Gemma4-12B     P1 java    13.8 /  11.2 /  12.5 (excluded 1/0)
+Gemma4-12B     P1 python  16.2 /  14.3 /  15.3 (excluded 0/1)
+Gemma4-12B     P1 cuda    12.2 /  13.1 /  12.7 (excluded 1/0)
+Gemma4-12B     P1 pooled  14.1 /  12.9 /  13.5 (excluded 2/1)
+Gemma4-12B     P2 java     8.6 /   7.5 /   8.1 (excluded 1/1)
+Gemma4-12B     P2 python  10.6 /   8.5 /   9.6 (excluded 1/1)
+Gemma4-12B     P2 cuda     8.2 /  10.1 /   9.2 (excluded 8/14)
+Gemma4-12B     P2 pooled   9.1 /   8.7 /   8.9 (excluded 10/16)
+
+== wording range (pooled)
+                                                0           1
+model                               Qwen2.5-VL-7B  Gemma4-12B
+swap_error_min                              24.19       14.46
+swap_error_max                              47.78       22.59
+swap_error_argmin                              P2          P0
+swap_error_argmax                              P0          P3
+order_avg_accuracy_min                       66.1       61.33
+order_avg_accuracy_max                      68.45       67.49
+order_avg_accuracy_argmin                      P3          P3
+order_avg_accuracy_argmax                      P1          P0
+order_avg_accuracy_tie_half_min             67.22       61.38
+order_avg_accuracy_tie_half_max             69.06       67.64
+order_avg_accuracy_tie_half_argmin             P2          P3
+order_avg_accuracy_tie_half_argmax             P1          P0
+effective_accuracy_min                      39.87       54.56
+effective_accuracy_max                       53.4       60.13
+effective_accuracy_argmin                      P0          P3
+effective_accuracy_argmax                      P2          P0
+valid_accuracy_min                          70.42       68.87
+valid_accuracy_max                          76.29        70.5
+valid_accuracy_argmin                          P2          P1
+valid_accuracy_argmax                          P0          P3
+random_completion_min                       63.76       65.01
+random_completion_max                       66.95       67.36
+random_completion_argmin                       P0          P1
+random_completion_argmax                       P1          P0
+flip_pooled_min                              4.75         6.5
+flip_pooled_max                             26.28       14.06
+flip_median_pooled_min                       4.94        6.72
+flip_median_pooled_max                      25.16       13.46
+flip_any_language_order_min                   3.4        6.11
+flip_any_language_order_max                 31.13        16.2
+
+== display-change fixed-order flips, E7 grid, lenient, language mean (comparison)
+Qwen2.5-VL-7B  theme                    8.8 [  8.0,   9.5]
+Qwen2.5-VL-7B  font_size               10.4 [  9.6,  11.3]
+Qwen2.5-VL-7B  wrap_width              12.0 [ 10.9,  13.1]
+Qwen2.5-VL-7B  theme_anchored           9.1 [  8.0,  10.4]
+Qwen2.5-VL-7B  font_size_anchored      11.4 [  9.9,  13.1]
+Qwen2.5-VL-7B  wrap_width_anchored     11.8 [ 10.2,  13.6]
+Qwen2.5-VL-7B  no_indent               10.4 [  9.0,  12.0]
+Qwen2.5-VL-7B  no_blank_lines           9.2 [  7.8,  10.7]
+Qwen2.5-VL-7B  gaussian_sigma_1         8.2 [  6.9,   9.6]
+Qwen2.5-VL-7B  gaussian_sigma_2        10.2 [  8.7,  11.7]
+Qwen2.5-VL-7B  gaussian_sigma_4        23.4 [ 21.0,  25.8]
+Gemma4-12B     theme                   11.7 [ 10.6,  12.9]
+Gemma4-12B     font_size                9.9 [  8.9,  10.9]
+Gemma4-12B     wrap_width              20.7 [ 18.5,  23.0]
+Gemma4-12B     theme_anchored          10.8 [  9.4,  12.4]
+Gemma4-12B     font_size_anchored       9.5 [  8.0,  11.0]
+Gemma4-12B     wrap_width_anchored     20.0 [ 17.6,  22.5]
+Gemma4-12B     no_indent               14.9 [ 12.8,  17.1]
+Gemma4-12B     no_blank_lines          12.3 [ 10.5,  14.3]
+Gemma4-12B     gaussian_sigma_1         9.6 [  8.2,  11.2]
+Gemma4-12B     gaussian_sigma_2        11.8 [ 10.1,  13.6]
+Gemma4-12B     gaussian_sigma_4        23.1 [ 20.4,  25.9]
+InternVL3.5-8B theme                    8.9 [  8.2,   9.8]
+InternVL3.5-8B font_size                8.8 [  8.0,   9.7]
+InternVL3.5-8B wrap_width              18.3 [ 16.7,  20.0]
+InternVL3.5-8B theme_anchored           9.1 [  7.9,  10.4]
+InternVL3.5-8B font_size_anchored       8.9 [  7.5,  10.5]
+InternVL3.5-8B wrap_width_anchored     18.7 [ 16.6,  20.9]
+InternVL3.5-8B no_indent               11.9 [ 10.3,  13.8]
+InternVL3.5-8B no_blank_lines          12.8 [ 11.1,  14.6]
+InternVL3.5-8B gaussian_sigma_1         8.6 [  7.2,  10.0]
+InternVL3.5-8B gaussian_sigma_2        12.1 [ 10.5,  14.0]
+InternVL3.5-8B gaussian_sigma_4        30.2 [ 27.5,  33.0]
+Gemma-3-12B    theme                   13.8 [ 12.6,  15.1]
+Gemma-3-12B    font_size               13.6 [ 12.4,  15.0]
+Gemma-3-12B    wrap_width              21.4 [ 19.4,  23.6]
+Gemma-3-12B    theme_anchored          14.5 [ 12.6,  16.5]
+Gemma-3-12B    font_size_anchored      13.7 [ 11.8,  15.8]
+Gemma-3-12B    wrap_width_anchored     21.9 [ 19.3,  24.8]
+Gemma-3-12B    no_indent               17.0 [ 14.9,  19.4]
+Gemma-3-12B    no_blank_lines          15.9 [ 13.7,  18.3]
+Gemma-3-12B    gaussian_sigma_1        14.4 [ 12.4,  16.6]
+Gemma-3-12B    gaussian_sigma_2        22.8 [ 20.1,  25.6]
+Gemma-3-12B    gaussian_sigma_4        39.7 [ 36.6,  43.0]
+Qwen3-VL-8B    theme                   12.4 [ 11.4,  13.4]
+Qwen3-VL-8B    font_size               14.5 [ 13.3,  15.7]
+Qwen3-VL-8B    wrap_width              21.1 [ 19.1,  23.1]
+Qwen3-VL-8B    theme_anchored          13.0 [ 11.4,  14.6]
+Qwen3-VL-8B    font_size_anchored      14.0 [ 12.0,  16.1]
+Qwen3-VL-8B    wrap_width_anchored     20.2 [ 17.8,  22.9]
+Qwen3-VL-8B    no_indent               15.5 [ 13.5,  17.6]
+Qwen3-VL-8B    no_blank_lines          13.8 [ 11.8,  15.9]
+Qwen3-VL-8B    gaussian_sigma_1        12.1 [ 10.4,  13.9]
+Qwen3-VL-8B    gaussian_sigma_2        19.2 [ 16.9,  21.6]
+Qwen3-VL-8B    gaussian_sigma_4        29.2 [ 26.4,  32.1]
+
+A09_OK

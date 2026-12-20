@@ -1,0 +1,270 @@
+E14 A03 2026-12-20T05:07:31.499803+00:00; source <REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_other_models; labels <REPRO_ROOT>/labels_dorn_corrected; bootstrap seed 20261216, B 10000
+== Qwen2.5-VL-7B (qwen)
+  lenient: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_lenient single-contrast groups
+  strict: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_strict single-contrast groups
+== Gemma4-12B (gemma4)
+  lenient: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_lenient single-contrast groups
+  strict: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_strict single-contrast groups
+== InternVL3.5-8B (internvl3_5)
+  lenient: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_lenient single-contrast groups
+  strict: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_strict single-contrast groups
+== Gemma-3-12B (gemma)
+  lenient: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_lenient single-contrast groups
+  strict: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_strict single-contrast groups
+== Qwen3-VL-8B (qwen3)
+  lenient: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_lenient single-contrast groups
+  strict: 16 contrasts done; flip/reversal totals match analysis_dornfix/flips_strict single-contrast groups
+
+-- tercile cut points of baseline |c| (2,938 pairs)
+         model  n_pairs  tercile_cut_1  tercile_cut_2  n_low  n_mid  n_high         quartile_cuts  n_q1  n_q2  n_q3  n_q4  share_c_zero  unique_abs_c
+ Qwen2.5-VL-7B     2938         0.4375         0.9375   1066    893     979   0.3125;0.6875;1.125   806   755   657   720      0.027570            53
+    Gemma4-12B     2938         5.0625         9.0000    991    968     979 3.9375;7.1875;10.0312   736   742   729   731      0.003744           454
+InternVL3.5-8B     2938         1.3750         3.1875    998    988     952       1;2.1875;3.6875   736   745   725   732      0.006127           137
+   Gemma-3-12B     2938         4.6250         7.6250   1011    955     972       3.375;6.25;8.25   741   737   753   707      0.005446            98
+   Qwen3-VL-8B     2938         4.7500        10.1250    983    983     972     3.625;7.25;11.625   753   733   721   731      0.006467           168
+
+-- reversals by baseline |c| tercile (low/mid/high), lenient
+model                     Gemma-3-12B                Gemma4-12B                InternVL3.5-8B               Qwen2.5-VL-7B               Qwen3-VL-8B               
+stratum                           low  mid high  all        low  mid high  all            low mid high  all           low mid high  all         low  mid high  all
+contrast                                                                                                                                                          
+friendly_light/20px/60col          75   99   27  201        135   94   31  260             39  39   14   92            19   5    1   25          61   76   17  154
+friendly_light/20px/80col          50   19    0   69         30    9    0   39             11   1    0   12             3   1    0    4          25   14    0   39
+friendly_light/24px/60col          81   97   24  202        123   82   27  232             34  32   10   76            14   8    0   22          68   79   27  174
+friendly_light/24px/80col          53   24    3   80         49    8    0   57             15   4    0   19             8   4    0   12          35   24    5   64
+gaussian_sigma_1                   52   21    2   75         29    0    0   29             12   2    0   14             4   3    0    7          24    7    2   33
+gaussian_sigma_2                   94   81   35  210         43   11    0   54             35  12    3   50            11   1    0   12          59   57    7  123
+gaussian_sigma_4                  122  201  132  455        134  112   41  287             50  94   50  194            26  43   36  105          69  129   47  245
+mono_light/20px/60col              82   88   23  193        135  109   46  290             41  48   21  110            18   8    0   26          76   80   28  184
+mono_light/20px/80col              55   29    1   85         55   10    0   65             13   4    0   17             3   1    0    4          26    9    0   35
+mono_light/24px/60col              79   98   26  203        142  102   47  291             36  45   10   91            16   4    0   20          57   76   30  163
+mono_light/24px/80col              50   19    2   71         62   17    0   79             18   6    0   24             7   5    0   12          35   30    2   67
+monokai_dark/20px/60col            81   89   26  196        126   84   23  233             45  43   10   98            17   6    0   23          67   74   20  161
+monokai_dark/24px/60col            70   92   26  188        110   86   21  217             34  34   11   79            18   2    0   20          73   79   25  177
+monokai_dark/24px/80col            54   22    4   80         31    4    0   35             18   6    0   24            12   5    0   17          31   17    3   51
+no_blank_lines                     56   39    8  103         64   14    0   78             24  13    2   39             7   4    0   11          47   17    2   66
+no_indent                          66   43   11  120         79   44    2  125             22  12    1   35            11   3    0   14          44   30    3   77
+
+-- fixed-order flips by baseline |c| tercile, lenient
+model                     Gemma-3-12B                 Gemma4-12B                 InternVL3.5-8B                 Qwen2.5-VL-7B                 Qwen3-VL-8B                
+stratum                           low  mid high   all        low  mid high   all            low  mid high   all           low  mid high   all         low  mid high   all
+contrast                                                                                                                                                                 
+friendly_light/20px/60col         713  416  137  1266        760  322  103  1185            463  439  160  1062           282  258  178   718         537  475  194  1206
+friendly_light/20px/80col         606  197   28   831        519   83    0   602            298  188   19   505           201  220  103   524         417  300   34   751
+friendly_light/24px/60col         750  423  132  1305        742  315  108  1165            421  452  160  1033           285  246  155   686         583  485  205  1273
+friendly_light/24px/80col         618  209   35   862        572   91    6   669            335  218   33   586           316  227   89   632         490  299   50   839
+gaussian_sigma_1                  609  209   35   853        508   59    2   569            296  193   15   504           201  205   72   478         426  248   38   712
+gaussian_sigma_2                  799  384  157  1340        599   92    4   695            403  266   43   712           239  234  124   597         586  444   96  1126
+gaussian_sigma_4                 1056  737  542  2335        786  411  157  1354            540  719  510  1769           435  487  449  1371         687  688  337  1712
+mono_light/20px/60col             743  375  137  1255        761  349  162  1272            456  468  201  1125           284  260  191   735         574  481  213  1268
+mono_light/20px/80col             623  228   29   880        572   98    4   674            302  232   30   564           209  211  131   551         449  276   46   771
+mono_light/24px/60col             749  414  145  1308        784  365  164  1313            467  483  185  1135           261  253  175   689         536  484  233  1253
+mono_light/24px/80col             616  200   29   845        614  125    5   744            329  264   41   634           315  216  100   631         524  330   55   909
+monokai_dark/20px/60col           725  423  142  1290        765  308  101  1174            470  458  167  1095           309  250  133   692         536  453  194  1183
+monokai_dark/24px/60col           694  417  144  1255        716  297   93  1106            450  429  150  1029           317  241  132   690         579  472  182  1233
+monokai_dark/24px/80col           576  206   27   809        486   69    3   558            307  194   24   525           373  224   74   671         502  283   40   825
+no_blank_lines                    611  274   56   941        581  137   10   728            386  302   64   752           208  207  127   542         428  309   75   812
+no_indent                         628  294   79  1001        627  225   24   876            365  276   58   699           243  233  135   611         482  348   77   907
+
+-- share of reversals removed by keeping the top k% baseline |c| (pct), lenient
+model                     Gemma-3-12B       Gemma4-12B       InternVL3.5-8B       Qwen2.5-VL-7B       Qwen3-VL-8B      
+keep_top_pct                       50    75         50    75             50    75            50    75          50    75
+contrast                                                                                                               
+friendly_light/20px/60col        67.2  15.9       75.8  34.2           64.1  31.5          88.0  48.0        66.9  26.0
+friendly_light/20px/80col        91.3  37.7       97.4  53.8          100.0  58.3         100.0  75.0        97.4  41.0
+friendly_light/24px/60col        68.8  21.3       75.4  35.3           63.2  31.6          90.9  45.5        63.8  23.6
+friendly_light/24px/80col        86.2  40.0       94.7  57.9          100.0  63.2          91.7  58.3        76.6  39.1
+gaussian_sigma_1                 86.7  44.0      100.0  79.3          100.0  57.1          85.7  42.9        84.8  45.5
+gaussian_sigma_2                 62.9  24.3       98.1  61.1           86.0  48.0         100.0  50.0        72.4  33.3
+gaussian_sigma_4                 48.4  12.1       71.1  27.5           46.4   9.8          46.7   9.5        52.7  14.7
+mono_light/20px/60col            69.4  17.6       71.7  30.3           58.2  23.6          92.3  42.3        66.3  25.5
+mono_light/20px/80col            90.6  36.5       96.9  63.1          100.0  41.2         100.0  75.0        94.3  45.7
+mono_light/24px/60col            67.5  19.2       71.1  29.6           69.2  25.3         100.0  50.0        60.7  22.1
+mono_light/24px/80col            90.1  42.3       96.2  51.9          100.0  50.0          91.7  41.7        73.1  32.8
+monokai_dark/20px/60col          67.9  18.9       79.4  34.8           68.4  29.6          91.3  34.8        68.9  26.7
+monokai_dark/24px/60col          66.0  18.1       74.7  30.0           65.8  26.6         100.0  55.0        66.1  26.6
+monokai_dark/24px/80col          85.0  40.0      100.0  71.4           91.7  58.3          94.1  58.8        80.4  41.2
+no_blank_lines                   74.8  30.1       96.2  55.1           84.6  51.3          72.7  54.5        89.4  45.5
+no_indent                        75.0  27.5       88.0  42.4           88.6  42.9          92.9  64.3        84.4  29.9
+
+-- rubric-named minus rubric-irrelevant reversal/flip rate by stratum (pp), lenient
+         model   measure stratum  named_count  named_den  irrelevant_count  irrelevant_den  diff_pp   lo_pp   hi_pp  holm_p  primary
+ Qwen2.5-VL-7B reversals     low           35        257                18             246   6.3016 -2.5049 15.6058  0.3200    False
+ Qwen2.5-VL-7B reversals     mid           13       1096                 7            1173   0.5894 -0.5440  1.9532  0.3186    False
+ Qwen2.5-VL-7B reversals    high            0       2413                 0            2517   0.0000  0.0000  0.0000  1.0000     True
+ Qwen2.5-VL-7B reversals     all           48       3766                25            3936   0.6394 -0.0553  1.4518  0.0734    False
+ Qwen2.5-VL-7B     flips     low          760       6396               783            6396  -0.3596 -2.0399  1.3049  0.6805    False
+ Qwen2.5-VL-7B     flips     mid          690       5358               655            5358   0.6532 -1.2562  2.5220  0.5161    False
+ Qwen2.5-VL-7B     flips    high          395       5874               308            5874   1.4811  0.0571  2.9512  0.0418    False
+ Qwen2.5-VL-7B     flips     all         1845      17628              1746           17628   0.5616 -0.4579  1.5630  0.2778    False
+    Gemma4-12B reversals     low          269       1206               116            1129  12.0306  7.0974 16.9152  0.0010    False
+    Gemma4-12B reversals     mid          142       2513                23            2699   4.7984  3.0538  6.7590  0.0010    False
+    Gemma4-12B reversals    high           25       2852                 0            2930   0.8766  0.3232  1.6275  0.0010     True
+    Gemma4-12B reversals     all          436       6571               139            6758   4.5784  3.2975  5.9220  0.0010    False
+    Gemma4-12B     flips     low         1973       5934              1577            5933   6.6689  3.8773  9.4161  0.0010    False
+    Gemma4-12B     flips     mid          670       5803               250            5807   7.2406  5.1615  9.4183  0.0010    False
+    Gemma4-12B     flips    high          135       5874                 7            5874   2.1791  1.3040  3.2567  0.0010    False
+    Gemma4-12B     flips     all         2778      17611              1834           17614   5.3621  4.0558  6.6714  0.0010    False
+InternVL3.5-8B reversals     low           91        424                42             469  12.5070  4.2906 21.2625  0.0104    False
+InternVL3.5-8B reversals     mid           68       1728                11            2056   3.4002  1.6447  5.4520  0.0010    False
+InternVL3.5-8B reversals    high           13       2588                 0            2779   0.5023  0.1211  1.0789  0.0048     True
+InternVL3.5-8B reversals     all          172       4740                53            5304   2.6294  1.5163  3.9096  0.0010    False
+InternVL3.5-8B     flips     low         1221       5988               907            5987   5.2413  2.9927  7.5875  0.0010    False
+InternVL3.5-8B     flips     mid         1036       5928               614            5928   7.1188  4.8754  9.3864  0.0010    False
+InternVL3.5-8B     flips    high          289       5712                73            5712   3.7815  2.4754  5.2558  0.0010    False
+InternVL3.5-8B     flips     all         2546      17628              1594           17627   5.4000  4.1449  6.6655  0.0010    False
+   Gemma-3-12B reversals     low          203        827               159             770   3.8972 -3.0808 10.8449  0.3200    False
+   Gemma-3-12B reversals     mid          171       2212                70            2369   4.7757  2.3418  7.3064  0.0012    False
+   Gemma-3-12B reversals    high           45       2729                 5            2842   1.4730  0.6026  2.6367  0.0024     True
+   Gemma-3-12B reversals     all          419       5768               234            5981   3.3518  1.8669  4.9806  0.0010    False
+   Gemma-3-12B     flips     low         1964       6066              1805            6066   2.6212 -0.1606  5.4280  0.1962    False
+   Gemma-3-12B     flips     mid          991       5730               631            5730   6.2827  3.7623  8.7989  0.0010    False
+   Gemma-3-12B     flips    high          277       5832                84            5832   3.3093  2.0212  4.7671  0.0010    False
+   Gemma-3-12B     flips     all         3232      17628              2520           17628   4.0390  2.5885  5.5402  0.0010    False
+   Qwen3-VL-8B reversals     low          158        645                82             601  10.8522  3.7702 18.1493  0.0104    False
+   Qwen3-VL-8B reversals     mid          121       1810                40            1932   4.6147  2.2481  7.1552  0.0012    False
+   Qwen3-VL-8B reversals    high           25       2620                 3            2802   0.8471  0.2225  1.7114  0.0120     True
+   Qwen3-VL-8B reversals     all          304       5075               125            5335   3.6471  2.2184  5.2202  0.0010    False
+   Qwen3-VL-8B     flips     low         1446       5898              1368            5898   1.3225 -1.0747  3.8568  0.5635    False
+   Qwen3-VL-8B     flips     mid         1110       5898               859            5898   4.2557  1.9579  6.5651  0.0010    False
+   Qwen3-VL-8B     flips    high          346       5832               120            5832   3.8752  2.4370  5.4682  0.0010    False
+   Qwen3-VL-8B     flips     all         2902      17628              2347           17628   3.1484  1.8418  4.4965  0.0010    False
+
+-- reversals by baseline |c| tercile (low/mid/high), strict
+model                     Gemma-3-12B                Gemma4-12B                InternVL3.5-8B               Qwen2.5-VL-7B               Qwen3-VL-8B               
+stratum                           low  mid high  all        low  mid high  all            low mid high  all           low mid high  all         low  mid high  all
+contrast                                                                                                                                                          
+friendly_light/20px/60col          75   99   27  201        133   91   31  255             39  39   14   92            19   5    1   25          61   76   17  154
+friendly_light/20px/80col          50   19    0   69         30    8    0   38             11   1    0   12             3   1    0    4          25   14    0   39
+friendly_light/24px/60col          81   97   24  202        120   81   27  228             34  32   10   76            14   8    0   22          68   79   27  174
+friendly_light/24px/80col          53   24    3   80         47    7    0   54             15   4    0   19             8   4    0   12          35   24    5   64
+gaussian_sigma_1                   52   21    2   75         29    0    0   29             12   2    0   14             4   3    0    7          24    7    2   33
+gaussian_sigma_2                   94   81   35  210         43   10    0   53             35  12    3   50            11   1    0   12          59   57    7  123
+gaussian_sigma_4                  122  201  132  455        131  108   40  279             50  94   50  194            26  43   36  105          69  129   47  245
+mono_light/20px/60col              82   88   23  193        131  108   46  285             41  48   21  110            18   8    0   26          76   80   28  184
+mono_light/20px/80col              55   29    1   85         51   10    0   61             13   4    0   17             3   1    0    4          26    9    0   35
+mono_light/24px/60col              79   98   26  203        137  101   47  285             36  45   10   91            16   4    0   20          57   76   30  163
+mono_light/24px/80col              50   19    2   71         59   16    0   75             18   6    0   24             7   5    0   12          35   30    2   67
+monokai_dark/20px/60col            81   89   26  196        120   83   23  226             45  43   10   98            17   6    0   23          67   74   20  161
+monokai_dark/24px/60col            70   92   26  188        105   85   21  211             34  34   11   79            18   2    0   20          73   79   25  177
+monokai_dark/24px/80col            54   22    4   80         30    4    0   34             18   6    0   24            12   5    0   17          31   17    3   51
+no_blank_lines                     56   39    8  103         60   13    0   73             24  13    2   39             7   4    0   11          47   17    2   66
+no_indent                          66   43   11  120         78   44    2  124             22  12    1   35            11   3    0   14          44   30    3   77
+
+-- fixed-order flips by baseline |c| tercile, strict
+model                     Gemma-3-12B                 Gemma4-12B                 InternVL3.5-8B                 Qwen2.5-VL-7B                 Qwen3-VL-8B                
+stratum                           low  mid high   all        low  mid high   all            low  mid high   all           low  mid high   all         low  mid high   all
+contrast                                                                                                                                                                 
+friendly_light/20px/60col         713  416  137  1266        745  319  103  1167            463  439  160  1062           282  258  178   718         537  475  194  1206
+friendly_light/20px/80col         606  197   28   831        510   82    0   592            298  188   19   505           201  220  103   524         417  300   34   751
+friendly_light/24px/60col         750  423  132  1305        731  314  108  1153            421  452  160  1033           285  246  155   686         583  485  205  1273
+friendly_light/24px/80col         618  209   35   862        563   89    6   658            335  218   33   586           316  227   89   632         490  299   50   839
+gaussian_sigma_1                  609  209   35   853        497   58    2   557            296  193   15   504           201  205   72   478         426  248   38   712
+gaussian_sigma_2                  799  384  157  1340        585   90    4   679            403  266   43   712           239  234  124   597         586  444   96  1126
+gaussian_sigma_4                 1056  737  542  2335        768  403  156  1327            540  719  510  1769           435  487  449  1371         687  688  337  1712
+mono_light/20px/60col             743  375  137  1255        745  344  162  1251            456  468  201  1125           284  260  191   735         574  481  213  1268
+mono_light/20px/80col             623  228   29   880        562   98    4   664            302  232   30   564           209  211  131   551         449  276   46   771
+mono_light/24px/60col             749  414  145  1308        769  364  164  1297            467  483  185  1135           261  253  175   689         536  484  233  1253
+mono_light/24px/80col             616  200   29   845        605  124    5   734            329  264   41   634           315  216  100   631         524  330   55   909
+monokai_dark/20px/60col           725  423  142  1290        749  305  100  1154            470  458  167  1095           309  250  133   692         536  453  194  1183
+monokai_dark/24px/60col           694  417  144  1255        704  296   93  1093            450  429  150  1029           317  241  132   690         579  472  182  1233
+monokai_dark/24px/80col           576  206   27   809        481   69    3   553            307  194   24   525           373  224   74   671         502  283   40   825
+no_blank_lines                    611  274   56   941        567  134   10   711            386  302   64   752           208  207  127   542         428  309   75   812
+no_indent                         628  294   79  1001        619  225   24   868            365  276   58   699           243  233  135   611         482  348   77   907
+
+-- share of reversals removed by keeping the top k% baseline |c| (pct), strict
+model                     Gemma-3-12B       Gemma4-12B       InternVL3.5-8B       Qwen2.5-VL-7B       Qwen3-VL-8B      
+keep_top_pct                       50    75         50    75             50    75            50    75          50    75
+contrast                                                                                                               
+friendly_light/20px/60col        67.2  15.9       75.7  34.1           64.1  31.5          88.0  48.0        66.9  26.0
+friendly_light/20px/80col        91.3  37.7       97.4  55.3          100.0  58.3         100.0  75.0        97.4  41.0
+friendly_light/24px/60col        68.8  21.3       75.0  35.1           63.2  31.6          90.9  45.5        63.8  23.6
+friendly_light/24px/80col        86.2  40.0       94.4  59.3          100.0  63.2          91.7  58.3        76.6  39.1
+gaussian_sigma_1                 86.7  44.0      100.0  79.3          100.0  57.1          85.7  42.9        84.8  45.5
+gaussian_sigma_2                 62.9  24.3       98.1  62.3           86.0  48.0         100.0  50.0        72.4  33.3
+gaussian_sigma_4                 48.4  12.1       71.0  28.0           46.4   9.8          46.7   9.5        52.7  14.7
+mono_light/20px/60col            69.4  17.6       71.2  30.5           58.2  23.6          92.3  42.3        66.3  25.5
+mono_light/20px/80col            90.6  36.5       96.7  62.3          100.0  41.2         100.0  75.0        94.3  45.7
+mono_light/24px/60col            67.5  19.2       70.5  29.8           69.2  25.3         100.0  50.0        60.7  22.1
+mono_light/24px/80col            90.1  42.3       96.0  53.3          100.0  50.0          91.7  41.7        73.1  32.8
+monokai_dark/20px/60col          67.9  18.9       79.2  35.0           68.4  29.6          91.3  34.8        68.9  26.7
+monokai_dark/24px/60col          66.0  18.1       73.9  30.3           65.8  26.6         100.0  55.0        66.1  26.6
+monokai_dark/24px/80col          85.0  40.0      100.0  70.6           91.7  58.3          94.1  58.8        80.4  41.2
+no_blank_lines                   74.8  30.1       95.9  56.2           84.6  51.3          72.7  54.5        89.4  45.5
+no_indent                        75.0  27.5       87.9  41.9           88.6  42.9          92.9  64.3        84.4  29.9
+
+-- rubric-named minus rubric-irrelevant reversal/flip rate by stratum (pp), strict
+         model   measure stratum  named_count  named_den  irrelevant_count  irrelevant_den  diff_pp   lo_pp   hi_pp  holm_p  primary
+ Qwen2.5-VL-7B reversals     low           35        257                18             246   6.3016 -2.5049 15.6058  0.3200    False
+ Qwen2.5-VL-7B reversals     mid           13       1096                 7            1173   0.5894 -0.5440  1.9532  0.3186    False
+ Qwen2.5-VL-7B reversals    high            0       2413                 0            2517   0.0000  0.0000  0.0000  1.0000    False
+ Qwen2.5-VL-7B reversals     all           48       3766                25            3936   0.6394 -0.0553  1.4518  0.0734    False
+ Qwen2.5-VL-7B     flips     low          760       6396               783            6396  -0.3596 -2.0399  1.3049  0.6805    False
+ Qwen2.5-VL-7B     flips     mid          690       5358               655            5358   0.6532 -1.2562  2.5220  0.5161    False
+ Qwen2.5-VL-7B     flips    high          395       5874               308            5874   1.4811  0.0571  2.9512  0.0418    False
+ Qwen2.5-VL-7B     flips     all         1845      17628              1746           17628   0.5616 -0.4579  1.5630  0.2778    False
+    Gemma4-12B reversals     low          258       1179               111            1112  11.9009  6.8718 16.8509  0.0010    False
+    Gemma4-12B reversals     mid          140       2470                22            2673   4.8450  3.0733  6.8464  0.0010    False
+    Gemma4-12B reversals    high           25       2815                 0            2911   0.8881  0.3276  1.6491  0.0010    False
+    Gemma4-12B reversals     all          423       6464               133            6696   4.5577  3.2778  5.9102  0.0010    False
+    Gemma4-12B     flips     low         1935       5834              1553            5855   6.6433  3.8098  9.4381  0.0010    False
+    Gemma4-12B     flips     mid          664       5744               249            5771   7.2452  5.1443  9.4418  0.0010    False
+    Gemma4-12B     flips    high          134       5830                 7            5853   2.1789  1.3025  3.2604  0.0010    False
+    Gemma4-12B     flips     all         2733      17408              1809           17479   5.3501  4.0424  6.6790  0.0010    False
+InternVL3.5-8B reversals     low           91        424                42             469  12.5070  4.2906 21.2625  0.0104    False
+InternVL3.5-8B reversals     mid           68       1728                11            2056   3.4002  1.6447  5.4520  0.0010    False
+InternVL3.5-8B reversals    high           13       2588                 0            2779   0.5023  0.1211  1.0789  0.0048    False
+InternVL3.5-8B reversals     all          172       4740                53            5304   2.6294  1.5163  3.9096  0.0010    False
+InternVL3.5-8B     flips     low         1221       5988               907            5987   5.2413  2.9927  7.5875  0.0010    False
+InternVL3.5-8B     flips     mid         1036       5928               614            5928   7.1188  4.8754  9.3864  0.0010    False
+InternVL3.5-8B     flips    high          289       5712                73            5712   3.7815  2.4754  5.2558  0.0010    False
+InternVL3.5-8B     flips     all         2546      17628              1594           17627   5.4000  4.1449  6.6655  0.0010    False
+   Gemma-3-12B reversals     low          203        827               159             770   3.8972 -3.0808 10.8449  0.3200    False
+   Gemma-3-12B reversals     mid          171       2212                70            2369   4.7757  2.3418  7.3064  0.0012    False
+   Gemma-3-12B reversals    high           45       2729                 5            2842   1.4730  0.6026  2.6367  0.0024    False
+   Gemma-3-12B reversals     all          419       5768               234            5981   3.3518  1.8669  4.9806  0.0010    False
+   Gemma-3-12B     flips     low         1964       6066              1805            6066   2.6212 -0.1606  5.4280  0.1962    False
+   Gemma-3-12B     flips     mid          991       5730               631            5730   6.2827  3.7623  8.7989  0.0010    False
+   Gemma-3-12B     flips    high          277       5832                84            5832   3.3093  2.0212  4.7671  0.0010    False
+   Gemma-3-12B     flips     all         3232      17628              2520           17628   4.0390  2.5885  5.5402  0.0010    False
+   Qwen3-VL-8B reversals     low          158        645                82             601  10.8522  3.7702 18.1493  0.0104    False
+   Qwen3-VL-8B reversals     mid          121       1810                40            1932   4.6147  2.2481  7.1552  0.0012    False
+   Qwen3-VL-8B reversals    high           25       2620                 3            2802   0.8471  0.2225  1.7114  0.0120    False
+   Qwen3-VL-8B reversals     all          304       5075               125            5335   3.6471  2.2184  5.2202  0.0010    False
+   Qwen3-VL-8B     flips     low         1446       5898              1368            5898   1.3225 -1.0747  3.8568  0.5635    False
+   Qwen3-VL-8B     flips     mid         1110       5898               859            5898   4.2557  1.9579  6.5651  0.0010    False
+   Qwen3-VL-8B     flips    high          346       5832               120            5832   3.8752  2.4370  5.4682  0.0010    False
+   Qwen3-VL-8B     flips     all         2902      17628              2347           17628   3.1484  1.8418  4.4965  0.0010    False
+
+-- anchor reproduction (3,000 presented pairs, recorded 'margin' field, lenient, joint-accepted terciles)
+         model                  contrast                rule  n_pairs margin_field  reversals  rev_low  rev_mid  rev_high
+ Qwen2.5-VL-7B   monokai_dark/20px/60col value_cut_ties_down     3000       margin         24       24        0         0
+ Qwen2.5-VL-7B   monokai_dark/20px/60col   value_cut_ties_up     3000       margin         24       24        0         0
+ Qwen2.5-VL-7B   monokai_dark/20px/60col          rank_first     3000       margin         24       24        0         0
+ Qwen2.5-VL-7B friendly_light/20px/80col value_cut_ties_down     3000       margin          4        4        0         0
+ Qwen2.5-VL-7B friendly_light/20px/80col   value_cut_ties_up     3000       margin          4        4        0         0
+ Qwen2.5-VL-7B friendly_light/20px/80col          rank_first     3000       margin          4        4        0         0
+    Gemma4-12B   monokai_dark/20px/60col value_cut_ties_down     3000       margin        242      181       37        24
+    Gemma4-12B   monokai_dark/20px/60col   value_cut_ties_up     3000       margin        242      180       38        24
+    Gemma4-12B   monokai_dark/20px/60col          rank_first     3000       margin        242      181       37        24
+    Gemma4-12B friendly_light/20px/80col value_cut_ties_down     3000       margin         42       41        1         0
+    Gemma4-12B friendly_light/20px/80col   value_cut_ties_up     3000       margin         42       41        1         0
+    Gemma4-12B friendly_light/20px/80col          rank_first     3000       margin         42       41        1         0
+InternVL3.5-8B   monokai_dark/20px/60col value_cut_ties_down     3000       margin        101       81       19         1
+InternVL3.5-8B   monokai_dark/20px/60col   value_cut_ties_up     3000       margin        101       77       23         1
+InternVL3.5-8B   monokai_dark/20px/60col          rank_first     3000       margin        101       79       21         1
+InternVL3.5-8B friendly_light/20px/80col value_cut_ties_down     3000       margin         13       13        0         0
+InternVL3.5-8B friendly_light/20px/80col   value_cut_ties_up     3000       margin         13       13        0         0
+InternVL3.5-8B friendly_light/20px/80col          rank_first     3000       margin         13       13        0         0
+   Gemma-3-12B   monokai_dark/20px/60col value_cut_ties_down     3000       margin        200      148       39        13
+   Gemma-3-12B   monokai_dark/20px/60col   value_cut_ties_up     3000       margin        200      142       42        16
+   Gemma-3-12B   monokai_dark/20px/60col          rank_first     3000       margin        200      146       40        14
+   Gemma-3-12B friendly_light/20px/80col value_cut_ties_down     3000       margin         70       67        3         0
+   Gemma-3-12B friendly_light/20px/80col   value_cut_ties_up     3000       margin         70       65        5         0
+   Gemma-3-12B friendly_light/20px/80col          rank_first     3000       margin         70       67        3         0
+   Qwen3-VL-8B   monokai_dark/20px/60col value_cut_ties_down     3000       margin        169      126       29        14
+   Qwen3-VL-8B   monokai_dark/20px/60col   value_cut_ties_up     3000       margin        169      126       29        14
+   Qwen3-VL-8B   monokai_dark/20px/60col          rank_first     3000       margin        169      126       29        14
+   Qwen3-VL-8B friendly_light/20px/80col value_cut_ties_down     3000       margin         41       41        0         0
+   Qwen3-VL-8B friendly_light/20px/80col   value_cut_ties_up     3000       margin         41       41        0         0
+   Qwen3-VL-8B friendly_light/20px/80col          rank_first     3000       margin         41       41        0         0
+E14_A03_OK

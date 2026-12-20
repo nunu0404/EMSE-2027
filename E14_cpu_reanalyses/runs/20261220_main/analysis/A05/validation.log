@@ -1,0 +1,142 @@
+Part 1 check vs E7 analysis_dornfix/delta_vs_baseline.csv (dS=-dCov, dE, dD; point, lower bound, Holm p): 1920 rows, max abs deviation 2.02e-14
+Part 2 check: InternVL3.5 transitions vs E9X analysis_dornfix/transitions.csv: 189 of 189 rows matched, max abs deviation 3.33e-16
+
+== sigma=4 vs baseline, equal-weight language mean (pp) ==
+         model  parser  D_base  D_sigma4  dD_pp   dD_lo  dD_hi  dD_holm_p   dE_pp   dE_lo   dE_hi  dE_holm_p  dCov_pp   dK_pp   dK_lo  dK_hi  dK_holm_p  dE_coverage_term_pp  dE_accuracy_term_pp  coverage_share_of_dE  net_correct_change  net_via_deferral  net_via_wrong  f1_base  f1_sigma4    df1  df1_lo  df1_hi
+ Qwen2.5-VL-7B  strict  67.818    64.208 -3.610  -7.951  0.754      1.000  -8.651 -13.232  -4.013      0.003   -9.688  -3.569  -9.754  2.499      1.000               -7.010               -1.641                 0.810                -250              -223            -27      NaN        NaN    NaN     NaN     NaN
+ Qwen2.5-VL-7B lenient  67.818    64.208 -3.610  -7.951  0.754      1.000  -8.651 -13.232  -4.013      0.003   -9.688  -3.569  -9.754  2.499      1.000               -7.010               -1.641                 0.810                -250              -223            -27      NaN        NaN    NaN     NaN     NaN
+    Gemma4-12B  strict  67.924    66.218 -1.706  -5.432  1.907      1.000  -2.704  -6.488   0.928      1.000   -3.099  -0.612  -4.531  3.230      1.000               -2.202               -0.501                 0.815                 -78               -73             -5    0.913      0.593 -0.320  -0.341  -0.298
+    Gemma4-12B lenient  67.924    66.218 -1.706  -5.432  1.907      1.000  -2.326  -6.131   1.381      1.000   -2.212  -0.904  -4.874  2.972      1.000               -1.584               -0.741                 0.681                 -67               -60             -7    0.913      0.593 -0.320  -0.341  -0.298
+   Gemma-3-12B  strict  63.411    63.578  0.166  -4.643  5.052      1.000  -6.690 -11.995  -1.430      0.234  -11.298   1.128  -4.824  7.055      1.000               -7.616                0.925                 1.138                -190              -177            -13      NaN        NaN    NaN     NaN     NaN
+   Gemma-3-12B lenient  63.411    63.578  0.166  -4.643  5.052      1.000  -6.690 -11.995  -1.430      0.234  -11.298   1.128  -4.824  7.055      1.000               -7.616                0.925                 1.138                -190              -177            -13      NaN        NaN    NaN     NaN     NaN
+   Qwen3-VL-8B  strict  61.516    63.101  1.585  -2.631  5.702      1.000  -5.570  -9.996  -1.360      0.160   -9.656   0.960  -4.223  5.981      1.000               -6.352                0.781                 1.140                -157              -142            -15      NaN        NaN    NaN     NaN     NaN
+   Qwen3-VL-8B lenient  61.516    63.101  1.585  -2.631  5.702      1.000  -5.570  -9.996  -1.360      0.160   -9.656   0.960  -4.223  5.981      1.000               -6.352                0.781                 1.140                -157              -142            -15      NaN        NaN    NaN     NaN     NaN
+InternVL3.5-8B  strict  65.694    55.708 -9.987 -14.647 -5.151      0.003 -21.652 -26.338 -16.904      0.003  -24.584 -11.118 -17.506 -4.582      0.016              -15.670               -5.983                 0.724                -638              -568            -70    0.960      0.177 -0.782  -0.795  -0.770
+InternVL3.5-8B lenient  65.694    55.708 -9.987 -14.647 -5.151      0.003 -21.652 -26.338 -16.904      0.003  -24.584 -11.118 -17.506 -4.582      0.016              -15.670               -5.983                 0.724                -638              -568            -70    0.960      0.177 -0.782  -0.795  -0.770
+
+== yield change at all 16 contrasts, strict, language mean: dE, coverage term, accuracy term (pp), Holm p of dE ==
+model                               Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+condition                                                                                              
+friendly_light__fs20__wrap60__lnon          0.6         1.4            -4.6           -1.4         -2.5
+friendly_light__fs20__wrap80__lnon         -0.3        -0.2             0.8           -1.8         -0.5
+friendly_light__fs24__wrap60__lnon          1.6         0.8            -5.3           -0.8         -2.1
+friendly_light__fs24__wrap80__lnon          0.3         0.4            -0.3            4.0          1.7
+gaussian_sigma_1                            0.4         0.2             0.3            0.1         -0.3
+gaussian_sigma_2                            1.6         0.1            -1.5           -1.3         -1.1
+gaussian_sigma_4                           -6.7        -2.7           -21.7           -8.7         -5.6
+mono_light__fs20__wrap60__lnon             -0.0         0.5            -6.4           -2.1         -2.0
+mono_light__fs20__wrap80__lnon              0.4         0.8            -0.1           -2.5         -0.6
+mono_light__fs24__wrap60__lnon             -0.2         0.6            -6.1           -2.9         -3.6
+mono_light__fs24__wrap80__lnon              1.7         0.2            -1.1            3.5          1.2
+monokai_dark__fs20__wrap60__lnon           -0.3         0.4            -6.5            1.5         -2.2
+monokai_dark__fs24__wrap60__lnon            0.3         0.9            -5.2            0.4         -0.3
+monokai_dark__fs24__wrap80__lnon           -0.5        -0.2             0.1            6.9          1.3
+no_blank_lines                             -0.0        -0.8            -4.2           -3.4         -2.5
+no_indent                                  -0.8        -1.1            -2.3           -1.1         -1.2
+model                               Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+condition                                                                                              
+friendly_light__fs20__wrap60__lnon         -0.8         0.8            -6.2           -2.3         -4.4
+friendly_light__fs20__wrap80__lnon         -0.2        -0.0            -0.2           -1.9         -1.3
+friendly_light__fs24__wrap60__lnon         -1.7        -0.1            -7.7           -0.3         -2.6
+friendly_light__fs24__wrap80__lnon         -0.4        -0.0            -1.0            4.8          1.1
+gaussian_sigma_1                           -1.3        -0.2             0.7           -0.2          0.4
+gaussian_sigma_2                           -0.7        -0.2            -0.5           -1.3         -1.2
+gaussian_sigma_4                           -7.6        -2.2           -15.7           -7.0         -6.4
+mono_light__fs20__wrap60__lnon             -1.0         0.0            -7.2           -3.5         -3.2
+mono_light__fs20__wrap80__lnon             -0.2         0.3            -1.3           -3.0         -1.2
+mono_light__fs24__wrap60__lnon             -0.8        -0.5            -8.0           -3.4         -3.9
+mono_light__fs24__wrap80__lnon             -0.2         0.5            -2.2            4.4         -0.0
+monokai_dark__fs20__wrap60__lnon           -1.8        -0.1            -6.7            1.3         -2.9
+monokai_dark__fs24__wrap60__lnon           -1.7         0.7            -6.2            0.9         -1.4
+monokai_dark__fs24__wrap80__lnon           -1.6        -0.8             0.2            7.7          1.2
+no_blank_lines                             -1.0        -0.3            -3.5           -3.3         -2.9
+no_indent                                  -1.7        -1.2            -2.5           -1.6         -1.4
+model                               Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+condition                                                                                              
+friendly_light__fs20__wrap60__lnon          1.4         0.6             1.6            0.9          2.0
+friendly_light__fs20__wrap80__lnon         -0.1        -0.2             1.0            0.1          0.8
+friendly_light__fs24__wrap60__lnon          3.2         0.8             2.4           -0.5          0.6
+friendly_light__fs24__wrap80__lnon          0.7         0.5             0.6           -0.8          0.6
+gaussian_sigma_1                            1.7         0.3            -0.4            0.4         -0.7
+gaussian_sigma_2                            2.3         0.2            -1.0           -0.0          0.1
+gaussian_sigma_4                            0.9        -0.5            -6.0           -1.6          0.8
+mono_light__fs20__wrap60__lnon              1.0         0.5             0.9            1.4          1.2
+mono_light__fs20__wrap80__lnon              0.6         0.5             1.2            0.5          0.6
+mono_light__fs24__wrap60__lnon              0.5         1.1             2.0            0.5          0.2
+mono_light__fs24__wrap80__lnon              1.9        -0.3             1.1           -0.8          1.3
+monokai_dark__fs20__wrap60__lnon            1.5         0.4             0.1            0.2          0.7
+monokai_dark__fs24__wrap60__lnon            1.9         0.2             1.0           -0.5          1.1
+monokai_dark__fs24__wrap80__lnon            1.1         0.5            -0.1           -0.8          0.1
+no_blank_lines                              1.0        -0.5            -0.8           -0.1          0.4
+no_indent                                   0.9         0.1             0.2            0.5          0.2
+model                               Gemma-3-12B  Gemma4-12B  InternVL3.5-8B  Qwen2.5-VL-7B  Qwen3-VL-8B
+condition                                                                                              
+friendly_light__fs20__wrap60__lnon        1.000         1.0           0.095          1.000         1.00
+friendly_light__fs20__wrap80__lnon        1.000         1.0           1.000          1.000         1.00
+friendly_light__fs24__wrap60__lnon        1.000         1.0           0.026          1.000         1.00
+friendly_light__fs24__wrap80__lnon        1.000         1.0           1.000          0.020         1.00
+gaussian_sigma_1                          1.000         1.0           1.000          1.000         1.00
+gaussian_sigma_2                          1.000         1.0           1.000          1.000         1.00
+gaussian_sigma_4                          0.234         1.0           0.003          0.003         0.16
+mono_light__fs20__wrap60__lnon            1.000         1.0           0.011          1.000         1.00
+mono_light__fs20__wrap80__lnon            1.000         1.0           1.000          0.332         1.00
+mono_light__fs24__wrap60__lnon            1.000         1.0           0.018          0.584         1.00
+mono_light__fs24__wrap80__lnon            1.000         1.0           1.000          0.057         1.00
+monokai_dark__fs20__wrap60__lnon          1.000         1.0           0.006          1.000         1.00
+monokai_dark__fs24__wrap60__lnon          1.000         1.0           0.033          1.000         1.00
+monokai_dark__fs24__wrap80__lnon          1.000         1.0           1.000          0.003         1.00
+no_blank_lines                            1.000         1.0           0.036          0.132         1.00
+no_indent                                 1.000         1.0           0.720          1.000         1.00
+
+== legibility link, lenient, baseline -> sigma 4 ==
+                   verdicts  pairs  accepted_base  accepted_sigma4  correct_base  correct_sigma4  both_accepted  both_accepted_reversed  newly_deferred  newly_accepted
+    Gemma4-12B (grid 48 GB)   2938           2488             2425          1744            1677           2103                     287             385             322
+     Gemma4-12B (24 GB run)   2938           2489             2422          1749            1675           2095                     292             394             327
+InternVL3.5-8B (grid 48 GB)   2938           2018             1291          1407             769           1007                     194            1011             284
+                   verdicts  to_sigma_px                     group  n_pairs  min_f1_baseline  min_f1_blurred  delta_min_f1     lo     hi  delta_mean_f1  lo_mean  hi_mean
+    Gemma4-12B (grid 48 GB)            4 both_accepted_same_choice     1816            0.857           0.475        -0.382 -0.417 -0.346         -0.309   -0.334   -0.286
+    Gemma4-12B (grid 48 GB)            4    both_accepted_reversed      287            0.880           0.476        -0.405 -0.458 -0.346         -0.336   -0.379   -0.294
+    Gemma4-12B (grid 48 GB)            4            newly_accepted      322            0.883           0.469        -0.414 -0.467 -0.359         -0.340   -0.376   -0.301
+    Gemma4-12B (grid 48 GB)            4            newly_deferred      385            0.876           0.503        -0.373 -0.421 -0.326         -0.314   -0.352   -0.280
+    Gemma4-12B (grid 48 GB)            4            never_accepted      128            0.897           0.502        -0.395 -0.465 -0.326         -0.327   -0.383   -0.274
+     Gemma4-12B (24 GB run)            4 both_accepted_same_choice     1803            0.856           0.476        -0.380 -0.416 -0.345         -0.308   -0.332   -0.284
+     Gemma4-12B (24 GB run)            4    both_accepted_reversed      292            0.883           0.477        -0.406 -0.460 -0.349         -0.336   -0.377   -0.294
+     Gemma4-12B (24 GB run)            4            newly_accepted      327            0.884           0.460        -0.424 -0.474 -0.371         -0.347   -0.380   -0.310
+     Gemma4-12B (24 GB run)            4            newly_deferred      394            0.881           0.499        -0.381 -0.430 -0.335         -0.322   -0.359   -0.288
+     Gemma4-12B (24 GB run)            4            never_accepted      122            0.900           0.530        -0.370 -0.442 -0.299         -0.306   -0.364   -0.252
+InternVL3.5-8B (grid 48 GB)            4 both_accepted_same_choice      813            0.932           0.115        -0.817 -0.841 -0.789         -0.772   -0.793   -0.749
+InternVL3.5-8B (grid 48 GB)            4    both_accepted_reversed      194            0.903           0.098        -0.805 -0.867 -0.713         -0.772   -0.810   -0.721
+InternVL3.5-8B (grid 48 GB)            4            newly_accepted      284            0.942           0.127        -0.815 -0.840 -0.788         -0.778   -0.800   -0.754
+InternVL3.5-8B (grid 48 GB)            4            newly_deferred     1011            0.933           0.114        -0.818 -0.837 -0.799         -0.784   -0.798   -0.770
+InternVL3.5-8B (grid 48 GB)            4            never_accepted      636            0.946           0.114        -0.832 -0.854 -0.808         -0.789   -0.807   -0.771
+                   verdicts  to_sigma_px state_baseline state_blurred  n_pairs  n_with_f1  min_f1_baseline  min_f1_blurred  delta_min_f1  delta_min_lo  delta_min_hi  delta_mean_f1  delta_mean_lo  delta_mean_hi
+    Gemma4-12B (grid 48 GB)            4        correct       correct     1358       1358            0.850           0.466        -0.384        -0.423        -0.347         -0.311         -0.336         -0.286
+    Gemma4-12B (grid 48 GB)            4        correct         wrong      147        147            0.865           0.446        -0.419        -0.487        -0.344         -0.347         -0.397         -0.293
+    Gemma4-12B (grid 48 GB)            4        correct      deferred      239        239            0.878           0.491        -0.388        -0.440        -0.336         -0.327         -0.368         -0.289
+    Gemma4-12B (grid 48 GB)            4          wrong       correct      140        140            0.900           0.516        -0.384        -0.458        -0.298         -0.320         -0.375         -0.263
+    Gemma4-12B (grid 48 GB)            4          wrong         wrong      458        458            0.879           0.503        -0.376        -0.424        -0.323         -0.308         -0.341         -0.273
+    Gemma4-12B (grid 48 GB)            4          wrong      deferred      146        146            0.872           0.522        -0.351        -0.430        -0.275         -0.294         -0.350         -0.245
+    Gemma4-12B (grid 48 GB)            4       deferred       correct      179        179            0.896           0.473        -0.423        -0.493        -0.353         -0.336         -0.384         -0.291
+    Gemma4-12B (grid 48 GB)            4       deferred         wrong      143        143            0.870           0.468        -0.402        -0.469        -0.333         -0.340         -0.390         -0.291
+    Gemma4-12B (grid 48 GB)            4       deferred      deferred      128        128            0.897           0.502        -0.395        -0.465        -0.326         -0.327         -0.383         -0.274
+     Gemma4-12B (24 GB run)            4        correct       correct     1357       1357            0.849           0.465        -0.384        -0.422        -0.347         -0.310         -0.336         -0.286
+     Gemma4-12B (24 GB run)            4        correct         wrong      140        140            0.867           0.443        -0.424        -0.499        -0.340         -0.351         -0.403         -0.295
+     Gemma4-12B (24 GB run)            4        correct      deferred      252        252            0.880           0.493        -0.387        -0.441        -0.335         -0.329         -0.371         -0.290
+     Gemma4-12B (24 GB run)            4          wrong       correct      152        152            0.899           0.513        -0.386        -0.453        -0.307         -0.317         -0.368         -0.263
+     Gemma4-12B (24 GB run)            4          wrong         wrong      446        446            0.879           0.510        -0.369        -0.417        -0.315         -0.302         -0.337         -0.266
+     Gemma4-12B (24 GB run)            4          wrong      deferred      142        142            0.882           0.510        -0.372        -0.450        -0.293         -0.309         -0.363         -0.260
+     Gemma4-12B (24 GB run)            4       deferred       correct      166        166            0.901           0.473        -0.427        -0.492        -0.359         -0.342         -0.382         -0.299
+     Gemma4-12B (24 GB run)            4       deferred         wrong      161        161            0.868           0.450        -0.418        -0.486        -0.353         -0.349         -0.397         -0.301
+     Gemma4-12B (24 GB run)            4       deferred      deferred      122        122            0.900           0.530        -0.370        -0.442        -0.299         -0.306         -0.364         -0.252
+InternVL3.5-8B (grid 48 GB)            4        correct       correct      562        562            0.935           0.125        -0.810        -0.834        -0.781         -0.764         -0.786         -0.739
+InternVL3.5-8B (grid 48 GB)            4        correct         wrong      132        132            0.876           0.101        -0.776        -0.865        -0.659         -0.752         -0.806         -0.690
+InternVL3.5-8B (grid 48 GB)            4        correct      deferred      713        713            0.928           0.114        -0.814        -0.836        -0.790         -0.779         -0.795         -0.764
+InternVL3.5-8B (grid 48 GB)            4          wrong       correct       62         62            0.955           0.089        -0.866        -0.901        -0.805         -0.811         -0.847         -0.772
+InternVL3.5-8B (grid 48 GB)            4          wrong         wrong      251        251            0.923           0.095        -0.828        -0.861        -0.781         -0.786         -0.812         -0.754
+InternVL3.5-8B (grid 48 GB)            4          wrong      deferred      298        298            0.941           0.113        -0.828        -0.852        -0.803         -0.796         -0.817         -0.774
+InternVL3.5-8B (grid 48 GB)            4       deferred       correct      145        145            0.945           0.134        -0.810        -0.844        -0.775         -0.774         -0.803         -0.746
+InternVL3.5-8B (grid 48 GB)            4       deferred         wrong      139        139            0.941           0.124        -0.816        -0.852        -0.780         -0.776         -0.809         -0.741
+InternVL3.5-8B (grid 48 GB)            4       deferred      deferred      636        636            0.946           0.114        -0.832        -0.854        -0.808         -0.789         -0.807         -0.771
+
+Not done: the E10 part of A05 (E10 still running; protocol: E10 frozen analysis only).
+E14_A05_OK

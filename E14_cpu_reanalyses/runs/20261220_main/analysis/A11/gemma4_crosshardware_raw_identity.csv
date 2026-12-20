@@ -1,0 +1,3 @@
+scope,calls,identical_raw_output,differ_pct
+"all 102,000 grid calls",102000,98304,3.6235294117647032
+"E13 design presentations, base/wrap60/blur4",5298,5104,3.661759154397881
