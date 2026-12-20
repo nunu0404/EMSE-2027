@@ -3,7 +3,8 @@
 
 Source run (read only): results/prompt_variants/ (Qwen2.5-VL-7B and Gemma4-12B, RQ2 baseline rendering, 1,000 pairs
 per language, both orders; P0 = archived RQ2 baseline calls). Loading, parsing and the pair-level definitions are the
-source code's own (code/analyze_prompt_variants.py, byte copy, imported; its main() is never called, so nothing is
+source code's own (code/analyze_prompt_variants.py, a copy whose two P0 input paths point to the identical
+archived files in original_archive/, imported; its main() is never called, so nothing is
 written to the source folder).
 
 Label rule (E7 dornfix rule): labels_dorn_corrected/rq2_pairs_3000_seed42.csv; the 62 Java pairs with corrected

@@ -83,7 +83,7 @@ def load_calls(raw: Path, key: str, log) -> pd.DataFrame:
     parts, devices, visible, revisions, statuses = [], set(), set(), set(), set()
     for s in SCREENS:
         f = FILES[s]
-        assert sha256(RUN / "calls" / f) == frozen["files"][f]["sha256"], f
+        assert sha256(RUN / "calls" / f) == frozen["files"][f].get("package_sha256", frozen["files"][f]["sha256"]), f  # package copies: image paths relative to the package root
         man = json.load(open(raw / f"{key}__{f[:-6]}.manifest.json"))
         assert man["calls_sha256"] == frozen["files"][f]["sha256"], f
         for x in man["sessions"]:

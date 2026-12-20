@@ -26,7 +26,8 @@
   "files": {
     "pilot.jsonl": {
       "n_calls": 60,
-      "sha256": "7accb855b18957c3713fd8819cdbcb66630d80ab41f45ba5b56f57ba38d5bdb9"
+      "sha256": "7accb855b18957c3713fd8819cdbcb66630d80ab41f45ba5b56f57ba38d5bdb9",
+      "package_sha256": "4736d4bf53b3dc56687603d7d0057b84b086bfd7ff09bb232f1ee7d891660833"
     },
     "c0_original.jsonl": {
       "n_calls": 6000,
@@ -34,11 +35,13 @@
     },
     "c1_mask.jsonl": {
       "n_calls": 6000,
-      "sha256": "6e2dfe65f4498cf3afb9658058b0e81392cf8321e3c62268f7615e218ff81fa6"
+      "sha256": "6e2dfe65f4498cf3afb9658058b0e81392cf8321e3c62268f7615e218ff81fa6",
+      "package_sha256": "7c07a4072f5456aa76dce84595937b2b0459d914e41f3cec5ff0f4b1f92a1983"
     },
     "c2_shuffle.jsonl": {
       "n_calls": 6000,
-      "sha256": "22c68c30bf4898d0eec6d00150f8de816d098316fbddbbd07cd2c3b03e908358"
+      "sha256": "22c68c30bf4898d0eec6d00150f8de816d098316fbddbbd07cd2c3b03e908358",
+      "package_sha256": "26a38edc94d5a4d085e0ed7d6d4d8b4d002fb4211a977d5dbce1518d3b755824"
     }
   },
   "queue": [

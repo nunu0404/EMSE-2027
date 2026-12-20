@@ -36,9 +36,9 @@ LANGUAGES = ["java", "python", "cuda"]
 VARIANTS = ["P3", "P1", "P2"]
 PROMPTS = ["P0"] + VARIANTS
 MODELS = {
-    "qwen25vl7b": ("Qwen2.5-VL-7B", ROOT / "results/grounded_protocol_3lang_20260721/inference/grid/raw/"
+    "qwen25vl7b": ("Qwen2.5-VL-7B", ROOT / "original_archive/results/rq2_reliability/raw_inference/grid/raw/"
                    "Qwen__Qwen2.5-VL-7B-Instruct__image_only__promptB__seed42__full_20260721.jsonl"),
-    "gemma4": ("Gemma4-12B", ROOT / "rq2_eval_reduced/gemma4/raw_calls/gemma4_12b_reduced_raw.jsonl"),
+    "gemma4": ("Gemma4-12B", ROOT / "original_archive/results/rq2_reliability/reduced_grid_3models/gemma4/raw_calls/gemma4_12b_reduced_raw.jsonl"),
 }
 B = 10_000
 SEED = 42
