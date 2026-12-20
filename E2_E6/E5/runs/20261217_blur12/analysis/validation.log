@@ -1,0 +1,55 @@
+qwen: new calls 1200 duplicates 0 missing 0 unexpected 0 error log False | re-used sigma-4 calls 600 | invalid new 0 re-used 0
+gemma4: new calls 1200 duplicates 0 missing 0 unexpected 0 error log False | re-used sigma-4 calls 600 | invalid new 647 re-used 0
+        model            level   n  baseline_consistent_n  changed_consistent_n  order_discordant_n  parse_failure_n  discordant_A_both_n  discordant_B_both_n
+Qwen2.5-VL-7B gaussian_sigma_1 300                     24                    14                 262                0                251.0                 11.0
+Qwen2.5-VL-7B gaussian_sigma_2 300                    157                     4                 139                0                 87.0                 52.0
+Qwen2.5-VL-7B gaussian_sigma_4 300                    291                     0                   9                0                  0.0                  9.0
+   Gemma4-12B gaussian_sigma_1 300                      3                     3                  38              256                 32.0                  6.0
+   Gemma4-12B gaussian_sigma_2 300                     77                     6                  58              159                 25.0                 33.0
+   Gemma4-12B gaussian_sigma_4 300                    288                     0                  12                0                  0.0                 12.0
+model                          Gemma4-12B      Qwen2.5-VL-7B
+original_preferred_pct                                      
+gaussian_sigma_1           1.0 [0.0, 2.6]    8.0 [5.0, 11.3]
+gaussian_sigma_2        25.7 [20.8, 30.8]  52.3 [46.6, 58.0]
+gaussian_sigma_4        96.0 [93.7, 98.0]  97.0 [95.0, 98.7]
+model                        Gemma4-12B      Qwen2.5-VL-7B
+order_discordant_pct                                      
+gaussian_sigma_1       12.7 [9.1, 16.4]  87.3 [83.5, 91.1]
+gaussian_sigma_2      19.3 [15.0, 23.8]  46.3 [40.7, 52.1]
+gaussian_sigma_4         4.0 [2.0, 6.3]     3.0 [1.3, 5.0]
+model                     Gemma4-12B   Qwen2.5-VL-7B
+parse_failure_pct                                   
+gaussian_sigma_1   85.3 [81.4, 89.1]  0.0 [0.0, 0.0]
+gaussian_sigma_2   53.0 [47.5, 58.6]  0.0 [0.0, 0.0]
+gaussian_sigma_4      0.0 [0.0, 0.0]  0.0 [0.0, 0.0]
+model                              Gemma4-12B      Qwen2.5-VL-7B
+net_baseline_preference_pp                                      
+gaussian_sigma_1              0.0 [-1.7, 2.0]    3.3 [-1.0, 7.6]
+gaussian_sigma_2            23.7 [18.3, 29.1]  51.0 [45.0, 57.0]
+gaussian_sigma_4            96.0 [93.7, 98.0]  97.0 [95.0, 98.7]
+        model          contrast                    measure  diff_pp      lo      hi  bootstrap_p  holm_p_within_model
+Qwen2.5-VL-7B sigma_2 - sigma_1 net_baseline_preference_pp   47.667  40.855  54.333        0.000                0.001
+Qwen2.5-VL-7B sigma_2 - sigma_1     original_preferred_pct   44.333  38.000  50.769        0.000                  NaN
+Qwen2.5-VL-7B sigma_2 - sigma_1       order_discordant_pct  -41.000 -48.052 -33.956        0.000                  NaN
+Qwen2.5-VL-7B sigma_2 - sigma_1          parse_failure_pct    0.000   0.000   0.000        1.000                  NaN
+Qwen2.5-VL-7B sigma_4 - sigma_2 net_baseline_preference_pp   46.000  40.000  51.910        0.000                0.001
+Qwen2.5-VL-7B sigma_4 - sigma_2     original_preferred_pct   44.667  38.867  50.372        0.000                  NaN
+Qwen2.5-VL-7B sigma_4 - sigma_2       order_discordant_pct  -43.333 -49.183 -37.485        0.000                  NaN
+Qwen2.5-VL-7B sigma_4 - sigma_2          parse_failure_pct    0.000   0.000   0.000        1.000                  NaN
+Qwen2.5-VL-7B sigma_4 - sigma_1 net_baseline_preference_pp   93.667  89.045  98.026        0.000                0.001
+Qwen2.5-VL-7B sigma_4 - sigma_1     original_preferred_pct   89.000  85.109  92.643        0.000                  NaN
+Qwen2.5-VL-7B sigma_4 - sigma_1       order_discordant_pct  -84.333 -88.629 -79.749        0.000                  NaN
+Qwen2.5-VL-7B sigma_4 - sigma_1          parse_failure_pct    0.000   0.000   0.000        1.000                  NaN
+   Gemma4-12B sigma_2 - sigma_1 net_baseline_preference_pp   23.667  18.360  29.082        0.000                0.001
+   Gemma4-12B sigma_2 - sigma_1     original_preferred_pct   24.667  19.826  29.667        0.000                  NaN
+   Gemma4-12B sigma_2 - sigma_1       order_discordant_pct    6.667   1.380  11.863        0.012                  NaN
+   Gemma4-12B sigma_2 - sigma_1          parse_failure_pct  -32.333 -38.029 -26.751        0.000                  NaN
+   Gemma4-12B sigma_4 - sigma_2 net_baseline_preference_pp   72.333  66.562  78.130        0.000                0.001
+   Gemma4-12B sigma_4 - sigma_2     original_preferred_pct   70.333  64.864  75.721        0.000                  NaN
+   Gemma4-12B sigma_4 - sigma_2       order_discordant_pct  -15.333 -20.032 -10.824        0.000                  NaN
+   Gemma4-12B sigma_4 - sigma_2          parse_failure_pct  -53.000 -58.577 -47.508        0.000                  NaN
+   Gemma4-12B sigma_4 - sigma_1 net_baseline_preference_pp   96.000  93.016  98.680        0.000                0.001
+   Gemma4-12B sigma_4 - sigma_1     original_preferred_pct   95.000  92.255  97.363        0.000                  NaN
+   Gemma4-12B sigma_4 - sigma_1       order_discordant_pct   -8.667 -12.977  -4.599        0.000                  NaN
+   Gemma4-12B sigma_4 - sigma_1          parse_failure_pct  -85.333 -89.091 -81.370        0.000                  NaN
+E5B_OK

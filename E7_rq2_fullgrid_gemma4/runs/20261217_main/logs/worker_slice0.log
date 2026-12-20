@@ -1,0 +1,562 @@
+slice0 free, starting worker 2026-12-17T10:36:59Z
+WORKER slice=<mig-uuid> take=c01__friendly_light__fs20__wrap60__lnon.jsonl 2026-12-17T10:36:59Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c01__friendly_light__fs20__wrap60__lnon.jsonl job= host=<host> 2026-12-17T10:36:59Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<01:15,  8.98it/s]Loading weights:   1%|          | 4/677 [00:00<01:14,  9.09it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:14, 46.44it/s]Loading weights:   5%|▌         | 35/677 [00:00<00:09, 67.32it/s]Loading weights:   7%|▋         | 48/677 [00:00<00:09, 68.31it/s]Loading weights:   9%|▉         | 63/677 [00:01<00:07, 84.99it/s]Loading weights:  11%|█         | 76/677 [00:01<00:06, 89.77it/s]Loading weights:  13%|█▎        | 86/677 [00:01<00:06, 84.61it/s]Loading weights:  14%|█▍        | 95/677 [00:01<00:07, 80.24it/s]Loading weights:  16%|█▌        | 105/677 [00:01<00:06, 82.02it/s]Loading weights:  18%|█▊        | 119/677 [00:01<00:06, 89.61it/s]Loading weights:  19%|█▉        | 132/677 [00:01<00:05, 96.50it/s]Loading weights:  21%|██▏       | 145/677 [00:01<00:05, 102.75it/s]Loading weights:  23%|██▎       | 156/677 [00:02<00:05, 98.51it/s] Loading weights:  25%|██▍       | 166/677 [00:02<00:05, 88.27it/s]Loading weights:  26%|██▌       | 176/677 [00:02<00:07, 68.39it/s]Loading weights:  28%|██▊       | 187/677 [00:02<00:06, 75.99it/s]Loading weights:  30%|██▉       | 200/677 [00:02<00:05, 86.08it/s]Loading weights:  31%|███       | 210/677 [00:02<00:05, 86.18it/s]Loading weights:  32%|███▏      | 220/677 [00:02<00:05, 77.49it/s]Loading weights:  34%|███▍      | 229/677 [00:03<00:06, 67.68it/s]Loading weights:  36%|███▌      | 243/677 [00:03<00:05, 78.89it/s]Loading weights:  37%|███▋      | 252/677 [00:03<00:05, 80.32it/s]Loading weights:  39%|███▊      | 261/677 [00:03<00:05, 77.57it/s]Loading weights:  40%|███▉      | 270/677 [00:03<00:05, 68.70it/s]Loading weights:  42%|████▏     | 282/677 [00:03<00:05, 75.60it/s]Loading weights:  44%|████▍     | 297/677 [00:03<00:04, 86.21it/s]Loading weights:  46%|████▌     | 312/677 [00:04<00:04, 88.00it/s]Loading weights:  48%|████▊     | 326/677 [00:04<00:03, 89.77it/s]Loading weights:  50%|████▉     | 338/677 [00:04<00:03, 88.12it/s]Loading weights:  51%|█████▏    | 347/677 [00:04<00:04, 81.24it/s]Loading weights:  53%|█████▎    | 356/677 [00:04<00:04, 71.58it/s]Loading weights:  54%|█████▍    | 367/677 [00:04<00:04, 76.62it/s]Loading weights:  56%|█████▌    | 380/677 [00:04<00:03, 81.20it/s]Loading weights:  57%|█████▋    | 389/677 [00:05<00:03, 79.89it/s]Loading weights:  59%|█████▉    | 398/677 [00:05<00:03, 71.46it/s]Loading weights:  60%|██████    | 409/677 [00:05<00:03, 73.03it/s]Loading weights:  62%|██████▏   | 417/677 [00:05<00:03, 73.59it/s]Loading weights:  63%|██████▎   | 425/677 [00:05<00:03, 65.75it/s]Loading weights:  64%|██████▍   | 436/677 [00:05<00:03, 71.48it/s]Loading weights:  66%|██████▋   | 449/677 [00:05<00:02, 80.92it/s]Loading weights:  68%|██████▊   | 462/677 [00:05<00:02, 92.92it/s]Loading weights:  70%|███████   | 477/677 [00:06<00:01, 103.69it/s]Loading weights:  72%|███████▏  | 490/677 [00:06<00:01, 101.34it/s]Loading weights:  74%|███████▍  | 503/677 [00:06<00:01, 107.81it/s]Loading weights:  76%|███████▌  | 515/677 [00:06<00:01, 110.37it/s]Loading weights:  78%|███████▊  | 527/677 [00:06<00:01, 101.75it/s]Loading weights:  79%|███████▉  | 538/677 [00:06<00:01, 103.87it/s]Loading weights:  81%|████████  | 549/677 [00:06<00:01, 95.84it/s] Loading weights:  83%|████████▎ | 562/677 [00:06<00:01, 95.95it/s]Loading weights:  85%|████████▍ | 573/677 [00:07<00:01, 98.10it/s]Loading weights:  86%|████████▋ | 585/677 [00:07<00:00, 98.60it/s]Loading weights:  89%|████████▉ | 601/677 [00:07<00:00, 106.14it/s]Loading weights:  90%|█████████ | 612/677 [00:07<00:00, 106.05it/s]Loading weights:  92%|█████████▏| 623/677 [00:07<00:00, 97.75it/s] Loading weights:  94%|█████████▎| 633/677 [00:07<00:00, 95.78it/s]Loading weights:  95%|█████████▌| 645/677 [00:07<00:00, 94.72it/s]Loading weights:  97%|█████████▋| 659/677 [00:07<00:00, 98.44it/s]Loading weights: 100%|██████████| 677/677 [00:07<00:00, 85.42it/s]
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 100/6000 rate=0.794/s eta_min=123.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 200/6000 rate=0.796/s eta_min=121.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 300/6000 rate=0.788/s eta_min=120.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 400/6000 rate=0.778/s eta_min=120.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 500/6000 rate=0.776/s eta_min=118.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 600/6000 rate=0.778/s eta_min=115.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 700/6000 rate=0.780/s eta_min=113.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 800/6000 rate=0.779/s eta_min=111.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 900/6000 rate=0.780/s eta_min=109.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1000/6000 rate=0.779/s eta_min=107.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1100/6000 rate=0.779/s eta_min=104.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1200/6000 rate=0.776/s eta_min=103.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1300/6000 rate=0.778/s eta_min=100.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1400/6000 rate=0.777/s eta_min=98.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1500/6000 rate=0.777/s eta_min=96.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1600/6000 rate=0.777/s eta_min=94.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1700/6000 rate=0.776/s eta_min=92.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1800/6000 rate=0.777/s eta_min=90.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 1900/6000 rate=0.778/s eta_min=87.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2000/6000 rate=0.780/s eta_min=85.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2100/6000 rate=0.780/s eta_min=83.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2200/6000 rate=0.781/s eta_min=81.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2300/6000 rate=0.782/s eta_min=78.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2400/6000 rate=0.783/s eta_min=76.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2500/6000 rate=0.783/s eta_min=74.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2600/6000 rate=0.783/s eta_min=72.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2700/6000 rate=0.783/s eta_min=70.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2800/6000 rate=0.782/s eta_min=68.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 2900/6000 rate=0.781/s eta_min=66.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3000/6000 rate=0.781/s eta_min=64.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3100/6000 rate=0.781/s eta_min=61.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3200/6000 rate=0.782/s eta_min=59.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3300/6000 rate=0.781/s eta_min=57.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3400/6000 rate=0.782/s eta_min=55.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3500/6000 rate=0.782/s eta_min=53.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3600/6000 rate=0.783/s eta_min=51.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3700/6000 rate=0.783/s eta_min=49.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3800/6000 rate=0.783/s eta_min=46.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 3900/6000 rate=0.784/s eta_min=44.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4000/6000 rate=0.785/s eta_min=42.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4100/6000 rate=0.785/s eta_min=40.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4200/6000 rate=0.785/s eta_min=38.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4300/6000 rate=0.782/s eta_min=36.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4400/6000 rate=0.779/s eta_min=34.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4500/6000 rate=0.777/s eta_min=32.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4600/6000 rate=0.775/s eta_min=30.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4700/6000 rate=0.773/s eta_min=28.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4800/6000 rate=0.771/s eta_min=26.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 4900/6000 rate=0.768/s eta_min=23.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5000/6000 rate=0.766/s eta_min=21.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5100/6000 rate=0.764/s eta_min=19.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5200/6000 rate=0.763/s eta_min=17.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5300/6000 rate=0.761/s eta_min=15.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5400/6000 rate=0.759/s eta_min=13.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5500/6000 rate=0.756/s eta_min=11.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5600/6000 rate=0.754/s eta_min=8.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5700/6000 rate=0.752/s eta_min=6.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5800/6000 rate=0.750/s eta_min=4.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 5900/6000 rate=0.748/s eta_min=2.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon 6000/6000 rate=0.746/s eta_min=0.0 peak_mem_mib=23152
+RUN_DONE model=gemma4 calls=c01__friendly_light__fs20__wrap60__lnon written=6000 elapsed_s=8045.5
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c01__friendly_light__fs20__wrap60__lnon.jsonl rc=0 2026-12-17T12:51:25Z
+WORKER slice=<mig-uuid> take=c03__friendly_light__fs24__wrap60__lnon.jsonl 2026-12-17T12:51:25Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c03__friendly_light__fs24__wrap60__lnon.jsonl job= host=<host> 2026-12-17T12:51:25Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 1/677 [00:00<07:54,  1.42it/s]Loading weights:   1%|          | 4/677 [00:00<01:51,  6.03it/s]Loading weights:   3%|▎         | 22/677 [00:00<00:17, 38.46it/s]Loading weights:   5%|▌         | 35/677 [00:01<00:12, 50.93it/s]Loading weights:   7%|▋         | 49/677 [00:01<00:09, 67.21it/s]Loading weights:   9%|▊         | 59/677 [00:01<00:09, 62.24it/s]Loading weights:  11%|█▏        | 77/677 [00:01<00:07, 84.79it/s]Loading weights:  13%|█▎        | 88/677 [00:01<00:07, 74.30it/s]Loading weights:  14%|█▍        | 98/677 [00:01<00:08, 67.48it/s]Loading weights:  17%|█▋        | 118/677 [00:02<00:06, 88.73it/s]Loading weights:  19%|█▉        | 131/677 [00:02<00:05, 95.38it/s]Loading weights:  21%|██        | 142/677 [00:02<00:06, 86.25it/s]Loading weights:  22%|██▏       | 152/677 [00:02<00:06, 79.64it/s]Loading weights:  24%|██▍       | 161/677 [00:02<00:06, 75.08it/s]Loading weights:  25%|██▌       | 172/677 [00:02<00:06, 80.72it/s]Loading weights:  27%|██▋       | 185/677 [00:02<00:05, 86.16it/s]Loading weights:  29%|██▊       | 194/677 [00:02<00:06, 79.52it/s]Loading weights:  30%|██▉       | 203/677 [00:03<00:06, 74.78it/s]Loading weights:  31%|███       | 211/677 [00:03<00:06, 71.22it/s]Loading weights:  34%|███▍      | 230/677 [00:03<00:04, 92.61it/s]Loading weights:  36%|███▌      | 244/677 [00:03<00:04, 95.12it/s]Loading weights:  38%|███▊      | 256/677 [00:03<00:04, 96.45it/s]Loading weights:  40%|███▉      | 269/677 [00:03<00:04, 99.54it/s]Loading weights:  41%|████▏     | 280/677 [00:03<00:03, 101.90it/s]Loading weights:  43%|████▎     | 291/677 [00:03<00:04, 95.20it/s] Loading weights:  44%|████▍     | 301/677 [00:04<00:04, 83.65it/s]Loading weights:  46%|████▌     | 311/677 [00:04<00:04, 85.52it/s]Loading weights:  47%|████▋     | 320/677 [00:04<00:04, 81.52it/s]Loading weights:  49%|████▊     | 329/677 [00:04<00:04, 77.67it/s]Loading weights:  50%|█████     | 339/677 [00:04<00:04, 76.09it/s]Loading weights:  51%|█████▏    | 348/677 [00:04<00:04, 79.22it/s]Loading weights:  53%|█████▎    | 358/677 [00:04<00:03, 82.64it/s]Loading weights:  54%|█████▍    | 367/677 [00:04<00:03, 78.64it/s]Loading weights:  55%|█████▌    | 375/677 [00:05<00:04, 75.11it/s]Loading weights:  57%|█████▋    | 388/677 [00:05<00:03, 83.83it/s]Loading weights:  61%|██████    | 410/677 [00:05<00:02, 109.02it/s]Loading weights:  62%|██████▏   | 421/677 [00:05<00:02, 107.78it/s]Loading weights:  64%|██████▍   | 432/677 [00:05<00:02, 96.39it/s] Loading weights:  66%|██████▌   | 446/677 [00:05<00:02, 99.98it/s]Loading weights:  68%|██████▊   | 463/677 [00:05<00:02, 91.10it/s]Loading weights:  70%|███████   | 477/677 [00:06<00:02, 94.22it/s]Loading weights:  72%|███████▏  | 487/677 [00:06<00:02, 91.34it/s]Loading weights:  73%|███████▎  | 497/677 [00:06<00:02, 85.24it/s]Loading weights:  75%|███████▍  | 506/677 [00:06<00:02, 69.94it/s]Loading weights:  77%|███████▋  | 519/677 [00:06<00:02, 71.01it/s]Loading weights:  78%|███████▊  | 527/677 [00:06<00:02, 68.72it/s]Loading weights:  79%|███████▉  | 535/677 [00:07<00:02, 67.32it/s]Loading weights:  80%|████████  | 543/677 [00:07<00:02, 62.94it/s]Loading weights:  82%|████████▏ | 557/677 [00:07<00:01, 72.31it/s]Loading weights:  85%|████████▍ | 575/677 [00:07<00:01, 81.35it/s]Loading weights:  87%|████████▋ | 587/677 [00:07<00:01, 88.45it/s]Loading weights:  88%|████████▊ | 597/677 [00:07<00:00, 84.85it/s]Loading weights:  90%|████████▉ | 606/677 [00:07<00:00, 77.48it/s]Loading weights:  91%|█████████ | 616/677 [00:08<00:00, 76.66it/s]Loading weights:  92%|█████████▏| 624/677 [00:08<00:00, 75.98it/s]Loading weights:  93%|█████████▎| 632/677 [00:08<00:00, 63.76it/s]Loading weights:  95%|█████████▌| 644/677 [00:08<00:00, 74.33it/s]Loading weights:  97%|█████████▋| 657/677 [00:08<00:00, 84.05it/s]Loading weights:  98%|█████████▊| 666/677 [00:08<00:00, 76.04it/s]Loading weights: 100%|██████████| 677/677 [00:08<00:00, 77.91it/s]
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 100/6000 rate=0.732/s eta_min=134.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 200/6000 rate=0.753/s eta_min=128.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 300/6000 rate=0.772/s eta_min=123.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 400/6000 rate=0.790/s eta_min=118.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 500/6000 rate=0.800/s eta_min=114.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 600/6000 rate=0.805/s eta_min=111.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 700/6000 rate=0.806/s eta_min=109.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 800/6000 rate=0.810/s eta_min=106.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 900/6000 rate=0.817/s eta_min=104.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1000/6000 rate=0.819/s eta_min=101.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1100/6000 rate=0.820/s eta_min=99.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1200/6000 rate=0.819/s eta_min=97.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1300/6000 rate=0.820/s eta_min=95.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1400/6000 rate=0.823/s eta_min=93.2 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1500/6000 rate=0.825/s eta_min=90.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1600/6000 rate=0.828/s eta_min=88.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1700/6000 rate=0.828/s eta_min=86.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1800/6000 rate=0.828/s eta_min=84.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 1900/6000 rate=0.828/s eta_min=82.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2000/6000 rate=0.828/s eta_min=80.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2100/6000 rate=0.828/s eta_min=78.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2200/6000 rate=0.828/s eta_min=76.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2300/6000 rate=0.828/s eta_min=74.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2400/6000 rate=0.828/s eta_min=72.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2500/6000 rate=0.828/s eta_min=70.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2600/6000 rate=0.826/s eta_min=68.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2700/6000 rate=0.824/s eta_min=66.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2800/6000 rate=0.822/s eta_min=64.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 2900/6000 rate=0.821/s eta_min=62.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3000/6000 rate=0.821/s eta_min=60.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3100/6000 rate=0.821/s eta_min=58.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3200/6000 rate=0.821/s eta_min=56.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3300/6000 rate=0.821/s eta_min=54.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3400/6000 rate=0.821/s eta_min=52.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3500/6000 rate=0.821/s eta_min=50.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3600/6000 rate=0.822/s eta_min=48.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3700/6000 rate=0.822/s eta_min=46.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3800/6000 rate=0.823/s eta_min=44.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 3900/6000 rate=0.823/s eta_min=42.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4000/6000 rate=0.823/s eta_min=40.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4100/6000 rate=0.823/s eta_min=38.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4200/6000 rate=0.823/s eta_min=36.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4300/6000 rate=0.823/s eta_min=34.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4400/6000 rate=0.823/s eta_min=32.4 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4500/6000 rate=0.822/s eta_min=30.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4600/6000 rate=0.822/s eta_min=28.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4700/6000 rate=0.821/s eta_min=26.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4800/6000 rate=0.821/s eta_min=24.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 4900/6000 rate=0.821/s eta_min=22.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5000/6000 rate=0.821/s eta_min=20.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5100/6000 rate=0.821/s eta_min=18.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5200/6000 rate=0.822/s eta_min=16.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5300/6000 rate=0.822/s eta_min=14.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5400/6000 rate=0.822/s eta_min=12.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5500/6000 rate=0.821/s eta_min=10.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5600/6000 rate=0.821/s eta_min=8.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5700/6000 rate=0.821/s eta_min=6.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5800/6000 rate=0.821/s eta_min=4.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 5900/6000 rate=0.821/s eta_min=2.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon 6000/6000 rate=0.821/s eta_min=0.0 peak_mem_mib=23152
+RUN_DONE model=gemma4 calls=c03__friendly_light__fs24__wrap60__lnon written=6000 elapsed_s=7308.6
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c03__friendly_light__fs24__wrap60__lnon.jsonl rc=0 2026-12-17T14:53:38Z
+WORKER slice=<mig-uuid> take=c05__mono_light__fs24__wrap80__lnon.jsonl 2026-12-17T14:53:38Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c05__mono_light__fs24__wrap80__lnon.jsonl job= host=<host> 2026-12-17T14:53:38Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 1/677 [00:00<05:21,  2.10it/s]Loading weights:   3%|▎         | 20/677 [00:00<00:15, 41.09it/s]Loading weights:   4%|▍         | 28/677 [00:00<00:13, 48.45it/s]Loading weights:   5%|▌         | 36/677 [00:00<00:12, 52.07it/s]Loading weights:   7%|▋         | 49/677 [00:00<00:09, 66.36it/s]Loading weights:   9%|▉         | 61/677 [00:01<00:08, 75.90it/s]Loading weights:  11%|█         | 76/677 [00:01<00:06, 85.99it/s]Loading weights:  13%|█▎        | 86/677 [00:01<00:07, 79.82it/s]Loading weights:  14%|█▍        | 95/677 [00:01<00:07, 76.88it/s]Loading weights:  15%|█▌        | 104/677 [00:01<00:07, 74.63it/s]Loading weights:  18%|█▊        | 119/677 [00:01<00:06, 89.34it/s]Loading weights:  20%|█▉        | 133/677 [00:01<00:05, 97.16it/s]Loading weights:  22%|██▏       | 146/677 [00:02<00:05, 92.03it/s]Loading weights:  23%|██▎       | 159/677 [00:02<00:06, 82.68it/s]Loading weights:  25%|██▌       | 172/677 [00:02<00:05, 92.79it/s]Loading weights:  27%|██▋       | 182/677 [00:02<00:05, 91.82it/s]Loading weights:  28%|██▊       | 192/677 [00:02<00:05, 92.70it/s]Loading weights:  30%|██▉       | 202/677 [00:02<00:05, 94.11it/s]Loading weights:  32%|███▏      | 215/677 [00:02<00:04, 93.02it/s]Loading weights:  33%|███▎      | 225/677 [00:03<00:06, 74.38it/s]Loading weights:  35%|███▍      | 234/677 [00:03<00:05, 77.69it/s]Loading weights:  36%|███▌      | 243/677 [00:03<00:06, 71.29it/s]Loading weights:  37%|███▋      | 251/677 [00:03<00:06, 62.18it/s]Loading weights:  40%|███▉      | 269/677 [00:03<00:04, 84.29it/s]Loading weights:  41%|████      | 279/677 [00:03<00:04, 80.42it/s]Loading weights:  43%|████▎     | 288/677 [00:03<00:05, 73.25it/s]Loading weights:  44%|████▍     | 298/677 [00:04<00:05, 71.66it/s]Loading weights:  46%|████▌     | 312/677 [00:04<00:04, 86.29it/s]Loading weights:  48%|████▊     | 325/677 [00:04<00:03, 95.24it/s]Loading weights:  50%|████▉     | 336/677 [00:04<00:03, 91.44it/s]Loading weights:  51%|█████     | 346/677 [00:04<00:04, 72.79it/s]Loading weights:  52%|█████▏    | 355/677 [00:04<00:04, 65.92it/s]Loading weights:  54%|█████▍    | 367/677 [00:04<00:04, 74.44it/s]Loading weights:  56%|█████▌    | 380/677 [00:05<00:03, 78.81it/s]Loading weights:  57%|█████▋    | 389/677 [00:05<00:03, 77.79it/s]Loading weights:  59%|█████▉    | 398/677 [00:05<00:03, 70.39it/s]Loading weights:  60%|██████    | 409/677 [00:05<00:03, 72.61it/s]Loading weights:  62%|██████▏   | 417/677 [00:05<00:03, 73.27it/s]Loading weights:  63%|██████▎   | 425/677 [00:05<00:03, 73.32it/s]Loading weights:  65%|██████▍   | 437/677 [00:05<00:02, 80.15it/s]Loading weights:  66%|██████▋   | 450/677 [00:05<00:02, 86.17it/s]Loading weights:  69%|██████▊   | 465/677 [00:06<00:02, 94.38it/s]Loading weights:  71%|███████   | 478/677 [00:06<00:02, 94.17it/s]Loading weights:  73%|███████▎  | 492/677 [00:06<00:01, 104.02it/s]Loading weights:  74%|███████▍  | 504/677 [00:06<00:01, 104.80it/s]Loading weights:  76%|███████▌  | 516/677 [00:06<00:01, 108.72it/s]Loading weights:  78%|███████▊  | 528/677 [00:06<00:01, 102.45it/s]Loading weights:  80%|███████▉  | 539/677 [00:06<00:01, 94.95it/s] Loading weights:  82%|████████▏ | 557/677 [00:06<00:01, 115.56it/s]Loading weights:  84%|████████▍ | 569/677 [00:06<00:00, 111.90it/s]Loading weights:  86%|████████▌ | 581/677 [00:07<00:00, 97.82it/s] Loading weights:  87%|████████▋ | 592/677 [00:07<00:00, 90.59it/s]Loading weights:  89%|████████▉ | 602/677 [00:07<00:00, 92.60it/s]Loading weights:  91%|█████████ | 615/677 [00:07<00:00, 100.92it/s]Loading weights:  92%|█████████▏| 626/677 [00:07<00:00, 103.02it/s]Loading weights:  94%|█████████▍| 637/677 [00:07<00:00, 95.19it/s] Loading weights:  96%|█████████▌| 647/677 [00:07<00:00, 91.27it/s]Loading weights:  97%|█████████▋| 659/677 [00:07<00:00, 98.24it/s]Loading weights: 100%|██████████| 677/677 [00:08<00:00, 84.42it/s]
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 100/6000 rate=0.809/s eta_min=121.5 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 200/6000 rate=0.808/s eta_min=119.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 300/6000 rate=0.812/s eta_min=117.0 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 400/6000 rate=0.807/s eta_min=115.6 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 500/6000 rate=0.802/s eta_min=114.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 600/6000 rate=0.799/s eta_min=112.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 700/6000 rate=0.799/s eta_min=110.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 800/6000 rate=0.804/s eta_min=107.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 900/6000 rate=0.806/s eta_min=105.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1000/6000 rate=0.807/s eta_min=103.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1100/6000 rate=0.808/s eta_min=101.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1200/6000 rate=0.808/s eta_min=99.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1300/6000 rate=0.807/s eta_min=97.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1400/6000 rate=0.806/s eta_min=95.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1500/6000 rate=0.808/s eta_min=92.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1600/6000 rate=0.810/s eta_min=90.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1700/6000 rate=0.811/s eta_min=88.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1800/6000 rate=0.811/s eta_min=86.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 1900/6000 rate=0.810/s eta_min=84.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2000/6000 rate=0.809/s eta_min=82.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2100/6000 rate=0.810/s eta_min=80.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2200/6000 rate=0.809/s eta_min=78.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2300/6000 rate=0.810/s eta_min=76.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2400/6000 rate=0.810/s eta_min=74.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2500/6000 rate=0.810/s eta_min=72.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2600/6000 rate=0.810/s eta_min=70.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2700/6000 rate=0.810/s eta_min=67.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2800/6000 rate=0.810/s eta_min=65.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 2900/6000 rate=0.809/s eta_min=63.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3000/6000 rate=0.809/s eta_min=61.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3100/6000 rate=0.809/s eta_min=59.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3200/6000 rate=0.810/s eta_min=57.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3300/6000 rate=0.810/s eta_min=55.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3400/6000 rate=0.810/s eta_min=53.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3500/6000 rate=0.810/s eta_min=51.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3600/6000 rate=0.810/s eta_min=49.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3700/6000 rate=0.810/s eta_min=47.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3800/6000 rate=0.810/s eta_min=45.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 3900/6000 rate=0.810/s eta_min=43.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4000/6000 rate=0.810/s eta_min=41.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4100/6000 rate=0.810/s eta_min=39.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4200/6000 rate=0.810/s eta_min=37.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4300/6000 rate=0.810/s eta_min=35.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4400/6000 rate=0.810/s eta_min=32.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4500/6000 rate=0.810/s eta_min=30.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4600/6000 rate=0.809/s eta_min=28.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4700/6000 rate=0.809/s eta_min=26.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4800/6000 rate=0.809/s eta_min=24.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 4900/6000 rate=0.810/s eta_min=22.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5000/6000 rate=0.810/s eta_min=20.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5100/6000 rate=0.810/s eta_min=18.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5200/6000 rate=0.810/s eta_min=16.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5300/6000 rate=0.810/s eta_min=14.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5400/6000 rate=0.810/s eta_min=12.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5500/6000 rate=0.810/s eta_min=10.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5600/6000 rate=0.810/s eta_min=8.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5700/6000 rate=0.810/s eta_min=6.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5800/6000 rate=0.810/s eta_min=4.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 5900/6000 rate=0.810/s eta_min=2.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon 6000/6000 rate=0.810/s eta_min=0.0 peak_mem_mib=23152
+RUN_DONE model=gemma4 calls=c05__mono_light__fs24__wrap80__lnon written=6000 elapsed_s=7406.6
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c05__mono_light__fs24__wrap80__lnon.jsonl rc=0 2026-12-17T16:57:25Z
+WORKER slice=<mig-uuid> take=c07__monokai_dark__fs20__wrap80__lnon.jsonl 2026-12-17T16:57:25Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c07__monokai_dark__fs20__wrap80__lnon.jsonl job= host=<host> 2026-12-17T16:57:25Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 2/677 [00:00<02:08,  5.24it/s]Loading weights:   1%|          | 8/677 [00:00<00:35, 18.73it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:15, 43.26it/s]Loading weights:   5%|▌         | 34/677 [00:00<00:10, 61.46it/s]Loading weights:   6%|▌         | 42/677 [00:00<00:10, 62.19it/s]Loading weights:   7%|▋         | 50/677 [00:01<00:11, 55.42it/s]Loading weights:   9%|▉         | 63/677 [00:01<00:09, 63.03it/s]Loading weights:  11%|█▏        | 77/677 [00:01<00:08, 74.01it/s]Loading weights:  13%|█▎        | 86/677 [00:01<00:07, 75.50it/s]Loading weights:  14%|█▍        | 94/677 [00:01<00:07, 74.91it/s]Loading weights:  16%|█▌        | 105/677 [00:01<00:07, 81.29it/s]Loading weights:  18%|█▊        | 124/677 [00:01<00:05, 109.31it/s]Loading weights:  20%|██        | 136/677 [00:01<00:04, 109.67it/s]Loading weights:  22%|██▏       | 148/677 [00:02<00:05, 101.90it/s]Loading weights:  24%|██▎       | 160/677 [00:02<00:05, 90.59it/s] Loading weights:  25%|██▌       | 172/677 [00:02<00:05, 96.69it/s]Loading weights:  27%|██▋       | 183/677 [00:02<00:05, 92.61it/s]Loading weights:  29%|██▊       | 193/677 [00:02<00:05, 87.77it/s]Loading weights:  30%|██▉       | 203/677 [00:02<00:05, 85.27it/s]Loading weights:  32%|███▏      | 215/677 [00:02<00:05, 86.07it/s]Loading weights:  34%|███▍      | 229/677 [00:02<00:04, 98.72it/s]Loading weights:  36%|███▌      | 242/677 [00:03<00:04, 105.44it/s]Loading weights:  37%|███▋      | 253/677 [00:03<00:04, 97.67it/s] Loading weights:  39%|███▉      | 264/677 [00:03<00:04, 87.79it/s]Loading weights:  40%|████      | 274/677 [00:03<00:05, 76.89it/s]Loading weights:  42%|████▏     | 284/677 [00:03<00:05, 75.18it/s]Loading weights:  44%|████▍     | 297/677 [00:03<00:04, 83.08it/s]Loading weights:  45%|████▌     | 306/677 [00:03<00:04, 82.72it/s]Loading weights:  47%|████▋     | 319/677 [00:04<00:03, 93.13it/s]Loading weights:  49%|████▊     | 329/677 [00:04<00:03, 91.78it/s]Loading weights:  50%|█████     | 339/677 [00:04<00:04, 69.42it/s]Loading weights:  52%|█████▏    | 353/677 [00:04<00:04, 77.04it/s]Loading weights:  54%|█████▎    | 363/677 [00:04<00:03, 81.81it/s]Loading weights:  55%|█████▍    | 372/677 [00:04<00:03, 78.29it/s]Loading weights:  56%|█████▋    | 381/677 [00:04<00:04, 66.43it/s]Loading weights:  58%|█████▊    | 395/677 [00:05<00:04, 69.66it/s]Loading weights:  60%|██████    | 409/677 [00:05<00:03, 72.10it/s]Loading weights:  62%|██████▏   | 421/677 [00:05<00:03, 74.39it/s]Loading weights:  64%|██████▍   | 435/677 [00:05<00:02, 83.15it/s]Loading weights:  66%|██████▌   | 444/677 [00:05<00:02, 82.01it/s]Loading weights:  67%|██████▋   | 453/677 [00:05<00:02, 78.82it/s]Loading weights:  69%|██████▊   | 464/677 [00:05<00:02, 86.12it/s]Loading weights:  70%|███████   | 477/677 [00:06<00:02, 96.51it/s]Loading weights:  72%|███████▏  | 487/677 [00:06<00:01, 96.89it/s]Loading weights:  73%|███████▎  | 497/677 [00:06<00:01, 90.47it/s]Loading weights:  75%|███████▍  | 507/677 [00:06<00:01, 92.55it/s]Loading weights:  77%|███████▋  | 520/677 [00:06<00:01, 95.85it/s]Loading weights:  79%|███████▊  | 533/677 [00:06<00:01, 85.99it/s]Loading weights:  81%|████████  | 547/677 [00:06<00:01, 96.95it/s]Loading weights:  83%|████████▎ | 560/677 [00:06<00:01, 103.25it/s]Loading weights:  84%|████████▍ | 571/677 [00:06<00:01, 102.15it/s]Loading weights:  86%|████████▌ | 582/677 [00:07<00:01, 89.79it/s] Loading weights:  87%|████████▋ | 592/677 [00:07<00:00, 89.39it/s]Loading weights:  89%|████████▉ | 602/677 [00:07<00:00, 82.28it/s]Loading weights:  91%|█████████ | 616/677 [00:07<00:00, 93.48it/s]Loading weights:  93%|█████████▎| 629/677 [00:07<00:00, 100.17it/s]Loading weights:  95%|█████████▍| 640/677 [00:07<00:00, 101.51it/s]Loading weights:  96%|█████████▌| 651/677 [00:07<00:00, 91.37it/s] Loading weights:  98%|█████████▊| 661/677 [00:08<00:00, 87.85it/s]Loading weights: 100%|██████████| 677/677 [00:08<00:00, 83.70it/s]
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 100/6000 rate=0.805/s eta_min=122.2 peak_mem_mib=23146
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 200/6000 rate=0.809/s eta_min=119.5 peak_mem_mib=23148
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 300/6000 rate=0.812/s eta_min=117.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 400/6000 rate=0.810/s eta_min=115.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 500/6000 rate=0.803/s eta_min=114.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 600/6000 rate=0.803/s eta_min=112.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 700/6000 rate=0.781/s eta_min=113.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 800/6000 rate=0.767/s eta_min=113.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 900/6000 rate=0.758/s eta_min=112.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1000/6000 rate=0.750/s eta_min=111.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1100/6000 rate=0.744/s eta_min=109.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1200/6000 rate=0.736/s eta_min=108.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1300/6000 rate=0.731/s eta_min=107.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1400/6000 rate=0.727/s eta_min=105.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1500/6000 rate=0.724/s eta_min=103.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1600/6000 rate=0.721/s eta_min=101.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1700/6000 rate=0.719/s eta_min=99.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1800/6000 rate=0.716/s eta_min=97.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 1900/6000 rate=0.714/s eta_min=95.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2000/6000 rate=0.712/s eta_min=93.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2100/6000 rate=0.709/s eta_min=91.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2200/6000 rate=0.703/s eta_min=90.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2300/6000 rate=0.703/s eta_min=87.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2400/6000 rate=0.706/s eta_min=85.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2500/6000 rate=0.710/s eta_min=82.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2600/6000 rate=0.714/s eta_min=79.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2700/6000 rate=0.718/s eta_min=76.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2800/6000 rate=0.722/s eta_min=73.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 2900/6000 rate=0.726/s eta_min=71.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3000/6000 rate=0.728/s eta_min=68.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3100/6000 rate=0.731/s eta_min=66.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3200/6000 rate=0.731/s eta_min=63.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3300/6000 rate=0.733/s eta_min=61.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3400/6000 rate=0.735/s eta_min=59.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3500/6000 rate=0.736/s eta_min=56.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3600/6000 rate=0.739/s eta_min=54.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3700/6000 rate=0.740/s eta_min=51.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3800/6000 rate=0.741/s eta_min=49.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 3900/6000 rate=0.742/s eta_min=47.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4000/6000 rate=0.743/s eta_min=44.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4100/6000 rate=0.744/s eta_min=42.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4200/6000 rate=0.746/s eta_min=40.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4300/6000 rate=0.747/s eta_min=37.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4400/6000 rate=0.748/s eta_min=35.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4500/6000 rate=0.749/s eta_min=33.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4600/6000 rate=0.750/s eta_min=31.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4700/6000 rate=0.751/s eta_min=28.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4800/6000 rate=0.752/s eta_min=26.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 4900/6000 rate=0.753/s eta_min=24.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5000/6000 rate=0.754/s eta_min=22.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5100/6000 rate=0.755/s eta_min=19.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5200/6000 rate=0.756/s eta_min=17.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5300/6000 rate=0.757/s eta_min=15.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5400/6000 rate=0.757/s eta_min=13.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5500/6000 rate=0.758/s eta_min=11.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5600/6000 rate=0.759/s eta_min=8.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5700/6000 rate=0.759/s eta_min=6.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5800/6000 rate=0.760/s eta_min=4.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 5900/6000 rate=0.761/s eta_min=2.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon 6000/6000 rate=0.761/s eta_min=0.0 peak_mem_mib=23150
+RUN_DONE model=gemma4 calls=c07__monokai_dark__fs20__wrap80__lnon written=6000 elapsed_s=7886.7
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c07__monokai_dark__fs20__wrap80__lnon.jsonl rc=0 2026-12-17T19:09:12Z
+WORKER slice=<mig-uuid> take=c09__monokai_dark__fs24__wrap80__lnon.jsonl 2026-12-17T19:09:12Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c09__monokai_dark__fs24__wrap80__lnon.jsonl job= host=<host> 2026-12-17T19:09:12Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<01:39,  6.79it/s]Loading weights:   1%|          | 8/677 [00:00<00:40, 16.58it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:15, 41.62it/s]Loading weights:   5%|▌         | 34/677 [00:00<00:10, 61.80it/s]Loading weights:   6%|▋         | 43/677 [00:00<00:09, 67.17it/s]Loading weights:   8%|▊         | 52/677 [00:01<00:09, 62.82it/s]Loading weights:   9%|▉         | 63/677 [00:01<00:08, 72.95it/s]Loading weights:  11%|█         | 76/677 [00:01<00:07, 83.34it/s]Loading weights:  13%|█▎        | 86/677 [00:01<00:07, 75.63it/s]Loading weights:  14%|█▍        | 95/677 [00:01<00:07, 78.52it/s]Loading weights:  16%|█▌        | 105/677 [00:01<00:07, 80.26it/s]Loading weights:  17%|█▋        | 118/677 [00:01<00:06, 82.08it/s]Loading weights:  19%|█▉        | 132/677 [00:01<00:05, 94.31it/s]Loading weights:  22%|██▏       | 146/677 [00:02<00:05, 92.79it/s]Loading weights:  24%|██▎       | 160/677 [00:02<00:05, 92.87it/s]Loading weights:  25%|██▌       | 172/677 [00:02<00:05, 98.18it/s]Loading weights:  27%|██▋       | 183/677 [00:02<00:05, 94.66it/s]Loading weights:  29%|██▊       | 193/677 [00:02<00:05, 91.76it/s]Loading weights:  30%|██▉       | 203/677 [00:02<00:05, 88.20it/s]Loading weights:  32%|███▏      | 215/677 [00:02<00:04, 95.38it/s]Loading weights:  34%|███▎      | 228/677 [00:02<00:04, 103.09it/s]Loading weights:  35%|███▌      | 239/677 [00:03<00:04, 104.61it/s]Loading weights:  37%|███▋      | 250/677 [00:03<00:05, 84.66it/s] Loading weights:  38%|███▊      | 260/677 [00:03<00:04, 84.85it/s]Loading weights:  40%|███▉      | 270/677 [00:03<00:05, 77.85it/s]Loading weights:  41%|████▏     | 280/677 [00:03<00:04, 81.44it/s]Loading weights:  43%|████▎     | 289/677 [00:03<00:05, 72.70it/s]Loading weights:  44%|████▍     | 298/677 [00:03<00:05, 70.78it/s]Loading weights:  46%|████▌     | 311/677 [00:04<00:04, 75.90it/s]Loading weights:  47%|████▋     | 321/677 [00:04<00:04, 80.70it/s]Loading weights:  49%|████▊     | 330/677 [00:04<00:04, 75.56it/s]Loading weights:  50%|████▉     | 338/677 [00:04<00:04, 75.38it/s]Loading weights:  51%|█████     | 346/677 [00:04<00:04, 72.50it/s]Loading weights:  52%|█████▏    | 354/677 [00:04<00:05, 55.92it/s]Loading weights:  54%|█████▍    | 367/677 [00:04<00:04, 68.67it/s]Loading weights:  56%|█████▌    | 380/677 [00:05<00:03, 74.35it/s]Loading weights:  57%|█████▋    | 388/677 [00:05<00:03, 72.76it/s]Loading weights:  58%|█████▊    | 396/677 [00:05<00:04, 63.72it/s]Loading weights:  60%|██████    | 408/677 [00:05<00:03, 76.23it/s]Loading weights:  62%|██████▏   | 417/677 [00:05<00:03, 68.66it/s]Loading weights:  63%|██████▎   | 425/677 [00:05<00:03, 66.65it/s]Loading weights:  64%|██████▍   | 436/677 [00:05<00:03, 63.99it/s]Loading weights:  67%|██████▋   | 451/677 [00:06<00:02, 77.27it/s]Loading weights:  69%|██████▊   | 464/677 [00:06<00:02, 82.46it/s]Loading weights:  71%|███████   | 478/677 [00:06<00:02, 88.62it/s]Loading weights:  73%|███████▎  | 492/677 [00:06<00:01, 93.26it/s]Loading weights:  75%|███████▍  | 505/677 [00:06<00:01, 100.04it/s]Loading weights:  77%|███████▋  | 518/677 [00:06<00:01, 102.83it/s]Loading weights:  78%|███████▊  | 531/677 [00:06<00:01, 96.37it/s] Loading weights:  81%|████████  | 546/677 [00:06<00:01, 108.05it/s]Loading weights:  82%|████████▏ | 558/677 [00:07<00:01, 102.75it/s]Loading weights:  84%|████████▍ | 569/677 [00:07<00:01, 93.82it/s] Loading weights:  86%|████████▌ | 579/677 [00:07<00:01, 90.36it/s]Loading weights:  87%|████████▋ | 589/677 [00:07<00:01, 83.42it/s]Loading weights:  89%|████████▉ | 602/677 [00:07<00:00, 88.69it/s]Loading weights:  91%|█████████ | 616/677 [00:07<00:00, 100.65it/s]Loading weights:  93%|█████████▎| 630/677 [00:07<00:00, 101.92it/s]Loading weights:  95%|█████████▌| 644/677 [00:07<00:00, 100.93it/s]Loading weights:  97%|█████████▋| 659/677 [00:08<00:00, 106.04it/s]Loading weights: 100%|██████████| 677/677 [00:08<00:00, 83.07it/s] 
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 100/6000 rate=0.818/s eta_min=120.3 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 200/6000 rate=0.820/s eta_min=117.9 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 300/6000 rate=0.818/s eta_min=116.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 400/6000 rate=0.818/s eta_min=114.1 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 500/6000 rate=0.821/s eta_min=111.7 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 600/6000 rate=0.820/s eta_min=109.8 peak_mem_mib=23151
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 700/6000 rate=0.816/s eta_min=108.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 800/6000 rate=0.819/s eta_min=105.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 900/6000 rate=0.817/s eta_min=104.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1000/6000 rate=0.818/s eta_min=101.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1100/6000 rate=0.816/s eta_min=100.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1200/6000 rate=0.815/s eta_min=98.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1300/6000 rate=0.811/s eta_min=96.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1400/6000 rate=0.812/s eta_min=94.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1500/6000 rate=0.811/s eta_min=92.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1600/6000 rate=0.811/s eta_min=90.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1700/6000 rate=0.811/s eta_min=88.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1800/6000 rate=0.809/s eta_min=86.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 1900/6000 rate=0.807/s eta_min=84.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2000/6000 rate=0.807/s eta_min=82.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2100/6000 rate=0.808/s eta_min=80.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2200/6000 rate=0.808/s eta_min=78.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2300/6000 rate=0.808/s eta_min=76.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2400/6000 rate=0.808/s eta_min=74.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2500/6000 rate=0.808/s eta_min=72.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2600/6000 rate=0.806/s eta_min=70.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2700/6000 rate=0.806/s eta_min=68.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2800/6000 rate=0.806/s eta_min=66.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 2900/6000 rate=0.807/s eta_min=64.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3000/6000 rate=0.807/s eta_min=61.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3100/6000 rate=0.808/s eta_min=59.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3200/6000 rate=0.808/s eta_min=57.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3300/6000 rate=0.808/s eta_min=55.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3400/6000 rate=0.809/s eta_min=53.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3500/6000 rate=0.808/s eta_min=51.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3600/6000 rate=0.808/s eta_min=49.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3700/6000 rate=0.808/s eta_min=47.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3800/6000 rate=0.808/s eta_min=45.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 3900/6000 rate=0.808/s eta_min=43.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4000/6000 rate=0.808/s eta_min=41.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4100/6000 rate=0.808/s eta_min=39.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4200/6000 rate=0.808/s eta_min=37.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4300/6000 rate=0.808/s eta_min=35.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4400/6000 rate=0.809/s eta_min=33.0 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4500/6000 rate=0.808/s eta_min=30.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4600/6000 rate=0.809/s eta_min=28.9 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4700/6000 rate=0.809/s eta_min=26.8 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4800/6000 rate=0.809/s eta_min=24.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 4900/6000 rate=0.809/s eta_min=22.7 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5000/6000 rate=0.808/s eta_min=20.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5100/6000 rate=0.808/s eta_min=18.6 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5200/6000 rate=0.809/s eta_min=16.5 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5300/6000 rate=0.809/s eta_min=14.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5400/6000 rate=0.809/s eta_min=12.4 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5500/6000 rate=0.810/s eta_min=10.3 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5600/6000 rate=0.809/s eta_min=8.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5700/6000 rate=0.809/s eta_min=6.2 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5800/6000 rate=0.809/s eta_min=4.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 5900/6000 rate=0.808/s eta_min=2.1 peak_mem_mib=23152
+PROGRESS model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon 6000/6000 rate=0.808/s eta_min=0.0 peak_mem_mib=23152
+RUN_DONE model=gemma4 calls=c09__monokai_dark__fs24__wrap80__lnon written=6000 elapsed_s=7427.0
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c09__monokai_dark__fs24__wrap80__lnon.jsonl rc=0 2026-12-17T21:13:19Z
+WORKER slice=<mig-uuid> take=c11__mono_light__fs20__wrap80__lnon.jsonl 2026-12-17T21:13:19Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c11__mono_light__fs20__wrap80__lnon.jsonl job= host=<host> 2026-12-17T21:13:19Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<01:13,  9.15it/s]Loading weights:   2%|▏         | 13/677 [00:00<00:18, 35.67it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:14, 46.52it/s]Loading weights:   5%|▌         | 34/677 [00:00<00:09, 66.12it/s]Loading weights:   6%|▌         | 42/677 [00:00<00:09, 67.80it/s]Loading weights:   7%|▋         | 50/677 [00:00<00:10, 61.75it/s]Loading weights:   9%|▉         | 63/677 [00:01<00:08, 70.05it/s]Loading weights:  10%|█         | 71/677 [00:01<00:08, 71.60it/s]Loading weights:  12%|█▏        | 83/677 [00:01<00:08, 69.99it/s]Loading weights:  16%|█▌        | 105/677 [00:01<00:05, 99.08it/s]Loading weights:  17%|█▋        | 118/677 [00:01<00:06, 92.92it/s]Loading weights:  19%|█▉        | 132/677 [00:01<00:05, 102.00it/s]Loading weights:  21%|██▏       | 145/677 [00:01<00:05, 104.63it/s]Loading weights:  23%|██▎       | 156/677 [00:02<00:05, 101.70it/s]Loading weights:  25%|██▍       | 167/677 [00:02<00:05, 87.78it/s] Loading weights:  26%|██▌       | 177/677 [00:02<00:07, 71.16it/s]Loading weights:  28%|██▊       | 187/677 [00:02<00:06, 76.82it/s]Loading weights:  30%|██▉       | 201/677 [00:02<00:05, 80.20it/s]Loading weights:  32%|███▏      | 215/677 [00:02<00:05, 91.61it/s]Loading weights:  34%|███▎      | 228/677 [00:02<00:04, 97.55it/s]Loading weights:  35%|███▌      | 239/677 [00:02<00:04, 97.39it/s]Loading weights:  37%|███▋      | 250/677 [00:03<00:04, 89.95it/s]Loading weights:  38%|███▊      | 260/677 [00:03<00:05, 81.09it/s]Loading weights:  40%|███▉      | 270/677 [00:03<00:05, 77.08it/s]Loading weights:  42%|████▏     | 282/677 [00:03<00:04, 80.05it/s]Loading weights:  43%|████▎     | 292/677 [00:03<00:04, 84.63it/s]Loading weights:  44%|████▍     | 301/677 [00:03<00:04, 82.42it/s]Loading weights:  46%|████▌     | 310/677 [00:03<00:04, 82.13it/s]Loading weights:  48%|████▊     | 327/677 [00:04<00:03, 98.57it/s]Loading weights:  50%|█████     | 339/677 [00:04<00:03, 92.66it/s]Loading weights:  52%|█████▏    | 351/677 [00:04<00:03, 95.76it/s]Loading weights:  53%|█████▎    | 361/677 [00:04<00:03, 91.40it/s]Loading weights:  55%|█████▍    | 371/677 [00:04<00:03, 85.30it/s]Loading weights:  56%|█████▋    | 381/677 [00:04<00:03, 83.53it/s]Loading weights:  58%|█████▊    | 394/677 [00:04<00:03, 88.13it/s]Loading weights:  60%|█████▉    | 403/677 [00:04<00:03, 85.37it/s]Loading weights:  61%|██████    | 412/677 [00:05<00:03, 73.05it/s]Loading weights:  62%|██████▏   | 422/677 [00:05<00:03, 72.69it/s]Loading weights:  64%|██████▍   | 432/677 [00:05<00:03, 61.65it/s]Loading weights:  66%|██████▋   | 450/677 [00:05<00:02, 84.92it/s]Loading weights:  68%|██████▊   | 463/677 [00:05<00:02, 95.02it/s]Loading weights:  70%|███████   | 474/677 [00:05<00:02, 98.08it/s]Loading weights:  72%|███████▏  | 485/677 [00:05<00:02, 94.81it/s]Loading weights:  73%|███████▎  | 496/677 [00:06<00:01, 92.63it/s]Loading weights:  75%|███████▍  | 506/677 [00:06<00:02, 84.09it/s]Loading weights:  77%|███████▋  | 519/677 [00:06<00:01, 94.13it/s]Loading weights:  78%|███████▊  | 529/677 [00:06<00:01, 87.52it/s]Loading weights:  80%|████████  | 543/677 [00:06<00:01, 98.50it/s]Loading weights:  82%|████████▏ | 554/677 [00:06<00:01, 97.05it/s]Loading weights:  83%|████████▎ | 564/677 [00:06<00:01, 90.89it/s]Loading weights:  85%|████████▍ | 575/677 [00:06<00:01, 94.73it/s]Loading weights:  87%|████████▋ | 587/677 [00:06<00:00, 96.07it/s]Loading weights:  88%|████████▊ | 597/677 [00:07<00:00, 96.77it/s]Loading weights:  90%|████████▉ | 607/677 [00:07<00:00, 90.93it/s]Loading weights:  91%|█████████ | 617/677 [00:07<00:00, 83.03it/s]Loading weights:  93%|█████████▎| 630/677 [00:07<00:00, 93.08it/s]Loading weights:  95%|█████████▍| 643/677 [00:07<00:00, 89.84it/s]Loading weights:  97%|█████████▋| 657/677 [00:07<00:00, 91.98it/s]Loading weights:  99%|█████████▉| 670/677 [00:07<00:00, 99.19it/s]Loading weights: 100%|██████████| 677/677 [00:07<00:00, 85.76it/s]
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 100/6000 rate=0.835/s eta_min=117.8 peak_mem_mib=23146
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 200/6000 rate=0.830/s eta_min=116.4 peak_mem_mib=23148
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 300/6000 rate=0.823/s eta_min=115.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 400/6000 rate=0.819/s eta_min=113.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 500/6000 rate=0.824/s eta_min=111.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 600/6000 rate=0.826/s eta_min=109.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 700/6000 rate=0.828/s eta_min=106.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 800/6000 rate=0.832/s eta_min=104.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 900/6000 rate=0.832/s eta_min=102.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1000/6000 rate=0.834/s eta_min=99.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1100/6000 rate=0.835/s eta_min=97.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1200/6000 rate=0.834/s eta_min=95.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1300/6000 rate=0.833/s eta_min=94.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1400/6000 rate=0.835/s eta_min=91.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1500/6000 rate=0.836/s eta_min=89.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1600/6000 rate=0.839/s eta_min=87.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1700/6000 rate=0.840/s eta_min=85.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1800/6000 rate=0.841/s eta_min=83.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 1900/6000 rate=0.841/s eta_min=81.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2000/6000 rate=0.841/s eta_min=79.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2100/6000 rate=0.840/s eta_min=77.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2200/6000 rate=0.840/s eta_min=75.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2300/6000 rate=0.839/s eta_min=73.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2400/6000 rate=0.840/s eta_min=71.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2500/6000 rate=0.839/s eta_min=69.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2600/6000 rate=0.839/s eta_min=67.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2700/6000 rate=0.839/s eta_min=65.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2800/6000 rate=0.839/s eta_min=63.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 2900/6000 rate=0.839/s eta_min=61.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3000/6000 rate=0.839/s eta_min=59.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3100/6000 rate=0.839/s eta_min=57.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3200/6000 rate=0.838/s eta_min=55.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3300/6000 rate=0.837/s eta_min=53.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3400/6000 rate=0.838/s eta_min=51.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3500/6000 rate=0.838/s eta_min=49.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3600/6000 rate=0.838/s eta_min=47.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3700/6000 rate=0.837/s eta_min=45.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3800/6000 rate=0.837/s eta_min=43.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 3900/6000 rate=0.837/s eta_min=41.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4000/6000 rate=0.837/s eta_min=39.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4100/6000 rate=0.836/s eta_min=37.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4200/6000 rate=0.836/s eta_min=35.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4300/6000 rate=0.836/s eta_min=33.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4400/6000 rate=0.836/s eta_min=31.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4500/6000 rate=0.836/s eta_min=29.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4600/6000 rate=0.836/s eta_min=27.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4700/6000 rate=0.836/s eta_min=25.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4800/6000 rate=0.836/s eta_min=23.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 4900/6000 rate=0.835/s eta_min=21.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5000/6000 rate=0.835/s eta_min=19.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5100/6000 rate=0.835/s eta_min=18.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5200/6000 rate=0.836/s eta_min=16.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5300/6000 rate=0.836/s eta_min=14.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5400/6000 rate=0.836/s eta_min=12.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5500/6000 rate=0.836/s eta_min=10.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5600/6000 rate=0.836/s eta_min=8.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5700/6000 rate=0.836/s eta_min=6.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5800/6000 rate=0.836/s eta_min=4.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 5900/6000 rate=0.836/s eta_min=2.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon 6000/6000 rate=0.836/s eta_min=0.0 peak_mem_mib=23150
+RUN_DONE model=gemma4 calls=c11__mono_light__fs20__wrap80__lnon written=6000 elapsed_s=7178.6
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c11__mono_light__fs20__wrap80__lnon.jsonl rc=0 2026-12-17T23:13:18Z
+WORKER slice=<mig-uuid> take=c13__no_blank_lines.jsonl 2026-12-17T23:13:18Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c13__no_blank_lines.jsonl job= host=<host> 2026-12-17T23:13:18Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c13__no_blank_lines total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<01:25,  7.90it/s]Loading weights:   1%|          | 8/677 [00:00<00:37, 17.95it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:13, 47.31it/s]Loading weights:   5%|▌         | 35/677 [00:00<00:08, 72.08it/s]Loading weights:   7%|▋         | 48/677 [00:00<00:07, 81.79it/s]Loading weights:   9%|▊         | 58/677 [00:00<00:07, 82.85it/s]Loading weights:  10%|█         | 68/677 [00:01<00:07, 84.65it/s]Loading weights:  12%|█▏        | 78/677 [00:01<00:08, 72.96it/s]Loading weights:  13%|█▎        | 89/677 [00:01<00:07, 79.84it/s]Loading weights:  15%|█▍        | 100/677 [00:01<00:06, 87.09it/s]Loading weights:  16%|█▌        | 110/677 [00:01<00:06, 83.64it/s]Loading weights:  18%|█▊        | 119/677 [00:01<00:06, 80.52it/s]Loading weights:  21%|██        | 140/677 [00:01<00:04, 113.15it/s]Loading weights:  23%|██▎       | 153/677 [00:01<00:04, 109.03it/s]Loading weights:  24%|██▍       | 165/677 [00:02<00:05, 100.58it/s]Loading weights:  26%|██▌       | 176/677 [00:02<00:06, 82.25it/s] Loading weights:  28%|██▊       | 187/677 [00:02<00:05, 88.16it/s]Loading weights:  30%|██▉       | 200/677 [00:02<00:04, 97.86it/s]Loading weights:  31%|███       | 211/677 [00:02<00:04, 98.46it/s]Loading weights:  33%|███▎      | 222/677 [00:02<00:04, 96.10it/s]Loading weights:  34%|███▍      | 232/677 [00:02<00:04, 89.43it/s]Loading weights:  36%|███▌      | 242/677 [00:02<00:04, 90.48it/s]Loading weights:  38%|███▊      | 255/677 [00:03<00:04, 89.97it/s]Loading weights:  39%|███▉      | 265/677 [00:03<00:04, 89.84it/s]Loading weights:  41%|████      | 275/677 [00:03<00:05, 78.31it/s]Loading weights:  42%|████▏     | 284/677 [00:03<00:05, 66.05it/s]Loading weights:  44%|████▍     | 298/677 [00:03<00:05, 73.88it/s]Loading weights:  46%|████▌     | 312/677 [00:03<00:04, 86.08it/s]Loading weights:  48%|████▊     | 326/677 [00:04<00:04, 85.44it/s]Loading weights:  50%|█████     | 339/677 [00:04<00:04, 80.48it/s]Loading weights:  52%|█████▏    | 353/677 [00:04<00:03, 85.14it/s]Loading weights:  54%|█████▍    | 366/677 [00:04<00:03, 88.67it/s]Loading weights:  56%|█████▌    | 376/677 [00:04<00:03, 86.05it/s]Loading weights:  57%|█████▋    | 385/677 [00:04<00:03, 78.03it/s]Loading weights:  58%|█████▊    | 395/677 [00:04<00:03, 79.25it/s]Loading weights:  60%|██████    | 408/677 [00:05<00:03, 77.00it/s]Loading weights:  62%|██████▏   | 421/677 [00:05<00:03, 84.67it/s]Loading weights:  64%|██████▎   | 430/677 [00:05<00:02, 85.38it/s]Loading weights:  65%|██████▍   | 439/677 [00:05<00:03, 79.26it/s]Loading weights:  67%|██████▋   | 451/677 [00:05<00:02, 85.57it/s]Loading weights:  69%|██████▊   | 465/677 [00:05<00:02, 92.53it/s]Loading weights:  71%|███████   | 479/677 [00:05<00:02, 98.64it/s]Loading weights:  73%|███████▎  | 493/677 [00:05<00:01, 101.66it/s]Loading weights:  75%|███████▍  | 505/677 [00:06<00:01, 103.63it/s]Loading weights:  77%|███████▋  | 519/677 [00:06<00:01, 104.63it/s]Loading weights:  79%|███████▊  | 533/677 [00:06<00:01, 104.86it/s]Loading weights:  81%|████████  | 546/677 [00:06<00:01, 110.33it/s]Loading weights:  82%|████████▏ | 558/677 [00:06<00:01, 112.78it/s]Loading weights:  84%|████████▍ | 570/677 [00:06<00:01, 98.60it/s] Loading weights:  86%|████████▌ | 581/677 [00:06<00:00, 99.20it/s]Loading weights:  87%|████████▋ | 592/677 [00:06<00:00, 91.39it/s]Loading weights:  89%|████████▉ | 603/677 [00:07<00:00, 88.18it/s]Loading weights:  91%|█████████ | 617/677 [00:07<00:00, 93.27it/s]Loading weights:  93%|█████████▎| 630/677 [00:07<00:00, 101.93it/s]Loading weights:  95%|█████████▍| 643/677 [00:07<00:00, 109.19it/s]Loading weights:  97%|█████████▋| 655/677 [00:07<00:00, 111.08it/s]Loading weights:  99%|█████████▊| 667/677 [00:07<00:00, 99.82it/s] Loading weights: 100%|██████████| 677/677 [00:07<00:00, 88.45it/s]
+PROGRESS model=gemma4 calls=c13__no_blank_lines 100/6000 rate=0.805/s eta_min=122.2 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 200/6000 rate=0.815/s eta_min=118.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 300/6000 rate=0.813/s eta_min=116.9 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 400/6000 rate=0.811/s eta_min=115.1 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 500/6000 rate=0.809/s eta_min=113.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 600/6000 rate=0.806/s eta_min=111.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 700/6000 rate=0.805/s eta_min=109.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 800/6000 rate=0.807/s eta_min=107.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 900/6000 rate=0.811/s eta_min=104.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1000/6000 rate=0.811/s eta_min=102.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1100/6000 rate=0.809/s eta_min=100.9 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1200/6000 rate=0.808/s eta_min=99.0 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1300/6000 rate=0.809/s eta_min=96.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1400/6000 rate=0.809/s eta_min=94.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1500/6000 rate=0.809/s eta_min=92.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1600/6000 rate=0.808/s eta_min=90.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1700/6000 rate=0.807/s eta_min=88.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1800/6000 rate=0.806/s eta_min=86.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 1900/6000 rate=0.805/s eta_min=84.9 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2000/6000 rate=0.806/s eta_min=82.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2100/6000 rate=0.806/s eta_min=80.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2200/6000 rate=0.806/s eta_min=78.6 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2300/6000 rate=0.806/s eta_min=76.5 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2400/6000 rate=0.807/s eta_min=74.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2500/6000 rate=0.807/s eta_min=72.3 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2600/6000 rate=0.805/s eta_min=70.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2700/6000 rate=0.804/s eta_min=68.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2800/6000 rate=0.803/s eta_min=66.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 2900/6000 rate=0.803/s eta_min=64.3 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3000/6000 rate=0.803/s eta_min=62.3 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3100/6000 rate=0.803/s eta_min=60.2 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3200/6000 rate=0.803/s eta_min=58.1 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3300/6000 rate=0.803/s eta_min=56.1 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3400/6000 rate=0.802/s eta_min=54.0 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3500/6000 rate=0.802/s eta_min=52.0 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3600/6000 rate=0.801/s eta_min=49.9 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3700/6000 rate=0.801/s eta_min=47.9 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3800/6000 rate=0.801/s eta_min=45.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 3900/6000 rate=0.800/s eta_min=43.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4000/6000 rate=0.800/s eta_min=41.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4100/6000 rate=0.800/s eta_min=39.6 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4200/6000 rate=0.800/s eta_min=37.5 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4300/6000 rate=0.800/s eta_min=35.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4400/6000 rate=0.799/s eta_min=33.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4500/6000 rate=0.799/s eta_min=31.3 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4600/6000 rate=0.798/s eta_min=29.2 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4700/6000 rate=0.798/s eta_min=27.2 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4800/6000 rate=0.797/s eta_min=25.1 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 4900/6000 rate=0.797/s eta_min=23.0 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5000/6000 rate=0.797/s eta_min=20.9 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5100/6000 rate=0.797/s eta_min=18.8 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5200/6000 rate=0.797/s eta_min=16.7 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5300/6000 rate=0.797/s eta_min=14.6 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5400/6000 rate=0.797/s eta_min=12.6 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5500/6000 rate=0.797/s eta_min=10.5 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5600/6000 rate=0.797/s eta_min=8.4 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5700/6000 rate=0.797/s eta_min=6.3 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5800/6000 rate=0.797/s eta_min=4.2 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 5900/6000 rate=0.797/s eta_min=2.1 peak_mem_mib=23157
+PROGRESS model=gemma4 calls=c13__no_blank_lines 6000/6000 rate=0.797/s eta_min=0.0 peak_mem_mib=23157
+RUN_DONE model=gemma4 calls=c13__no_blank_lines written=6000 elapsed_s=7532.1
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c13__no_blank_lines.jsonl rc=0 2026-12-18T01:19:10Z
+WORKER slice=<mig-uuid> take=c15__gaussian_sigma_2.jsonl 2026-12-18T01:19:10Z
+JOB_START model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c15__gaussian_sigma_2.jsonl job= host=<host> 2026-12-18T01:19:10Z
+0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], [Insufficient Permissions]
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <gpu-uuid>)
+  MIG 1g.24gb     Device  0: (UUID: <mig-uuid>)
+  MIG 1g.24gb     Device  1: (UUID: <mig-uuid>)
+RUN model=gemma4 calls=c15__gaussian_sigma_2 total=6000 done=0 todo=6000
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<01:25,  7.90it/s]Loading weights:   1%|          | 7/677 [00:00<00:44, 15.02it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:16, 38.70it/s]Loading weights:   5%|▌         | 35/677 [00:00<00:10, 59.69it/s]Loading weights:   7%|▋         | 48/677 [00:00<00:09, 69.26it/s]Loading weights:   9%|▉         | 61/677 [00:01<00:08, 75.89it/s]Loading weights:  11%|█         | 76/677 [00:01<00:06, 90.39it/s]Loading weights:  13%|█▎        | 86/677 [00:01<00:07, 83.41it/s]Loading weights:  14%|█▍        | 95/677 [00:01<00:07, 79.94it/s]Loading weights:  16%|█▋        | 111/677 [00:01<00:05, 97.99it/s]Loading weights:  18%|█▊        | 122/677 [00:01<00:05, 98.36it/s]Loading weights:  20%|█▉        | 133/677 [00:01<00:05, 98.24it/s]Loading weights:  22%|██▏       | 146/677 [00:01<00:05, 94.77it/s]Loading weights:  24%|██▎       | 160/677 [00:02<00:04, 104.16it/s]Loading weights:  25%|██▌       | 171/677 [00:02<00:05, 101.09it/s]Loading weights:  27%|██▋       | 182/677 [00:02<00:05, 85.81it/s] Loading weights:  28%|██▊       | 192/677 [00:02<00:05, 84.86it/s]Loading weights:  30%|██▉       | 201/677 [00:02<00:06, 77.77it/s]Loading weights:  32%|███▏      | 215/677 [00:02<00:05, 83.39it/s]Loading weights:  34%|███▍      | 229/677 [00:02<00:04, 95.19it/s]Loading weights:  36%|███▌      | 242/677 [00:03<00:04, 101.31it/s]Loading weights:  37%|███▋      | 253/677 [00:03<00:04, 93.74it/s] Loading weights:  39%|███▉      | 263/677 [00:03<00:04, 83.19it/s]Loading weights:  40%|████      | 272/677 [00:03<00:05, 69.36it/s]Loading weights:  42%|████▏     | 283/677 [00:03<00:05, 77.74it/s]Loading weights:  43%|████▎     | 292/677 [00:03<00:05, 76.66it/s]Loading weights:  44%|████▍     | 301/677 [00:03<00:05, 72.85it/s]Loading weights:  46%|████▌     | 312/677 [00:03<00:04, 79.40it/s]Loading weights:  48%|████▊     | 325/677 [00:04<00:03, 88.46it/s]Loading weights:  49%|████▉     | 335/677 [00:04<00:04, 83.38it/s]Loading weights:  51%|█████     | 344/677 [00:04<00:04, 74.11it/s]Loading weights:  52%|█████▏    | 353/677 [00:04<00:05, 62.09it/s]Loading weights:  54%|█████▍    | 367/677 [00:04<00:04, 74.21it/s]Loading weights:  56%|█████▌    | 380/677 [00:04<00:03, 75.22it/s]Loading weights:  57%|█████▋    | 388/677 [00:05<00:03, 73.85it/s]Loading weights:  58%|█████▊    | 396/677 [00:05<00:04, 65.30it/s]Loading weights:  60%|██████    | 409/677 [00:05<00:03, 73.09it/s]Loading weights:  62%|██████▏   | 417/677 [00:05<00:03, 72.77it/s]Loading weights:  63%|██████▎   | 425/677 [00:05<00:03, 68.91it/s]Loading weights:  64%|██████▍   | 436/677 [00:05<00:03, 65.14it/s]Loading weights:  66%|██████▋   | 449/677 [00:05<00:02, 78.57it/s]Loading weights:  68%|██████▊   | 463/677 [00:05<00:02, 92.98it/s]Loading weights:  70%|███████   | 474/677 [00:06<00:02, 96.56it/s]Loading weights:  72%|███████▏  | 485/677 [00:06<00:02, 89.90it/s]Loading weights:  73%|███████▎  | 495/677 [00:06<00:02, 87.94it/s]Loading weights:  75%|███████▍  | 505/677 [00:06<00:01, 87.59it/s]Loading weights:  77%|███████▋  | 518/677 [00:06<00:01, 97.88it/s]Loading weights:  78%|███████▊  | 529/677 [00:06<00:01, 99.03it/s]Loading weights:  80%|███████▉  | 540/677 [00:06<00:01, 86.51it/s]Loading weights:  81%|████████  | 550/677 [00:06<00:01, 85.45it/s]Loading weights:  83%|████████▎ | 561/677 [00:07<00:01, 90.76it/s]Loading weights:  85%|████████▍ | 574/677 [00:07<00:01, 100.10it/s]Loading weights:  86%|████████▋ | 585/677 [00:07<00:00, 96.90it/s] Loading weights:  88%|████████▊ | 595/677 [00:07<00:00, 90.53it/s]Loading weights:  89%|████████▉ | 605/677 [00:07<00:00, 86.24it/s]Loading weights:  91%|█████████ | 616/677 [00:07<00:00, 89.97it/s]Loading weights:  93%|█████████▎| 629/677 [00:07<00:00, 88.80it/s]Loading weights:  95%|█████████▍| 643/677 [00:07<00:00, 99.44it/s]Loading weights:  97%|█████████▋| 654/677 [00:08<00:00, 97.91it/s]Loading weights:  98%|█████████▊| 664/677 [00:08<00:00, 88.58it/s]Loading weights: 100%|██████████| 677/677 [00:08<00:00, 82.59it/s]
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 100/6000 rate=0.821/s eta_min=119.8 peak_mem_mib=23146
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 200/6000 rate=0.828/s eta_min=116.7 peak_mem_mib=23148
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 300/6000 rate=0.827/s eta_min=114.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 400/6000 rate=0.821/s eta_min=113.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 500/6000 rate=0.810/s eta_min=113.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 600/6000 rate=0.813/s eta_min=110.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 700/6000 rate=0.809/s eta_min=109.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 800/6000 rate=0.811/s eta_min=106.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 900/6000 rate=0.813/s eta_min=104.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1000/6000 rate=0.813/s eta_min=102.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1100/6000 rate=0.813/s eta_min=100.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1200/6000 rate=0.810/s eta_min=98.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1300/6000 rate=0.809/s eta_min=96.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1400/6000 rate=0.808/s eta_min=94.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1500/6000 rate=0.809/s eta_min=92.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1600/6000 rate=0.810/s eta_min=90.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1700/6000 rate=0.809/s eta_min=88.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1800/6000 rate=0.808/s eta_min=86.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 1900/6000 rate=0.807/s eta_min=84.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2000/6000 rate=0.805/s eta_min=82.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2100/6000 rate=0.804/s eta_min=80.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2200/6000 rate=0.804/s eta_min=78.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2300/6000 rate=0.803/s eta_min=76.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2400/6000 rate=0.804/s eta_min=74.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2500/6000 rate=0.802/s eta_min=72.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2600/6000 rate=0.802/s eta_min=70.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2700/6000 rate=0.800/s eta_min=68.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2800/6000 rate=0.800/s eta_min=66.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 2900/6000 rate=0.800/s eta_min=64.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3000/6000 rate=0.800/s eta_min=62.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3100/6000 rate=0.799/s eta_min=60.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3200/6000 rate=0.799/s eta_min=58.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3300/6000 rate=0.799/s eta_min=56.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3400/6000 rate=0.798/s eta_min=54.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3500/6000 rate=0.798/s eta_min=52.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3600/6000 rate=0.797/s eta_min=50.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3700/6000 rate=0.797/s eta_min=48.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3800/6000 rate=0.797/s eta_min=46.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 3900/6000 rate=0.797/s eta_min=43.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4000/6000 rate=0.797/s eta_min=41.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4100/6000 rate=0.796/s eta_min=39.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4200/6000 rate=0.796/s eta_min=37.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4300/6000 rate=0.796/s eta_min=35.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4400/6000 rate=0.796/s eta_min=33.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4500/6000 rate=0.796/s eta_min=31.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4600/6000 rate=0.796/s eta_min=29.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4700/6000 rate=0.796/s eta_min=27.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4800/6000 rate=0.796/s eta_min=25.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 4900/6000 rate=0.796/s eta_min=23.0 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5000/6000 rate=0.796/s eta_min=20.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5100/6000 rate=0.795/s eta_min=18.9 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5200/6000 rate=0.795/s eta_min=16.8 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5300/6000 rate=0.795/s eta_min=14.7 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5400/6000 rate=0.795/s eta_min=12.6 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5500/6000 rate=0.795/s eta_min=10.5 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5600/6000 rate=0.794/s eta_min=8.4 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5700/6000 rate=0.795/s eta_min=6.3 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5800/6000 rate=0.795/s eta_min=4.2 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 5900/6000 rate=0.795/s eta_min=2.1 peak_mem_mib=23150
+PROGRESS model=gemma4 calls=c15__gaussian_sigma_2 6000/6000 rate=0.795/s eta_min=0.0 peak_mem_mib=23150
+RUN_DONE model=gemma4 calls=c15__gaussian_sigma_2 written=6000 elapsed_s=7550.6
+JOB_EXIT model=gemma4 calls=<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c15__gaussian_sigma_2.jsonl rc=0 2026-12-18T03:25:20Z
+WORKER_END slice=<mig-uuid> 2026-12-18T03:25:20Z

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<REPRO_ROOT>/input_pipeline_audit/code/probe_inputs.py", line 61, in <module>
+    f, cfg = build(key)
+             ~~~~~^^^^^
+  File "<REPRO_ROOT>/input_pipeline_audit/code/probe_inputs.py", line 30, in build
+    if s is None: raise FileNotFoundError(f"snapshot absent: {mid}@{rev}")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: snapshot absent: microsoft/Phi-4-multimodal-instruct@93f923e1a7727d1c4f446756212d9d3e8fcc5d81

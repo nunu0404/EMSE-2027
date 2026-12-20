@@ -1,0 +1,280 @@
+Unified diff of each script in E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/ against the script of the same name it was copied from,
+computed on the files as shipped in this package (generated when the package was built).
+Copies: analyze_job.sh, e8_analyze.py, e8_independent_check.py, stats.py
+New files (no original): compare_identity.py, dornfix_job.sh
+
+--- E8_reanalysis_existing_data/runs/20261217_main/code/analyze_job.sh
++++ E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/analyze_job.sh
+@@ -1,5 +1,8 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../.." && pwd)}"; export REPRO_ROOT  # package root
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# dornfix copy: the caller sets LABEL_DIR, OUT_SUFFIX (_dornfix | _dornfix_original) and JAVA_BASELINE (package | refit_corrected)
++: "${LABEL_DIR:?LABEL_DIR not set}" "${OUT_SUFFIX:?OUT_SUFFIX not set}" "${JAVA_BASELINE:?JAVA_BASELINE not set}"
++export LABEL_DIR OUT_SUFFIX JAVA_BASELINE
+ export PYTHONDONTWRITEBYTECODE=1
+-${PYTHON:-python3} ${REPRO_ROOT}/E8_reanalysis_existing_data/runs/20261217_main/code/e8_analyze.py
++${PYTHON:-python3} ${REPRO_ROOT}/E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/e8_analyze.py
+ echo E8_JOB_END
+
+--- E8_reanalysis_existing_data/runs/20261217_main/code/e8_analyze.py
++++ E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/e8_analyze.py
+@@ -1,15 +1,22 @@
+ #!/usr/bin/env python3
+-"""E8 parts A and B (see protocol.md).  CPU only; reads the public package, writes analysis/."""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../.."))  # package root
+-import sys, json
++"""E8 parts A and B (see protocol.md).  CPU only; reads the public package, writes analysis/.
++dornfix copy: human labels come from $LABEL_DIR (rq1 pairs + snippet table); every correctness flag of the judges and
++baselines is re-scored against those labels from the stored margins / choices / scores; Java baseline scores come from
++$JAVA_BASELINE (package = canonical file as before, refit_corrected = refit on re-aligned labels);
++outputs go to analysis$OUT_SUFFIX/."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
++import os, sys, json
+ from pathlib import Path
+ import numpy as np, pandas as pd
+ sys.dont_write_bytecode = True
+-RUN = Path(__file__).resolve().parents[1]
+-sys.path.insert(0, _REPRO_ROOT + "/E2_E6/common")
++RUN = Path(__file__).resolve().parents[2]
++sys.path.insert(0, str(Path(__file__).resolve().parent))   # copied stats.py (snippet table from LABEL_DIR)
+ import stats as S
+ PKG = S.PKG
+-OUT = RUN / "analysis"; OUT.mkdir(exist_ok=True)
++LABEL_DIR = Path(os.environ["LABEL_DIR"]); OUT_SUFFIX = os.environ["OUT_SUFFIX"]; JAVA_BASELINE = os.environ["JAVA_BASELINE"]
++assert OUT_SUFFIX in ("_dornfix", "_dornfix_original") and JAVA_BASELINE in ("package", "refit_corrected")
++REFIT = Path(_REPRO_ROOT + "/results/dorn_java_realign/tables/baselines_java_pair_level_corrected.csv")
++OUT = RUN / ("analysis" + OUT_SUFFIX); OUT.mkdir(exist_ok=True)
+ JUDGES = {"gemma4": "Gemma4-12B", "qwen": "Qwen2.5-VL-7B", "internvl3_5": "InternVL3.5-8B",
+           "gemma": "Gemma-3-12B", "qwen3": "Qwen3-VL-8B"}
+ BASES = ["multilayer_perceptron", "svr", "voting_lr_nb_rf"]
+@@ -36,7 +43,9 @@
+ 
+ 
+ def main():
+-    pairs = pd.read_csv(PKG / "data/pairs/rq1_pairs_9000_seed42.csv").set_index("protocol_pair_id")
++    pairs = pd.read_csv(LABEL_DIR / "rq1_pairs_9000_seed42.csv").set_index("protocol_pair_id")
++    assert pairs.index.is_unique and pairs.human_preference.eq(pairs.snippet_i).sum() + pairs.human_preference.eq(pairs.snippet_j).sum() == len(pairs)
++    rescore = {"label_dir": str(LABEL_DIR), "java_baseline": JAVA_BASELINE, "pairs_per_language": pairs.language.value_counts().to_dict()}
+     pl = pd.concat([pd.read_csv(PKG / f"results/rq1_viability/pair_level/{f}") for f in
+                     ("pair_level_5model_battery_45000.csv", "pair_level_3model_extension_27000.csv")])
+     pl = pl[pl.model_key.isin(JUDGES)].copy()
+@@ -46,15 +55,60 @@
+     log("pairs without a content margin (ranked last, counted as errors as in the package): " + str(miss.to_dict()))
+     assert miss.sum() == 12 and pl.groupby("model_key").content_margin.nunique().min() > 20
+     assert pl.groupby("model_key").size().eq(9000).all() and pl.model_key.nunique() == 5
++    # dornfix: keep the pairs of the label file and re-score the judges' flags against its human preference
++    # (debiased_correct: sign of c; correct: valid and sign of the strict choice; 0 / missing = error, as in the package)
++    pl = pl[pl.pair_id.isin(pairs.index)].copy()
++    assert pl.groupby("model_key").size().eq(len(pairs)).all()
++    lab = pairs.loc[pl.pair_id]
++    assert (lab.language.to_numpy() == pl.language.to_numpy()).all()
++    pref_i = lab.human_preference.to_numpy() == lab.snippet_i.to_numpy()
++    c, s = pl.content_margin.to_numpy(), pl.model_sign.to_numpy()
++    valid_ = pl.valid.astype(bool).to_numpy()
++    assert (valid_ == ~np.isnan(s)).all()
++    dc = np.where(c > 0, pref_i, np.where(c < 0, ~pref_i, False))
++    cr = valid_ & np.where(s > 0, pref_i, np.where(s < 0, ~pref_i, False))
++    old_dc, old_cr = pl.debiased_correct.astype(bool).to_numpy(), pl.correct.astype(bool).to_numpy()
++    nj = pl.language.to_numpy() != "java"       # Python / CUDA labels are unchanged by construction
++    assert (dc[nj] == old_dc[nj]).all() and (cr[nj] == old_cr[nj]).all()
++    rescore["judge_flags_changed_vs_package"] = {
++        k: {"debiased_correct": int((dc != old_dc)[m].sum()), "correct": int((cr != old_cr)[m].sum())}
++        for k in JUDGES for m in [pl.model_key.to_numpy() == k]}
++    rescore["pairs_without_content_margin_in_label_set"] = {k: int(pl.content_margin[pl.model_key == k].isna().sum()) for k in JUDGES}
++    pl["debiased_correct"], pl["correct"] = dc, cr
+     b = pd.read_csv(PKG / "data/features_and_baseline_predictions/java/ml_replication/canonical_pairwise_predictions.csv")
+     b["language"] = b.language.str.lower()
+     assert len(b) == 27000 and not b.duplicated(["model", "protocol_pair_id"]).any()
++    if JAVA_BASELINE == "refit_corrected":
++        # Java baselines refit on the re-aligned Dorn-Java labels (same features, folds, models, seed; realignment gate
++        # reproduces the stored OOF within 4e-13 for these three models); scored on the 2,809 kept Java pairs
++        r = pd.read_csv(REFIT)
++        assert set(r.evaluation) == {"retrained_corrected_labels__kept_corrected_pairs"}
++        r = r[r.model.isin(BASES)].rename(columns={"score_i": "predicted_score_i", "score_j": "predicted_score_j"})
++        jid = set(pairs.index[pairs.language == "java"])
++        assert all(set(g.protocol_pair_id) == jid and len(g) == len(jid) for _, g in r.groupby("model")) and r.model.nunique() == 3
++        assert (r.corrected_human_preference.to_numpy() == pairs.loc[r.protocol_pair_id, "human_preference"].to_numpy()).all()
++        r = r.assign(language="java")
++        b = pd.concat([b[b.language != "java"], r[["model", "language", "protocol_pair_id", "snippet_i", "snippet_j",
++                                                   "predicted_score_i", "predicted_score_j", "is_correct"]]], ignore_index=True)
++    # dornfix: re-score every baseline decision against the label file (higher score wins; exact ties are errors)
++    b = b[b.protocol_pair_id.isin(pairs.index)].copy()
++    lb = pairs.loc[b.protocol_pair_id]
++    assert (lb.snippet_i.to_numpy() == b.snippet_i.to_numpy()).all() and (lb.snippet_j.to_numpy() == b.snippet_j.to_numpy()).all()
++    assert (lb.language.to_numpy() == b.language.to_numpy()).all()
++    bp_i = lb.human_preference.to_numpy() == lb.snippet_i.to_numpy()
++    si, sj = b.predicted_score_i.to_numpy(), b.predicted_score_j.to_numpy()
++    ic = np.where(si > sj, bp_i, np.where(si < sj, ~bp_i, False))
++    old_ic = b.is_correct.astype(bool).to_numpy()
++    same_labels = (b.language.to_numpy() != "java") | (JAVA_BASELINE == "refit_corrected")
++    assert (ic[same_labels] == old_ic[same_labels]).all()
++    rescore["baseline_is_correct_changed_vs_source"] = {m: int((ic != old_ic)[b.model.to_numpy() == m].sum()) for m in BASES}
++    b["is_correct"] = ic
+     clus = S.snippet_clusters()
+     rows_curve, rows_m, rows_b, rows_split = [], [], [], []
+     boot = {}          # (judge, lang, contrast, base) -> replicate vector
+     for lang in LANGS:
+         ids = pairs.index[pairs.language == lang]
+-        assert len(ids) == 3000
++        N = len(ids)   # dornfix: pair count of this language in the label file (was: assert len(ids) == 3000)
+         ci_, cj_ = clus[pairs.loc[ids, "snippet_i"]].to_numpy(), clus[pairs.loc[ids, "snippet_j"]].to_numpy()
+         W = S.pair_weights(ci_, cj_, np.random.default_rng(S.SEED))
+         base = {}
+@@ -65,7 +119,7 @@
+         for m in BASES:
+             cor, conf = base[m]
+             for q in GRID:
+-                w = incl(conf, q * 3000)
++                w = incl(conf, q * N)
+                 rows_curve.append(dict(system=m, kind="baseline", language=lang, coverage=q, accuracy_pct=100 * (w @ cor) / w.sum()))
+         # part B: optimism of best-of-three
+         accs = np.stack([W @ base[m][0] / W.sum(1) for m in BASES])
+@@ -104,18 +158,18 @@
+             Dc = d.debiased_correct.astype(float).to_numpy(); conf = d.content_margin.abs().fillna(-1).to_numpy()
+             V = int(valid.sum()); E = (valid & corr).astype(float)
+             for q in GRID:
+-                w = incl(conf, q * 3000)
++                w = incl(conf, q * N)
+                 rows_curve.append(dict(system=name, kind="vlm_order_averaged_by_abs_c", language=lang, coverage=q,
+                                        accuracy_pct=100 * (w @ Dc) / w.sum()))
+             wv = valid.astype(float); wc = incl(conf, V)
+             a_pt, a_bt = E.sum() / V, ratio(E, wv)
+             b_pt, b_bt = (wc @ Dc) / V, ratio(wc * Dc, wc)
+-            rep = ratio(Dc, np.ones(3000))
+-            rows_m.append(dict(judge=name, language=lang, baseline="", n=3000, strict_valid=V, coverage_pct=100 * V / 3000,
++            rep = ratio(Dc, np.ones(N))
++            rows_m.append(dict(judge=name, language=lang, baseline="", n=N, strict_valid=V, coverage_pct=100 * V / N,
+                                quantity="a_strict_accuracy_on_accepted", value_pct=100 * a_pt, lo=100 * S.ci(a_bt)[0], hi=100 * S.ci(a_bt)[1]))
+-            rows_m.append(dict(judge=name, language=lang, baseline="", n=3000, strict_valid=V, coverage_pct=100 * V / 3000,
++            rows_m.append(dict(judge=name, language=lang, baseline="", n=N, strict_valid=V, coverage_pct=100 * V / N,
+                                quantity="b_order_averaged_top_by_abs_c", value_pct=100 * b_pt, lo=100 * S.ci(b_bt)[0], hi=100 * S.ci(b_bt)[1]))
+-            rows_m.append(dict(judge=name, language=lang, baseline="", n=3000, strict_valid=V, coverage_pct=100.0,
++            rows_m.append(dict(judge=name, language=lang, baseline="", n=N, strict_valid=V, coverage_pct=100.0,
+                                quantity="D_all_pairs", value_pct=100 * Dc.mean(), lo=100 * S.ci(rep)[0], hi=100 * S.ci(rep)[1]))
+             boot[(name, lang, "a_minus_b", "")] = (a_pt - b_pt, a_bt - b_bt)
+             for m in BASES:
+@@ -123,10 +177,10 @@
+                 wb = incl(bconf, V)
+                 c_pt, c_bt = (wb @ cor) / V, ratio(wb * cor, wb)
+                 d_pt, d_bt = (wv @ cor) / V, ratio(wv * cor, wv)
+-                e_bt = ratio(cor, np.ones(3000))
++                e_bt = ratio(cor, np.ones(N))
+                 for qn, pt, bt in (("c_baseline_top_by_score_gap", c_pt, c_bt), ("d_baseline_on_judge_accepted", d_pt, d_bt),
+                                    ("e_baseline_all_pairs", cor.mean(), e_bt)):
+-                    rows_m.append(dict(judge=name, language=lang, baseline=m, n=3000, strict_valid=V, coverage_pct=100 * V / 3000,
++                    rows_m.append(dict(judge=name, language=lang, baseline=m, n=N, strict_valid=V, coverage_pct=100 * V / N,
+                                        quantity=qn, value_pct=100 * pt, lo=100 * S.ci(bt)[0], hi=100 * S.ci(bt)[1]))
+                 boot[(name, lang, "b_minus_c", m)] = (b_pt - c_pt, b_bt - c_bt)
+                 boot[(name, lang, "a_minus_c", m)] = (a_pt - c_pt, a_bt - c_bt)
+@@ -172,6 +226,7 @@
+         .pivot_table(index=["judge", "language"], columns="baseline", values="diff_pp").round(2).to_string())
+     log("\n== baseline selection"); log(pd.DataFrame(rows_b).round(3).to_string(index=False))
+     log(pd.DataFrame(rows_split).round(2).to_string(index=False))
++    (OUT / "dornfix_rescore.json").write_text(json.dumps(rescore, indent=1) + "\n")   # dornfix: re-scoring counts
+     (OUT / "validation.log").write_text("\n".join(log_lines) + "\nE8_ANALYSIS_OK\n"); print("E8_ANALYSIS_OK")
+ 
+ 
+
+--- E8_reanalysis_existing_data/runs/20261217_main/code/e8_independent_check.py
++++ E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/e8_independent_check.py
+@@ -1,13 +1,23 @@
+ #!/usr/bin/env python3
+-"""Independent point-estimate check for E8 part A (csv module only; tie handling by explicit group walk)."""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../.."))  # package root
+-import csv, collections
++"""Independent point-estimate check for E8 part A (csv module only; tie handling by explicit group walk).
++dornfix copy: pairs and human preference from $LABEL_DIR; judge and baseline correctness re-derived here from the
++stored margins / scores (snippet-id comparison); Java baseline scores from $JAVA_BASELINE; reads analysis$OUT_SUFFIX/."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
++import csv, collections, os
+ from pathlib import Path
+-PKG = Path(_REPRO_ROOT + "/original_archive"); RUN = Path(__file__).resolve().parents[1]
++PKG = Path(_REPRO_ROOT + "/original_archive"); RUN = Path(__file__).resolve().parents[2]
++LABEL_DIR = Path(os.environ["LABEL_DIR"]); OUT_SUFFIX = os.environ["OUT_SUFFIX"]; JAVA_BASELINE = os.environ["JAVA_BASELINE"]
++assert OUT_SUFFIX in ("_dornfix", "_dornfix_original") and JAVA_BASELINE in ("package", "refit_corrected")
++REFIT = Path(_REPRO_ROOT + "/results/dorn_java_realign/tables/baselines_java_pair_level_corrected.csv")
+ BEST = {"java": "multilayer_perceptron", "python": "voting_lr_nb_rf", "cuda": "svr"}
+ NAMES = {"gemma4": "Gemma4-12B", "qwen": "Qwen2.5-VL-7B", "internvl3_5": "InternVL3.5-8B", "gemma": "Gemma-3-12B", "qwen3": "Qwen3-VL-8B"}
+ T = lambda v: str(v).strip().lower() in ("true", "1")
+-lang = {r["protocol_pair_id"]: r["language"] for r in csv.DictReader(open(PKG / "data/pairs/rq1_pairs_9000_seed42.csv"))}
++P = {r["protocol_pair_id"]: r for r in csv.DictReader(open(LABEL_DIR / "rq1_pairs_9000_seed42.csv"))}
++lang = {k: r["language"] for k, r in P.items()}
++
++
++def pick(si, sj, i, j):      # snippet preferred by a signed comparison; None for a tie / missing value
++    return i if si > sj else j if sj > si else None
+ 
+ 
+ def topk(items, k):          # items: (confidence, correct); expected accuracy of the k most confident
+@@ -23,20 +33,34 @@
+ base = collections.defaultdict(list)
+ for r in csv.DictReader(open(PKG / "data/features_and_baseline_predictions/java/ml_replication/canonical_pairwise_predictions.csv")):
+     l = r["language"].lower()
+-    if r["model"] == BEST[l]:
+-        base[l].append((abs(float(r["predicted_score_i"]) - float(r["predicted_score_j"])), T(r["is_correct"])))
+-ref = {(r["judge"], r["language"]): float(r["diff_pp"]) for r in csv.DictReader(open(RUN / "analysis/matched_coverage_contrasts.csv"))
++    if l == "java" and JAVA_BASELINE == "refit_corrected":
++        continue
++    if r["model"] == BEST[l] and r["protocol_pair_id"] in P:
++        p = P[r["protocol_pair_id"]]; si, sj = float(r["predicted_score_i"]), float(r["predicted_score_j"])
++        base[l].append((abs(si - sj), pick(si, sj, p["snippet_i"], p["snippet_j"]) == p["human_preference"]))
++if JAVA_BASELINE == "refit_corrected":
++    for r in csv.DictReader(open(REFIT)):
++        if r["model"] == BEST["java"] and r["protocol_pair_id"] in P:
++            p = P[r["protocol_pair_id"]]; si, sj = float(r["score_i"]), float(r["score_j"])
++            base["java"].append((abs(si - sj), pick(si, sj, p["snippet_i"], p["snippet_j"]) == p["human_preference"]))
++for l in BEST:
++    assert len(base[l]) == sum(v == l for v in lang.values()), l
++ref = {(r["judge"], r["language"]): float(r["diff_pp"]) for r in csv.DictReader(open(RUN / ("analysis" + OUT_SUFFIX) / "matched_coverage_contrasts.csv"))
+        if r["contrast"] == "b_minus_c" and r["is_reference_best"] == "True" and r["language"] != "equal_weight_mean"}
+ out, worst = [], 0
+ for f in ("pair_level_5model_battery_45000.csv", "pair_level_3model_extension_27000.csv"):
+     d = collections.defaultdict(list); V = collections.Counter()
+     for r in csv.DictReader(open(PKG / "results/rq1_viability/pair_level" / f)):
+-        if r["model_key"] in NAMES:
++        if r["model_key"] in NAMES and r["pair_id"] in P:
+             k = (NAMES[r["model_key"]], lang[r["pair_id"]])
+             m = r.get("content_margin", r.get("content_margin_c"))
+-            d[k].append((abs(float(m)) if m not in ("", None) else -1.0, T(r["debiased_correct"]))); V[k] += T(r["valid"])
++            p = P[r["pair_id"]]
++            ok = m not in ("", None) and pick(float(m), 0.0, p["snippet_i"], p["snippet_j"]) == p["human_preference"]
++            d[k].append((abs(float(m)) if m not in ("", None) else -1.0, ok)); V[k] += T(r["valid"])
+     for k in sorted(d):
+         v = 100 * (topk(d[k], V[k]) - topk(base[k[1]], V[k])); dev = abs(v - ref[k]); worst = max(worst, dev)
+         out.append(f"{k[0]:15s} {k[1]:6s} V={V[k]:4d} diff={v:+.3f} pipeline={ref[k]:+.3f} dev={dev:.2e}")
+ out.append(f"max deviation (pp): {worst:.2e}")
+-print("\n".join(out)); (RUN / "report/independent_check.log").write_text("\n".join(out) + "\n")
++print("\n".join(out)); (RUN / ("report" + OUT_SUFFIX)).mkdir(exist_ok=True)
++(RUN / ("report" + OUT_SUFFIX) / "independent_check.log").write_text("\n".join(out) + "\n")
++assert worst < 1e-9, worst
+
+--- E2_E6/common/stats.py
++++ E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/stats.py
+@@ -1,6 +1,7 @@
+ """Shared statistics helpers (cluster bootstrap, percentile CI, bootstrap p, Holm)."""
+ from __future__ import annotations
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../.."))  # package root
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
++import os
+ import re
+ import numpy as np
+ import pandas as pd
+@@ -9,6 +10,7 @@
+ SEED = 20261216
+ B = 10_000
+ PKG = Path(_REPRO_ROOT + "/original_archive")
++LABEL_DIR = Path(os.environ["LABEL_DIR"])   # dornfix: label files come from LABEL_DIR (set by the job, no default)
+ 
+ 
+ def snippet_clusters() -> pd.Series:
+@@ -17,7 +19,7 @@
+     if groups.exists():  # replication package: ids computed by this function on the benchmark code (not shipped)
+         g = pd.read_csv(groups)
+         return pd.Series(g.source_group.to_numpy(), index=g.rq0_id)
+-    snip = pd.read_csv(PKG / "data/snippets/snippets_552_with_human_ratings.csv",
++    snip = pd.read_csv(LABEL_DIR / "snippets_552_with_human_ratings.csv",
+                        usecols=["rq0_id", "language", "raw_code"])
+     key = snip.language + "\x00" + snip.raw_code.map(lambda s: re.sub(r"\s+", " ", s).strip())
+     return pd.Series(key.groupby(key).ngroup().to_numpy(), index=snip.rq0_id)
+

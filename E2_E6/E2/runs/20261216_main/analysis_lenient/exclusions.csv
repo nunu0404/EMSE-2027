@@ -1,0 +1,93 @@
+model,pair,route,x_position,x_label,reason,raw_output
+qwen,rq1_2410,image,XY,A,invalid_output,A
+qwen,rq1_3054,image,XY,B,invalid_output,A
+qwen,rq1_3240,image,YX,B,invalid_output,A
+qwen,rq1_3280,image,XY,B,invalid_output,A
+qwen,rq1_3563,image,YX,B,invalid_output,A
+qwen,rq1_3565,image,YX,B,invalid_output,A
+qwen,rq1_3565,image,YX,A,invalid_output,A
+qwen,rq1_3590,image,YX,B,invalid_output,A
+qwen,rq1_3737,image,YX,B,invalid_output,A
+qwen,rq1_3737,image,YX,A,invalid_output,A
+qwen,rq1_3987,image,XY,A,invalid_output,A
+qwen,rq1_4261,image,XY,A,invalid_output,A
+qwen,rq1_4807,image,XY,A,invalid_output,A
+qwen,rq1_4807,image,XY,B,invalid_output,A
+qwen,rq1_4927,image,XY,A,invalid_output,A
+qwen,rq1_4927,image,XY,B,invalid_output,A
+qwen,rq1_4999,image,YX,A,invalid_output,A
+qwen,rq1_5243,image,XY,A,invalid_output,A
+qwen,rq1_5692,image,YX,B,invalid_output,A
+gemma4,rq1_0141,source,YX,A,invalid_output_max_tokens,"The provided snippets are incomplete (Code A is missing closing braces), but Code B is significantly more readable due to proper indentation"
+gemma4,rq1_2106,source,XY,B,invalid_output_max_tokens,"The provided snippets are incomplete and lack context (Code A is missing a closing brace, and Code B is a fragment of"
+gemma4,rq1_3131,source,YX,B,invalid_output_max_tokens,"The provided snippets are not comparable as they represent different types of code (Code A is a header/macro definition block,"
+gemma4,rq1_3131,source,YX,A,invalid_output_max_tokens,"The provided snippets are not comparable as they represent different types of code (Snippet A is a nested loop structure, while Sni"
+gemma4,rq1_3179,source,XY,A,invalid_output_max_tokens,The provided snippets are fragments of different types of code (a function call argument list vs. a closing block of a kernel
+gemma4,rq1_3179,source,XY,B,invalid_output_max_tokens,The provided snippets are fragments of different types of code (a function call argument list vs. a closing block of a loop
+gemma4,rq1_3179,source,YX,B,invalid_output_max_tokens,"The provided snippets are fragments of different types of code (Code A is a closing block of a loop/function, and"
+gemma4,rq1_3179,source,YX,A,invalid_output_max_tokens,The provided snippets are fragments of different types of code (a closing block of a loop/function vs. a function call
+gemma4,rq1_3286,source,XY,A,invalid_output_max_tokens,"The provided snippets are not comparable as a complete pair of code blocks. Code A is a full CUDA kernel function, while"
+gemma4,rq1_3286,source,XY,B,invalid_output_max_tokens,The provided snippets are not comparable as they represent different types of code fragments. Code A is a simple list of function arguments
+gemma4,rq1_3949,source,XY,A,invalid_output_max_tokens,"The provided snippets are incomplete and do not contain enough logic to form a meaningful comparison of structure or intent. However, Code"
+gemma4,rq1_3949,source,XY,B,invalid_output_max_tokens,"The provided snippets are incomplete and do not contain enough logic to form a meaningful comparison of structure or intent. However, Code"
+gemma4,rq1_3949,source,YX,B,invalid_output_max_tokens,"The provided snippets are incomplete fragments. Code A shows a closing block of a loop/function with standard indentation, while Code"
+gemma4,rq1_3949,source,YX,A,invalid_output_max_tokens,"The provided snippets are incomplete fragments. Code A contains a header with macro definitions and the start of a kernel, while Code"
+gemma4,rq1_4016,source,YX,B,invalid_output,_
+gemma4,rq1_4016,source,YX,A,invalid_output,_
+gemma4,rq1_4052,source,XY,A,invalid_output_max_tokens,The comparison is between two different types of code snippets. Code A is a kernel body (likely inside a `__global
+gemma4,rq1_4052,source,XY,B,invalid_output_max_tokens,"The comparison is between a kernel body (Code B) and a host-side launch function (Code A).
+
+**"
+gemma4,rq1_4162,source,YX,B,invalid_output_max_tokens,"The provided snippets are from different contexts (Code A is a nested loop for data processing, while Code B is a struct"
+gemma4,rq1_4162,source,YX,A,invalid_output_max_tokens,"The provided snippets are from different contexts (Code B is a nested loop for data processing, while Code A is a struct"
+gemma4,rq1_4232,source,XY,A,invalid_output_max_tokens,"The provided snippets are fragments of larger blocks, but comparing them based on the criteria:
+
+**Code A** is a"
+gemma4,rq1_4232,source,XY,B,invalid_output_max_tokens,"The provided snippets are fragments of different contexts, but comparing them based on the criteria:
+
+**Code A** provides a"
+gemma4,rq1_4232,source,YX,B,invalid_output_max_tokens,"The provided snippets are not comparable as a pair for a ""better"" readability choice because Code B is a fragment of a"
+gemma4,rq1_4232,source,YX,A,invalid_output_max_tokens,"The provided snippets are not comparable as a pair for a ""better"" readability choice because Code A is a fragment of a"
+gemma4,rq1_4245,source,XY,A,invalid_output_max_tokens,"The provided snippets are fragments of different types of code (Code A is a kernel definition with macros, Code B is a"
+gemma4,rq1_4245,source,YX,A,invalid_output_max_tokens,The provided snippets are fragments of different types of code (a function call argument list vs. a kernel definition with macros).
+gemma4,rq1_4504,source,XY,A,invalid_output_max_tokens,"The provided snippets are incomplete fragments (Code A is a header/macro section, Code B is a closing block of a"
+gemma4,rq1_4504,source,XY,B,invalid_output_max_tokens,"The provided snippets are fragments of different types of code (Code A is a closing block of a kernel, Code B is"
+gemma4,rq1_4504,source,YX,B,invalid_output_max_tokens,"The provided snippets are incomplete fragments. Code A shows a small block of logic with clear indentation and spacing, while Code B"
+gemma4,rq1_4504,source,YX,A,invalid_output_max_tokens,"The provided snippets are incomplete fragments (Code B is a closing block of a loop/kernel, and Code A is a"
+gemma4,rq1_4660,source,XY,A,invalid_output_max_tokens,"To determine the winner, let's analyze the readability of both snippets:
+
+**Code A:**
+- **Visual"
+gemma4,rq1_4660,source,XY,B,invalid_output_max_tokens,"To determine the winner, let's analyze the readability of both snippets:
+
+**Code A:**
+- **Visual"
+gemma4,rq1_4839,source,XY,A,invalid_output_max_tokens,"The provided snippets are incomplete and do not represent full, comparable logic. However, Code A provides a much clearer view of"
+gemma4,rq1_4839,source,XY,B,invalid_output_max_tokens,"The provided snippets are incomplete and do not represent full, comparable logic. However, Code B contains a much larger, more"
+gemma4,rq1_4942,source,XY,A,invalid_output_max_tokens,"The provided snippets are extremely short and lack sufficient context to form a meaningful comparison of ""local structure and intent."" However,"
+gemma4,rq1_4942,source,XY,B,invalid_output_max_tokens,"The provided snippets are fragments of different contexts, but Code A is significantly more readable due to its consistent indentation, clear vertical"
+gemma4,rq1_4942,source,YX,B,invalid_output_max_tokens,"To determine the winner, let's evaluate the snippets based on the criteria:
+
+**Code A:**
+- **"
+gemma4,rq1_4942,source,YX,A,invalid_output_max_tokens,"To determine the winner, let's analyze the snippets based on the criteria:
+
+**Code A:**
+- **"
+gemma4,rq1_5200,source,XY,A,invalid_output_max_tokens,"Comparing the two snippets based on readability:
+
+**Code A** has inconsistent indentation (mixing tabs/spaces or varying levels"
+gemma4,rq1_5200,source,YX,B,invalid_output_max_tokens,"Comparing the two snippets based on readability:
+
+**Code A** has significant indentation issues (mixing deep tabs/spaces with"
+gemma4,rq1_5266,source,XY,A,invalid_output_max_tokens,The provided snippets are not comparable as they represent different parts of a codebase. Code A is a logic block (a reduction
+gemma4,rq1_5275,source,YX,B,invalid_output_max_tokens,The provided snippets are fragments of different contexts. Code A is a disorganized fragment of C/C++ logic with inconsistent indentation
+gemma4,rq1_6551,source,XY,A,invalid_output_max_tokens,"The provided snippets are fragments of different contexts. Code A shows a class definition with imports, while Code B shows two method"
+gemma4,rq1_6738,source,YX,A,invalid_output_max_tokens,"The provided snippets are fragments of different contexts. Code B is a clean, top-level script structure with clear imports and"
+gemma4,rq1_7446,image,XY,B,invalid_output_max_tokens,"- Code A is a simple set of imports and global variable definitions. It is very easy to read.
+- Code"
+gemma4,rq1_7508,source,YX,B,invalid_output_max_tokens,The provided snippets are not comparable as a complete pair. Code A is a well-structured class definition with clear docstrings
+gemma4,rq1_7650,image,YX,A,invalid_output_max_tokens,"1.  **Visual Clarity**:
+    *   **Code A**: Very clean, standard import block. High whitespace"
+gemma4,rq1_7791,source,YX,B,invalid_output_max_tokens,"The provided snippets are not comparable as they represent different types of content: Code A is a set of Python methods, while"
+gemma4,rq1_7791,source,YX,A,invalid_output_max_tokens,"The provided snippets are not comparable as they represent different types of content: Code B is a set of Python methods, while"

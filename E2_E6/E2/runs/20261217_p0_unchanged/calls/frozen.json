@@ -1,0 +1,11 @@
+{
+  "calls_sha256": "99ce85011f679d6f26ec44477e2b32f3db6d511a505be196a96de7c729155107",
+  "n_calls": 7200,
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "added_sentence": null,
+  "source_cells_first_A_identical_to_E1_text_prompt": 1800,
+  "source_first_A_with_fence_in_code": 0,
+  "jobs_sha256": "dce17df5c39f71d5f182cf8d44e057efb9f0bedb623761abb6c16c85611b82ae",
+  "image_layout": "blocks: P0 | 'Code <L> image:' | image | 'Code <L> image:' | image (paper layout)",
+  "source_layout": "E1 text template: P0 head, 'Code <L>:' fenced code twice, P0 output instruction"
+}

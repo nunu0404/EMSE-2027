@@ -1,0 +1,23 @@
+% E2: position and label effects (percentage points), 95% cluster-bootstrap intervals
+\begin{table}[t]
+\centering
+\caption{E2. Position effect (X chosen when shown first minus when shown second) and label effect (X chosen when labelled A minus when labelled B), in percentage points, equal-weight mean over three languages, with 95\% cluster-bootstrap intervals. Image and source columns use pairs with all four cells of that route valid; the difference uses pairs with all eight cells valid ($n$).}
+\label{tab:e2}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Model & Effect & Image (pp) & Source (pp) & Image $-$ source (pp) & $n$ \\
+\midrule
+Qwen2.5-VL-7B & Position & -2.8 [-8.0, +2.1] & +50.9 [+47.3, +54.4] & -53.7 [-59.6, -48.1] & 883 \\
+Qwen2.5-VL-7B & Label & -40.6 [-46.6, -34.5] & -43.5 [-46.8, -40.2] & +2.8 [-3.5, +9.4] & 883 \\
+Gemma-4-12B & Position & -10.9 [-14.8, -7.3] & +19.1 [+14.5, +23.9] & -30.0 [-36.4, -23.9] & 865 \\
+Gemma-4-12B & Label & +5.1 [+2.6, +7.8] & -6.5 [-9.1, -4.1] & +11.6 [+8.0, +15.4] & 865 \\
+Qwen3-VL-8B & Position & +9.3 [+4.6, +14.0] & +30.7 [+25.7, +35.9] & -21.4 [-27.7, -15.3] & 883 \\
+Qwen3-VL-8B & Label & -26.7 [-31.0, -22.7] & -17.7 [-21.0, -14.5] & -9.1 [-13.7, -4.6] & 883 \\
+Gemma-3-12B & Position & -9.1 [-14.4, -3.5] & +31.7 [+25.5, +38.2] & -40.8 [-49.3, -32.0] & 883 \\
+Gemma-3-12B & Label & +19.9 [+14.3, +25.3] & +5.3 [+2.5, +8.4] & +14.6 [+8.2, +20.6] & 883 \\
+InternVL3.5-8B & Position & +36.4 [+32.9, +39.8] & +33.3 [+28.1, +38.6] & +3.2 [-2.8, +8.9] & 882 \\
+InternVL3.5-8B & Label & -59.6 [-63.2, -56.2] & -13.7 [-16.8, -10.9] & -45.9 [-50.1, -41.8] & 882 \\
+\bottomrule
+\end{tabular}
+\end{table}

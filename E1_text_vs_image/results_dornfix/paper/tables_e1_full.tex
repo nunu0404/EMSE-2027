@@ -1,0 +1,109 @@
+% Requires booktabs. All rates in %, all contrasts in percentage points.
+
+\begin{table}[t]
+\centering
+\caption{E1: the same judge on the same 8,809 pairs with rendered images versus raw source text (archived image run). Rej.\ = order-swap rejection rate, Cond.\ = accuracy on accepted pairs, Avg.\ = accuracy of the order-averaged logit decision; all in \%. $\Delta$ = image $-$ text in percentage points with a 95\% snippet-cluster bootstrap percentile interval (10{,}000 replicates). Values are equal-weight means over Java, Python and CUDA.}
+\label{tab:e1-full-archive}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Judge & Metric & Image (\%) & Text (\%) & $\Delta$ (pp) & 95\% CI (pp) \\
+\midrule
+Qwen2.5-VL-7B & Rej. & 45.9 & 24.2 & $+21.7$ & $[+17.3,\,+26.3]$ \\
+ & Cond. & 74.8 & 59.9 & $+14.8$ & $[+10.7,\,+18.9]$ \\
+ & Avg. & 66.2 & 57.2 & $+9.0$ & $[+5.7,\,+12.3]$ \\
+\addlinespace
+Qwen3-VL-8B & Rej. & 28.4 & 25.2 & $+3.3$ & $[-0.4,\,+7.0]$ \\
+ & Cond. & 63.8 & 60.3 & $+3.5$ & $[+0.5,\,+6.8]$ \\
+ & Avg. & 61.2 & 58.9 & $+2.3$ & $[-0.3,\,+5.1]$ \\
+\addlinespace
+Gemma-3-12B & Rej. & 21.5 & 39.9 & $-18.4$ & $[-22.4,\,-14.4]$ \\
+ & Cond. & 66.9 & 64.9 & $+1.9$ & $[-2.1,\,+6.0]$ \\
+ & Avg. & 64.1 & 61.0 & $+3.1$ & $[-0.1,\,+6.2]$ \\
+\addlinespace
+Gemma4-12B & Rej. & 14.9 & 16.8 & $-1.9$ & $[-4.2,\,+0.4]$ \\
+ & Cond. & 69.7 & 67.7 & $+2.0$ & $[-1.5,\,+5.5]$ \\
+ & Avg. & 67.2 & 64.1 & $+3.0$ & $[-0.3,\,+6.4]$ \\
+\addlinespace
+InternVL3.5-8B & Rej. & 33.1 & 28.0 & $+5.0$ & $[+0.3,\,+10.0]$ \\
+ & Cond. & 69.3 & 62.5 & $+6.7$ & $[+3.4,\,+10.2]$ \\
+ & Avg. & 64.9 & 59.4 & $+5.5$ & $[+2.6,\,+8.3]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{E1 pair-level transitions between input types (archived image run; \% of pairs, equal-weight mean over languages). The five cells sum to 100\%.}
+\label{tab:e1-trans-full-archive}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Rejected in one input} & \multicolumn{2}{c}{Accepted in both} & Rejected \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Judge & image only & text only & winner flips & same winner & in both \\
+\midrule
+Qwen2.5-VL-7B & 33.4 & 11.8 & 7.9 & 34.4 & 12.4 \\
+Qwen3-VL-8B & 19.3 & 16.0 & 8.1 & 47.4 & 9.1 \\
+Gemma-3-12B & 11.1 & 29.5 & 9.6 & 39.4 & 10.4 \\
+Gemma4-12B & 11.4 & 13.3 & 15.4 & 56.4 & 3.5 \\
+InternVL3.5-8B & 22.8 & 17.8 & 5.8 & 43.4 & 10.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{E1: the same judge on the same 8,809 pairs with rendered images versus raw source text (same-environment image re-run). Rej.\ = order-swap rejection rate, Cond.\ = accuracy on accepted pairs, Avg.\ = accuracy of the order-averaged logit decision; all in \%. $\Delta$ = image $-$ text in percentage points with a 95\% snippet-cluster bootstrap percentile interval (10{,}000 replicates). Values are equal-weight means over Java, Python and CUDA.}
+\label{tab:e1-full-image}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Judge & Metric & Image (\%) & Text (\%) & $\Delta$ (pp) & 95\% CI (pp) \\
+\midrule
+Qwen2.5-VL-7B & Rej. & 46.3 & 24.2 & $+22.1$ & $[+17.7,\,+26.7]$ \\
+ & Cond. & 75.0 & 59.9 & $+15.1$ & $[+11.0,\,+19.2]$ \\
+ & Avg. & 66.0 & 57.2 & $+8.8$ & $[+5.4,\,+12.1]$ \\
+\addlinespace
+Qwen3-VL-8B & Rej. & 28.1 & 25.2 & $+3.0$ & $[-0.7,\,+6.6]$ \\
+ & Cond. & 64.1 & 60.3 & $+3.8$ & $[+0.7,\,+7.0]$ \\
+ & Avg. & 60.9 & 58.9 & $+2.0$ & $[-0.7,\,+4.8]$ \\
+\addlinespace
+Gemma-3-12B & Rej. & 21.3 & 39.9 & $-18.6$ & $[-22.6,\,-14.8]$ \\
+ & Cond. & 65.8 & 64.9 & $+0.8$ & $[-3.1,\,+4.9]$ \\
+ & Avg. & 63.2 & 61.0 & $+2.2$ & $[-0.9,\,+5.2]$ \\
+\addlinespace
+Gemma4-12B & Rej. & 15.2 & 16.8 & $-1.6$ & $[-3.8,\,+0.6]$ \\
+ & Cond. & 69.7 & 67.7 & $+2.0$ & $[-1.5,\,+5.6]$ \\
+ & Avg. & 67.2 & 64.1 & $+3.1$ & $[-0.2,\,+6.4]$ \\
+\addlinespace
+InternVL3.5-8B & Rej. & 32.7 & 28.0 & $+4.6$ & $[-0.1,\,+9.5]$ \\
+ & Cond. & 69.1 & 62.5 & $+6.5$ & $[+3.1,\,+10.0]$ \\
+ & Avg. & 65.0 & 59.4 & $+5.5$ & $[+2.6,\,+8.4]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{E1 pair-level transitions between input types (same-environment image re-run; \% of pairs, equal-weight mean over languages). The five cells sum to 100\%.}
+\label{tab:e1-trans-full-image}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Rejected in one input} & \multicolumn{2}{c}{Accepted in both} & Rejected \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Judge & image only & text only & winner flips & same winner & in both \\
+\midrule
+Qwen2.5-VL-7B & 33.8 & 11.7 & 7.8 & 34.2 & 12.5 \\
+Qwen3-VL-8B & 19.1 & 16.1 & 8.1 & 47.7 & 9.1 \\
+Gemma-3-12B & 10.7 & 29.3 & 9.5 & 39.9 & 10.6 \\
+Gemma4-12B & 11.8 & 13.4 & 15.4 & 56.0 & 3.4 \\
+InternVL3.5-8B & 22.6 & 18.0 & 5.9 & 43.5 & 10.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

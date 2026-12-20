@@ -1,0 +1,258 @@
+[
+ {
+  "model": "opus55",
+  "responses": 10596,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-opus-5-5"
+  ],
+  "refusals": 427,
+  "empty_output": 419,
+  "truncated": 0,
+  "strict_invalid": 1892,
+  "lenient_invalid": 427,
+  "strict_invalid_but_lenient_valid": 1465,
+  "retried_calls": 0,
+  "input_tokens": 18510620,
+  "output_tokens": 402762,
+  "output_tokens_median": 14.0,
+  "output_tokens_p95": 158.0,
+  "cost_usd_list_price": 82.1,
+  "latency_s_median": 1.175,
+  "stop_reasons": {
+   "end_turn": 10169,
+   "refusal": 427
+  },
+  "per_condition_responses": {
+   "blur4": 1766,
+   "wrap60": 1766,
+   "labelswap": 1766,
+   "repeat": 1766,
+   "source": 1766,
+   "base": 1766
+  },
+  "parser": "strict"
+ },
+ {
+  "model": "haiku55",
+  "responses": 10596,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-haiku-5-5"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 5942,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 5942,
+  "retried_calls": 0,
+  "input_tokens": 18510620,
+  "output_tokens": 2223172,
+  "output_tokens_median": 209.0,
+  "output_tokens_p95": 353.0,
+  "cost_usd_list_price": 2.96,
+  "latency_s_median": 1.808,
+  "stop_reasons": {
+   "end_turn": 10596
+  },
+  "per_condition_responses": {
+   "source": 1766,
+   "blur4": 1766,
+   "repeat": 1766,
+   "wrap60": 1766,
+   "labelswap": 1766,
+   "base": 1766
+  },
+  "parser": "strict"
+ },
+ {
+  "model": "sol62",
+  "responses": 10596,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "gpt-6.2-sol"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 0,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 0,
+  "retried_calls": 0,
+  "input_tokens": 15970686,
+  "output_tokens": 95364,
+  "output_tokens_median": 9.0,
+  "output_tokens_p95": 9.0,
+  "cost_usd_list_price": 32.9,
+  "latency_s_median": 1.103,
+  "stop_reasons": {
+   "completed": 10596
+  },
+  "per_condition_responses": {
+   "blur4": 1766,
+   "labelswap": 1766,
+   "wrap60": 1766,
+   "source": 1766,
+   "repeat": 1766,
+   "base": 1766
+  },
+  "parser": "strict"
+ },
+ {
+  "model": "qwen",
+  "grid_complete": true,
+  "parser": "strict"
+ },
+ {
+  "model": "gemma4",
+  "grid_complete": true,
+  "parser": "strict"
+ },
+ {
+  "model": "qwen3",
+  "grid_complete": true,
+  "parser": "strict"
+ },
+ {
+  "model": "gemma",
+  "grid_complete": true,
+  "parser": "strict"
+ },
+ {
+  "model": "internvl3_5",
+  "grid_complete": true,
+  "parser": "strict"
+ },
+ {
+  "model": "opus55",
+  "responses": 10596,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-opus-5-5"
+  ],
+  "refusals": 427,
+  "empty_output": 419,
+  "truncated": 0,
+  "strict_invalid": 1892,
+  "lenient_invalid": 427,
+  "strict_invalid_but_lenient_valid": 1465,
+  "retried_calls": 0,
+  "input_tokens": 18510620,
+  "output_tokens": 402762,
+  "output_tokens_median": 14.0,
+  "output_tokens_p95": 158.0,
+  "cost_usd_list_price": 82.1,
+  "latency_s_median": 1.175,
+  "stop_reasons": {
+   "end_turn": 10169,
+   "refusal": 427
+  },
+  "per_condition_responses": {
+   "blur4": 1766,
+   "wrap60": 1766,
+   "labelswap": 1766,
+   "repeat": 1766,
+   "source": 1766,
+   "base": 1766
+  },
+  "parser": "lenient"
+ },
+ {
+  "model": "haiku55",
+  "responses": 10596,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-haiku-5-5"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 5942,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 5942,
+  "retried_calls": 0,
+  "input_tokens": 18510620,
+  "output_tokens": 2223172,
+  "output_tokens_median": 209.0,
+  "output_tokens_p95": 353.0,
+  "cost_usd_list_price": 2.96,
+  "latency_s_median": 1.808,
+  "stop_reasons": {
+   "end_turn": 10596
+  },
+  "per_condition_responses": {
+   "source": 1766,
+   "blur4": 1766,
+   "repeat": 1766,
+   "wrap60": 1766,
+   "labelswap": 1766,
+   "base": 1766
+  },
+  "parser": "lenient"
+ },
+ {
+  "model": "sol62",
+  "responses": 10596,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "gpt-6.2-sol"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 0,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 0,
+  "retried_calls": 0,
+  "input_tokens": 15970686,
+  "output_tokens": 95364,
+  "output_tokens_median": 9.0,
+  "output_tokens_p95": 9.0,
+  "cost_usd_list_price": 32.9,
+  "latency_s_median": 1.103,
+  "stop_reasons": {
+   "completed": 10596
+  },
+  "per_condition_responses": {
+   "blur4": 1766,
+   "labelswap": 1766,
+   "wrap60": 1766,
+   "source": 1766,
+   "repeat": 1766,
+   "base": 1766
+  },
+  "parser": "lenient"
+ },
+ {
+  "model": "qwen",
+  "grid_complete": true,
+  "parser": "lenient"
+ },
+ {
+  "model": "gemma4",
+  "grid_complete": true,
+  "parser": "lenient"
+ },
+ {
+  "model": "qwen3",
+  "grid_complete": true,
+  "parser": "lenient"
+ },
+ {
+  "model": "gemma",
+  "grid_complete": true,
+  "parser": "lenient"
+ },
+ {
+  "model": "internvl3_5",
+  "grid_complete": true,
+  "parser": "lenient"
+ }
+]

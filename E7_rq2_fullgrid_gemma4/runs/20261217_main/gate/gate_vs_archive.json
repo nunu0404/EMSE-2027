@@ -1,0 +1,6 @@
+{
+ "n": 200,
+ "same_verdict": 195,
+ "same_raw_output": 194,
+ "max_abs_margin_diff": 18.125
+}

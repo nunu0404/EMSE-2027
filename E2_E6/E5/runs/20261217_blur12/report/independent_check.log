@@ -1,0 +1,16 @@
+Qwen2.5-VL-7B: new calls 1200; invalid 0, of which reached max_new_tokens 0, empty 0, attempts>1 0; median latency 0.74 s; sessions ['600_1797528259']; manifest gpu None
+strict Qwen2.5-VL-7B gaussian_sigma_1: baseline_consistent=24 changed_consistent=14 order_discordant=262 parse_failure=0
+strict Qwen2.5-VL-7B gaussian_sigma_2: baseline_consistent=157 changed_consistent=4 order_discordant=139 parse_failure=0
+strict Qwen2.5-VL-7B gaussian_sigma_4: baseline_consistent=291 changed_consistent=0 order_discordant=9 parse_failure=0
+Gemma4-12B: new calls 1200; invalid 647, of which reached max_new_tokens 647, empty 0, attempts>1 0; median latency 1.48 s; sessions ['601_1797529224']; manifest gpu None
+strict Gemma4-12B gaussian_sigma_1: baseline_consistent=3 changed_consistent=3 order_discordant=38 parse_failure=256
+strict Gemma4-12B gaussian_sigma_2: baseline_consistent=77 changed_consistent=6 order_discordant=58 parse_failure=159
+strict Gemma4-12B gaussian_sigma_4: baseline_consistent=288 changed_consistent=0 order_discordant=12 parse_failure=0
+lenient Qwen2.5-VL-7B gaussian_sigma_1: baseline_consistent=24 changed_consistent=14 order_discordant=262 parse_failure=0
+lenient Qwen2.5-VL-7B gaussian_sigma_2: baseline_consistent=157 changed_consistent=4 order_discordant=139 parse_failure=0
+lenient Qwen2.5-VL-7B gaussian_sigma_4: baseline_consistent=291 changed_consistent=0 order_discordant=9 parse_failure=0
+lenient Gemma4-12B gaussian_sigma_1: baseline_consistent=3 changed_consistent=3 order_discordant=38 parse_failure=256
+lenient Gemma4-12B gaussian_sigma_2: baseline_consistent=77 changed_consistent=6 order_discordant=58 parse_failure=159
+lenient Gemma4-12B gaussian_sigma_4: baseline_consistent=288 changed_consistent=0 order_discordant=12 parse_failure=0
+max deviation from analysis summary (counts and points): 1.42e-14
+INDEPENDENT_CHECK_OK

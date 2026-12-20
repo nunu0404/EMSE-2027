@@ -1,0 +1,12 @@
+acceptance_groups.csv ok {'values_compared': 702, 'max_abs_deviation': 0.0, 'differing_columns': []}
+archived_totals_check.csv ok {'values_compared': 192, 'max_abs_deviation': 0.0, 'differing_columns': []}
+failure_table.csv ok {'values_compared': 264, 'max_abs_deviation': 0.0, 'differing_columns': []}
+pair_level.csv ok {'values_compared': 336000, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transcript_contrasts.csv ok {'values_compared': 528, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transcript_level.csv ok {'values_compared': 114816, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transcript_summary.csv ok {'values_compared': 640, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transitions.csv ok {'values_compared': 6048, 'max_abs_deviation': 0.0, 'differing_columns': []}
+validation.log ok {'removed_or_changed': [], 'added': ['DORNFIX: LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original', "DORNFIX: 3000 pairs in the label file {'java': 1000, 'python': 1000, 'cuda': 1000}", 'DORNFIX label-free: accepted over all 3000 spec pairs equal the archived accepted counts in 24/24 cells']}
+extra files in identity run: ['archived_totals_check_all_pairs.csv', 'identity_comparison.log', 'independent_check.log']
+compared 459190 CSV values; max abs deviation 0
+IDENTITY_OK

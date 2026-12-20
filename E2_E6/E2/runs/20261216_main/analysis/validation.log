@@ -1,0 +1,137 @@
+parser=strict; design 900 pairs, same-group pairs: 0
+
+== call-level validation
+                                               0       1       2      3            4
+model                                       qwen  gemma4   qwen3  gemma  internvl3_5
+calls                                       7200    7200    7200   7200         7200
+duplicate_calls                                0       0       0      0            0
+missing_calls                                  0       0       0      0            0
+unexpected_calls                               0       0       0      0            0
+error_log_lines                                0       0       0      0            0
+retried_calls                                  0       0       0      0            0
+label_order_mismatch                           0       0       0      0            0
+image_calls_without_2_image_runs               0       0       0      0            0
+pixel_hash_varies_with_labels                  0       0       0      0            0
+pairs_with_same_pixels_in_both_orders          0       0       0      0            0
+label_position_not_located_at_run_time      3600       0    3600      0         3600
+label_not_before_its_image_where_located       0       0       0      0            0
+posthoc_audit_calls                       3600.0     NaN  3600.0    NaN       3600.0
+posthoc_audit_input_hash_mismatch            0.0     NaN     0.0    NaN          0.0
+posthoc_audit_label_not_before_image         0.0     NaN     0.0    NaN          0.0
+strict_invalid_calls                          19     241       0      0            0
+lenient_invalid_calls                         19      49       0      0            0
+reached_max_new_tokens                         0      47       0      0            0
+argmax_mismatch_on_strict_valid                0       0       0      0            0
+logit_missing_calls                           19      49       0      0            0
+logit_tie_calls                              484      20      85     23           78
+
+Holm family: image-minus-source of position and label effects, 10 tests (5 models x 2)
+
+== complete-case drop-outs
+      model  pairs  image_complete4  source_complete4  complete8  dropped_from_image  dropped_from_source  dropped_from_common8
+       qwen    900              885               900        885                  15                    0                    15
+     gemma4    900              867               856        825                  33                   44                    75
+      qwen3    900              900               900        900                   0                    0                     0
+      gemma    900              900               900        900                   0                    0                     0
+internvl3_5    900              900               900        900                   0                    0                     0
+
+== position / label effects (pp), equal-weight language mean
+      model              route          metric   estimate    ci95_lo    ci95_hi  n_pairs_in_sample                                    sample  bootstrap_p   holm_p
+       qwen              image position_effect  13.703490   6.815393  20.559521                885 pairs with all 4 cells of the route valid          NaN      NaN
+       qwen              image    label_effect   2.601635  -1.561033   6.885896                885 pairs with all 4 cells of the route valid          NaN      NaN
+       qwen             source position_effect  47.666667  42.406242  52.857296                900 pairs with all 4 cells of the route valid          NaN      NaN
+       qwen             source    label_effect -22.444444 -26.348848 -18.526205                900 pairs with all 4 cells of the route valid          NaN      NaN
+       qwen image_minus_source position_effect -33.580656 -40.783739 -26.187514                885              pairs with all 8 cells valid     0.000200 0.002000
+       qwen image_minus_source    label_effect  25.026857  19.750352  30.174731                885              pairs with all 8 cells valid     0.000200 0.002000
+     gemma4              image position_effect   4.740068   1.222340   8.620639                867 pairs with all 4 cells of the route valid          NaN      NaN
+     gemma4              image    label_effect -10.079973 -12.964296  -7.437618                867 pairs with all 4 cells of the route valid          NaN      NaN
+     gemma4             source position_effect  18.630640  13.986582  23.499953                856 pairs with all 4 cells of the route valid          NaN      NaN
+     gemma4             source    label_effect  -3.037488  -5.187486  -1.005606                856 pairs with all 4 cells of the route valid          NaN      NaN
+     gemma4 image_minus_source position_effect -13.997487 -20.073678  -7.998599                825              pairs with all 8 cells valid     0.000200 0.002000
+     gemma4 image_minus_source    label_effect  -6.744823 -10.187252  -3.456750                825              pairs with all 8 cells valid     0.000200 0.002000
+      qwen3              image position_effect -10.111111 -15.456348  -4.756546                900 pairs with all 4 cells of the route valid          NaN      NaN
+      qwen3              image    label_effect -18.555556 -22.433945 -14.896560                900 pairs with all 4 cells of the route valid          NaN      NaN
+      qwen3             source position_effect  14.666667   8.654900  20.610040                900 pairs with all 4 cells of the route valid          NaN      NaN
+      qwen3             source    label_effect  -5.000000  -7.766040  -2.300859                900 pairs with all 4 cells of the route valid          NaN      NaN
+      qwen3 image_minus_source position_effect -24.777778 -32.009713 -17.731638                900              pairs with all 8 cells valid     0.000200 0.002000
+      qwen3 image_minus_source    label_effect -13.555556 -18.123333  -9.114189                900              pairs with all 8 cells valid     0.000200 0.002000
+      gemma              image position_effect  -6.833333 -11.165111  -2.597402                900 pairs with all 4 cells of the route valid          NaN      NaN
+      gemma              image    label_effect  24.166667  19.993762  28.638633                900 pairs with all 4 cells of the route valid          NaN      NaN
+      gemma             source position_effect  23.888889  17.983066  29.873629                900 pairs with all 4 cells of the route valid          NaN      NaN
+      gemma             source    label_effect  20.333333  16.515747  24.274001                900 pairs with all 4 cells of the route valid          NaN      NaN
+      gemma image_minus_source position_effect -30.722222 -37.905504 -23.564162                900              pairs with all 8 cells valid     0.000200 0.002000
+      gemma image_minus_source    label_effect   3.833333  -1.626058   9.442791                900              pairs with all 8 cells valid     0.163584 0.311569
+internvl3_5              image position_effect  22.777778  17.320573  28.405502                900 pairs with all 4 cells of the route valid          NaN      NaN
+internvl3_5              image    label_effect -28.111111 -32.143542 -24.227291                900 pairs with all 4 cells of the route valid          NaN      NaN
+internvl3_5             source position_effect  17.833333  11.873246  23.792863                900 pairs with all 4 cells of the route valid          NaN      NaN
+internvl3_5             source    label_effect -16.611111 -20.042853 -13.182140                900 pairs with all 4 cells of the route valid          NaN      NaN
+internvl3_5 image_minus_source position_effect   4.944444  -1.891449  11.879303                900              pairs with all 8 cells valid     0.155784 0.311569
+internvl3_5 image_minus_source    label_effect -11.500000 -16.137193  -6.814624                900              pairs with all 8 cells valid     0.000200 0.002000
+
+== cells pooled over languages (valid calls)
+      model  route x_position x_label  n_valid  invalid_pct  first_choice_pct  B_choice_pct  X_choice_pct
+      gemma  image         XY       A    900.0     0.000000         63.000000     37.000000     63.000000
+      gemma  image         XY       B    900.0     0.000000         37.777778     37.777778     37.777778
+      gemma  image         YX       A    900.0     0.000000         31.222222     31.222222     68.777778
+      gemma  image         YX       B    900.0     0.000000         54.333333     45.666667     45.666667
+      gemma source         XY       A    900.0     0.000000         74.888889     25.111111     74.888889
+      gemma source         XY       B    900.0     0.000000         55.666667     55.666667     55.666667
+      gemma source         YX       A    900.0     0.000000         47.888889     47.888889     52.111111
+      gemma source         YX       B    900.0     0.000000         69.333333     30.666667     30.666667
+     gemma4  image         XY       A    875.0     2.777778         52.000000     48.000000     52.000000
+     gemma4  image         XY       B    875.0     2.777778         60.685714     60.685714     60.685714
+     gemma4  image         YX       A    872.0     3.111111         53.784404     53.784404     46.215596
+     gemma4  image         YX       B    874.0     2.888889         42.334096     57.665904     57.665904
+     gemma4 source         XY       A    864.0     4.000000         58.333333     41.666667     58.333333
+     gemma4 source         XY       B    867.0     3.666667         63.321799     63.321799     63.321799
+     gemma4 source         YX       A    866.0     3.777778         58.198614     58.198614     41.801386
+     gemma4 source         YX       B    866.0     3.777778         57.390300     42.609700     42.609700
+internvl3_5  image         XY       A    900.0     0.000000         51.111111     48.888889     51.111111
+internvl3_5  image         XY       B    900.0     0.000000         79.444444     79.444444     79.444444
+internvl3_5  image         YX       A    900.0     0.000000         71.444444     71.444444     28.555556
+internvl3_5  image         YX       B    900.0     0.000000         43.555556     56.444444     56.444444
+internvl3_5 source         XY       A    900.0     0.000000         49.111111     50.888889     49.111111
+internvl3_5 source         XY       B    900.0     0.000000         65.555556     65.555556     65.555556
+internvl3_5 source         YX       A    900.0     0.000000         68.888889     68.888889     31.111111
+internvl3_5 source         YX       B    900.0     0.000000         52.111111     47.888889     47.888889
+       qwen  image         XY       A    894.0     0.666667         61.856823     38.143177     61.856823
+       qwen  image         XY       B    896.0     0.444444         58.147321     58.147321     58.147321
+       qwen  image         YX       A    897.0     0.333333         53.288740     53.288740     46.711260
+       qwen  image         YX       B    894.0     0.666667         54.474273     45.525727     45.525727
+       qwen source         XY       A    900.0     0.000000         58.000000     42.000000     58.000000
+       qwen source         XY       B    900.0     0.000000         85.333333     85.333333     85.333333
+       qwen source         YX       A    900.0     0.000000         84.777778     84.777778     15.222222
+       qwen source         YX       B    900.0     0.000000         67.222222     32.777778     32.777778
+      qwen3  image         XY       A    900.0     0.000000         37.333333     62.666667     37.333333
+      qwen3  image         XY       B    900.0     0.000000         56.333333     56.333333     56.333333
+      qwen3  image         YX       A    900.0     0.000000         52.111111     52.111111     47.888889
+      qwen3  image         YX       B    900.0     0.000000         34.000000     66.000000     66.000000
+      qwen3 source         XY       A    900.0     0.000000         53.222222     46.777778     53.222222
+      qwen3 source         XY       B    900.0     0.000000         58.777778     58.777778     58.777778
+      qwen3 source         YX       A    900.0     0.000000         60.888889     60.888889     39.111111
+      qwen3 source         YX       B    900.0     0.000000         56.444444     43.555556     43.555556
+
+== acceptance with fixed label placement (all languages)
+      model  route label_placement language   N  V_accepted  K_accepted_correct  order_discordant  invalid_pair  accepted_X  accepted_Y  logit_correct  logit_tie  logit_missing
+       qwen  image         first=A      all 900         646                 463               242            12         358         288            584         16             12
+       qwen  image         first=B      all 900         476                 303               417             7         260         216            507         88              7
+       qwen source         first=A      all 900         565                 360               335             0         241         324            535         15              0
+       qwen source         first=B      all 900         247                 162               653             0         126         121            535         55              0
+     gemma4  image         first=A      all 900         760                 508               109            31         422         338            584          3              0
+     gemma4  image         first=B      all 900         708                 466               160            32         385         323            583          2              2
+     gemma4 source         first=A      all 900         702                 470               157            41         356         346            561          2             19
+     gemma4 source         first=B      all 900         658                 449               203            39         352         306            569          3             17
+      qwen3  image         first=A      all 900         584                 385               316             0         307         277            545          9              0
+      qwen3  image         first=B      all 900         674                 431               226             0         356         318            558          4              0
+      qwen3 source         first=A      all 900         669                 411               231             0         320         349            544          4              0
+      qwen3 source         first=B      all 900         621                 376               279             0         301         320            524         13              0
+      gemma  image         first=A      all 900         688                 449               212             0         383         305            566          3              0
+      gemma  image         first=B      all 900         593                 407               307             0         326         267            568          7              0
+      gemma source         first=A      all 900         478                 319               422             0         264         214            557          7              0
+      gemma source         first=B      all 900         652                 428               248             0         361         291            562          7              0
+internvl3_5  image         first=A      all 900         672                 454               228             0         370         302            578          9              0
+internvl3_5  image         first=B      all 900         430                 310               470             0         251         179            580          7              0
+internvl3_5 source         first=A      all 900         665                 417               235             0         319         346            547          7              0
+internvl3_5 source         first=B      all 900         530                 341               370             0         250         280            536         10              0
+
+ANALYSIS_OK <REPRO_ROOT>/E2_E6/E2/runs/20261216_main/analysis

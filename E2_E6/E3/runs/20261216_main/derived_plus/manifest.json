@@ -1,0 +1,738 @@
+{
+ "sessions": [
+  {
+   "session_id": "547_1797479015",
+   "started_at_utc": "2026-12-17T03:43:35.990318+00:00",
+   "status": "complete",
+   "model_load_s": 11.73,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "image",
+    "source",
+    "rapid",
+    "easy",
+    "easy_pre",
+    "self"
+   ],
+   "repeats": 3,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "0",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+    "cuda_total_memory_mib": 48512,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+    ],
+    "slurm_job_id": "547",
+    "slurm_job_name": "e3-main",
+    "model_snapshot": "<HOME>/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen2_5_VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.05,
+     "temperature": 1e-06,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run.py": "e28091a48fbc4ed8299bdd29209829e9c1756c51ecf0d952719c2fe65eb61d5c",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "image",
+     "wall_s": 16.2
+    },
+    {
+     "event": "warmup",
+     "route": "source",
+     "wall_s": 8.31
+    },
+    {
+     "event": "warmup",
+     "route": "rapid",
+     "wall_s": 54.65
+    },
+    {
+     "event": "warmup",
+     "route": "easy",
+     "wall_s": 47.67
+    },
+    {
+     "event": "warmup",
+     "route": "easy_pre",
+     "wall_s": 104.83
+    },
+    {
+     "event": "warmup",
+     "route": "self",
+     "wall_s": 78.57
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "easy",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1976.85,
+     "cpu_s": 11878.15,
+     "peak_vram_allocated_mib": 16253,
+     "peak_vram_reserved_mib": 16820,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 296.63423493360574,
+     "power_samples": 3916
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "self",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 3412.57,
+     "cpu_s": 4130.53,
+     "peak_vram_allocated_mib": 16288,
+     "peak_vram_reserved_mib": 17148,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 409.4955046535677,
+     "power_samples": 6769
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "source",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 577.43,
+     "cpu_s": 578.08,
+     "peak_vram_allocated_mib": 16227,
+     "peak_vram_reserved_mib": 17148,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 378.63832350312776,
+     "power_samples": 1119
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "rapid",
+     "position_in_repeat": 3,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1635.7,
+     "cpu_s": 10066.03,
+     "peak_vram_allocated_mib": 16228,
+     "peak_vram_reserved_mib": 17148,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 293.73878094059404,
+     "power_samples": 3232
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "easy_pre",
+     "position_in_repeat": 4,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 4441.55,
+     "cpu_s": 28583.21,
+     "peak_vram_allocated_mib": 16299,
+     "peak_vram_reserved_mib": 17148,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 324.2365655320593,
+     "power_samples": 8843
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "image",
+     "position_in_repeat": 5,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1294.99,
+     "cpu_s": 4012.36,
+     "peak_vram_allocated_mib": 16703,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 470.9267044823483,
+     "power_samples": 2521
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "self",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 3357.72,
+     "cpu_s": 4089.67,
+     "peak_vram_allocated_mib": 16288,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 387.410981840012,
+     "power_samples": 6663
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "easy_pre",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 4093.54,
+     "cpu_s": 27267.48,
+     "peak_vram_allocated_mib": 16299,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 236.89149889570552,
+     "power_samples": 8150
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "source",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 545.3,
+     "cpu_s": 545.77,
+     "peak_vram_allocated_mib": 16227,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 415.27163867924526,
+     "power_samples": 1060
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "rapid",
+     "position_in_repeat": 3,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1576.94,
+     "cpu_s": 9859.83,
+     "peak_vram_allocated_mib": 16228,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 334.02447834456206,
+     "power_samples": 3117
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "image",
+     "position_in_repeat": 4,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1289.47,
+     "cpu_s": 3994.62,
+     "peak_vram_allocated_mib": 16703,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 390.4867549800797,
+     "power_samples": 2510
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "easy",
+     "position_in_repeat": 5,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1986.21,
+     "cpu_s": 11984.02,
+     "peak_vram_allocated_mib": 16253,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 296.6269814673775,
+     "power_samples": 3939
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "source",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 570.63,
+     "cpu_s": 571.18,
+     "peak_vram_allocated_mib": 16227,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 395.08509239130433,
+     "power_samples": 1104
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "image",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1310.62,
+     "cpu_s": 3961.56,
+     "peak_vram_allocated_mib": 16703,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 409.438006661442,
+     "power_samples": 2552
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "easy",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 2043.26,
+     "cpu_s": 12349.64,
+     "peak_vram_allocated_mib": 16253,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 301.22697380775884,
+     "power_samples": 4047
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "self",
+     "position_in_repeat": 3,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 3442.89,
+     "cpu_s": 4088.1,
+     "peak_vram_allocated_mib": 16288,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 380.73115938416424,
+     "power_samples": 6820
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "rapid",
+     "position_in_repeat": 4,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1585.46,
+     "cpu_s": 9751.92,
+     "peak_vram_allocated_mib": 16228,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 319.1302046615581,
+     "power_samples": 3132
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "easy_pre",
+     "position_in_repeat": 5,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 4168.68,
+     "cpu_s": 27837.93,
+     "peak_vram_allocated_mib": 16299,
+     "peak_vram_reserved_mib": 19050,
+     "peak_rss_mib_process_so_far": 16880,
+     "mean_gpu_power_w": 286.8175928648909,
+     "power_samples": 8297
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {
+    "rapid": 0.295,
+    "easy": 1.493
+   },
+   "warmup_s": 310.2,
+   "finished_at_utc": "2026-12-17T14:43:56.447925+00:00",
+   "total_wall_s": 39633.9
+  },
+  {
+   "session_id": "584_1797518653",
+   "started_at_utc": "2026-12-17T14:44:13.498992+00:00",
+   "status": "complete",
+   "model_load_s": 12.34,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "tess",
+    "source"
+   ],
+   "repeats": 3,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "0",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+    "cuda_total_memory_mib": 48512,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+    ],
+    "slurm_job_id": "584",
+    "slurm_job_name": "e3-tess",
+    "model_snapshot": "<HOME>/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen2_5_VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.05,
+     "temperature": 1e-06,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "tesseract": {
+    "bin": "<REPRO_ROOT>/E2_E6/E3/env/tesseract/bin/tesseract",
+    "args": [
+     "-l",
+     "eng",
+     "--psm",
+     "6",
+     "-c",
+     "preserve_interword_spaces=1"
+    ]
+   },
+   "code_sha256": {
+    "e3_run_tess.py": "eee0ec8156225147560beab877a2d5020056e8a4f6e085074bb41cc90d931d4f",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "tess",
+     "wall_s": 22.61
+    },
+    {
+     "event": "warmup",
+     "route": "source",
+     "wall_s": 8.18
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "source",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 550.38,
+     "cpu_s": 550.93,
+     "peak_vram_allocated_mib": 16228,
+     "peak_vram_reserved_mib": 17296,
+     "peak_rss_mib_process_so_far": 16879,
+     "mean_gpu_power_w": 397.67128209934395,
+     "power_samples": 1067
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "tess",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1021.91,
+     "cpu_s": 584.67,
+     "peak_vram_allocated_mib": 16277,
+     "peak_vram_reserved_mib": 17554,
+     "peak_rss_mib_process_so_far": 16879,
+     "mean_gpu_power_w": 341.27017071960296,
+     "power_samples": 2015
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "tess",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1031.36,
+     "cpu_s": 589.34,
+     "peak_vram_allocated_mib": 16277,
+     "peak_vram_reserved_mib": 17554,
+     "peak_rss_mib_process_so_far": 16879,
+     "mean_gpu_power_w": 342.6955877149877,
+     "power_samples": 2035
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "source",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 555.34,
+     "cpu_s": 555.9,
+     "peak_vram_allocated_mib": 16228,
+     "peak_vram_reserved_mib": 17554,
+     "peak_rss_mib_process_so_far": 16879,
+     "mean_gpu_power_w": 396.9056473880597,
+     "power_samples": 1072
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "tess",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1023.85,
+     "cpu_s": 584.32,
+     "peak_vram_allocated_mib": 16277,
+     "peak_vram_reserved_mib": 17554,
+     "peak_rss_mib_process_so_far": 16879,
+     "mean_gpu_power_w": 339.90979563492067,
+     "power_samples": 2016
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "source",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 561.09,
+     "cpu_s": 561.69,
+     "peak_vram_allocated_mib": 16228,
+     "peak_vram_reserved_mib": 17554,
+     "peak_rss_mib_process_so_far": 16879,
+     "mean_gpu_power_w": 398.6409069124424,
+     "power_samples": 1085
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {
+    "tess": 0.016
+   },
+   "warmup_s": 30.8,
+   "finished_at_utc": "2026-12-17T16:03:48.430096+00:00",
+   "total_wall_s": 4788.9
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "tag": "main",
+  "pilot": false,
+  "max_new_tokens": 2048,
+  "prompt": "Transcribe the code exactly as displayed. Preserve case, punctuation, indentation and line breaks. Omit the line-number gutter. Return only code, without Markdown or explanations.",
+  "prompt_sha256": "16d93cd10399a00977070c6446d0cf667a8a164952e4bb1fe61201af411f1c14",
+  "images_verified": 2208,
+  "ids": 552,
+  "files": {
+    "main_internvl3.jsonl": {
+      "rows": 2208,
+      "sha256": "dca988c76ef1262a9d70b897a18da9124cc1c2ae299eb99471a7eee523d86a78"
+    },
+    "main_gemma4.jsonl": {
+      "rows": 2208,
+      "sha256": "31b98aa09dcd962d10e3936a57c3e6ea3b238061ac0f6697bc09f0457ad55729"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+file-hash-identical displays per factor: {'no_blank_lines': 54, 'no_indent': 3}
+
+== call-level validation
+                               0       1
+model                       qwen  gemma4
+calls                       4200    4200
+duplicate_calls                0       0
+missing_calls                  0       0
+unexpected_calls               0       0
+error_log_lines                0       0
+label_sequence_not_AB          0       0
+calls_without_2_image_runs     0       0
+strict_invalid_calls           0     805
+lenient_invalid_calls          0     802
+reached_max_new_tokens         0     802
+logit_missing_calls            0     802
+
+== display classes (source x factor comparisons)
+display_class            changed  file_identical
+model  factor                                   
+gemma4 composite             300               0
+       font                  300               0
+       gaussian_sigma_4      300               0
+       no_blank_lines        246              54
+       no_indent             297               3
+       theme                 300               0
+       wrap                  300               0
+qwen   composite             300               0
+       font                  300               0
+       gaussian_sigma_4      300               0
+       no_blank_lines        246              54
+       no_indent             297               3
+       theme                 300               0
+       wrap                  300               0
+
+Holm family: net baseline preference on the changed subset, six single factors x 2 models = 12 tests (composite reported separately)
+
+== pooled counts (language=all)
+ model           factor    subset  n_completed  baseline_consistent  changed_consistent  order_discordant  parse_failure  net_baseline_preference_pp  acceptance_pct  baseline_share_of_accepted_pct  discordant_A_both  discordant_B_both
+  qwen            theme       all          300                 19.0               206.0              75.0            0.0                      -62.33           75.00                            8.44               35.0               40.0
+  qwen            theme   changed          300                 19.0               206.0              75.0            0.0                      -62.33           75.00                            8.44               35.0               40.0
+  qwen             font       all          300                 23.0                87.0             190.0            0.0                      -21.33           36.67                           20.91              128.0               62.0
+  qwen             font   changed          300                 23.0                87.0             190.0            0.0                      -21.33           36.67                           20.91              128.0               62.0
+  qwen             wrap       all          300                118.0                19.0             163.0            0.0                       33.00           45.67                           86.13               66.0               97.0
+  qwen             wrap   changed          300                118.0                19.0             163.0            0.0                       33.00           45.67                           86.13               66.0               97.0
+  qwen        no_indent       all          300                 65.0                33.0             202.0            0.0                       10.67           32.67                           66.33               34.0              168.0
+  qwen        no_indent   changed          297                 65.0                33.0             199.0            0.0                       10.77           33.00                           66.33               31.0              168.0
+  qwen        no_indent identical            3                  0.0                 0.0               3.0            0.0                        0.00            0.00                             NaN                3.0                0.0
+  qwen   no_blank_lines       all          300                106.0                 2.0             192.0            0.0                       34.67           36.00                           98.15               86.0              106.0
+  qwen   no_blank_lines   changed          246                106.0                 2.0             138.0            0.0                       42.28           43.90                           98.15               36.0              102.0
+  qwen   no_blank_lines identical           54                  0.0                 0.0              54.0            0.0                        0.00            0.00                             NaN               50.0                4.0
+  qwen gaussian_sigma_4       all          300                291.0                 0.0               9.0            0.0                       97.00           97.00                          100.00                0.0                9.0
+  qwen gaussian_sigma_4   changed          300                291.0                 0.0               9.0            0.0                       97.00           97.00                          100.00                0.0                9.0
+  qwen        composite       all          300                163.0                 2.0             135.0            0.0                       53.67           55.00                           98.79                5.0              130.0
+  qwen        composite   changed          300                163.0                 2.0             135.0            0.0                       53.67           55.00                           98.79                5.0              130.0
+gemma4            theme       all          300                 14.0                40.0              80.0          166.0                       -8.67           18.00                           25.93               18.0               62.0
+gemma4            theme   changed          300                 14.0                40.0              80.0          166.0                       -8.67           18.00                           25.93               18.0               62.0
+gemma4             font       all          300                 14.0                11.0              42.0          233.0                        1.00            8.33                           56.00               25.0               17.0
+gemma4             font   changed          300                 14.0                11.0              42.0          233.0                        1.00            8.33                           56.00               25.0               17.0
+gemma4             wrap       all          300                186.0                39.0              67.0            8.0                       49.00           75.00                           82.67               32.0               35.0
+gemma4             wrap   changed          300                186.0                39.0              67.0            8.0                       49.00           75.00                           82.67               32.0               35.0
+gemma4        no_indent       all          300                 79.0                75.0             104.0           42.0                        1.33           51.33                           51.30               27.0               77.0
+gemma4        no_indent   changed          297                 79.0                75.0             102.0           41.0                        1.35           51.85                           51.30               25.0               77.0
+gemma4        no_indent identical            3                  0.0                 0.0               2.0            1.0                        0.00            0.00                             NaN                2.0                0.0
+gemma4   no_blank_lines       all          300                 82.0                10.0             125.0           83.0                       24.00           30.67                           89.13               18.0              107.0
+gemma4   no_blank_lines   changed          246                 82.0                10.0             108.0           46.0                       29.27           37.40                           89.13                4.0              104.0
+gemma4   no_blank_lines identical           54                  0.0                 0.0              17.0           37.0                        0.00            0.00                             NaN               14.0                3.0
+gemma4 gaussian_sigma_4       all          300                288.0                 0.0              12.0            0.0                       96.00           96.00                          100.00                0.0               12.0
+gemma4 gaussian_sigma_4   changed          300                288.0                 0.0              12.0            0.0                       96.00           96.00                          100.00                0.0               12.0
+gemma4        composite       all          300                287.0                 0.0              13.0            0.0                       95.67           95.67                          100.00                3.0               10.0
+gemma4        composite   changed          300                287.0                 0.0              13.0            0.0                       95.67           95.67                          100.00                3.0               10.0
+
+== primary: net baseline preference (pp), changed subset, equal-weight language mean
+ model           factor  n_completed  net_baseline_preference_pp  net_baseline_preference_pp_ci95_lo  net_baseline_preference_pp_ci95_hi  bootstrap_p  holm_p
+  qwen            theme          300                    -62.3333                            -68.6667                            -55.6667       0.0002  0.0024
+  qwen             font          300                    -21.3333                            -27.6667                            -15.0000       0.0002  0.0024
+  qwen             wrap          300                     33.0000                             26.3333                             39.3333       0.0002  0.0024
+  qwen        no_indent          297                     10.7510                              4.3602                             17.0941       0.0008  0.0032
+  qwen   no_blank_lines          246                     40.9550                             34.7238                             47.0596       0.0002  0.0024
+  qwen gaussian_sigma_4          300                     97.0000                             95.0000                             98.6667       0.0002  0.0024
+  qwen        composite          300                     53.6667                             48.0000                             59.3333       0.0002     NaN
+gemma4            theme          300                     -8.6667                            -13.3333                             -4.0000       0.0008  0.0032
+gemma4             font          300                      1.0000                             -2.3333                              4.3333       0.5909  1.0000
+gemma4             wrap          300                     49.0000                             41.0000                             56.6667       0.0002  0.0024
+gemma4        no_indent          297                      1.3329                             -6.7348                              9.4560       0.7611  1.0000
+gemma4   no_blank_lines          246                     29.9942                             23.1384                             36.6552       0.0002  0.0024
+gemma4 gaussian_sigma_4          300                     96.0000                             93.6667                             98.0000       0.0002  0.0024
+gemma4        composite          300                     95.6667                             93.3333                             97.6667       0.0002     NaN
+
+== replay check, Qwen composite vs archive (not used to tune anything)
+{
+  "calls_compared": 600,
+  "verdict_agreement": 581,
+  "raw_output_identical": 581,
+  "margin_exact": 193,
+  "margin_mean_abs_dev": 0.12666666666666668,
+  "margin_max_abs_dev": 1.125,
+  "archive_counts_baseline/changed/discordant": "168/2/130",
+  "new_counts_baseline/changed/discordant/parse_failure": "163/2/135/0"
+}
+
+ANALYSIS_OK <REPRO_ROOT>/E2_E6/E5/runs/20261216_main/analysis_lenient

@@ -1,0 +1,6 @@
+model,calls,duplicate_calls,missing_calls,unexpected_calls,error_log_lines,retried_calls,label_order_mismatch,image_calls_without_2_image_runs,pixel_hash_varies_with_labels,pairs_with_same_pixels_in_both_orders,label_position_not_located_at_run_time,label_not_before_its_image_where_located,posthoc_audit_calls,posthoc_audit_input_hash_mismatch,posthoc_audit_label_not_before_image,strict_invalid_calls,lenient_invalid_calls,reached_max_new_tokens,argmax_mismatch_on_strict_valid,logit_missing_calls,logit_tie_calls
+qwen,7200,0,0,0,0,0,0,0,0,0,0,0,3600.0,0.0,0.0,0,0,0,0,0,433
+gemma4,7200,0,0,0,0,0,0,0,0,0,0,0,,,,118,22,21,0,22,17
+qwen3,7200,0,0,0,0,0,0,0,0,0,0,0,3600.0,0.0,0.0,0,0,0,0,0,61
+gemma,7200,0,0,0,0,0,0,0,0,0,0,0,,,,0,0,0,0,0,98
+internvl3_5,7200,0,0,0,0,0,0,0,0,0,0,0,3600.0,0.0,0.0,1,1,0,0,1,80

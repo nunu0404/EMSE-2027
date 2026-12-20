@@ -1,0 +1,11 @@
+sklearn 1.9.0
+E3 Java source predictions: 265 snippets; spread over the 3 repeats: refit 5.55e-16, archived 5.00e-16
+archived forest/ vs realigned baselines original_misaligned RF: 265 Java snippets, max |diff| 9.99e-16, >1e-12: 0, >1e-6: 0
+refit forest_dornfix/ vs realigned baselines corrected_realigned RF (baselines_java_refit.py): 265 Java snippets, max |diff| 0.0208, >1e-12: 106, >1e-6: 106
+refit forest_dornfix/ vs realigned prelim corrected RF source (prelim_01_java_ml.py): 265 Java snippets, max |diff| 1.22e-15, >1e-12: 0, >1e-6: 0
+target variants: A changes 90 rows (all Dorn), B changes 93 rows (3 non-Dorn, max |non-Dorn change| 4.44e-16)
+diagnostic A (Dorn-only) vs refit forest_dornfix/: 265 Java snippets, max |diff| 4.44e-16, >1e-12: 0, >1e-6: 0
+diagnostic A (Dorn-only) vs realigned prelim corrected RF source: 313 Java snippets, max |diff| 9.99e-16, >1e-12: 0, >1e-6: 0
+diagnostic B (all 313 from the 552 file) vs realigned baselines corrected RF: 313 Java snippets, max |diff| 1.22e-15, >1e-12: 0, >1e-6: 0
+diagnostic A vs B: 313 Java snippets, max |diff| 0.0208, >1e-12: 121, >1e-6: 121
+E3 Java kept pairs, source-route forest pair accuracy (correct/N): refit forest_dornfix (209, 283), variant B (209, 283), realigned baselines corrected RF (209, 283)

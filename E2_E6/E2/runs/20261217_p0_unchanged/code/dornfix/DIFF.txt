@@ -1,0 +1,240 @@
+Unified diff of each script in E2_E6/E2/runs/20261217_p0_unchanged/code/dornfix/ against the script of the same name it was copied from,
+computed on the files as shipped in this package (generated when the package was built).
+Copies: analyze_job.sh, e2_analyze.py, e2_independent_check.py
+New files (no original): check_label_counts.py, compare_identity.py
+
+--- E2_E6/E2/runs/20261217_p0_unchanged/code/analyze_job.sh
++++ E2_E6/E2/runs/20261217_p0_unchanged/code/dornfix/analyze_job.sh
+@@ -1,6 +1,16 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# Dorn-Java re-scoring (code/dornfix/): identity run on the original labels, then the corrected labels.
+ export PYTHONDONTWRITEBYTECODE=1
+ PY=${PYTHON:-python3}
+ D=${REPRO_ROOT}/E2_E6/E2/runs/20261217_p0_unchanged
+-$PY $D/code/test_e2.py && $PY $D/code/e2_analyze.py --parser strict && $PY $D/code/e2_analyze.py --parser lenient && echo ANALYZE_JOB_OK
++L=${REPRO_ROOT}/labels_dorn_corrected
++$PY $D/code/test_e2.py || exit 1
++for spec in "$L/original _dornfix_original" "$L _dornfix"; do
++  set -- $spec
++  LABEL_DIR=$1 $PY $D/code/dornfix/e2_analyze.py --suffix $2 --parser strict || exit 1
++  LABEL_DIR=$1 $PY $D/code/dornfix/e2_analyze.py --suffix $2 --parser lenient || exit 1
++  LABEL_DIR=$1 $PY $D/code/dornfix/e2_independent_check.py $2 || exit 1
++done
++$PY $D/code/dornfix/compare_identity.py $D || exit 1
++echo ANALYZE_JOB_OK
+
+--- E2_E6/E2/runs/20261217_p0_unchanged/code/e2_analyze.py
++++ E2_E6/E2/runs/20261217_p0_unchanged/code/dornfix/e2_analyze.py
+@@ -1,7 +1,13 @@
+ #!/usr/bin/env python3
+ """E2 analysis: position vs. label preference, image vs. source.
+ 
+-  e2_analyze.py [--raw DIR] [--out DIR] [--parser strict|lenient] [--reps N]
++  LABEL_DIR=<dir> e2_analyze.py --suffix _dornfix|_dornfix_original [--raw DIR] [--out DIR]
++                                [--parser strict|lenient] [--reps N]
++
++Dorn-Java re-scoring copy (code/dornfix/, see DIFF.txt): the scoring key is read from
++$LABEL_DIR/E2_scoring_ONLY.csv; the analysed pair set is the set of pairs in that file (pairs
++dropped by the corrected-label rule are removed from every analysis; the call-level validation
++still covers all calls of the run).  Outputs go to analysis<suffix>/ and analysis_lenient<suffix>/.
+ 
+ Reads raw/<model>__e2_calls.jsonl; scoring_ONLY.csv is opened here only (after inference)
+ for the acceptance/accuracy columns.  Writes pair_level.csv, cells.csv, summary.csv,
+@@ -11,6 +17,7 @@
+ 
+ import argparse
+ import json
++import os
+ import sys
+ from pathlib import Path
+ 
+@@ -18,10 +25,10 @@
+ import pandas as pd
+ 
+ sys.dont_write_bytecode = True
+-RUN = Path(__file__).resolve().parents[1]
++RUN = Path(__file__).resolve().parents[2]
+ E2 = RUN.parents[1]
+ sys.path.insert(0, str(E2.parent / "common"))
+-sys.path.insert(0, str(Path(__file__).resolve().parent))
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # original e2_lib.py, unchanged
+ import stats as S  # noqa: E402
+ import e2_lib as E  # noqa: E402
+ 
+@@ -36,11 +43,14 @@
+ def main() -> None:
+     ap = argparse.ArgumentParser()
+     ap.add_argument("--raw", type=Path, default=RUN / "raw")
+-    ap.add_argument("--out", type=Path, default=RUN / "analysis")
++    ap.add_argument("--out", type=Path, default=None)
++    ap.add_argument("--suffix", required=True, choices=["_dornfix", "_dornfix_original"])
+     ap.add_argument("--parser", choices=["strict", "lenient"], default="strict")
+     ap.add_argument("--reps", type=int, default=S.B)
+     args = ap.parse_args()
+-    out = args.out if args.parser == "strict" else args.out.with_name(args.out.name + "_lenient")
++    label_dir = Path(os.environ["LABEL_DIR"])  # no default: the job sets it
++    assert (label_dir.name == "original") == (args.suffix == "_dornfix_original"), (label_dir, args.suffix)
++    out = args.out or RUN / (("analysis" if args.parser == "strict" else "analysis_lenient") + args.suffix)
+     out.mkdir(parents=True, exist_ok=True)
+     logf = open(out / "validation.log", "w")
+ 
+@@ -54,11 +64,14 @@
+               [["pair", "language", "first", "second"]].rename(columns={"first": "X", "second": "Y"})
+               .reset_index(drop=True))
+     assert len(design) == 900 and (design.groupby("language").size() == 300).all()
+-    key = pd.read_csv(E2 / "scoring_ONLY.csv").rename(columns={"protocol_pair_id": "pair"})
++    key = pd.read_csv(label_dir / "E2_scoring_ONLY.csv").rename(columns={"protocol_pair_id": "pair"})
++    # inner merge: the analysed pairs are those of the label file (in jobs.csv order)
+     design = design.merge(key[["pair", "human_preference", "difficulty"]], on="pair",
+                           validate="one_to_one")
++    N = len(design)
++    assert N == len(key) and not key.pair.duplicated().any()
+     assert ((design.human_preference == design.X) | (design.human_preference == design.Y)).all()
+-    assert (design.groupby(["language", "difficulty"]).size() == 100).all()
++    strata = design.groupby(["language", "difficulty"]).size()
+     cl = S.snippet_clusters()
+     design["cX"] = design.X.map(cl).to_numpy()
+     design["cY"] = design.Y.map(cl).to_numpy()
+@@ -66,7 +79,9 @@
+     expected_ids = set(jobs.pair + "|" + jobs.order + "|" + jobs.first_label + jobs.second_label
+                        + "|" + jobs.route)
+     choice_col = "strict_choice" if args.parser == "strict" else "lenient_choice"
+-    log(f"parser={args.parser}; design 900 pairs, same-group pairs: {(design.cX == design.cY).sum()}")
++    log(f"parser={args.parser}; design {N} pairs, same-group pairs: {(design.cX == design.cY).sum()}")
++    log(f"label file {label_dir / 'E2_scoring_ONLY.csv'}: {N} pairs; per language x difficulty "
++        + ", ".join(f"{l}/{d}={n}" for (l, d), n in strata.items()))
+ 
+     data, pair_rows, cell_rows, excl_rows, val_rows = {}, [], [], [], []
+     for model in MODELS:
+@@ -122,6 +137,9 @@
+             continue
+         if v["label_order_mismatch"] or v["pixel_hash_varies_with_labels"]:
+             raise RuntimeError(f"label/image mapping error for {model}: {v}")
++        # analysis on the pairs of the label file only (validation above covers all calls)
++        df = df[df.pair.isin(pidx)].reset_index(drop=True)
++        assert len(df) == 8 * N
+ 
+         x_first = df["first"].to_numpy() == df.pair.map(design.set_index("pair").X).to_numpy()
+         df["x_position"] = np.where(x_first, "XY", "YX")
+@@ -135,8 +153,8 @@
+         # logit margin in favour of X (effective logits of the label printed before X minus Y's)
+         df["mX"] = np.where(df.x_label == "A", 1.0, -1.0) * df.effective_margin.astype(float)
+ 
+-        arr = {r: np.full((900, 4), np.nan) for r in ROUTES}
+-        mar = {r: np.full((900, 4), np.nan) for r in ROUTES}
++        arr = {r: np.full((N, 4), np.nan) for r in ROUTES}
++        mar = {r: np.full((N, 4), np.nan) for r in ROUTES}
+         for r in df.itertuples():
+             c = E.CELLS.index((r.x_position, r.x_label))
+             arr[r.route][pidx[r.pair], c] = r.x
+@@ -193,7 +211,7 @@
+     ones = {l: np.ones((1, len(ix))) for l, ix in lang_idx.items()}
+ 
+     def estimate(values: np.ndarray):
+-        """values (900,), NaN = not in sample -> per-language and equal-weight point + boot."""
++        """values (N,), NaN = not in sample -> per-language and equal-weight point + boot."""
+         res = {}
+         for l, ix in lang_idx.items():
+             res[l] = (S.wmean(values[ix], ones[l])[0], S.wmean(values[ix], W[l]),
+@@ -228,8 +246,8 @@
+                 sample="pairs with all 4 cells of the route valid")
+             for name, coef in (("position_effect", E.POS), ("label_effect", E.LAB)):
+                 lo, hi = E.bounds(x, coef)
+-                add(model, route, name + "_worst_bound", lo, sample="all 900 pairs, missing imputed")
+-                add(model, route, name + "_best_bound", hi, sample="all 900 pairs, missing imputed")
++                add(model, route, name + "_worst_bound", lo, sample=f"all {N} pairs, missing imputed")
++                add(model, route, name + "_best_bound", hi, sample=f"all {N} pairs, missing imputed")
+             # per-label / per-position components (descriptive)
+             add(model, route, "position_effect_X_labelled_A", x[:, 0] - x[:, 2], sample="both cells valid")
+             add(model, route, "position_effect_X_labelled_B", x[:, 1] - x[:, 3], sample="both cells valid")
+@@ -250,9 +268,9 @@
+             lo_i, hi_i = E.bounds(arr["image"], coef)
+             lo_s, hi_s = E.bounds(arr["source"], coef)
+             add(model, "image_minus_source", name + "_worst_bound", lo_i - hi_s,
+-                sample="all 900 pairs, missing imputed")
++                sample=f"all {N} pairs, missing imputed")
+             add(model, "image_minus_source", name + "_best_bound", hi_i - lo_s,
+-                sample="all 900 pairs, missing imputed")
++                sample=f"all {N} pairs, missing imputed")
+ 
+         # ---- acceptance with the label placement held fixed, code order swapped
+         hp_is_x = (design.human_preference == design.X).to_numpy()
+@@ -279,10 +297,10 @@
+                         ("random_completion_K_over_N_plus_half_rejected",
+                          correct * 1.0 + (~accepted) * 0.5, "%"),
+                         ("logit_average_accuracy_over_N", l_correct * 1.0, "%")):
+-                    add(model, route, f"{metric}[{tag}]", vals, sample="all 900 pairs "
++                    add(model, route, f"{metric}[{tag}]", vals, sample=f"all {N} pairs "
+                         "(conditional accuracy: accepted pairs)", unit=unit)
+                 for l in LANGS + ["all"]:
+-                    ix = lang_idx[l] if l != "all" else np.arange(900)
++                    ix = lang_idx[l] if l != "all" else np.arange(N)
+                     adoption.append({
+                         "model": model, "route": route, "label_placement": placement, "language": l,
+                         "N": len(ix), "V_accepted": int(accepted[ix].sum()),
+@@ -293,7 +311,7 @@
+                         "accepted_Y": int((accepted & (a == 0))[ix].sum()),
+                         "logit_correct": int(l_correct[ix].sum()), "logit_tie": int(l_tie[ix].sum()),
+                         "logit_missing": int(l_missing[ix].sum())})
+-                assert (accepted.sum() + discord.sum() + parse_fail.sum()) == 900
++                assert (accepted.sum() + discord.sum() + parse_fail.sum()) == N
+ 
+     summ = pd.DataFrame(summary)
+     if tests:
+@@ -313,7 +331,7 @@
+     for model, (arr, _) in data.items():
+         c_i = ~np.isnan(arr["image"]).any(axis=1)
+         c_s = ~np.isnan(arr["source"]).any(axis=1)
+-        drops.append({"model": model, "pairs": 900, "image_complete4": int(c_i.sum()),
++        drops.append({"model": model, "pairs": N, "image_complete4": int(c_i.sum()),
+                       "source_complete4": int(c_s.sum()), "complete8": int((c_i & c_s).sum()),
+                       "dropped_from_image": int((~c_i).sum()), "dropped_from_source": int((~c_s).sum()),
+                       "dropped_from_common8": int((~(c_i & c_s)).sum())})
+
+--- E2_E6/E2/runs/20261217_p0_unchanged/code/e2_independent_check.py
++++ E2_E6/E2/runs/20261217_p0_unchanged/code/dornfix/e2_independent_check.py
+@@ -1,16 +1,23 @@
+ #!/usr/bin/env python3
+ """Independent recomputation of the E2 position and label effects from raw JSONL (no shared code with e2_lib /
+-e2_analyze): strict parser, complete cases per route, per-language means, equal-weight language mean."""
+-import json, re, csv, collections, sys
++e2_analyze): strict parser, complete cases per route, per-language means, equal-weight language mean.
++Dorn-Java re-scoring copy: LABEL_DIR=<dir> e2_independent_check.py _dornfix|_dornfix_original; only the pairs in
++$LABEL_DIR/E2_scoring_ONLY.csv are used; checks analysis<suffix>/summary.csv, log in analysis<suffix>/."""
++import json, re, csv, collections, sys, os
+ from pathlib import Path
+-RUN = Path(__file__).resolve().parents[1]
++RUN = Path(__file__).resolve().parents[2]
++SUFFIX = sys.argv[1]
++assert SUFFIX in ("_dornfix", "_dornfix_original")
++LABEL_DIR = Path(os.environ["LABEL_DIR"])  # no default: the job sets it
++assert (LABEL_DIR.name == "original") == (SUFFIX == "_dornfix_original"), (LABEL_DIR, SUFFIX)
++keep = {r["protocol_pair_id"] for r in csv.DictReader(open(LABEL_DIR / "E2_scoring_ONLY.csv"))}
+ V = re.compile(r"FINAL_VERDICT: ([AB])")
+ LANGS = ["java", "python", "cuda"]
+ lang = {}
+ for l in open(RUN / "calls/e2_calls.jsonl"):
+     c = json.loads(l); lang[c["meta"]["pair"]] = c["meta"]["language"]
+ ref = collections.defaultdict(dict)
+-for r in csv.DictReader(open(RUN / "analysis/summary.csv")):
++for r in csv.DictReader(open(RUN / f"analysis{SUFFIX}/summary.csv")):
+     ref[(r["model"], r["route"], r["metric"], r.get("language", "mean"))] = r
+ out, worst = [], 0.0
+ models = [m for m in ["qwen", "gemma4", "qwen3", "gemma", "internvl3_5"] if (RUN / f"raw/{m}__e2_calls.jsonl").exists()]
+@@ -21,6 +28,7 @@
+     x = collections.defaultdict(dict)       # (route, pair) -> {(x_position, x_label): 1/0/None}
+     for r in rows:
+         pair, order, labs, route = r["call_id"].split("|")
++        if pair not in keep: continue
+         mm = V.fullmatch(r["raw_output"].strip())
+         xpos = "first" if order == "AB" else "second"
+         xlab = labs[0] if order == "AB" else labs[1]
+@@ -41,4 +49,4 @@
+             else: line += " | no reference row"
+             out.append(line)
+ out.append(f"max deviation: {worst:.3e}")
+-print("\n".join(out)); (RUN / "report/independent_check.log").write_text("\n".join(out) + "\n")
++print("\n".join(out)); (RUN / f"analysis{SUFFIX}/independent_check.log").write_text("\n".join(out) + "\n")
+

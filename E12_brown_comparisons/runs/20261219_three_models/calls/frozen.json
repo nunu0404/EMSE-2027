@@ -1,0 +1,9 @@
+{
+  "calls_sha256": "2be550b361526d4b66de274886195a6ffc3a0c227561ab5147cfa9ebb211eac8",
+  "n_calls": 1600,
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "pairs_sha256": "cf7d6e29e1c3ebef03b1b55187a4be0d55cdfac60911bdcc4645907a6df98620",
+  "code_json_sha256": "e6f9107300c8108c6419da61c897d04217b06392f11536a77afa0296d4a41616",
+  "images_csv_sha256": "e10e1560c9a4da6a658d210ef3f424fb54a461c56e40d4ab8fb24ae9413f6efc",
+  "pilot": "first 40 calls = first 20 pairs x 2 orders (run with LIMIT=40)"
+}

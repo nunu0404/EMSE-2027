@@ -1,0 +1,16 @@
+Gemma-3-12B     cuda   V=2467 diff=-14.310 pipeline=-14.310 dev=0.00e+00
+Gemma-3-12B     java   V=2437 diff=-2.136 pipeline=-2.136 dev=1.11e-14
+Gemma-3-12B     python V=2135 diff=-4.115 pipeline=-4.115 dev=0.00e+00
+Qwen2.5-VL-7B   cuda   V=1860 diff=-9.296 pipeline=-9.296 dev=1.07e-14
+Qwen2.5-VL-7B   java   V=1575 diff=-4.174 pipeline=-4.174 dev=0.00e+00
+Qwen2.5-VL-7B   python V=1445 diff=+5.980 pipeline=+5.980 dev=1.15e-14
+Gemma4-12B      cuda   V=2484 diff=-9.337 pipeline=-9.337 dev=0.00e+00
+Gemma4-12B      java   V=2632 diff=-2.166 pipeline=-2.166 dev=0.00e+00
+Gemma4-12B      python V=2542 diff=+1.602 pipeline=+1.602 dev=1.11e-14
+InternVL3.5-8B  cuda   V=2081 diff=-15.985 pipeline=-15.985 dev=0.00e+00
+InternVL3.5-8B  java   V=2059 diff=-4.441 pipeline=-4.441 dev=0.00e+00
+InternVL3.5-8B  python V=1881 diff=+1.597 pipeline=+1.597 dev=0.00e+00
+Qwen3-VL-8B     cuda   V=2000 diff=-19.300 pipeline=-19.300 dev=0.00e+00
+Qwen3-VL-8B     java   V=2138 diff=-2.967 pipeline=-2.967 dev=1.11e-14
+Qwen3-VL-8B     python V=2306 diff=-6.310 pipeline=-6.310 dev=0.00e+00
+max deviation (pp): 1.15e-14

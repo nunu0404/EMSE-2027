@@ -1,0 +1,6 @@
+model_key,rejection_pct,expected_rejection_pct,average_accuracy_pct,expected_average_accuracy_pct,match,pair_level_valid_agree,pair_level_debiased_agree
+qwen,45.84,45.78,66.25,64.16,False,8809,8338
+qwen3,28.41,28.4,61.15,59.91,False,8809,8331
+gemma,21.63,21.79,64.01,62.01,False,8809,8329
+gemma4,14.92,14.91,67.14,64.62,False,8809,8327
+internvl3_5,33.1,33.1,64.88,62.3,False,8809,8331

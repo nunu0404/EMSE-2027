@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
+export PYTHONDONTWRITEBYTECODE=1
+${PYTHON:-python3} ${REPRO_ROOT}/E2_E6/E3/runs/20261216_main/code/e3_forest.py "$@"; echo "FOREST_JOB_END rc=$?"

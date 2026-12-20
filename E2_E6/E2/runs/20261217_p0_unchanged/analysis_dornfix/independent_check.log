@@ -1,0 +1,21 @@
+qwen         image  position_effect n=883 estimate=-2.8490 | dev vs pipeline 4.44e-16
+qwen         image  label_effect    n=883 estimate=-40.6319 | dev vs pipeline 0.00e+00
+qwen         source position_effect n=883 estimate=+50.8879 | dev vs pipeline 0.00e+00
+qwen         source label_effect    n=883 estimate=-43.4564 | dev vs pipeline 0.00e+00
+gemma4       image  position_effect n=874 estimate=-10.9074 | dev vs pipeline 0.00e+00
+gemma4       image  label_effect    n=874 estimate=+4.8859 | dev vs pipeline 0.00e+00
+gemma4       source position_effect n=846 estimate=+18.9126 | dev vs pipeline 0.00e+00
+gemma4       source label_effect    n=846 estimate=-6.6135 | dev vs pipeline 8.88e-16
+qwen3        image  position_effect n=883 estimate=+9.2837 | dev vs pipeline 1.78e-15
+qwen3        image  label_effect    n=883 estimate=-26.7328 | dev vs pipeline 0.00e+00
+qwen3        source position_effect n=883 estimate=+30.7083 | dev vs pipeline 0.00e+00
+qwen3        source label_effect    n=883 estimate=-17.6592 | dev vs pipeline 0.00e+00
+gemma        image  position_effect n=883 estimate=-9.0656 | dev vs pipeline 1.78e-15
+gemma        image  label_effect    n=883 estimate=+19.8991 | dev vs pipeline 0.00e+00
+gemma        source position_effect n=883 estimate=+31.7450 | dev vs pipeline 0.00e+00
+gemma        source label_effect    n=883 estimate=+5.3112 | dev vs pipeline 0.00e+00
+internvl3_5  image  position_effect n=883 estimate=+36.4309 | dev vs pipeline 0.00e+00
+internvl3_5  image  label_effect    n=883 estimate=-59.6001 | dev vs pipeline 7.11e-15
+internvl3_5  source position_effect n=882 estimate=+33.2601 | dev vs pipeline 7.11e-15
+internvl3_5  source label_effect    n=882 estimate=-13.7453 | dev vs pipeline 1.78e-15
+max deviation: 7.105e-15

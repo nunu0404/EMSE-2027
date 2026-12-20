@@ -1,0 +1,3 @@
+<REPRO_ROOT>/E12_brown_comparisons/runs/20261218_main/code/comparisons.py:27: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  source=m.set_index('SubmissionNum',verify_integrity=True).SourceCode
+20 participants, 40 decisions each, 800 unique unordered pairs, 80 methods with 19-22 appearances

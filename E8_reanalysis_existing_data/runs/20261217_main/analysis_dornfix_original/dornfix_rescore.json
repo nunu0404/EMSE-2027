@@ -1,0 +1,43 @@
+{
+ "label_dir": "<REPRO_ROOT>/labels_dorn_corrected/original",
+ "java_baseline": "package",
+ "pairs_per_language": {
+  "java": 3000,
+  "cuda": 3000,
+  "python": 3000
+ },
+ "judge_flags_changed_vs_package": {
+  "gemma4": {
+   "debiased_correct": 0,
+   "correct": 0
+  },
+  "qwen": {
+   "debiased_correct": 0,
+   "correct": 0
+  },
+  "internvl3_5": {
+   "debiased_correct": 0,
+   "correct": 0
+  },
+  "gemma": {
+   "debiased_correct": 0,
+   "correct": 0
+  },
+  "qwen3": {
+   "debiased_correct": 0,
+   "correct": 0
+  }
+ },
+ "pairs_without_content_margin_in_label_set": {
+  "gemma4": 11,
+  "qwen": 0,
+  "internvl3_5": 1,
+  "gemma": 0,
+  "qwen3": 0
+ },
+ "baseline_is_correct_changed_vs_source": {
+  "multilayer_perceptron": 0,
+  "svr": 0,
+  "voting_lr_nb_rf": 0
+ }
+}

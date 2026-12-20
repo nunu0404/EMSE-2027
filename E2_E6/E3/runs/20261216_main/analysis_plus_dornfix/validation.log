@@ -1,0 +1,63 @@
+pair rows 21600; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 0
+dornfix: 17 pairs (408 pair rows) absent from the label file dropped; 883 pairs scored; labels <REPRO_ROOT>/labels_dorn_corrected/E3_scoring_ONLY.csv
+route image: pairs with outcome differing between repeats 0/883
+route source: pairs with outcome differing between repeats 0/883
+route rapid: pairs with outcome differing between repeats 0/883
+route easy: pairs with outcome differing between repeats 0/883
+route easy_pre: pairs with outcome differing between repeats 0/883
+route self: pairs with outcome differing between repeats 0/883
+route self_strip: pairs with outcome differing between repeats 0/883
+route tess: pairs with outcome differing between repeats 0/883
+transcript rows 7560; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 0/504
+route tess: images whose transcript differs between repeats 0/504
+
+== equal-weight language mean ==
+     route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+     image      883     55.38     77.24     42.67        36.27        49.04              64.98           68.80
+    source      883     76.85     60.66     46.56        40.35        52.93              58.13           57.75
+     rapid      883     40.47     50.72     20.50        15.37        26.04              50.27           51.00
+      easy      883     19.96     64.88     12.29         8.25        16.85              52.31           51.59
+  easy_pre      883     27.26     55.71     14.93        10.52        19.78              51.30           50.65
+      self      883     63.05     60.51     38.10        32.18        44.21              56.57           58.73
+self_strip      883     73.99     62.59     46.29        39.74        52.75              59.30           60.31
+      tess      883     67.78     58.66     39.62        33.48        45.89              55.73           53.14
+     route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+    source     mean route_minus_image_K_over_N_pp    3.8912  -3.6457  11.6034  0.2996          0.4444
+     rapid     mean route_minus_image_K_over_N_pp  -22.1649 -29.6681 -14.3247  0.0002          0.0010
+      easy     mean route_minus_image_K_over_N_pp  -30.3828 -37.4498 -23.3019  0.0002          0.0010
+  easy_pre     mean route_minus_image_K_over_N_pp  -27.7405 -34.9649 -20.3580  0.0002          0.0010
+      self     mean route_minus_image_K_over_N_pp   -4.5713 -11.6655   2.8849  0.2222          0.4444
+self_strip     mean route_minus_image_K_over_N_pp    3.6223  -3.8889  11.1727  0.3394             NaN
+      tess     mean route_minus_image_K_over_N_pp   -3.0510 -10.4069   4.3439  0.4142             NaN
+     route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+      easy        3          0.732         0.722         0.743       7.230         2230.762        2202.412        2276.740       13448.171                           6232.369
+  easy_pre        3          0.750         0.732         0.760      17.144         4719.592        4561.739        4951.017       31071.148                          15049.530
+     image        3          1.444         1.434         1.453       2.146         1448.474        1438.607        1462.124        4440.039                           1448.474
+     rapid        3          0.682         0.663         0.694       5.174         1774.246        1749.060        1814.903       10949.887                           4744.181
+      self        3          0.706         0.688         0.726      14.394         3799.666        3747.925        3842.257        4570.559                          11866.819
+self_strip        3            NaN           NaN           NaN         NaN              NaN             NaN             NaN           0.000                                NaN
+    source        3          0.618         0.597         0.632       0.745          628.011         606.877         642.427         628.656                            628.011
+      tess        3          0.726         0.721         0.730       2.638         1141.435        1137.104        1147.920         652.236                           2403.491
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1429      0.1285          0.0419            0.0244            0    0.2182      0.1985
+      1     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1429      0.1285          0.0419            0.0244            0    0.2182      0.1985
+      2     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1429      0.1285          0.0419            0.0244            0    0.2182      0.1985
+      3     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923

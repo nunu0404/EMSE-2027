@@ -1,0 +1,168 @@
+DORNFIX: LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original
+InternVL3-8B: expected 2208 transcripts, present 2208, unexpected 0
+Gemma4-12B: expected 2208 transcripts, present 2208, unexpected 0
+status counts:
+status                  ok  truncated
+model        sigma_px                
+Gemma4-12B   0         540         12
+             1         544          8
+             2         541         11
+             4         483         69
+InternVL3-8B 0         514         38
+             1         512         40
+             2         504         48
+             4         384        168
+== transcript metrics, equal-weight language mean [95% interval] ==
+       model              metric  sigma_px  mean    lo    hi  java  python  cuda  n_scored
+InternVL3-8B            token_f1         0 0.563 0.538 0.588 0.561   0.584 0.545       552
+InternVL3-8B            token_f1         1 0.551 0.526 0.575 0.550   0.556 0.547       552
+InternVL3-8B            token_f1         2 0.526 0.502 0.550 0.554   0.524 0.499       552
+InternVL3-8B            token_f1         4 0.162 0.151 0.174 0.177   0.190 0.120       552
+InternVL3-8B    token_f1_nofence         0 0.572 0.547 0.597 0.574   0.591 0.553       552
+InternVL3-8B    token_f1_nofence         1 0.560 0.535 0.583 0.563   0.564 0.554       552
+InternVL3-8B    token_f1_nofence         2 0.535 0.511 0.559 0.567   0.532 0.506       552
+InternVL3-8B    token_f1_nofence         4 0.167 0.155 0.179 0.185   0.193 0.123       552
+InternVL3-8B                 cer         0 0.837 0.714 0.995 0.653   0.904 0.953       552
+InternVL3-8B                 cer         1 1.018 0.817 1.241 0.815   1.075 1.163       552
+InternVL3-8B                 cer         2 1.137 0.949 1.335 0.816   1.348 1.249       552
+InternVL3-8B                 cer         4 3.079 2.781 3.392 3.054   2.919 3.263       552
+InternVL3-8B     cer_capped_at_1         0 0.581 0.557 0.607 0.572   0.569 0.603       552
+InternVL3-8B     cer_capped_at_1         1 0.587 0.564 0.610 0.577   0.576 0.609       552
+InternVL3-8B     cer_capped_at_1         2 0.620 0.597 0.644 0.578   0.620 0.664       552
+InternVL3-8B     cer_capped_at_1         4 0.925 0.916 0.933 0.904   0.921 0.949       552
+InternVL3-8B identifier_recovery         0 0.462 0.435 0.487 0.439   0.505 0.442       552
+InternVL3-8B identifier_recovery         1 0.456 0.431 0.480 0.430   0.486 0.452       552
+InternVL3-8B identifier_recovery         2 0.433 0.408 0.457 0.419   0.479 0.401       552
+InternVL3-8B identifier_recovery         4 0.057 0.050 0.064 0.053   0.095 0.025       552
+InternVL3-8B   operator_recovery         0 0.578 0.550 0.604 0.548   0.601 0.584       552
+InternVL3-8B   operator_recovery         1 0.566 0.540 0.591 0.539   0.577 0.582       552
+InternVL3-8B   operator_recovery         2 0.557 0.531 0.582 0.547   0.574 0.551       552
+InternVL3-8B   operator_recovery         4 0.368 0.343 0.391 0.392   0.443 0.269       552
+  Gemma4-12B            token_f1         0 0.913 0.898 0.926 0.942   0.933 0.864       552
+  Gemma4-12B            token_f1         1 0.918 0.905 0.930 0.939   0.944 0.869       552
+  Gemma4-12B            token_f1         2 0.892 0.878 0.906 0.936   0.899 0.840       552
+  Gemma4-12B            token_f1         4 0.593 0.572 0.616 0.725   0.619 0.436       552
+  Gemma4-12B    token_f1_nofence         0 0.931 0.917 0.945 0.968   0.946 0.879       552
+  Gemma4-12B    token_f1_nofence         1 0.936 0.923 0.948 0.967   0.958 0.883       552
+  Gemma4-12B    token_f1_nofence         2 0.910 0.896 0.924 0.961   0.914 0.855       552
+  Gemma4-12B    token_f1_nofence         4 0.611 0.588 0.634 0.752   0.635 0.447       552
+  Gemma4-12B                 cer         0 0.398 0.191 0.681 0.179   0.163 0.852       552
+  Gemma4-12B                 cer         1 0.404 0.190 0.687 0.179   0.131 0.900       552
+  Gemma4-12B                 cer         2 0.441 0.221 0.729 0.306   0.154 0.863       552
+  Gemma4-12B                 cer         4 1.410 0.855 2.319 0.608   0.748 2.873       552
+  Gemma4-12B     cer_capped_at_1         0 0.181 0.163 0.198 0.179   0.131 0.232       552
+  Gemma4-12B     cer_capped_at_1         1 0.175 0.159 0.192 0.179   0.117 0.230       552
+  Gemma4-12B     cer_capped_at_1         2 0.194 0.177 0.211 0.186   0.145 0.250       552
+  Gemma4-12B     cer_capped_at_1         4 0.517 0.491 0.543 0.417   0.451 0.683       552
+  Gemma4-12B identifier_recovery         0 0.935 0.920 0.948 0.973   0.953 0.879       552
+  Gemma4-12B identifier_recovery         1 0.940 0.927 0.952 0.974   0.963 0.885       552
+  Gemma4-12B identifier_recovery         2 0.913 0.896 0.929 0.960   0.940 0.838       552
+  Gemma4-12B identifier_recovery         4 0.540 0.518 0.562 0.653   0.634 0.334       552
+  Gemma4-12B   operator_recovery         0 0.962 0.951 0.971 0.988   0.962 0.935       552
+  Gemma4-12B   operator_recovery         1 0.966 0.959 0.974 0.989   0.967 0.944       552
+  Gemma4-12B   operator_recovery         2 0.935 0.924 0.947 0.977   0.920 0.908       552
+  Gemma4-12B   operator_recovery         4 0.736 0.713 0.758 0.876   0.744 0.588       552
+== contrasts vs baseline ==
+       model              metric        contrast   diff     lo     hi   java  python   cuda  primary  n_paired
+InternVL3-8B            token_f1 sigma1-baseline -0.012 -0.031  0.007 -0.011  -0.028  0.002    False       552
+InternVL3-8B            token_f1 sigma2-baseline -0.038 -0.058 -0.018 -0.008  -0.060 -0.045    False       552
+InternVL3-8B            token_f1 sigma4-baseline -0.401 -0.428 -0.374 -0.384  -0.394 -0.425     True       552
+InternVL3-8B    token_f1_nofence sigma1-baseline -0.012 -0.031  0.008 -0.011  -0.027  0.001    False       552
+InternVL3-8B    token_f1_nofence sigma2-baseline -0.038 -0.058 -0.017 -0.007  -0.059 -0.047    False       552
+InternVL3-8B    token_f1_nofence sigma4-baseline -0.406 -0.433 -0.378 -0.389  -0.398 -0.430    False       552
+InternVL3-8B     cer_capped_at_1 sigma1-baseline  0.006 -0.014  0.026  0.005   0.007  0.005    False       552
+InternVL3-8B     cer_capped_at_1 sigma2-baseline  0.039  0.017  0.061  0.006   0.051  0.060    False       552
+InternVL3-8B     cer_capped_at_1 sigma4-baseline  0.343  0.316  0.369  0.332   0.352  0.346    False       552
+InternVL3-8B identifier_recovery sigma1-baseline -0.006 -0.017  0.006 -0.009  -0.019  0.010    False       552
+InternVL3-8B identifier_recovery sigma2-baseline -0.029 -0.044 -0.015 -0.020  -0.026 -0.041    False       552
+InternVL3-8B identifier_recovery sigma4-baseline -0.405 -0.429 -0.380 -0.386  -0.411 -0.417    False       552
+InternVL3-8B   operator_recovery sigma1-baseline -0.012 -0.025  0.003 -0.009  -0.024 -0.001    False       552
+InternVL3-8B   operator_recovery sigma2-baseline -0.020 -0.035 -0.004 -0.001  -0.027 -0.033    False       552
+InternVL3-8B   operator_recovery sigma4-baseline -0.210 -0.244 -0.174 -0.157  -0.158 -0.315    False       552
+  Gemma4-12B            token_f1 sigma1-baseline  0.004 -0.004  0.013 -0.003   0.012  0.004    False       552
+  Gemma4-12B            token_f1 sigma2-baseline -0.021 -0.033 -0.009 -0.006  -0.033 -0.024    False       552
+  Gemma4-12B            token_f1 sigma4-baseline -0.320 -0.341 -0.298 -0.217  -0.314 -0.428     True       552
+  Gemma4-12B    token_f1_nofence sigma1-baseline  0.005 -0.004  0.014 -0.001   0.012  0.004    False       552
+  Gemma4-12B    token_f1_nofence sigma2-baseline -0.021 -0.033 -0.009 -0.007  -0.032 -0.025    False       552
+  Gemma4-12B    token_f1_nofence sigma4-baseline -0.320 -0.342 -0.299 -0.216  -0.311 -0.433    False       552
+  Gemma4-12B     cer_capped_at_1 sigma1-baseline -0.005 -0.016  0.005  0.000  -0.014 -0.002    False       552
+  Gemma4-12B     cer_capped_at_1 sigma2-baseline  0.013 -0.001  0.027  0.007   0.014  0.018    False       552
+  Gemma4-12B     cer_capped_at_1 sigma4-baseline  0.336  0.312  0.361  0.238   0.320  0.451    False       552
+  Gemma4-12B identifier_recovery sigma1-baseline  0.006 -0.001  0.014  0.001   0.010  0.006    False       552
+  Gemma4-12B identifier_recovery sigma2-baseline -0.022 -0.035 -0.010 -0.013  -0.013 -0.040    False       552
+  Gemma4-12B identifier_recovery sigma4-baseline -0.395 -0.416 -0.372 -0.320  -0.319 -0.545    False       552
+  Gemma4-12B   operator_recovery sigma1-baseline  0.005 -0.002  0.012  0.000   0.005  0.009    False       552
+  Gemma4-12B   operator_recovery sigma2-baseline -0.027 -0.037 -0.016 -0.011  -0.042 -0.027    False       552
+  Gemma4-12B   operator_recovery sigma4-baseline -0.226 -0.247 -0.205 -0.112  -0.218 -0.347    False       552
+DORNFIX: 3000 pairs in the label file {'java': 1000, 'python': 1000, 'cuda': 1000}
+archived accepted/correct totals restored: 24/24 cells match (cells without archive reference: 0)
+DORNFIX label-free: accepted over all 3000 spec pairs equal the archived accepted counts in 24/24 cells
+                          n  accepted  correct
+model        sigma_px                         
+Gemma4-12B   0         3000      2565     1729
+             1         3000      2567     1730
+             2         3000      2555     1706
+             4         3000      2454     1629
+InternVL3-8B 0         3000      1396      667
+             1         3000      1480      750
+             2         3000      1733      901
+             4         3000      1860     1075
+== baseline -> sigma 4, nine cells, all pairs ==
+       model state_baseline state_blurred  n_pairs  n_with_f1  min_f1_baseline  min_f1_blurred  delta_min_f1  delta_min_lo  delta_min_hi  delta_mean_f1  delta_mean_lo  delta_mean_hi
+InternVL3-8B        correct       correct      380        380            0.381           0.102        -0.279        -0.334        -0.228         -0.384         -0.425         -0.343
+InternVL3-8B        correct         wrong       65         65            0.405           0.106        -0.299        -0.416        -0.186         -0.372         -0.470         -0.269
+InternVL3-8B        correct      deferred      222        222            0.330           0.098        -0.232        -0.283        -0.185         -0.336         -0.380         -0.294
+InternVL3-8B          wrong       correct       80         80            0.332           0.115        -0.217        -0.298        -0.159         -0.329         -0.411         -0.251
+InternVL3-8B          wrong         wrong      316        316            0.341           0.086        -0.255        -0.320        -0.200         -0.370         -0.419         -0.326
+InternVL3-8B          wrong      deferred      333        333            0.269           0.088        -0.181        -0.229        -0.133         -0.324         -0.364         -0.282
+InternVL3-8B       deferred       correct      615        615            0.532           0.093        -0.439        -0.491        -0.384         -0.484         -0.526         -0.440
+InternVL3-8B       deferred         wrong      404        404            0.527           0.091        -0.436        -0.495        -0.372         -0.486         -0.532         -0.437
+InternVL3-8B       deferred      deferred      585        585            0.453           0.093        -0.360        -0.412        -0.305         -0.414         -0.460         -0.366
+  Gemma4-12B        correct       correct     1324       1324            0.851           0.468        -0.383        -0.420        -0.345         -0.311         -0.336         -0.286
+  Gemma4-12B        correct         wrong      149        149            0.870           0.445        -0.425        -0.493        -0.343         -0.350         -0.401         -0.292
+  Gemma4-12B        correct      deferred      256        256            0.880           0.503        -0.377        -0.429        -0.323         -0.322         -0.363         -0.283
+  Gemma4-12B          wrong       correct      147        147            0.905           0.526        -0.379        -0.444        -0.311         -0.313         -0.361         -0.263
+  Gemma4-12B          wrong         wrong      528        528            0.873           0.484        -0.390        -0.438        -0.340         -0.316         -0.350         -0.283
+  Gemma4-12B          wrong      deferred      161        161            0.863           0.517        -0.346        -0.422        -0.268         -0.295         -0.349         -0.245
+  Gemma4-12B       deferred       correct      158        158            0.898           0.467        -0.431        -0.498        -0.358         -0.341         -0.385         -0.297
+  Gemma4-12B       deferred         wrong      148        148            0.879           0.476        -0.403        -0.468        -0.338         -0.331         -0.378         -0.286
+  Gemma4-12B       deferred      deferred      129        129            0.892           0.522        -0.370        -0.432        -0.315         -0.312         -0.368         -0.265
+== acceptance groups, baseline -> sigma 4 ==
+       model  to_sigma_px                     group  n_pairs  min_f1_baseline  min_f1_blurred  delta_min_f1     lo     hi  delta_mean_f1  lo_mean  hi_mean  mean_f1_level
+InternVL3-8B            4 both_accepted_same_choice      696            0.365           0.095        -0.271 -0.315 -0.228         -0.379   -0.413   -0.346            NaN
+InternVL3-8B            4    both_accepted_reversed      145            0.362           0.111        -0.251 -0.327 -0.186         -0.346   -0.417   -0.280            NaN
+InternVL3-8B            4            newly_accepted     1019            0.529           0.092        -0.437 -0.483 -0.385         -0.485   -0.522   -0.445            NaN
+InternVL3-8B            4            newly_deferred      555            0.294           0.092        -0.201 -0.240 -0.164         -0.329   -0.363   -0.296            NaN
+InternVL3-8B            4            never_accepted      585            0.453           0.093        -0.360 -0.412 -0.305         -0.414   -0.460   -0.366            NaN
+  Gemma4-12B            4 both_accepted_same_choice     1852            0.857           0.472        -0.385 -0.420 -0.350         -0.312   -0.336   -0.288            NaN
+  Gemma4-12B            4    both_accepted_reversed      296            0.885           0.482        -0.402 -0.451 -0.346         -0.333   -0.372   -0.290            NaN
+  Gemma4-12B            4            newly_accepted      306            0.889           0.471        -0.418 -0.467 -0.365         -0.337   -0.371   -0.302            NaN
+  Gemma4-12B            4            newly_deferred      417            0.874           0.508        -0.366 -0.415 -0.316         -0.312   -0.348   -0.277            NaN
+  Gemma4-12B            4            never_accepted      129            0.892           0.522        -0.370 -0.432 -0.315         -0.312   -0.368   -0.265            NaN
+== min F1 by verdict state within condition ==
+       model  to_sigma_px                        group  n_pairs  min_f1_blurred    lo    hi
+InternVL3-8B            0  state_correct_at_this_sigma      667           0.368 0.331 0.406
+InternVL3-8B            0    state_wrong_at_this_sigma      729           0.304 0.269 0.346
+InternVL3-8B            0 state_deferred_at_this_sigma     1604           0.502 0.459 0.541
+InternVL3-8B            1  state_correct_at_this_sigma      750           0.373 0.335 0.414
+InternVL3-8B            1    state_wrong_at_this_sigma      730           0.302 0.262 0.350
+InternVL3-8B            1 state_deferred_at_this_sigma     1520           0.474 0.435 0.511
+InternVL3-8B            2  state_correct_at_this_sigma      901           0.383 0.347 0.420
+InternVL3-8B            2    state_wrong_at_this_sigma      832           0.315 0.279 0.358
+InternVL3-8B            2 state_deferred_at_this_sigma     1267           0.420 0.381 0.461
+InternVL3-8B            4  state_correct_at_this_sigma     1075           0.099 0.083 0.115
+InternVL3-8B            4    state_wrong_at_this_sigma      785           0.091 0.077 0.106
+InternVL3-8B            4 state_deferred_at_this_sigma     1140           0.093 0.081 0.107
+  Gemma4-12B            0  state_correct_at_this_sigma     1729           0.857 0.828 0.885
+  Gemma4-12B            0    state_wrong_at_this_sigma      836           0.877 0.835 0.906
+  Gemma4-12B            0 state_deferred_at_this_sigma      435           0.890 0.861 0.911
+  Gemma4-12B            1  state_correct_at_this_sigma     1730           0.872 0.850 0.894
+  Gemma4-12B            1    state_wrong_at_this_sigma      837           0.882 0.848 0.907
+  Gemma4-12B            1 state_deferred_at_this_sigma      433           0.894 0.868 0.912
+  Gemma4-12B            2  state_correct_at_this_sigma     1706           0.836 0.807 0.863
+  Gemma4-12B            2    state_wrong_at_this_sigma      849           0.847 0.814 0.875
+  Gemma4-12B            2 state_deferred_at_this_sigma      445           0.857 0.823 0.883
+  Gemma4-12B            4  state_correct_at_this_sigma     1629           0.473 0.442 0.507
+  Gemma4-12B            4    state_wrong_at_this_sigma      825           0.476 0.436 0.520
+  Gemma4-12B            4 state_deferred_at_this_sigma      546           0.513 0.470 0.553
+E9_ANALYZE_OK

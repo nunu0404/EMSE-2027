@@ -1,0 +1,50 @@
+{
+ "n_calls": 10596,
+ "calls_sha256": "5a5f1798914f3b0bc4253b6e83f6216e93e8b6cd646e6d1c497a5a337f2e801a",
+ "by_condition": {
+  "blur4": 1766,
+  "wrap60": 1766,
+  "labelswap": 1766,
+  "repeat": 1766,
+  "source": 1766,
+  "base": 1766
+ },
+ "by_language_pairs": {
+  "java": 283,
+  "cuda": 300,
+  "python": 300
+ },
+ "pairs_file": "<REPRO_ROOT>/labels_dorn_corrected/E2_scoring_ONLY.csv",
+ "pairs_file_sha256": "0d7a9c9466d29c468d217e3ce6023c4b33db77a607822cbc32f5af80b61b15f3",
+ "e2_calls_sha256": "99ce85011f679d6f26ec44477e2b32f3db6d511a505be196a96de7c729155107",
+ "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+ "grid_files": {
+  "blur4": "1d54e3f54a6a293abd2bdd1ebc7da3880a617c788e3d960c3b5f6354c0b358a5",
+  "wrap60": "15969bce72321e53376858db521c8d807beff6655db1278f7e04d4f52fb6e4af"
+ },
+ "queue_seed": 42,
+ "pilot_pairs": [
+  "rq1_0133",
+  "rq1_0487",
+  "rq1_0516",
+  "rq1_0702",
+  "rq1_1220",
+  "rq1_1310",
+  "rq1_1422",
+  "rq1_3144",
+  "rq1_4017",
+  "rq1_4223",
+  "rq1_5542",
+  "rq1_5821",
+  "rq1_5891",
+  "rq1_6181",
+  "rq1_6185",
+  "rq1_6397",
+  "rq1_6431",
+  "rq1_7122",
+  "rq1_8159",
+  "rq1_8790"
+ ],
+ "pilot_seed": 42,
+ "distinct_images": 1500
+}

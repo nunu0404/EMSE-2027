@@ -1,0 +1,339 @@
+Unified diff of each script in E2_E6/E3/runs/20261216_main/code/dornfix/ against the script of the same name it was copied from,
+computed on the files as shipped in this package (generated when the package was built).
+Copies: analyze_job.sh, e3_analyze.py, e3_forest.py, e3_supplement.py, final_chain_job.sh, forest_job.sh, post_extra_job.sh, post_main_job.sh, supplement_job.sh
+New files (no original): dornfix_check.py, dornfix_compare.py, dornfix_job.sh, dornfix_rf_compare.py, dornfix_rf_crosscheck.py, dornfix_rf_job.sh
+
+--- E2_E6/E3/runs/20261216_main/code/analyze_job.sh
++++ E2_E6/E3/runs/20261216_main/code/dornfix/analyze_job.sh
+@@ -1,9 +1,11 @@
+ #!/bin/bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
+-# usage: analyze_job.sh [raw_dir] [out_dir] [extra args]   (needs the Qwen2.5-VL tokenizer in the Hugging Face cache)
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# usage: analyze_job.sh raw_dir out_dir [extra args]   (needs the Qwen2.5-VL tokenizer in the Hugging Face cache)
++# dornfix copy: runs code/dornfix/e3_analyze.py; LABEL_DIR must be set; raw_dir and out_dir have no default
+ RUN=${REPRO_ROOT}/E2_E6/E3/runs/20261216_main
+ export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1
+-RAW=${1:-$RUN/raw}; OUT=${2:-$RUN/analysis}; shift 2 2>/dev/null
+-echo "JOB_START e3-analyze $(date -u +%FT%TZ)"
+-${PYTHON:-python3} "$RUN/code/e3_analyze.py" --raw "$RAW" --out "$OUT" "$@"
++: "${LABEL_DIR:?LABEL_DIR not set}"
++RAW=${1:?raw_dir}; OUT=${2:?out_dir}; shift 2
++echo "JOB_START e3-analyze $(date -u +%FT%TZ) LABEL_DIR=$LABEL_DIR"
++${PYTHON:-python3} "$RUN/code/dornfix/e3_analyze.py" --raw "$RAW" --out "$OUT" "$@"
+ echo "JOB_EXIT e3-analyze rc=$? $(date -u +%FT%TZ)"
+
+--- E2_E6/E3/runs/20261216_main/code/e3_analyze.py
++++ E2_E6/E3/runs/20261216_main/code/dornfix/e3_analyze.py
+@@ -4,12 +4,17 @@
+ Reads raw/pair_calls.jsonl, raw/transcripts.jsonl, raw/manifest.json (never written),
+ the scoring key (opened only here) and writes CSV / LaTeX files to --out.
+ Nothing is imputed: unjudgeable pairs and invalid outputs stay in the denominator.
++
++dornfix copy (2026-12-19): the scoring key is read from $LABEL_DIR/E3_scoring_ONLY.csv (no default); the pair set
++is the set of pairs in that file (pairs absent from it, e.g. Java pairs dropped by the Dorn-Java re-alignment, are
++removed from every analysis); --out has no default so that existing output folders are never written.
+ """
+ from __future__ import annotations
+ 
+ import argparse
+ import csv
+ import json
++import os
+ import sys
+ from collections import Counter, defaultdict
+ from pathlib import Path
+@@ -18,7 +23,7 @@
+ import pandas as pd
+ 
+ sys.dont_write_bytecode = True
+-RUN = Path(__file__).resolve().parents[1]
++RUN = Path(__file__).resolve().parents[2]   # dornfix: script lives in code/dornfix/
+ E3 = RUN.parents[1]
+ sys.path.insert(0, str(E3.parent / "common"))
+ import stats  # noqa: E402
+@@ -73,7 +78,7 @@
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument("--raw", default=str(RUN / "raw"))
+-    ap.add_argument("--out", default=str(RUN / "analysis"))
++    ap.add_argument("--out", required=True)   # dornfix: no default
+     ap.add_argument("--reps", type=int, default=stats.B)
+     ap.add_argument("--no-tokenizer", action="store_true", help="skip the token error rate")
+     ap.add_argument("--extra-routes", default="", help="post hoc routes (self_strip, tess) reported outside the Holm family")
+@@ -97,10 +102,11 @@
+              for j in jobs if j["route"] == "image" and j["order"] == "AB"]
+     assert len(pairs) == 900 and len({p["pair"] for p in pairs}) == 900
+     pinfo = {p["pair"]: p for p in pairs}
+-    score = {r["protocol_pair_id"]: r for r in csv.DictReader(open(E3 / "scoring_ONLY.csv"))}
+-    assert set(score) == set(pinfo)
++    score = {r["protocol_pair_id"]: r for r in csv.DictReader(open(Path(os.environ["LABEL_DIR"]) / "E3_scoring_ONLY.csv"))}
++    assert set(score) <= set(pinfo)   # dornfix: the label file defines the pair set (was: == all 900 job pairs)
+     for p in pairs:
+-        assert score[p["pair"]]["human_preference"] in (p["X"], p["Y"]), p
++        if p["pair"] in score:
++            assert score[p["pair"]]["human_preference"] in (p["X"], p["Y"]), p
+     clusters = stats.snippet_clusters()
+ 
+     rows = read_jsonl(raw / "pair_calls.jsonl")
+@@ -109,8 +115,8 @@
+     reps_present = sorted({r["repeat"] for r in rows})
+     say(f"pair rows {len(rows)}; duplicate keys {dup}; repeats {reps_present}")
+     assert dup == 0
+-    limited = sorted({r["pair"] for r in rows})
+-    if len(limited) < 900:
++    limited = sorted({r["pair"] for r in rows if r["pair"] in score})   # dornfix: only pairs in the label file
++    if len(limited) < len(score):   # dornfix: was 900
+         say(f"NOTE: only {len(limited)} pairs present (pilot or partial run); denominators use these pairs")
+     use_pairs = [p for p in pairs if p["pair"] in set(limited)]
+     complete = {(rep, ro): sum(1 for p in use_pairs if (rep, ro, p["pair"]) in key)
+@@ -142,6 +148,13 @@
+                                             r["AB"]["raw_output"], r["BA"]["raw_output"]))
+     say(f"image/source pairs whose input or output differs between repeats: "
+         f"{sum(len(v) > 1 for v in h.values())}")
++
++    # dornfix: integrity checks above ran on all rows; pairs absent from the label file leave every analysis here
++    n_all, dropped = len(rows), {r["pair"] for r in rows} - set(score)
++    rows = [r for r in rows if r["pair"] in score]
++    if dropped:
++        say(f"dornfix: {len(dropped)} pairs ({n_all - len(rows)} pair rows) absent from the label file dropped; "
++            f"{len(limited)} pairs scored; labels {os.environ['LABEL_DIR']}/E3_scoring_ONLY.csv")
+ 
+     # ------------------------------------------------------------ pair level
+     recs = []
+
+--- E2_E6/E3/runs/20261216_main/code/e3_forest.py
++++ E2_E6/E3/runs/20261216_main/code/dornfix/e3_forest.py
+@@ -6,9 +6,15 @@
+ 
+ The forest is refitted exactly as archived (same rows, order, folds, seed) on SOURCE features
+ only and never retrained on transcripts.  The scoring key is not opened here.
++
++dornfix copy (2026-12-19): one added option, --java-target FILE (a 552-snippet table with rq0_id and
++human_score_z_within_dataset).  The 90 Dorn-Java rows of the pooled Java training table take their target from FILE
++(by rq0_id); every other row keeps the archived target bits (asserted equal to FILE within 1e-12).  Without the option
++the behaviour is the archived one.  Rows, order, folds, seed, hyper-parameters and all features are unchanged.
++--out has no default so that existing output folders are never written.
+ """
+ from __future__ import annotations
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../../.."))  # package root
+ 
+ import argparse
+ import importlib.util
+@@ -24,13 +30,14 @@
+ from sklearn.pipeline import Pipeline
+ 
+ sys.dont_write_bytecode = True
+-RUN = Path(__file__).resolve().parents[1]
++RUN = Path(__file__).resolve().parents[2]   # dornfix: script lives in code/dornfix/
+ E3 = RUN.parents[1]
+ PKG = Path(_REPRO_ROOT + "/original_archive")
+ FB = PKG / "data/features_and_baseline_predictions"
+ OCRD = PKG / "results/preliminary_study/ocr_substitution_frozen_rf"
+ ROUTES = ["rapid", "easy", "easy_pre", "self"]
+ TARGET = "human_score_z_within_dataset"
++JAVA_TARGET = None   # dornfix: set by --java-target
+ 
+ spec = importlib.util.spec_from_file_location("extract_features",
+                                               PKG / "code/00_data_preparation/extract_features.py")
+@@ -52,6 +59,17 @@
+     feats = pd.read_csv(FB / "java/features_313.csv")
+     cols = [c for c in feats.columns if c.startswith("feature_")]
+     src = ds.merge(feats, on=["rq0_id", "dataset_name"], how="inner")
++    if JAVA_TARGET is not None:   # dornfix: Dorn-Java training targets from the given file, nothing else changes
++        t = pd.read_csv(JAVA_TARGET, usecols=["rq0_id", TARGET]).set_index("rq0_id")[TARGET]
++        dorn = src.dataset_name.eq("Dorn")
++        assert int(dorn.sum()) == 90
++        assert np.allclose(src.loc[~dorn, TARGET].to_numpy(dtype=float),
++                           t.reindex(src.loc[~dorn, "rq0_id"]).to_numpy(dtype=float), atol=1e-12, rtol=0)
++        before = src[TARGET].copy()
++        src.loc[dorn, TARGET] = t.reindex(src.loc[dorn, "rq0_id"]).to_numpy(dtype=float)
++        assert src[TARGET].notna().all()
++        print(f"dornfix java target: {int((src[TARGET] != before).sum())} of 90 Dorn-Java targets differ from the "
++              f"archived ones; source {JAVA_TARGET}", flush=True)
+     splits = pd.read_csv(FB / "java/split_assignments.csv")
+     splits = splits[(splits.split_type == "pooled_stratified_5fold") & (splits.seed == 42)]
+     for split_id in sorted(splits.split_id.unique()):
+@@ -213,6 +231,8 @@
+     meta = {"fit_seconds_per_fold": {f"{s['language']}_{s['fold']}": round(s["fit_s"], 3) for s in sets},
+             "fit_total_s": round(sum(s["fit_s"] for s in sets), 2),
+             "note": "prediction timed one snippet per call (forest with n_jobs=-1, as archived)"}
++    if JAVA_TARGET is not None:   # dornfix
++        meta["dornfix_java_target"] = str(JAVA_TARGET)
+     (out / "forest_run_meta.json").write_text(json.dumps(meta, indent=2) + "\n")
+     print(timing.to_string(index=False))
+     print("FOREST_RUN_OK")
+@@ -222,9 +242,12 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument("mode", choices=["check", "run"])
+     ap.add_argument("--raw", type=Path, default=RUN / "raw")
+-    ap.add_argument("--out", type=Path, default=RUN / "forest")
++    ap.add_argument("--out", type=Path, required=True)   # dornfix: no default
+     ap.add_argument("--routes", default="", help="post hoc: score these transcript routes instead of the frozen four")
++    ap.add_argument("--java-target", type=Path, default=None,
++                    help="dornfix: 552-snippet table whose human_score_z_within_dataset replaces the 90 Dorn-Java targets")
+     a = ap.parse_args()
++    JAVA_TARGET = a.java_target
+     if a.routes:
+         ROUTES = [r for r in a.routes.split(",") if r]
+     S_ = training_sets()
+
+--- E2_E6/E3/runs/20261216_main/code/e3_supplement.py
++++ E2_E6/E3/runs/20261216_main/code/dornfix/e3_supplement.py
+@@ -4,15 +4,21 @@
+  2. forest_pairs.csv / forest_contrasts.csv  pair accuracy of the archived source-feature forest when its features come
+     from the source or from each transcript (route - source)
+  3. independent_recount.csv  K/N, V/N recounted from the raw responses with separate code, compared with analysis_plus
+-Bootstrap: snippet-cluster pair weights, seed 20261216, 10,000 replicates, equal-weight language mean."""
+-import json, re, sys, collections
++Bootstrap: snippet-cluster pair weights, seed 20261216, 10,000 replicates, equal-weight language mean.
++dornfix copy (2026-12-19): reads analysis_plus$DORNFIX_SUFFIX/, writes analysis_supplement$DORNFIX_SUFFIX/ (no default);
++the pair set is that of analysis_plus$DORNFIX_SUFFIX/pair_level.csv (raw rows of other pairs are skipped in the recount).
++Optional: DORNFIX_FOREST_SUFFIX reads forest$X/ and forest_plus$X/ instead of the archived forest outputs (refit forest);
++DORNFIX_OUT overrides the output folder (relative to the run folder)."""
++import json, os, re, sys, collections
+ from pathlib import Path
+ import numpy as np, pandas as pd
+-RUN = Path(__file__).resolve().parents[1]
++RUN = Path(__file__).resolve().parents[2]   # dornfix: script lives in code/dornfix/
++SFX = os.environ["DORNFIX_SUFFIX"]; assert SFX.startswith("_dornfix")   # dornfix: output suffix, no default
+ sys.path.insert(0, str(RUN.parents[2] / "common"))
+ import stats
+-OUT = RUN / "analysis_supplement"; OUT.mkdir(exist_ok=True); LANGS = ["java", "python", "cuda"]; log = []
+-pl = pd.read_csv(RUN / "analysis_plus/pair_level.csv")
++FSFX = os.environ.get("DORNFIX_FOREST_SUFFIX", "")   # dornfix: "" = archived forest outputs
++OUT = RUN / os.environ.get("DORNFIX_OUT", f"analysis_supplement{SFX}"); OUT.mkdir(exist_ok=True); LANGS = ["java", "python", "cuda"]; log = []
++pl = pd.read_csv(RUN / f"analysis_plus{SFX}/pair_level.csv")
+ pairs = pl.drop_duplicates("pair").set_index("pair")[["language", "X", "Y", "human_preference"]]
+ clus = stats.snippet_clusters(); rng = np.random.default_rng(stats.SEED); idx, W = {}, {}
+ for l in LANGS:
+@@ -38,13 +44,13 @@
+ lc = pl.groupby(["pair", "route"]).logit_correct.mean().unstack()
+ A = contrast_rows(lc, "image", "logit_accuracy_over_N"); A.to_csv(OUT / "logit_accuracy_contrasts.csv", index=False)
+ pd.set_option("display.width", 220)
+-log.append("== order-averaged-logit accuracy (all 900 pairs; missing/tie = wrong), route - image, descriptive ==")
++log.append(f"== order-averaged-logit accuracy (all {len(pairs)} pairs; missing/tie = wrong), route - image, descriptive ==")   # dornfix: was the literal 900
+ log.append(A[A.language == "mean"].round(2).to_string(index=False))
+ # 2 ---------------------------------------------------------------- forest
+ fr = []
+ for d in ("forest", "forest_plus"):
+-    if (RUN / d / "snippet_predictions.csv").exists():
+-        f = pd.read_csv(RUN / d / "snippet_predictions.csv"); f["src"] = d; fr.append(f)
++    if (RUN / (d + FSFX) / "snippet_predictions.csv").exists():   # dornfix: forest folder suffix
++        f = pd.read_csv(RUN / (d + FSFX) / "snippet_predictions.csv"); f["src"] = d; fr.append(f)
+ f = pd.concat(fr); f = f[~((f.src == "forest_plus") & (f.route == "source"))]
+ stab = f.groupby(["route", "variant", "snippet"]).predicted_score.agg(lambda v: v.max() - v.min()).max()
+ log.append(f"forest: largest difference of a snippet's score between repeats {stab:.2e}")
+@@ -59,15 +65,17 @@
+ fw = pd.DataFrame(rows); fw.assign(language=pairs.language).to_csv(OUT / "forest_pairs.csv")
+ F = contrast_rows(fw[[c for c in fw if not c.startswith("valid:")]], "source|archived_call", "forest_pair_accuracy_over_N")
+ F["valid_pairs"] = F.route.map(lambda r: int(fw["valid:" + r].sum())); F.to_csv(OUT / "forest_contrasts.csv", index=False)
+-log.append("== source-feature forest, pair accuracy over all 900 pairs (invalid = wrong), route - source ==")
++log.append(f"== source-feature forest, pair accuracy over all {len(pairs)} pairs (invalid = wrong), route - source ==")   # dornfix: was the literal 900
+ log.append(F[F.language == "mean"].round(2).to_string(index=False))
+-ft = pd.concat([pd.read_csv(RUN / d / "timing.csv").assign(src=d) for d in ("forest", "forest_plus") if (RUN / d / "timing.csv").exists()])
++ft = pd.concat([pd.read_csv(RUN / (d + FSFX) / "timing.csv").assign(src=d) for d in ("forest", "forest_plus") if (RUN / (d + FSFX) / "timing.csv").exists()])
+ ft = ft[ft.variant == "archived_call"].groupby("route")[["features_median_s", "predict_median_s"]].mean()
+ log.append("forest seconds per snippet (median, mean over repeats); a pair needs two snippets:\n" + ft.round(4).to_string())
+ # 3 ---------------------------------------------------------------- independent recount of the VLM routes
+ PAT = re.compile(r"FINAL_VERDICT: ([AB])"); cnt = collections.defaultdict(lambda: collections.Counter())
+ for line in open(RUN / "derived_plus/pair_calls.jsonl"):
+-    r = json.loads(line); key = (r["route"], r["repeat"], r["language"]); cnt[key]["N"] += 1
++    r = json.loads(line)
++    if r["pair"] not in pairs.index: continue   # dornfix: pair not in the label file / analysis pair set
++    key = (r["route"], r["repeat"], r["language"]); cnt[key]["N"] += 1
+     if not r.get("judgeable", True) or not r.get("AB") or not r.get("BA"): continue
+     a, b = (PAT.fullmatch(r[o]["raw_output"].strip()) for o in ("AB", "BA"))
+     if not a or not b: continue
+@@ -79,6 +87,6 @@
+ m = rec.merge(ref, on=["route", "repeat", "language"], suffixes=("", "_analysis"), how="outer")
+ m.to_csv(OUT / "independent_recount.csv", index=False)
+ dev = int(max((m[c] - m[c + "_analysis"]).abs().max() for c in "NVK"))
+-log.append(f"independent recount: {len(m)} route x repeat x language cells, largest count difference to analysis_plus: {dev}")
++log.append(f"independent recount: {len(m)} route x repeat x language cells, largest count difference to analysis_plus{SFX}: {dev}")
+ log.append("SUPPLEMENT_OK" if dev == 0 and not m.isna().any().any() else "SUPPLEMENT_MISMATCH")
+ print("\n".join(log)); (OUT / "validation.log").write_text("\n".join(log) + "\n")
+
+--- E2_E6/E3/runs/20261216_main/code/final_chain_job.sh
++++ E2_E6/E3/runs/20261216_main/code/dornfix/final_chain_job.sh
+@@ -1,4 +1,6 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# dornfix copy: needs LABEL_DIR and DORNFIX_SUFFIX; runs every label-dependent CPU analysis into *$DORNFIX_SUFFIX folders
+ D=${REPRO_ROOT}/E2_E6/E3/runs/20261216_main
+-bash $D/code/post_extra_job.sh && bash $D/code/supplement_job.sh; echo "FINAL_CHAIN_END rc=$?"
++: "${LABEL_DIR:?}" "${DORNFIX_SUFFIX:?}"
++bash $D/code/dornfix/post_main_job.sh && bash $D/code/dornfix/post_extra_job.sh && bash $D/code/dornfix/supplement_job.sh; echo "FINAL_CHAIN_END rc=$?"
+
+--- E2_E6/E3/runs/20261216_main/code/forest_job.sh
++++ E2_E6/E3/runs/20261216_main/code/dornfix/forest_job.sh
+@@ -1,4 +1,5 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# dornfix copy: runs code/dornfix/e3_forest.py (needs --out; optional --java-target FILE)
+ export PYTHONDONTWRITEBYTECODE=1
+-${PYTHON:-python3} ${REPRO_ROOT}/E2_E6/E3/runs/20261216_main/code/e3_forest.py "$@"; echo "FOREST_JOB_END rc=$?"
++${PYTHON:-python3} ${REPRO_ROOT}/E2_E6/E3/runs/20261216_main/code/dornfix/e3_forest.py "$@"; echo "FOREST_JOB_END rc=$?"
+
+--- E2_E6/E3/runs/20261216_main/code/post_extra_job.sh
++++ E2_E6/E3/runs/20261216_main/code/dornfix/post_extra_job.sh
+@@ -1,12 +1,14 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
+-# CPU chain: default analysis again (must equal analysis/), merged analysis with post hoc routes, Tesseract legibility
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# CPU chain: default analysis again (must equal analysis$DORNFIX_SUFFIX/), merged analysis with post hoc routes.
++# dornfix copy: derived_plus/ is used as it is (e3_merge_extra.py is label-free and not re-run);
++# the Tesseract legibility data set is label-free and not re-run.  Needs LABEL_DIR and DORNFIX_SUFFIX.
+ D=${REPRO_ROOT}/E2_E6/E3/runs/20261216_main
++: "${LABEL_DIR:?}" "${DORNFIX_SUFFIX:?}"
++S=$DORNFIX_SUFFIX
+ export PYTHONDONTWRITEBYTECODE=1
+-${PYTHON:-python3} $D/code/e3_merge_extra.py
+ EX=""; [ -s $D/raw/self_strip_calls.jsonl ] && EX="self_strip"; [ -s $D/raw_tess/pair_calls.jsonl ] && EX="${EX:+$EX,}tess"
+-bash $D/code/analyze_job.sh $D/raw $D/analysis_recheck
+-for f in summary.csv contrasts.csv per_repeat.csv; do cmp $D/analysis/$f $D/analysis_recheck/$f && echo "SAME $f"; done
+-bash $D/code/analyze_job.sh $D/derived_plus $D/analysis_plus --extra-routes "$EX"
+-bash $D/code/legibility_job.sh $D/raw_tess $D/legibility_tess
++bash $D/code/dornfix/analyze_job.sh $D/raw $D/analysis_recheck$S
++for f in summary.csv contrasts.csv per_repeat.csv; do cmp $D/analysis$S/$f $D/analysis_recheck$S/$f && echo "SAME $f"; done
++bash $D/code/dornfix/analyze_job.sh $D/derived_plus $D/analysis_plus$S --extra-routes "$EX"
+ echo POST_EXTRA_END
+
+--- E2_E6/E3/runs/20261216_main/code/post_main_job.sh
++++ E2_E6/E3/runs/20261216_main/code/dornfix/post_main_job.sh
+@@ -1,8 +1,9 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
+-# CPU chain after the main run: legibility data set, forest baseline, main analysis
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# CPU chain after the main run: main analysis.
++# dornfix copy: legibility data set and forest baseline are not re-run (they never read human labels);
++# needs LABEL_DIR and DORNFIX_SUFFIX; writes analysis$DORNFIX_SUFFIX/
+ D=${REPRO_ROOT}/E2_E6/E3/runs/20261216_main
+-bash $D/code/legibility_job.sh
+-bash $D/code/forest_job.sh run
+-bash $D/code/analyze_job.sh
++: "${LABEL_DIR:?}" "${DORNFIX_SUFFIX:?}"
++bash $D/code/dornfix/analyze_job.sh $D/raw $D/analysis$DORNFIX_SUFFIX
+ echo POST_MAIN_END
+
+--- E2_E6/E3/runs/20261216_main/code/supplement_job.sh
++++ E2_E6/E3/runs/20261216_main/code/dornfix/supplement_job.sh
+@@ -1,7 +1,9 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# dornfix copy: the forest is never re-run (forest_plus/ must exist; it does not read human labels).
+ D=${REPRO_ROOT}/E2_E6/E3/runs/20261216_main
++: "${DORNFIX_SUFFIX:?}"
+ export PYTHONDONTWRITEBYTECODE=1
+ P=${PYTHON:-python3}
+-[ -s $D/forest_plus/snippet_predictions.csv ] || $P $D/code/e3_forest.py run --raw $D/raw_tess --out $D/forest_plus --routes tess || exit 1
+-$P $D/code/e3_supplement.py; echo "SUPPLEMENT_JOB_END rc=$?"
++[ -s $D/forest_plus/snippet_predictions.csv ] || exit 1
++$P $D/code/dornfix/e3_supplement.py; echo "SUPPLEMENT_JOB_END rc=$?"
+

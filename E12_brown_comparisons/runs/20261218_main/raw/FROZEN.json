@@ -1,0 +1,57 @@
+{
+  "calls_sha256": "2be550b361526d4b66de274886195a6ffc3a0c227561ab5147cfa9ebb211eac8",
+  "models": {
+    "qwen": {
+      "raw_file": "qwen__e12_calls.jsonl",
+      "raw_sha256": "8d6ee075a487ff0d44ae67261c4604d22733552d96e019bc92bbee67b82542b8",
+      "rows": 1600,
+      "manifest_sha256": "44054745c613450e05006751888cbed38c0e426362582d668bc7ac9750a8280d",
+      "sessions": [
+        {
+          "session_id": "625_1797601163",
+          "status": "complete",
+          "calls_written": 40,
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+          "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+        },
+        {
+          "session_id": "625_1797601275",
+          "status": "complete",
+          "calls_written": 1560,
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+          "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+        }
+      ],
+      "infrastructure_error_lines": 0,
+      "strict_valid": 1600,
+      "scores_available": 1600
+    },
+    "internvl3_5": {
+      "raw_file": "internvl3_5__e12_calls.jsonl",
+      "raw_sha256": "45d2ff3645e564d72e8de63904745de84d0fce93ed621ee73728bd56e198c22b",
+      "rows": 1600,
+      "manifest_sha256": "4e7ffc82f18fbdef038abd7572b681cc046561da69adcd7268800151da22c9df",
+      "sessions": [
+        {
+          "session_id": "625_1797601215",
+          "status": "complete",
+          "calls_written": 40,
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+          "model_revision": "741a7d03020411e666c6109218ab71e08151ef86"
+        },
+        {
+          "session_id": "625_1797602495",
+          "status": "complete",
+          "calls_written": 1560,
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+          "model_revision": "741a7d03020411e666c6109218ab71e08151ef86"
+        }
+      ],
+      "infrastructure_error_lines": 0,
+      "strict_valid": 1600,
+      "scores_available": 1600
+    }
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+  "frozen_at_utc": "2026-12-18T14:31:13.154833+00:00"
+}

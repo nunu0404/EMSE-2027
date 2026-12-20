@@ -1,0 +1,7 @@
+model,images,all_four_edges_reach_model,median_linear_scale,min_linear_scale,max_linear_scale,median_sx,median_sy,max_sy,min_sy,tiles,median_area_kept,share_less_than_half
+qwen,552,552,1.0,0.95,1.04,,,,,,,
+qwen3,552,552,1.0,0.96,1.04,,,,,,,
+gemma,552,552,1.13,0.7,2.74,0.87,1.47,8.62,0.57,,,
+gemma4,552,552,0.99,0.61,2.37,,,,,,,
+internvl3_5,552,552,1.63,0.82,4.33,,,,,"{7.0: 122, 5.0: 119, 10.0: 107, 13.0: 66}",,
+internvl3,552,107,0.74,0.44,4.31,,,,,,0.59,0.47

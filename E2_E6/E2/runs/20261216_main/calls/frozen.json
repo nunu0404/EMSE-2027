@@ -1,0 +1,11 @@
+{
+  "calls_sha256": "0bee3657b31a78bd87ce4882407d11a436623cd78c798f8dcc469b59017f032c",
+  "n_calls": 7200,
+  "added_sentence": "Choose the label printed before the preferred snippet. Labels may appear in either order.",
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "p0_e2_template_sha256": "3b57c3ed0ce7e06e9f9f1c962860240ba903632701c55c518a1f9138b234a9b5",
+  "jobs_sha256": "dce17df5c39f71d5f182cf8d44e057efb9f0bedb623761abb6c16c85611b82ae",
+  "images_csv_sha256": "ea47770723c87c0cbaf944886dc81d013c57f37099d58327151cf55c7bc66c3f",
+  "source_layout": "one text block: P0+sentence, blank line, 'Code <L>:' + fenced raw code, twice",
+  "image_layout": "blocks: P0+sentence | 'Code <L> image:' | image | 'Code <L> image:' | image"
+}

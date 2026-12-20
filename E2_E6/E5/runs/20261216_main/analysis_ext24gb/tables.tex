@@ -1,0 +1,28 @@
+% E5: consistent choices between two displays of the same code (changed-display subset)
+\begin{table}[t]
+\centering
+\caption{E5. Choices between the baseline display and one changed display of the same code, on comparisons whose pixels differ ($n$). Counts are pairs; the net preference is (baseline $-$ changed)/$n$ in percentage points, equal-weight mean over languages, with 95\% source-cluster bootstrap intervals. The composite row uses a different baseline file.}
+\label{tab:e5}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Changed display & $n$ & Baseline & Changed & Discordant & Invalid & Net baseline preference (pp) \\
+\midrule
+Qwen3-VL-8B & Theme: Monokai dark $\rightarrow$ Friendly light & 300 & 59 & 40 & 201 & 0 & +6.3 [+0.0, +12.7] \\
+Qwen3-VL-8B & Font: 20 $\rightarrow$ 24 px & 300 & 34 & 57 & 209 & 0 & -7.7 [-14.0, -1.7] \\
+Qwen3-VL-8B & Wrap: 80 $\rightarrow$ 60 columns & 300 & 180 & 23 & 97 & 0 & +52.3 [+45.3, +59.0] \\
+Qwen3-VL-8B & Indentation removed & 297 & 49 & 98 & 150 & 0 & -16.5 [-24.0, -8.6] \\
+Qwen3-VL-8B & Blank lines removed & 246 & 90 & 8 & 148 & 0 & +33.4 [+26.3, +40.2] \\
+Qwen3-VL-8B & Gaussian blur, $\sigma=4$ & 300 & 300 & 0 & 0 & 0 & +100.0 [+100.0, +100.0] \\
+Qwen3-VL-8B & Composite (golden $\rightarrow$ ugly\_gold) & 300 & 256 & 0 & 44 & 0 & +85.3 [+81.3, +89.0] \\
+\midrule
+InternVL3.5-8B & Theme: Monokai dark $\rightarrow$ Friendly light & 300 & 26 & 59 & 215 & 0 & -11.0 [-16.7, -5.3] \\
+InternVL3.5-8B & Font: 20 $\rightarrow$ 24 px & 300 & 22 & 7 & 271 & 0 & +5.0 [+1.7, +8.7] \\
+InternVL3.5-8B & Wrap: 80 $\rightarrow$ 60 columns & 300 & 86 & 14 & 199 & 1 & +24.0 [+18.0, +30.0] \\
+InternVL3.5-8B & Indentation removed & 297 & 25 & 52 & 220 & 0 & -9.1 [-14.8, -3.5] \\
+InternVL3.5-8B & Blank lines removed & 246 & 38 & 3 & 204 & 1 & +15.4 [+10.5, +20.5] \\
+InternVL3.5-8B & Gaussian blur, $\sigma=4$ & 300 & 300 & 0 & 0 & 0 & +100.0 [+100.0, +100.0] \\
+InternVL3.5-8B & Composite (golden $\rightarrow$ ugly\_gold) & 300 & 194 & 1 & 105 & 0 & +64.3 [+59.0, +69.7] \\
+\bottomrule
+\end{tabular}
+\end{table}

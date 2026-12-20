@@ -1,0 +1,41 @@
+== e12_analyze.py
+21a22
+> MAIN = RUN.parent / "20261218_main"  # held-out decisions and blinded inputs of the main run (same 800 pairs)
+23c24
+< MODELS = ("qwen", "internvl3_5")
+---
+> MODELS = ("gemma4", "gemma", "qwen3")  # run 20261219_three_models; the only change from run 20261218_main
+107,108c108,109
+<     pairs = list(csv.DictReader(open(RUN / "blinded_inputs/pairs.csv", newline="")))
+<     held = {r["pair"]: r for r in csv.DictReader(open(RUN / "private-cache/heldout.csv", newline=""))}
+---
+>     pairs = list(csv.DictReader(open(MAIN / "blinded_inputs/pairs.csv", newline="")))
+>     held = {r["pair"]: r for r in csv.DictReader(open(MAIN / "private-cache/heldout.csv", newline=""))}
+== e12_independent_check.py
+21c21,22
+< MODELS = ("qwen", "internvl3_5")
+---
+> MAIN = RUN.parent / "20261218_main"  # held-out decisions and blinded inputs of the main run (same 800 pairs)
+> MODELS = ("gemma4", "gemma", "qwen3")  # run 20261219_three_models; the only change from run 20261218_main
+30,31c31,32
+<         shutil.copy2(RUN / "private-cache" / f, scratch / f)
+<     subprocess.run([sys.executable, "-I", str(RUN / "code/comparisons.py"), str(scratch), "--prepare"],
+---
+>         shutil.copy2(MAIN / "private-cache" / f, scratch / f)
+>     subprocess.run([sys.executable, "-I", str(MAIN / "code/comparisons.py"), str(scratch), "--prepare"],
+35c36
+<         same = (scratch / f).read_bytes() == (RUN / "private-cache" / f).read_bytes()
+---
+>         same = (scratch / f).read_bytes() == (MAIN / "private-cache" / f).read_bytes()
+38,39c39,40
+<     same = (RUN / "blinded_inputs/code.json").read_bytes() == (scratch / "code.json").read_bytes() and \
+<         (RUN / "blinded_inputs/pairs.csv").read_bytes() == (scratch / "pairs.csv").read_bytes()
+---
+>     same = (MAIN / "blinded_inputs/code.json").read_bytes() == (scratch / "code.json").read_bytes() and \
+>         (MAIN / "blinded_inputs/pairs.csv").read_bytes() == (scratch / "pairs.csv").read_bytes()
+46,47c47,48
+<     held = pd.read_csv(RUN / "private-cache/heldout.csv")
+<     pairs = pd.read_csv(RUN / "blinded_inputs/pairs.csv").merge(held, on="pair", validate="1:1")
+---
+>     held = pd.read_csv(MAIN / "private-cache/heldout.csv")
+>     pairs = pd.read_csv(MAIN / "blinded_inputs/pairs.csv").merge(held, on="pair", validate="1:1")

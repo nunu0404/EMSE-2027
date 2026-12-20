@@ -1,0 +1,84 @@
+{
+  "run_family": "latest_vlm_extension_20260830",
+  "phase": "full",
+  "model_key": "gemma4",
+  "model_id": "google/gemma-4-12B-it",
+  "model_revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+  "processor_revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+  "model_snapshot": "/ANON/scratch_rq1/hf/models--google--gemma-4-12B-it/snapshots/707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+  "package_git_commit": "8cebaca54c8fad1d1388d0b37b4d4436b86c7e0e",
+  "package_git_dirty_at_start": false,
+  "pair_manifest": "results/rq1_model_battery_3lang_20260723/data/rq1_pairs_9000.csv",
+  "pair_manifest_sha256": "e41fc9896dc927b98d35eb57e44a4f7139d2013353d061fbac854470d3733183",
+  "prompt_path": "results/latest_vlm_extension_20260830/config/FROZEN_PROMPT_B.txt",
+  "prompt_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "runner_sha256": "ad722b1da70226dcc2e38f0055a3906e5aef4da186c614bf06456cef90c6ac23",
+  "parser": "FINAL[_space-]*VERDICT[:=](A|B), last match",
+  "logit_orientation": "margin=logit_A-logit_B; A/B refer to displayed first/second candidate",
+  "modality": "image_only",
+  "packaging": "two_separate_ordered_pngs",
+  "orders": [
+    "AB",
+    "BA"
+  ],
+  "pairs": 9000,
+  "calls_expected": 18000,
+  "generation": {
+    "dtype": "bfloat16",
+    "quantization": "none",
+    "batch_size": 1,
+    "do_sample": false,
+    "temperature_argument": "omitted",
+    "temperature_effective": "not_applicable_under_greedy_decoding",
+    "top_p_argument": "omitted",
+    "top_p_active": false,
+    "max_new_tokens": 24,
+    "seed": 42,
+    "seed_active": false,
+    "thinking": false,
+    "actual_generate_kwargs": {
+      "max_new_tokens": 24,
+      "do_sample": false,
+      "return_dict_in_generate": true
+    }
+  },
+  "gpu": {
+    "physical_index": "0",
+    "uuid": "<gpu-uuid>",
+    "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "memory_mib": "97887",
+    "driver": "580.95.05"
+  },
+  "cuda_visible_devices": "0",
+  "environment_path": "environments/gemma4_full.json",
+  "environment_sha256": "644ba6977508ef1f165eb8b9cb33cdc1718467091de818e7f84142f48e86e0ea",
+  "started_at_utc": "2026-08-30T10:53:23.699887+00:00",
+  "status": "validated_complete_with_reported_parse_failures",
+  "calls_completed": 18000,
+  "updated_at_utc": "2026-08-30T14:41:25.060313+00:00",
+  "validation_path": "inference/full/gemma4/validation.json",
+  "validated_at_utc": "2026-08-30T14:41:26.874288+00:00",
+  "effective_logit_path": "inference/full/gemma4/effective_logits.jsonl",
+  "effective_logit_validation": "inference/full/gemma4/validation.json",
+  "raw_inference_modified": false,
+  "postprocess_package_git_commit": "cdf8d9d40ea94568065ad0ce67f00a6fa9e55ca0",
+  "effective_generation_clarification": {
+    "actual_generate_kwargs": {
+      "max_new_tokens": 24,
+      "do_sample": false,
+      "return_dict_in_generate": true
+    },
+    "temperature_argument": "omitted",
+    "temperature_effective": "not_applicable_under_greedy_decoding",
+    "top_p_argument": "omitted",
+    "top_p_active": false,
+    "seed_recorded": 42,
+    "seed_active": false,
+    "inference_behavior_changed_by_amendment": false
+  },
+  "metadata_amendment": {
+    "created_at_utc": "2026-08-31T06:17:48.713082+00:00",
+    "script_sha256": "36c6627fd33f49d9e6a9889adccc878fbeb92812132edb4215feb69a2c485bbf",
+    "package_git_commit": "ac0ab27b1428ec9919f2b1020aa64b321bfd0ed1"
+  }
+}

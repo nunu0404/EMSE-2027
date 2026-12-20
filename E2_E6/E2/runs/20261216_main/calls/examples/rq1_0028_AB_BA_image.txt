@@ -1,0 +1,21 @@
+You are comparing two java code snippets by readability only.
+
+Readability means how easily a developer can understand the local structure and intent of the code.
+
+Consider:
+1. Visual clarity: indentation consistency, spacing, line breaks, density.
+2. Structural readability: block separation and control-flow traceability.
+3. Information efficiency: naming clarity and local comprehensibility when text is legible.
+
+Ignore functional correctness unless the code is locally corrupted or uninterpretable.
+
+Return exactly one line:
+FINAL_VERDICT: A
+or
+FINAL_VERDICT: B
+
+Choose the label printed before the preferred snippet. Labels may appear in either order.
+Code B image:
+<IMAGE images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon/rq0_0005.png>
+Code A image:
+<IMAGE images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon/rq0_0042.png>

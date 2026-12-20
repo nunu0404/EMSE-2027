@@ -1,0 +1,8 @@
+{
+  "calls_sha256": "778208dbdda3a3056430a322d63eff1698719d5865f4599de6efbd8eaebe4644",
+  "n_calls": 3600,
+  "images_verified": 1200,
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "contrast_manifest_sha256": "0f76f7d47e5af95382eb76629ada58af058e96e5df77efb133ce93d8da48e024",
+  "render_metadata_sha256": "ad07c4009a89f97cbcd28d9b23e68ac95ad2f72a7272bdc6df0d2c0700a25fb0"
+}

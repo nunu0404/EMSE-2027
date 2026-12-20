@@ -1,0 +1,5 @@
+model,source_id,factor,reason,ab_raw,ba_raw
+internvl3_5,rq0_0049,no_blank_lines,invalid_output,"<think>
+Okay, let's compare these two code snippets for readability. Both are Java methods, so the syntax is the",FINAL_VERDICT: A
+internvl3_5,rq0_0092,wrap,invalid_output,FINAL_VERDICT: B,"<think>
+Okay, let's look at both code snippets. Both are doing similar things, but I need to check readability"

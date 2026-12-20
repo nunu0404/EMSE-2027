@@ -1,0 +1,16 @@
+languages labels in metrics file: ['cuda', 'equal_weight_mean', 'java', 'python']
+qwen         text rej/cond/avg 24.2027 59.9035 57.1905 | image rerun 46.2911 75.0261 65.9867 | image-text rej +22.0884 | dev vs pipeline (text) 7.64e-07 | dev vs pipeline (image) 8.88e-07
+qwen3        text rej/cond/avg 25.1525 60.2920 58.8841 | image rerun 28.1143 64.0741 60.8691 | image-text rej +2.9619 | dev vs pipeline (text) 9.33e-07 | dev vs pipeline (image) 2.29e-07
+gemma        text rej/cond/avg 39.9019 64.9469 60.9720 | image rerun 21.2614 65.7905 63.1825 | image-text rej -18.6405 | dev vs pipeline (text) 4.13e-06 | dev vs pipeline (image) 1.89e-06
+gemma4       text rej/cond/avg 16.8066 67.6862 64.1464 | image rerun 15.1697 69.7026 67.2150 | image-text rej -1.6369 | dev vs pipeline (text) 2.79e-07 | dev vs pipeline (image) 3.02e-06
+internvl3_5  text rej/cond/avg 28.0397 62.5279 59.4411 | image rerun 32.6871 69.0692 64.9585 | image-text rej +4.6474 | dev vs pipeline (text) 2.62e-06 | dev vs pipeline (image) 3.54e-06
+
+sensitivity (point estimates only): strict parser = whole output is exactly one verdict line
+strict one-line parser  qwen         text rej 24.20 cond 59.90 | image rerun rej 46.29 cond 75.03 | image-text rej +22.09
+strict one-line parser  qwen3        text rej 25.15 cond 60.29 | image rerun rej 28.11 cond 64.07 | image-text rej +2.96
+strict one-line parser  gemma        text rej 39.90 cond 64.95 | image rerun rej 21.26 cond 65.79 | image-text rej -18.64
+strict one-line parser  gemma4       text rej 19.20 cond 67.64 | image rerun rej 16.00 cond 69.85 | image-text rej -3.20
+strict one-line parser  internvl3_5  text rej 28.04 cond 62.53 | image rerun rej 32.69 cond 69.07 | image-text rej +4.65
+
+max absolute deviation from metrics_by_model_language.csv: 4.125e-06
+INDEPENDENT_CHECK PASS

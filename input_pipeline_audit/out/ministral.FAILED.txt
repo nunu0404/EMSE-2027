@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<REPRO_ROOT>/input_pipeline_audit/code/probe_inputs.py", line 61, in <module>
+    f, cfg = build(key)
+             ~~~~~^^^^^
+  File "<REPRO_ROOT>/input_pipeline_audit/code/probe_inputs.py", line 30, in build
+    if s is None: raise FileNotFoundError(f"snapshot absent: {mid}@{rev}")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: snapshot absent: mistralai/Ministral-3-8B-Instruct-2512-BF16@f6fae9795746f63c9be8344932f01275f3c63734

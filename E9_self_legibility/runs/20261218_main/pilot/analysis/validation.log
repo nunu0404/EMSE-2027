@@ -1,0 +1,73 @@
+InternVL3-8B: expected 60 transcripts, present 60, unexpected 0
+Gemma4-12B: expected 60 transcripts, present 60, unexpected 0
+status counts:
+status                 ok  truncated
+model        sigma_px               
+Gemma4-12B   0         15          0
+             1         15          0
+             2         14          1
+             4         12          3
+InternVL3-8B 0         13          2
+             1         13          2
+             2         14          1
+             4         10          5
+== transcript metrics, equal-weight language mean [95% interval] ==
+       model              metric  sigma_px  mean    lo    hi  java  python  cuda  n_scored
+InternVL3-8B            token_f1         0 0.551 0.359 0.724 0.563   0.659 0.431        15
+InternVL3-8B            token_f1         1 0.575 0.395 0.745 0.741   0.518 0.467        15
+InternVL3-8B            token_f1         2 0.540 0.379 0.689 0.700   0.540 0.380        15
+InternVL3-8B            token_f1         4 0.162 0.082 0.254 0.206   0.167 0.114        15
+InternVL3-8B                 cer         0 0.978 0.434 1.827 1.495   0.428 1.012        15
+InternVL3-8B                 cer         1 0.860 0.427 1.558 0.394   1.310 0.876        15
+InternVL3-8B                 cer         2 0.673 0.477 0.901 0.428   0.570 1.020        15
+InternVL3-8B                 cer         4 2.664 1.669 3.796 2.797   2.808 2.387        15
+InternVL3-8B identifier_recovery         0 0.488 0.315 0.657 0.511   0.616 0.337        15
+InternVL3-8B identifier_recovery         1 0.557 0.376 0.720 0.666   0.585 0.420        15
+InternVL3-8B identifier_recovery         2 0.480 0.317 0.642 0.590   0.482 0.368        15
+InternVL3-8B identifier_recovery         4 0.112 0.055 0.183 0.155   0.165 0.016        15
+InternVL3-8B   operator_recovery         0 0.561 0.382 0.713 0.657   0.647 0.380        15
+InternVL3-8B   operator_recovery         1 0.619 0.426 0.784 0.752   0.693 0.411        15
+InternVL3-8B   operator_recovery         2 0.544 0.362 0.710 0.723   0.541 0.368        15
+InternVL3-8B   operator_recovery         4 0.392 0.230 0.544 0.409   0.553 0.213        15
+  Gemma4-12B            token_f1         0 0.936 0.899 0.965 0.944   0.966 0.897        15
+  Gemma4-12B            token_f1         1 0.933 0.896 0.964 0.944   0.938 0.917        15
+  Gemma4-12B            token_f1         2 0.853 0.729 0.928 0.912   0.880 0.767        15
+  Gemma4-12B            token_f1         4 0.559 0.425 0.674 0.688   0.577 0.412        15
+  Gemma4-12B                 cer         0 0.140 0.096 0.185 0.168   0.093 0.158        15
+  Gemma4-12B                 cer         1 0.138 0.104 0.172 0.173   0.112 0.128        15
+  Gemma4-12B                 cer         2 0.214 0.122 0.331 0.208   0.147 0.286        15
+  Gemma4-12B                 cer         4 1.104 0.508 1.992 1.182   1.064 1.065        15
+  Gemma4-12B identifier_recovery         0 0.949 0.904 0.982 0.971   0.968 0.908        15
+  Gemma4-12B identifier_recovery         1 0.949 0.913 0.980 0.958   0.954 0.936        15
+  Gemma4-12B identifier_recovery         2 0.879 0.733 0.963 0.930   0.916 0.790        15
+  Gemma4-12B identifier_recovery         4 0.447 0.325 0.580 0.634   0.486 0.221        15
+  Gemma4-12B   operator_recovery         0 0.968 0.918 0.996 0.994   0.986 0.923        15
+  Gemma4-12B   operator_recovery         1 0.977 0.943 0.999 0.999   0.991 0.941        15
+  Gemma4-12B   operator_recovery         2 0.898 0.756 0.978 0.992   0.904 0.796        15
+  Gemma4-12B   operator_recovery         4 0.760 0.695 0.826 0.938   0.804 0.538        15
+== contrasts vs baseline ==
+       model              metric        contrast   diff     lo     hi   java  python   cuda  primary  n_paired
+InternVL3-8B            token_f1 sigma1-baseline  0.024 -0.090  0.148  0.178  -0.141  0.036    False        15
+InternVL3-8B            token_f1 sigma2-baseline -0.011 -0.137  0.124  0.137  -0.119 -0.052    False        15
+InternVL3-8B            token_f1 sigma4-baseline -0.389 -0.606 -0.175 -0.357  -0.492 -0.317     True        15
+InternVL3-8B                 cer sigma1-baseline -0.118 -1.078  0.735 -1.101   0.883 -0.136    False        15
+InternVL3-8B                 cer sigma2-baseline -0.306 -1.160  0.156 -1.067   0.142  0.008    False        15
+InternVL3-8B                 cer sigma4-baseline  1.685  0.206  3.154  1.302   2.380  1.374    False        15
+InternVL3-8B identifier_recovery sigma1-baseline  0.069 -0.009  0.173  0.156  -0.030  0.083    False        15
+InternVL3-8B identifier_recovery sigma2-baseline -0.008 -0.144  0.124  0.079  -0.134  0.032    False        15
+InternVL3-8B identifier_recovery sigma4-baseline -0.375 -0.546 -0.217 -0.356  -0.451 -0.320    False        15
+InternVL3-8B   operator_recovery sigma1-baseline  0.058  0.013  0.109  0.095   0.046  0.032    False        15
+InternVL3-8B   operator_recovery sigma2-baseline -0.017 -0.101  0.049  0.066  -0.106 -0.011    False        15
+InternVL3-8B   operator_recovery sigma4-baseline -0.170 -0.408  0.045 -0.248  -0.094 -0.167    False        15
+  Gemma4-12B            token_f1 sigma1-baseline -0.003 -0.023  0.017 -0.000  -0.028  0.020    False        15
+  Gemma4-12B            token_f1 sigma2-baseline -0.083 -0.179 -0.024 -0.032  -0.087 -0.130    False        15
+  Gemma4-12B            token_f1 sigma4-baseline -0.377 -0.518 -0.254 -0.256  -0.389 -0.485     True        15
+  Gemma4-12B                 cer sigma1-baseline -0.002 -0.018  0.014  0.005   0.019 -0.030    False        15
+  Gemma4-12B                 cer sigma2-baseline  0.074  0.019  0.154  0.040   0.054  0.128    False        15
+  Gemma4-12B                 cer sigma4-baseline  0.964  0.358  1.857  1.014   0.971  0.907    False        15
+  Gemma4-12B identifier_recovery sigma1-baseline -0.000 -0.028  0.027 -0.014  -0.015  0.028    False        15
+  Gemma4-12B identifier_recovery sigma2-baseline -0.071 -0.173 -0.011 -0.042  -0.052 -0.118    False        15
+  Gemma4-12B identifier_recovery sigma4-baseline -0.502 -0.631 -0.371 -0.338  -0.482 -0.687    False        15
+  Gemma4-12B   operator_recovery sigma1-baseline  0.009 -0.002  0.025  0.004   0.005  0.018    False        15
+  Gemma4-12B   operator_recovery sigma2-baseline -0.070 -0.169 -0.007 -0.002  -0.082 -0.127    False        15
+  Gemma4-12B   operator_recovery sigma4-baseline -0.208 -0.272 -0.149 -0.056  -0.182 -0.385    False        15

@@ -1,0 +1,28 @@
+qwen3   composite         changed   n=300 base=255 chg=  0 disc= 45 fail=  0 net=+85.00 | dev 0
+qwen3   font              changed   n=300 base= 37 chg= 59 disc=204 fail=  0 net=-7.33 | dev 0
+qwen3   gaussian_sigma_4  changed   n=300 base=300 chg=  0 disc=  0 fail=  0 net=+100.00 | dev 0
+qwen3   no_blank_lines    changed   n=246 base= 90 chg=  5 disc=151 fail=  0 net=+34.55 | dev 0
+qwen3   no_blank_lines    identical n= 54 base=  0 chg=  0 disc= 54 fail=  0 net=+0.00 | dev 0
+qwen3   no_indent         changed   n=297 base= 49 chg= 97 disc=151 fail=  0 net=-16.16 | dev 0
+qwen3   no_indent         identical n=  3 base=  0 chg=  0 disc=  3 fail=  0 net=+0.00 | dev 0
+qwen3   theme             changed   n=300 base= 59 chg= 42 disc=199 fail=  0 net=+5.67 | dev 0
+qwen3   wrap              changed   n=300 base=180 chg= 25 disc= 95 fail=  0 net=+51.67 | dev 0
+gemma   composite         changed   n=300 base=263 chg=  0 disc= 37 fail=  0 net=+87.67 | dev 0
+gemma   font              changed   n=300 base= 21 chg= 22 disc=257 fail=  0 net=-0.33 | dev 0
+gemma   gaussian_sigma_4  changed   n=300 base=293 chg=  0 disc=  7 fail=  0 net=+97.67 | dev 0
+gemma   no_blank_lines    changed   n=246 base= 82 chg= 20 disc=144 fail=  0 net=+25.20 | dev 0
+gemma   no_blank_lines    identical n= 54 base=  0 chg=  0 disc= 54 fail=  0 net=+0.00 | dev 0
+gemma   no_indent         changed   n=297 base= 56 chg= 88 disc=153 fail=  0 net=-10.77 | dev 0
+gemma   no_indent         identical n=  3 base=  0 chg=  0 disc=  3 fail=  0 net=+0.00 | dev 0
+gemma   theme             changed   n=300 base= 25 chg= 15 disc=260 fail=  0 net=+3.33 | dev 0
+gemma   wrap              changed   n=300 base=132 chg= 35 disc=133 fail=  0 net=+32.33 | dev 0
+internvl3_5 composite         changed   n=300 base=194 chg=  1 disc=105 fail=  0 net=+64.33 | dev 0
+internvl3_5 font              changed   n=300 base= 17 chg=  8 disc=275 fail=  0 net=+3.00 | dev 0
+internvl3_5 gaussian_sigma_4  changed   n=300 base=300 chg=  0 disc=  0 fail=  0 net=+100.00 | dev 0
+internvl3_5 no_blank_lines    changed   n=246 base= 36 chg=  4 disc=205 fail=  1 net=+13.01 | dev 0
+internvl3_5 no_blank_lines    identical n= 54 base=  0 chg=  0 disc= 54 fail=  0 net=+0.00 | dev 0
+internvl3_5 no_indent         changed   n=297 base= 25 chg= 53 disc=219 fail=  0 net=-9.43 | dev 0
+internvl3_5 no_indent         identical n=  3 base=  0 chg=  0 disc=  3 fail=  0 net=+0.00 | dev 0
+internvl3_5 theme             changed   n=300 base= 26 chg= 54 disc=220 fail=  0 net=-9.33 | dev 0
+internvl3_5 wrap              changed   n=300 base= 85 chg= 13 disc=201 fail=  1 net=+24.00 | dev 0
+max count deviation from analysis_ext48gb/summary.csv: 0

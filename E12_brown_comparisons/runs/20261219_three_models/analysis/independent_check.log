@@ -1,0 +1,6 @@
+rederive code.json: identical
+rederive pairs.csv: identical
+rederive heldout.csv: identical
+blinded inputs equal re-derived: True
+compared 9090 numbers; max abs deviation 5.55e-17
+INDEPENDENT_CHECK_OK

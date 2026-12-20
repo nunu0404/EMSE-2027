@@ -1,0 +1,8 @@
+accuracy_coverage_curves.csv: rows=480 numeric=960 text=1440 max_abs_dev=0.000e+00
+baseline_optimism.csv: rows=3 numeric=3 text=9 max_abs_dev=0.000e+00
+baseline_split_selection.csv: rows=21 numeric=63 text=84 max_abs_dev=0.000e+00
+matched_coverage_contrasts.csv: rows=280 numeric=1135 text=1665 max_abs_dev=0.000e+00
+matched_coverage_levels.csv: rows=180 numeric=1080 text=720 max_abs_dev=0.000e+00
+analysis/validation.log vs analysis_dornfix_original/validation.log: text identical = True
+report/independent_check.log vs report_dornfix_original/independent_check.log: text identical = True
+TOTAL numeric values compared = 3241, text cells compared = 3918, max |deviation| = 0.000e+00, mismatches = 0

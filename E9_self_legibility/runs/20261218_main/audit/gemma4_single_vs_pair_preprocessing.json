@@ -1,0 +1,1267 @@
+{
+ "n": 60,
+ "same_as_first": 60,
+ "same_as_second": 60,
+ "rows": [
+  {
+   "call_id": "dorn_cuda_019|0",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 516,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_019|1",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 515,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_019|2",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 515,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_019|4",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 515,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_032|0",
+   "size": [
+    1028,
+    272
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 256,
+   "pair_image_tokens": 511,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_032|1",
+   "size": [
+    1028,
+    272
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 256,
+   "pair_image_tokens": 522,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_032|2",
+   "size": [
+    1028,
+    272
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 256,
+   "pair_image_tokens": 522,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_032|4",
+   "size": [
+    1028,
+    272
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 256,
+   "pair_image_tokens": 522,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_059|0",
+   "size": [
+    1028,
+    1133
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 255,
+   "pair_image_tokens": 521,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_059|1",
+   "size": [
+    1028,
+    1133
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 255,
+   "pair_image_tokens": 514,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_059|2",
+   "size": [
+    1028,
+    1133
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 255,
+   "pair_image_tokens": 514,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_059|4",
+   "size": [
+    1028,
+    1133
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 255,
+   "pair_image_tokens": 514,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_084|0",
+   "size": [
+    1028,
+    1385
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 266,
+   "pair_image_tokens": 525,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_084|1",
+   "size": [
+    1028,
+    1385
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 266,
+   "pair_image_tokens": 538,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_084|2",
+   "size": [
+    1028,
+    1385
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 266,
+   "pair_image_tokens": 538,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_084|4",
+   "size": [
+    1028,
+    1385
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 266,
+   "pair_image_tokens": 538,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_088|0",
+   "size": [
+    1028,
+    209
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 259,
+   "pair_image_tokens": 531,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_088|1",
+   "size": [
+    1028,
+    209
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 259,
+   "pair_image_tokens": 531,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_088|2",
+   "size": [
+    1028,
+    209
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 259,
+   "pair_image_tokens": 531,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_cuda_088|4",
+   "size": [
+    1028,
+    209
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 259,
+   "pair_image_tokens": 531,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_004|0",
+   "size": [
+    1028,
+    1091
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 544,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_004|1",
+   "size": [
+    1028,
+    1091
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 536,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_004|2",
+   "size": [
+    1028,
+    1091
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 536,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_004|4",
+   "size": [
+    1028,
+    1091
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 536,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_036|0",
+   "size": [
+    1028,
+    1070
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 536,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_036|1",
+   "size": [
+    1028,
+    1070
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 532,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_036|2",
+   "size": [
+    1028,
+    1070
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 532,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_036|4",
+   "size": [
+    1028,
+    1070
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 272,
+   "pair_image_tokens": 532,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_057|0",
+   "size": [
+    1028,
+    251
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 264,
+   "pair_image_tokens": 524,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_057|1",
+   "size": [
+    1028,
+    251
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 264,
+   "pair_image_tokens": 537,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_057|2",
+   "size": [
+    1028,
+    251
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 264,
+   "pair_image_tokens": 537,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_057|4",
+   "size": [
+    1028,
+    251
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 264,
+   "pair_image_tokens": 537,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_100|0",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 533,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_100|1",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 495,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_100|2",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 495,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_100|4",
+   "size": [
+    1028,
+    713
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 495,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_116|0",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_116|1",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 546,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_116|2",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 546,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "dorn_python_116|4",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 546,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0007|0",
+   "size": [
+    1028,
+    125
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 235,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0007|1",
+   "size": [
+    1028,
+    125
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 235,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0007|2",
+   "size": [
+    1028,
+    125
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 235,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0007|4",
+   "size": [
+    1028,
+    125
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 235,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0137|0",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 546,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0137|1",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 533,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0137|2",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 533,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0137|4",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 533,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0142|0",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 533,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0142|1",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 525,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0142|2",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 525,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0142|4",
+   "size": [
+    1028,
+    650
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 273,
+   "pair_image_tokens": 525,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0197|0",
+   "size": [
+    1028,
+    692
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 512,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0197|1",
+   "size": [
+    1028,
+    692
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 520,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0197|2",
+   "size": [
+    1028,
+    692
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 520,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0197|4",
+   "size": [
+    1028,
+    692
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 260,
+   "pair_image_tokens": 520,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0295|0",
+   "size": [
+    1028,
+    818
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 252,
+   "pair_image_tokens": 512,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0295|1",
+   "size": [
+    1028,
+    818
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 252,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0295|2",
+   "size": [
+    1028,
+    818
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 252,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  },
+  {
+   "call_id": "rq0_0295|4",
+   "size": [
+    1028,
+    818
+   ],
+   "single_shape": [
+    1,
+    280,
+    6912
+   ],
+   "pair_shape": [
+    2,
+    280,
+    6912
+   ],
+   "single_image_tokens": 252,
+   "pair_image_tokens": 508,
+   "same_as_first": true,
+   "same_as_second": true
+  }
+ ]
+}

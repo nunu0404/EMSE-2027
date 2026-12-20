@@ -1,0 +1,219 @@
+{
+  "experiment": "E1",
+  "modality": "image",
+  "model_key": "gemma4",
+  "model_id": "google/gemma-4-12B-it",
+  "model_revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+  "tokenizer_revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+  "order": "BA",
+  "image_condition": "monokai_dark__fs20__wrap80__lnon, two separate PNGs, original image code path",
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+  "runner_sha256": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b",
+  "original_modules": {
+    "july_runner": {
+      "path": "<REPRO_ROOT>/results/rq1_model_battery_3lang_20260723/code/run_rq1_vlm.py",
+      "sha256": "42e290d89d5c75954d756f0083b33bcfd0e0af98a79d4d0ef98e3ad3d7f7a5b8"
+    },
+    "july_pilot": {
+      "path": "<REPRO_ROOT>/results/protocol_unified_3lang_20260720/code/run_logit_pilot.py",
+      "sha256": "9ede213223341612d6731c6708b92e0dd9cfc00baae72664b2528472edd78523"
+    },
+    "july_judge": {
+      "path": "<REPRO_ROOT>/experiments/rq0_viability/scripts/run_judge_pairs.py",
+      "sha256": "cdbc524640db129a23d5f9c7e7fb31266725a451736411f0f886acb6481fd169"
+    },
+    "aug_runner": {
+      "path": "<REPRO_ROOT>/results/latest_vlm_extension_20260830/code/run_primary.py",
+      "sha256": "ad722b1da70226dcc2e38f0055a3906e5aef4da186c614bf06456cef90c6ac23"
+    }
+  },
+  "jobs_sha256": "de7effc87c283b726403360706b4e1cb287184cb3162a4c304d9d2d1f8693265",
+  "snippets_sha256": "a0ce3eaecd294fe73a772984d66ac192b6ec61bc71141861869ba90676757fdc",
+  "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "max_new_tokens": 24,
+    "seed": 42,
+    "thinking": false,
+    "truncation": "none"
+  },
+  "token_audit": {
+    "' A'": {
+      "ids": [
+        562
+      ],
+      "tokens": [
+        "\u2581A"
+      ]
+    },
+    "' B'": {
+      "ids": [
+        603
+      ],
+      "tokens": [
+        "\u2581B"
+      ]
+    },
+    "'A'": {
+      "ids": [
+        236776
+      ],
+      "tokens": [
+        "A"
+      ]
+    },
+    "'B'": {
+      "ids": [
+        236799
+      ],
+      "tokens": [
+        "B"
+      ]
+    },
+    "FINAL_VERDICT: A": {
+      "ids": [
+        139403,
+        236779,
+        7619,
+        150213,
+        236787,
+        562
+      ],
+      "tokens": [
+        "FINAL",
+        "_",
+        "VER",
+        "DICT",
+        ":",
+        "\u2581A"
+      ]
+    },
+    "FINAL_VERDICT: B": {
+      "ids": [
+        139403,
+        236779,
+        7619,
+        150213,
+        236787,
+        603
+      ],
+      "tokens": [
+        "FINAL",
+        "_",
+        "VER",
+        "DICT",
+        ":",
+        "\u2581B"
+      ]
+    }
+  },
+  "sessions": [
+    {
+      "session_id": "486_1797403256",
+      "subset": "pilot",
+      "started_at_utc": "2026-12-16T06:40:56.911519+00:00",
+      "calls_at_start": 0,
+      "environment": {
+        "python_executable": "<HOME>/miniconda3/bin/python3.13",
+        "python": "3.13.11",
+        "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+        "hostname": "<host>",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1",
+        "accelerate": "1.14.0",
+        "tokenizers": "0.23.1",
+        "pillow": "12.1.1",
+        "cuda_visible_devices": "0",
+        "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+        "cuda_total_memory_mib": 48512,
+        "nvidia_smi": [
+          "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+        ],
+        "slurm_job_id": "486",
+        "slurm_job_name": "e1-image-gemma4-BA",
+        "model_snapshot": "<hf-cache>/hub/models--google--gemma-4-12B-it/snapshots/707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+        "tokenizer_class": "GemmaTokenizer",
+        "model_class": "Gemma4UnifiedForConditionalGeneration",
+        "generation_config": {
+          "bos_token_id": 2,
+          "do_sample": true,
+          "eos_token_id": [
+            1,
+            106,
+            50
+          ],
+          "pad_token_id": 0,
+          "suppress_tokens": [
+            258883,
+            258882
+          ],
+          "temperature": 1.0,
+          "top_k": 64,
+          "top_p": 0.95,
+          "transformers_version": "5.16.1"
+        }
+      },
+      "status": "complete",
+      "calls_written": 3000,
+      "elapsed_s": 3567.5,
+      "peak_memory_mib": 23150,
+      "finished_at_utc": "2026-12-16T07:40:24.425998+00:00"
+    },
+    {
+      "session_id": "511_1797437211",
+      "subset": "all",
+      "started_at_utc": "2026-12-16T16:06:51.501329+00:00",
+      "calls_at_start": 3000,
+      "environment": {
+        "python_executable": "<HOME>/miniconda3/bin/python3.13",
+        "python": "3.13.11",
+        "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+        "hostname": "<host>",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1",
+        "accelerate": "1.14.0",
+        "tokenizers": "0.23.1",
+        "pillow": "12.1.1",
+        "cuda_visible_devices": "0",
+        "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+        "cuda_total_memory_mib": 48512,
+        "nvidia_smi": [
+          "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+        ],
+        "slurm_job_id": "511",
+        "slurm_job_name": "e1-image-gemma4-BA",
+        "model_snapshot": "<hf-cache>/hub/models--google--gemma-4-12B-it/snapshots/707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+        "tokenizer_class": "GemmaTokenizer",
+        "model_class": "Gemma4UnifiedForConditionalGeneration",
+        "generation_config": {
+          "bos_token_id": 2,
+          "do_sample": true,
+          "eos_token_id": [
+            1,
+            106,
+            50
+          ],
+          "pad_token_id": 0,
+          "suppress_tokens": [
+            258883,
+            258882
+          ],
+          "temperature": 1.0,
+          "top_k": 64,
+          "top_p": 0.95,
+          "transformers_version": "5.16.1"
+        }
+      },
+      "status": "complete",
+      "calls_written": 6000,
+      "elapsed_s": 3731.2,
+      "peak_memory_mib": 23150,
+      "finished_at_utc": "2026-12-16T17:09:02.716782+00:00"
+    }
+  ],
+  "updated_at_utc": "2026-12-16T17:09:02.716865+00:00"
+}

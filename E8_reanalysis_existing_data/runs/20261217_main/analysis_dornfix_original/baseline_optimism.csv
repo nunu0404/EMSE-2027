@@ -1,0 +1,4 @@
+language,row,value,note
+java,best_of_three_optimism_pp,0.3037651502205585,mean over bootstrap replicates of max accuracy minus observed max
+python,best_of_three_optimism_pp,0.6425749657170465,mean over bootstrap replicates of max accuracy minus observed max
+cuda,best_of_three_optimism_pp,-0.01771602403783934,mean over bootstrap replicates of max accuracy minus observed max

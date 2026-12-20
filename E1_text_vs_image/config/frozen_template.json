@@ -1,0 +1,28 @@
+{
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+  "fence": "```",
+  "code_serialisation": "raw_code verbatim (tabs, blank lines, comments kept); one trailing newline added only if absent; no language tag on the fence; no line numbers; no wrapping",
+  "snippets_with_fence_collision": [],
+  "snippets_with_any_backtick": [
+    "dorn_python_010",
+    "dorn_python_017",
+    "dorn_python_022",
+    "dorn_python_026",
+    "dorn_python_044",
+    "dorn_python_060",
+    "dorn_python_061",
+    "dorn_python_063",
+    "dorn_python_097",
+    "dorn_python_108",
+    "dorn_python_110"
+  ],
+  "prompts_round_trip_checked": 18000,
+  "example_prompt_sha256": {
+    "rq1_0005": "8d58908da1be4b361dac1c3650f8beb1b293ee36ad9688cc1bf78a9f8ec5c050",
+    "rq1_6000": "9d82ced8c5b0f7ddee5936d236c8b92c1ca5581cc62df6e2d2255100f1c9dded",
+    "rq1_3000": "e08a9554999a738e97ff2e41f981454463fe886751c5ef44c7743b6a3839fd28"
+  },
+  "replay_selection": "pilot pairs, 3 per language x rating-gap stratum, +1 in java/easy, python/medium, cuda/hard; random.Random(20261216)",
+  "replay_pairs_sha256": "114718bf4243dc9dc9c892be365317b954ad693693ab6cdb0d788882a3fd78f3"
+}

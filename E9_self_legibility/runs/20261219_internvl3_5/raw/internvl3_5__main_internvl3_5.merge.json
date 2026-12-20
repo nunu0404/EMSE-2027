@@ -1,0 +1,184 @@
+{
+  "calls_file": "calls/main_internvl3_5.jsonl",
+  "calls": 2208,
+  "output": "raw/internvl3_5__main_internvl3_5.jsonl",
+  "output_sha256": "e0bb882aca3c2b2c4874337488624db86f8f8ba838c8af50ac57bb4749876474",
+  "chunks": [
+    {
+      "chunk": "main_internvl3_5.c00.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c00.jsonl",
+      "lines": 138,
+      "sha256": "514ae735ecf38f20f6c8d6e65383871bfd4bb87041852c9888c223a62d81bad3",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c01.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c01.jsonl",
+      "lines": 138,
+      "sha256": "ddd3f975138fe395ff8f2bb9065f4bf5983f4e65249342d0e6237b6eddc344a6",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c02.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c02.jsonl",
+      "lines": 138,
+      "sha256": "7bdab0a36ea763e3c71fe4ba2f7b3ee5679d0387004e5ad7170db847fb77d31a",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c03.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c03.jsonl",
+      "lines": 138,
+      "sha256": "1e632108c3355a4bc46e5f4015cc35e2c344fcbac96ea979cd51b7bb3aacf988",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c04.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c04.jsonl",
+      "lines": 138,
+      "sha256": "325b87e281e2bde2450a3c41168dcb5f396a09f04fa105e8fb9a9d04923606d8",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c05.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c05.jsonl",
+      "lines": 138,
+      "sha256": "4dec50806ae22ec9583de52a42a04e01ddc3e4325ce098405b4a82dbeba3d06d",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c06.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c06.jsonl",
+      "lines": 138,
+      "sha256": "e7c254aace9b8f0150f83eba82e54c5728b749831e90b3b0660452f1297ac730",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c07.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c07.jsonl",
+      "lines": 138,
+      "sha256": "10b7780f8005b538a933bcafee880d4e341408a87c96220a37d85652582ddb34",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c08.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c08.jsonl",
+      "lines": 138,
+      "sha256": "e1495a75aa7a5f0bf7ec302811a50d76a15a799016702df7f12e568efeb303f4",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c09.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c09.jsonl",
+      "lines": 138,
+      "sha256": "df26ee621d40e8b52f1f39fa4013b063bab72d94130fcf1a69a5a423ba4d984c",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c10.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c10.jsonl",
+      "lines": 138,
+      "sha256": "b84710661d450270e7e16a7c1d239c9598bf9965bc34f8f27673ab819d9e5b3f",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c11.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c11.jsonl",
+      "lines": 138,
+      "sha256": "c3ede110eb16ac27c77a16eab188fb86dac1831dec46d4063e3bdd95773c6a71",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c12.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c12.jsonl",
+      "lines": 138,
+      "sha256": "61f45a5930df7471dbc9e2898a6c41ef7d8b47b291c06abd8f7f09396f9a4b81",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c13.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c13.jsonl",
+      "lines": 138,
+      "sha256": "57b761400605687114ce23ed0b61dd2929f4c6fcb867bdf1cf81f94def45c36c",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c14.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c14.jsonl",
+      "lines": 138,
+      "sha256": "ed1e221b54bf6bbbabd7de148339bcecaed873d98eaf89412c1d091ba85e9e70",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    },
+    {
+      "chunk": "main_internvl3_5.c15.jsonl",
+      "output": "internvl3_5__main_internvl3_5.c15.jsonl",
+      "lines": 138,
+      "sha256": "0f8a10c8e525c87a037025bb7ebdec4092a89bd66e776e749f79960a16f1d0da",
+      "sessions": 1,
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb (48512 MiB)"
+      ],
+      "errors_lines": 0
+    }
+  ]
+}

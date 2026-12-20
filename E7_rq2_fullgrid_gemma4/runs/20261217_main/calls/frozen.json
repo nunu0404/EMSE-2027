@@ -1,0 +1,115 @@
+{
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "pairs_sha256": "ce2fb868a23ea4fb2a7b7413fccf70ec60a388563553d0b9b97791ae73f29403",
+  "new_conditions": [
+    "monokai_dark__fs24__wrap60__lnon",
+    "friendly_light__fs20__wrap60__lnon",
+    "friendly_light__fs24__wrap80__lnon",
+    "friendly_light__fs24__wrap60__lnon",
+    "mono_light__fs20__wrap60__lnon",
+    "mono_light__fs24__wrap80__lnon",
+    "mono_light__fs24__wrap60__lnon"
+  ],
+  "archived_conditions": [
+    "monokai_dark__fs20__wrap80__lnon",
+    "monokai_dark__fs20__wrap60__lnon",
+    "monokai_dark__fs24__wrap80__lnon",
+    "friendly_light__fs20__wrap80__lnon",
+    "mono_light__fs20__wrap80__lnon",
+    "no_indent",
+    "no_blank_lines",
+    "gaussian_sigma_1",
+    "gaussian_sigma_2",
+    "gaussian_sigma_4"
+  ],
+  "queue_order": [
+    "monokai_dark__fs24__wrap60__lnon",
+    "friendly_light__fs20__wrap60__lnon",
+    "friendly_light__fs24__wrap80__lnon",
+    "friendly_light__fs24__wrap60__lnon",
+    "mono_light__fs20__wrap60__lnon",
+    "mono_light__fs24__wrap80__lnon",
+    "mono_light__fs24__wrap60__lnon",
+    "monokai_dark__fs20__wrap80__lnon",
+    "monokai_dark__fs20__wrap60__lnon",
+    "monokai_dark__fs24__wrap80__lnon",
+    "friendly_light__fs20__wrap80__lnon",
+    "mono_light__fs20__wrap80__lnon",
+    "no_indent",
+    "no_blank_lines",
+    "gaussian_sigma_1",
+    "gaussian_sigma_2",
+    "gaussian_sigma_4"
+  ],
+  "files": {
+    "c00__monokai_dark__fs24__wrap60__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "0e1f14b76294335cf020af7a1ad2f1e4f793ca98310f005eee401918016d21be"
+    },
+    "c01__friendly_light__fs20__wrap60__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "c79a31ead4444ae75823b086371ce78ebee0f3c265c68693d323c325cd763c4e"
+    },
+    "c02__friendly_light__fs24__wrap80__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "616ea3e6909a4b6bb2d06001b3521dde6a5dccaac082db7bd462866a9135ddb3"
+    },
+    "c03__friendly_light__fs24__wrap60__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "825373bf474f3c720d5e98e55ce11582c09b0272ee1636b22b47502a0f530e31"
+    },
+    "c04__mono_light__fs20__wrap60__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "9ada26445b56d230dd1318b80c49390fbfdff7dc309eeb7df33a444aab19f647"
+    },
+    "c05__mono_light__fs24__wrap80__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "23f0d3e59d73085cef288327a3faa769d4e644fa629987facc798313638367c5"
+    },
+    "c06__mono_light__fs24__wrap60__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "26c0b6b0123000ffdec8f5d232bf0323d94fe40a56db9ada24c0322322912868"
+    },
+    "c07__monokai_dark__fs20__wrap80__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "f63da61221088ff08513202ffbd9276718c3d13120757eea23a71b0b3be028dc"
+    },
+    "c08__monokai_dark__fs20__wrap60__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "15969bce72321e53376858db521c8d807beff6655db1278f7e04d4f52fb6e4af"
+    },
+    "c09__monokai_dark__fs24__wrap80__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "07b487354ee107b35dd24d500cb6b9dba69d65eede5d9209fd8c1ebeedbffa30"
+    },
+    "c10__friendly_light__fs20__wrap80__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "ff095720b248fccf54aed6afbe9c15ca299ff018bdca208459c1c6d3deaf7574"
+    },
+    "c11__mono_light__fs20__wrap80__lnon.jsonl": {
+      "n_calls": 6000,
+      "sha256": "ee034e81c99a4ab0777464061b736a78a5d9c3465a85b5df8eeefd967818b257"
+    },
+    "c12__no_indent.jsonl": {
+      "n_calls": 6000,
+      "sha256": "d57e2909fc2f583668c0b6689d254a07bc3a8ff8a3a909168ec4febae6c69f4b"
+    },
+    "c13__no_blank_lines.jsonl": {
+      "n_calls": 6000,
+      "sha256": "a964a26e1f13a824ea274da81f92be239c62bd73313627c46f398e3da13f761b"
+    },
+    "c14__gaussian_sigma_1.jsonl": {
+      "n_calls": 6000,
+      "sha256": "b8a619dd773d78d2d68398ff00f410e9860b9281eeaf7d601f207c322dc4aada"
+    },
+    "c15__gaussian_sigma_2.jsonl": {
+      "n_calls": 6000,
+      "sha256": "54ff79e43ddfae86bc00b31ca23eea8d4173360fdbf98ac6a13044479983df91"
+    },
+    "c16__gaussian_sigma_4.jsonl": {
+      "n_calls": 6000,
+      "sha256": "1d54e3f54a6a293abd2bdd1ebc7da3880a617c788e3d960c3b5f6354c0b358a5"
+    }
+  },
+  "images_verified": 9384
+}

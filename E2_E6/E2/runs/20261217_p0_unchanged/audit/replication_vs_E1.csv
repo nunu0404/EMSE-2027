@@ -1,0 +1,11 @@
+model,route,cells_first_A,found_in_E1,raw_output_identical,logits_identical,margin_identical,input_ids_hash_identical,input_ids_hash_available
+qwen,image,1800,1800,1800,1800,1800,0,0
+qwen,source,1800,1800,1800,1800,1800,1800,1800
+gemma4,image,1800,1800,1800,1800,1800,0,0
+gemma4,source,1800,1800,1800,1800,1800,1800,1800
+qwen3,image,1800,1800,1800,1800,1800,0,0
+qwen3,source,1800,1800,1800,1800,1800,1800,1800
+gemma,image,1800,1800,1800,1800,1800,0,0
+gemma,source,1800,1800,1800,1800,1800,1800,1800
+internvl3_5,image,1800,1800,1800,1800,1800,0,0
+internvl3_5,source,1800,1800,1800,1800,1800,1800,1800

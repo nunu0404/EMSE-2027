@@ -1,0 +1,101 @@
+design: 8809 pairs; whitespace-normalised clusters per language: {'cuda': 118, 'java': 312, 'python': 116} (552 snippets)
+
+== call-level validation
+  model_key     arm  calls  pairs_with_both_orders  pilot_pairs_complete  duplicate_calls  mapping_errors  parse_failure_calls  reached_max_new_tokens_calls  margin_missing_calls  margin_tie_calls  non_exact_outputs  effective_argmax_mismatch_on_parsed  retried_calls  max_input_tokens  content_tie_pairs
+       qwen archive  18000                    8809                  2938                0               0                    0                             0                     0               650                  0                                  NaN              0               NaN                236
+       qwen    text  18000                    8809                  2938                0               0                    0                             0                     0               952                  0                                  0.0              0            2250.0                237
+       qwen   image  18000                    8809                  2938                0               0                    0                             0                     0               636                  0                                  0.0              0               NaN                235
+      qwen3 archive  18000                    8809                  2938                0               0                    0                             0                     0               144                  0                                  NaN              0               NaN                 40
+      qwen3    text  18000                    8809                  2938                0               0                    0                             0                     0               163                  0                                  0.0              0            2239.0                 39
+      qwen3   image  18000                    8809                  2938                0               0                    0                             0                     0               166                  0                                  0.0              0               NaN                 41
+      gemma archive  18000                    8809                  2938                0               0                    0                             0                     0               110                  0                                  NaN              0               NaN                 50
+      gemma    text  18000                    8809                  2938                0               0                    0                             0                     0                39                  0                                  0.0              0            2530.0                 63
+      gemma   image  18000                    8809                  2938                0               0                    0                             0                     0               116                  0                                  0.0              0               NaN                 44
+     gemma4 archive  18000                    8809                  2938                0               0                   11                            11                    11                49                137                                  NaN              0               NaN                 25
+     gemma4    text  18000                    8809                  2938                0               0                  112                            99                   112                36                635                                  0.0              0            2534.0                 21
+     gemma4   image  18000                    8809                  2938                0               0                    9                             9                     9                50                127                                  0.0              0               NaN                 19
+internvl3_5 archive  18000                    8809                  2938                0               0                    1                             1                     1               205                  1                                  NaN              0               NaN                 81
+internvl3_5    text  18000                    8809                  2938                0               0                    4                             0                     4               262                  4                                  0.0              0            2239.0                 83
+internvl3_5   image  18000                    8809                  2938                0               0                    1                             1                     1               201                  1                                  0.0              0               NaN                 53
+
+== reproduction of archived image numbers (archive, 8,809 pairs)
+  model_key  rejection_pct  expected_rejection_pct  average_accuracy_pct  expected_average_accuracy_pct  match  pair_level_valid_agree  pair_level_debiased_agree
+       qwen          45.84                   45.78                 66.25                          64.16  False                    8809                       8338
+      qwen3          28.41                   28.40                 61.15                          59.91  False                    8809                       8331
+      gemma          21.63                   21.79                 64.01                          62.01  False                    8809                       8329
+     gemma4          14.92                   14.91                 67.14                          64.62  False                    8809                       8327
+internvl3_5          33.10                   33.10                 64.88                          62.30  False                    8809                       8331
+
+== scope=pilot: text complete for ['qwen', 'qwen3', 'gemma', 'gemma4', 'internvl3_5']; image re-run complete for ['qwen', 'qwen3', 'gemma', 'gemma4', 'internvl3_5']
+
+== scope=full: text complete for ['qwen', 'qwen3', 'gemma', 'gemma4', 'internvl3_5']; image re-run complete for ['qwen', 'qwen3', 'gemma', 'gemma4', 'internvl3_5']
+
+== primary contrast: rejection, image - text (pp), equal-weight language mean
+scope image_arm   model_key  image_minus_text_pp  ci95_lo  ci95_hi  bootstrap_p_two_sided  holm_p
+pilot   archive        qwen              22.6379  17.3341  28.0599                 0.0002  0.0010
+pilot   archive       qwen3               3.1787  -1.2767   7.7424                 0.1618  0.1788
+pilot   archive       gemma             -17.7955 -22.7645 -12.7692                 0.0002  0.0010
+pilot   archive      gemma4              -2.9347  -6.2060   0.3508                 0.0834  0.1788
+pilot   archive internvl3_5               5.4385  -0.1819  11.1672                 0.0596  0.1788
+pilot     image        qwen              23.4822  18.2206  28.8177                 0.0002  0.0010
+pilot     image       qwen3               3.1011  -1.3716   7.6201                 0.1706  0.3412
+pilot     image       gemma             -18.8018 -23.6740 -13.9516                 0.0002  0.0010
+pilot     image      gemma4              -1.8058  -5.0909   1.6061                 0.2882  0.3412
+pilot     image internvl3_5               4.7231  -0.9447  10.5050                 0.1050  0.3150
+ full   archive        qwen              21.6786  17.2686  26.2554                 0.0002  0.0010
+ full   archive       qwen3               3.2699  -0.3605   6.9586                 0.0766  0.1532
+ full   archive       gemma             -18.3522 -22.4339 -14.3892                 0.0002  0.0010
+ full   archive      gemma4              -1.9498  -4.2185   0.3734                 0.0948  0.1532
+ full   archive internvl3_5               5.0237   0.3144   9.9727                 0.0366  0.1098
+ full     image        qwen              22.0884  17.6636  26.6815                 0.0002  0.0010
+ full     image       qwen3               2.9619  -0.7237   6.6222                 0.1126  0.2252
+ full     image       gemma             -18.6405 -22.5767 -14.7817                 0.0002  0.0010
+ full     image      gemma4              -1.6369  -3.8293   0.6485                 0.1550  0.2252
+ full     image internvl3_5               4.6474  -0.1249   9.5484                 0.0544  0.1632
+
+== transitions (%), equal-weight language mean
+scope image_arm   model_key  image_only_reject_pct  text_only_reject_pct  both_accept_winner_flip_pct  both_accept_same_winner_pct  both_reject_pct  cells_sum_pct
+pilot   archive        qwen                  33.16                 10.52                         8.24                        35.38            12.70          100.0
+pilot   archive       qwen3                  18.39                 15.21                         8.88                        48.80             8.72          100.0
+pilot   archive       gemma                  11.31                 29.10                         9.16                        39.93            10.49          100.0
+pilot   archive      gemma4                  10.96                 13.89                        15.48                        56.52             3.16          100.0
+pilot   archive internvl3_5                  22.44                 17.01                         6.09                        44.89             9.57          100.0
+pilot     image        qwen                  33.80                 10.32                         8.01                        34.97            12.90          100.0
+pilot     image       qwen3                  18.49                 15.39                         8.51                        49.07             8.53          100.0
+pilot     image       gemma                  10.22                 29.02                         9.09                        41.09            10.58          100.0
+pilot     image      gemma4                  11.89                 13.69                        15.56                        55.50             3.36          100.0
+pilot     image internvl3_5                  22.03                 17.30                         6.26                        45.13             9.27          100.0
+ full   archive        qwen                  33.45                 11.77                         7.94                        34.41            12.43          100.0
+ full   archive       qwen3                  19.30                 16.03                         8.14                        47.41             9.12          100.0
+ full   archive       gemma                  11.10                 29.46                         9.62                        39.37            10.45          100.0
+ full   archive      gemma4                  11.39                 13.34                        15.41                        56.39             3.46          100.0
+ full   archive internvl3_5                  22.78                 17.76                         5.80                        43.38            10.28          100.0
+ full     image        qwen                  33.81                 11.72                         7.76                        34.23            12.48          100.0
+ full     image       qwen3                  19.05                 16.09                         8.06                        47.74             9.06          100.0
+ full     image       gemma                  10.71                 29.35                         9.47                        39.93            10.56          100.0
+ full     image      gemma4                  11.81                 13.45                        15.39                        56.00             3.36          100.0
+ full     image internvl3_5                  22.60                 17.95                         5.86                        43.50            10.09          100.0
+
+== timing
+  model_key input order  calls  gpu_seconds_generation  calls_per_second  peak_memory_mib  max_input_tokens
+       qwen  text    AB   9000                  2037.0             4.418            16260            2250.0
+       qwen  text    BA   9000                  2038.7             4.415            16260            2250.0
+       qwen image    AB   9000                  5863.4             1.535            16705               NaN
+       qwen image    BA   9000                  5916.0             1.521            16705               NaN
+      qwen3  text    AB   9000                  2636.4             3.414            17283            2239.0
+      qwen3  text    BA   9000                  2462.5             3.655            17283            2239.0
+      qwen3 image    AB   9000                  4883.5             1.843            17697               NaN
+      qwen3 image    BA   9000                  5168.4             1.741            17697               NaN
+      gemma  text    AB   9000                  4619.4             1.948            24518            2530.0
+      gemma  text    BA   9000                  4556.5             1.975            24518            2530.0
+      gemma image    AB   9000                  6469.0             1.391            23605               NaN
+      gemma image    BA   9000                  6493.1             1.386            23605               NaN
+     gemma4  text    AB   9000                  4524.8             1.989            23973            2534.0
+     gemma4  text    BA   9000                  4488.5             2.005            23973            2534.0
+     gemma4 image    AB   9000                  6729.5             1.337            23150               NaN
+     gemma4 image    BA   9000                  7142.4             1.260            23150               NaN
+internvl3_5  text    AB   9000                  2504.2             3.594            16818            2239.0
+internvl3_5  text    BA   9000                  2612.0             3.446            16818            2239.0
+internvl3_5 image    AB   9000                 11944.9             0.753            18036               NaN
+internvl3_5 image    BA   9000                 12427.1             0.724            18036               NaN
+total generation GPU-hours: 29.31; session wall GPU-hours incl. model load: 29.71

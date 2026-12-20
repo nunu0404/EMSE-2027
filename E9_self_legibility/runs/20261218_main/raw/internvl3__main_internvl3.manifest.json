@@ -1,0 +1,70 @@
+{
+  "model_key": "internvl3",
+  "jobs_file": "<REPRO_ROOT>/E9_self_legibility/runs/20261218_main/calls/main_internvl3.jsonl",
+  "jobs_sha256": "dca988c76ef1262a9d70b897a18da9124cc1c2ae299eb99471a7eee523d86a78",
+  "sessions": [
+    {
+      "session_id": "local_1797568188",
+      "started_at_utc": "2026-12-18T04:29:48.313894+00:00",
+      "status": "complete",
+      "calls_at_start": 0,
+      "model_load_s": 13.07,
+      "model_id": "OpenGVLab/InternVL3-8B",
+      "model_revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "model_snapshot": "<hf-cache>/hub/models--OpenGVLab--InternVL3-8B/snapshots/853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "adapter": "DirectInternVLJudge (archived RQ2 path): AutoImageProcessor, one tile per image, model.chat",
+      "image_processor": {
+        "crop_size": {
+          "height": 448,
+          "width": 448
+        },
+        "do_center_crop": true,
+        "do_normalize": true,
+        "do_resize": true,
+        "image_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "image_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "resample": 3,
+        "size": {
+          "shortest_edge": 448
+        },
+        "do_convert_rgb": true,
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "image_processor_type": "CLIPImageProcessor"
+      },
+      "question_format": "<prompt>\\n\\nImage-1: <image>",
+      "generation": {
+        "dtype": "bfloat16",
+        "do_sample": false,
+        "batch_size": 1,
+        "seed": 42
+      },
+      "code_sha256": {
+        "e9_run_internvl3.py": "2fc5c42845fcbaea1be809fa17fc1a1e7f443e731a04b4223093370a3cd76a77",
+        "run_logit_pilot.py": "9ede213223341612d6731c6708b92e0dd9cfc00baae72664b2528472edd78523",
+        "run_judge_pairs.py": "cdbc524640db129a23d5f9c7e7fb31266725a451736411f0f886acb6481fd169"
+      },
+      "environment": {
+        "python": "3.13.11",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.9.0",
+        "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+        "cuda_total_memory_mib": 24192,
+        "slurm_job_id": null,
+        "hostname": "<host>"
+      },
+      "calls_written": 2208,
+      "elapsed_s": 47921.5,
+      "peak_memory_mib": 15381,
+      "finished_at_utc": "2026-12-18T17:48:29.837207+00:00"
+    }
+  ]
+}

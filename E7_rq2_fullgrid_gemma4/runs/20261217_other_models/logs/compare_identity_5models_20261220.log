@@ -1,0 +1,10 @@
+only in analysis_dornfix_original: ['independent_check.log']
+files compared 14; cells/lines compared 61710; max abs numeric deviation 0
+DIFF missing report_dornfix_original/E7b_grid_qwen25_gemma4_en.md
+DIFF missing report_dornfix_original/E7b_grid_qwen25_gemma4_ko.md
+IDENTITY_FAIL
+only in analysis_dornfix_original: ['independent_check.log']
+files compared 10; cells/lines compared 61622; max abs numeric deviation 0
+IDENTITY_OK
+SAME report/tables.md
+SAME report/tables.tex

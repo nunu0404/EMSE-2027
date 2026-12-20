@@ -1,0 +1,43 @@
+\begin{table*}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{E13: API models and the five open models on the same 883 pairs (lenient parser, primary). Percent / percentage points, equal-weight mean of Java, Python and CUDA; 95\% snippet-cluster bootstrap intervals. S = pairs not order-consistent; K = conditional accuracy; E = yield; $\Delta S$ = image $-$ source; position/label effects as in E2; flips = fixed-order verdict changes from the base image; repeat = same request sent again (API) or the same call in two runs (open models, greedy); excess = flip $-$ repeat flip. $^{*}$ Holm-adjusted $p<0.05$ within model over the five primary tests. -- = not yet available, and Holm not yet applied (E7 grid of that model still running).}
+\label{tab:e13-lenient}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Model & S & K & E & $\Delta S$ img$-$src & Position & Label & Flip rep. & Flip $\sigma$4 & Flip wrap60 & Excess $\sigma$4 & Excess wrap60 \\
+\midrule
+Claude Opus 5.5 & 13.3 & 72.7 & 63.0 & -7.4 [-12.5, -2.4]$^{*}$ & 3.3 [0.2, 6.6] & 0.1 [-1.7, 2.0] & 2.4 & 11.0 & 13.4 & 8.6 [5.8, 11.9]$^{*}$ & 11.0 [7.8, 14.7]$^{*}$ \\
+Claude Haiku 5.5 & 19.2 & 69.9 & 56.4 & 0.7 [-5.0, 6.6] & 2.7 [-0.9, 6.4] & 9.3 [5.8, 13.0]$^{*}$ & 9.1 & 23.4 & 21.5 & 14.2 [10.5, 18.3]$^{*}$ & 12.4 [8.7, 16.2]$^{*}$ \\
+GPT-6.2 Sol & 10.5 & 74.5 & 66.7 & -6.5 [-11.5, -1.6]$^{*}$ & 10.8 [7.7, 14.3]$^{*}$ & -0.7 [-2.4, 0.8] & 3.1 & 10.4 & 15.7 & 7.4 [4.6, 10.5]$^{*}$ & 12.6 [9.0, 16.6]$^{*}$ \\
+\midrule
+Gemma-4-12B & 14.2 & 71.4 & 61.2 & -3.8 [-9.8, 1.9] & -10.9 [-14.9, -7.2]$^{*}$ & 5.1 [2.6, 7.8]$^{*}$ & 0.0 & 21.2 & 18.9 & 21.2 [17.1, 25.5]$^{*}$ & 18.9 [15.1, 22.9]$^{*}$ \\
+Gemma-3-12B & 19.9 & 66.9 & 53.6 & -20.6 [-28.2, -13.1]$^{*}$ & -9.1 [-14.4, -3.5]$^{*}$ & 19.9 [14.3, 25.4]$^{*}$ & 0.0 & 40.4 & 21.2 & 40.4 [35.5, 45.3]$^{*}$ & 21.2 [17.2, 25.5]$^{*}$ \\
+Qwen3-VL-8B & 28.0 & 65.8 & 47.4 & 5.6 [-1.4, 12.5] & 9.3 [4.7, 14.0]$^{*}$ & -26.7 [-30.9, -22.6]$^{*}$ & 4.2 & 30.2 & 19.4 & 26.0 [21.7, 30.4]$^{*}$ & 15.2 [11.6, 19.1]$^{*}$ \\
+InternVL3.5-8B & 29.8 & 70.4 & 49.4 & 5.1 [-2.7, 13.2] & 36.4 [32.9, 39.7]$^{*}$ & -59.6 [-63.2, -56.0]$^{*}$ & 0.0 & 30.6 & 18.7 & 30.6 [26.4, 34.9]$^{*}$ & 18.7 [15.3, 22.1]$^{*}$ \\
+Qwen2.5-VL-7B & 44.6 & 77.2 & 42.7 & 21.5 [13.6, 29.2]$^{*}$ & -2.8 [-8.1, 2.1] & -40.6 [-46.7, -34.5]$^{*}$ & 0.0 & 25.3 & 12.6 & 25.3 [21.7, 29.0]$^{*}$ & 12.6 [9.9, 15.5]$^{*}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{E13: API models and the five open models on the same 883 pairs (strict parser, format-compliance sensitivity). Percent / percentage points, equal-weight mean of Java, Python and CUDA; 95\% snippet-cluster bootstrap intervals. S = pairs not order-consistent; K = conditional accuracy; E = yield; $\Delta S$ = image $-$ source; position/label effects as in E2; flips = fixed-order verdict changes from the base image; repeat = same request sent again (API) or the same call in two runs (open models, greedy); excess = flip $-$ repeat flip. $^{*}$ Holm-adjusted $p<0.05$ within model over the five primary tests. -- = not yet available, and Holm not yet applied (E7 grid of that model still running).}
+\label{tab:e13-strict}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Model & S & K & E & $\Delta S$ img$-$src & Position & Label & Flip rep. & Flip $\sigma$4 & Flip wrap60 & Excess $\sigma$4 & Excess wrap60 \\
+\midrule
+Claude Opus 5.5 & 22.6 & 73.0 & 56.4 & -53.3 [-60.2, -46.0]$^{*}$ & 3.2 [-0.3, 6.8] & -0.0 [-2.2, 2.1] & 2.4 & 11.4 & 14.0 & 9.0 [5.9, 12.5]$^{*}$ & 11.6 [8.1, 15.5]$^{*}$ \\
+Claude Haiku 5.5 & 95.5 & 66.5 & 2.9 & 76.6 [71.2, 81.7]$^{*}$ & 4.2 [-10.9, 18.5] & -5.6 [-19.2, 3.8] & 9.5 & 26.1 & 22.1 & 16.5 [4.3, 29.3]$^{*}$ & 12.6 [-1.1, 29.3] \\
+GPT-6.2 Sol & 10.5 & 74.5 & 66.7 & -6.5 [-11.5, -1.6]$^{*}$ & 10.8 [7.7, 14.3]$^{*}$ & -0.7 [-2.4, 0.8] & 3.1 & 10.4 & 15.7 & 7.4 [4.6, 10.5]$^{*}$ & 12.6 [9.0, 16.6]$^{*}$ \\
+\midrule
+Gemma-4-12B & 14.5 & 71.4 & 61.0 & -5.0 [-11.0, 1.0] & -10.9 [-14.9, -7.3]$^{*}$ & 4.9 [2.4, 7.5]$^{*}$ & 0.0 & 21.1 & 18.9 & 21.1 [16.9, 25.4]$^{*}$ & 18.9 [15.0, 22.9]$^{*}$ \\
+Gemma-3-12B & 19.9 & 66.9 & 53.6 & -20.6 [-28.2, -13.1]$^{*}$ & -9.1 [-14.4, -3.5]$^{*}$ & 19.9 [14.3, 25.4]$^{*}$ & 0.0 & 40.4 & 21.2 & 40.4 [35.5, 45.3]$^{*}$ & 21.2 [17.2, 25.5]$^{*}$ \\
+Qwen3-VL-8B & 28.0 & 65.8 & 47.4 & 5.6 [-1.4, 12.5] & 9.3 [4.7, 14.0]$^{*}$ & -26.7 [-30.9, -22.6]$^{*}$ & 4.2 & 30.2 & 19.4 & 26.0 [21.7, 30.4]$^{*}$ & 15.2 [11.6, 19.1]$^{*}$ \\
+InternVL3.5-8B & 29.8 & 70.4 & 49.4 & 5.1 [-2.7, 13.2] & 36.4 [32.9, 39.7]$^{*}$ & -59.6 [-63.2, -56.0]$^{*}$ & 0.0 & 30.6 & 18.7 & 30.6 [26.4, 34.9]$^{*}$ & 18.7 [15.3, 22.1]$^{*}$ \\
+Qwen2.5-VL-7B & 44.6 & 77.2 & 42.7 & 21.5 [13.6, 29.2]$^{*}$ & -2.8 [-8.1, 2.1] & -40.6 [-46.7, -34.5]$^{*}$ & 0.0 & 25.3 & 12.6 & 25.3 [21.7, 29.0]$^{*}$ & 12.6 [9.9, 15.5]$^{*}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

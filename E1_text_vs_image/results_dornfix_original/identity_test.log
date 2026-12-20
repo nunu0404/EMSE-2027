@@ -1,0 +1,35 @@
+files in identity output: ['image_reproduction_check.csv', 'logs/analysis_validation.log', 'metrics_by_model_language.csv', 'paired.csv', 'paired_deltas_ci.csv', 'paper/fig_e1_image_minus_text_full.pdf', 'paper/fig_e1_image_minus_text_full.png', 'paper/fig_e1_image_minus_text_pilot.pdf', 'paper/fig_e1_image_minus_text_pilot.png', 'paper/tables_e1_full.tex', 'paper/tables_e1_pilot.tex', 'timing.csv', 'transitions.csv', 'validation_calls.csv', 'verification/independent_check.log', 'verification/strict_parser_sensitivity.csv']
+image_reproduction_check.csv: 40 values, max abs dev 0.000e+00
+logs/analysis_validation.log: text identical = True
+metrics_by_model_language.csv: 4560 values, max abs dev 0.000e+00
+paired.csv: 3015000 values, max abs dev 0.000e+00
+paired_deltas_ci.csv: 11440 values, max abs dev 0.000e+00
+paper/fig_e1_image_minus_text_full.pdf: bytes identical except CreationDate = True
+paper/fig_e1_image_minus_text_full.png: pixels identical = True; bytes identical = True
+paper/fig_e1_image_minus_text_pilot.pdf: bytes identical except CreationDate = True
+paper/fig_e1_image_minus_text_pilot.png: pixels identical = True; bytes identical = True
+paper/tables_e1_full.tex: text identical = True
+paper/tables_e1_pilot.tex: text identical = True
+timing.csv: 400 values, max abs dev 0.000e+00
+transitions.csv: 1680 values, max abs dev 0.000e+00
+validation_calls.csv: 270 values, max abs dev 0.000e+00
+verification/independent_check.log: text identical = True
+verification/strict_parser_sensitivity.csv: 30 values, max abs dev 0.000e+00
+
+CSV values compared: 3033420; max abs deviation: 0.000e+00
+IDENTITY_TEST PASS
+# cmp byte check
+BYTE-IDENTICAL ./image_reproduction_check.csv
+BYTE-IDENTICAL ./logs/analysis_validation.log
+BYTE-IDENTICAL ./metrics_by_model_language.csv
+BYTE-IDENTICAL ./paired.csv
+BYTE-IDENTICAL ./paired_deltas_ci.csv
+BYTE-IDENTICAL ./paper/fig_e1_image_minus_text_full.png
+BYTE-IDENTICAL ./paper/fig_e1_image_minus_text_pilot.png
+BYTE-IDENTICAL ./paper/tables_e1_full.tex
+BYTE-IDENTICAL ./paper/tables_e1_pilot.tex
+BYTE-IDENTICAL ./timing.csv
+BYTE-IDENTICAL ./transitions.csv
+BYTE-IDENTICAL ./validation_calls.csv
+BYTE-IDENTICAL ./verification/independent_check.log
+BYTE-IDENTICAL ./verification/strict_parser_sensitivity.csv

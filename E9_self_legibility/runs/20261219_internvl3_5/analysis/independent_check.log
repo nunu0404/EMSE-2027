@@ -1,0 +1,6 @@
+totals ('InternVL3.5-8B', 0) accepted 2060 correct 1361
+totals ('InternVL3.5-8B', 1) accepted 2093 correct 1371
+totals ('InternVL3.5-8B', 2) accepted 2039 correct 1312
+totals ('InternVL3.5-8B', 4) accepted 1320 correct 749
+compared 2356 numbers; max abs deviation 2.22e-16
+E9X_CHECK_OK

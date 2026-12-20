@@ -1,0 +1,154 @@
+{
+  "model_key": "internvl3_5",
+  "calls_file": "<REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_main/calls/c02__friendly_light__fs24__wrap80__lnon.jsonl",
+  "calls_sha256": "616ea3e6909a4b6bb2d06001b3521dde6a5dccaac082db7bd462866a9135ddb3",
+  "sessions": [
+    {
+      "session_id": "590_1797631258",
+      "started_at_utc": "2026-12-18T22:00:58.302853+00:00",
+      "status": "complete",
+      "calls_at_start": 0,
+      "model_load_s": 11.93,
+      "model_id": "OpenGVLab/InternVL3_5-8B-HF",
+      "model_revision": "741a7d03020411e666c6109218ab71e08151ef86",
+      "environment": {
+        "python_executable": "<HOME>/miniconda3/bin/python3.13",
+        "python": "3.13.11",
+        "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+        "hostname": "<host>",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.9.0",
+        "accelerate": "1.14.0",
+        "tokenizers": "0.22.2",
+        "pillow": "12.1.1",
+        "cuda_visible_devices": "0",
+        "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+        "cuda_total_memory_mib": 48512,
+        "nvidia_smi": [
+          "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+        ],
+        "slurm_job_id": "590",
+        "slurm_job_name": "rq2grid-internvl3_5",
+        "model_snapshot": "<hf-cache>/hub/models--OpenGVLab--InternVL3_5-8B-HF/snapshots/741a7d03020411e666c6109218ab71e08151ef86",
+        "tokenizer_class": "Qwen2Tokenizer",
+        "model_class": "InternVLForConditionalGeneration",
+        "generation_config": {
+          "_from_model_config": true,
+          "bos_token_id": 151643,
+          "eos_token_id": 151645,
+          "transformers_version": "5.9.0"
+        }
+      },
+      "token_audit": {
+        "' A'": {
+          "ids": [
+            362
+          ],
+          "tokens": [
+            "\u0120A"
+          ]
+        },
+        "' B'": {
+          "ids": [
+            425
+          ],
+          "tokens": [
+            "\u0120B"
+          ]
+        },
+        "'A'": {
+          "ids": [
+            32
+          ],
+          "tokens": [
+            "A"
+          ]
+        },
+        "'B'": {
+          "ids": [
+            33
+          ],
+          "tokens": [
+            "B"
+          ]
+        },
+        "FINAL_VERDICT: A": {
+          "ids": [
+            98848,
+            14815,
+            35,
+            14805,
+            25,
+            362
+          ],
+          "tokens": [
+            "FINAL",
+            "_VER",
+            "D",
+            "ICT",
+            ":",
+            "\u0120A"
+          ]
+        },
+        "FINAL_VERDICT: B": {
+          "ids": [
+            98848,
+            14815,
+            35,
+            14805,
+            25,
+            425
+          ],
+          "tokens": [
+            "FINAL",
+            "_VER",
+            "D",
+            "ICT",
+            ":",
+            "\u0120B"
+          ]
+        }
+      },
+      "image_token_ids": [
+        151655,
+        151671
+      ],
+      "code_sha256": {
+        "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+        "run_calls.py": "c28c93b9e28f259b1eb48e90b9888868b222073f99af83b0da8338209a8a67e0",
+        "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+      },
+      "original_modules": {
+        "july_runner": {
+          "path": "<REPRO_ROOT>/results/rq1_model_battery_3lang_20260723/code/run_rq1_vlm.py",
+          "sha256": "42e290d89d5c75954d756f0083b33bcfd0e0af98a79d4d0ef98e3ad3d7f7a5b8"
+        },
+        "july_pilot": {
+          "path": "<REPRO_ROOT>/results/protocol_unified_3lang_20260720/code/run_logit_pilot.py",
+          "sha256": "9ede213223341612d6731c6708b92e0dd9cfc00baae72664b2528472edd78523"
+        },
+        "july_judge": {
+          "path": "<REPRO_ROOT>/experiments/rq0_viability/scripts/run_judge_pairs.py",
+          "sha256": "cdbc524640db129a23d5f9c7e7fb31266725a451736411f0f886acb6481fd169"
+        },
+        "aug_runner": {
+          "path": "<REPRO_ROOT>/results/latest_vlm_extension_20260830/code/run_primary.py",
+          "sha256": "ad722b1da70226dcc2e38f0055a3906e5aef4da186c614bf06456cef90c6ac23"
+        }
+      },
+      "generation": {
+        "dtype": "bfloat16",
+        "batch_size": 1,
+        "do_sample": false,
+        "seed": 42,
+        "thinking": false,
+        "truncation": "none"
+      },
+      "calls_written": 6000,
+      "elapsed_s": 6346.4,
+      "peak_memory_mib": 18036,
+      "finished_at_utc": "2026-12-18T23:46:44.958262+00:00"
+    }
+  ]
+}

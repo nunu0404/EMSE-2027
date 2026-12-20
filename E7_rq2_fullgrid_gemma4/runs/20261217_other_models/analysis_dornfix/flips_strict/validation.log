@@ -1,0 +1,126 @@
+Qwen2.5-VL-7B: complete conditions 17/17
+Gemma4-12B: complete conditions 17/17
+InternVL3.5-8B: complete conditions 17/17
+Gemma-3-12B: complete conditions 17/17
+Qwen3-VL-8B: complete conditions 17/17
+
+== equal-weight language mean (%), rows = group, columns = measure
+-- Qwen2.5-VL-7B
+measure             accepted_in_both_but_different_snippet accepted_under_exactly_one   fixed_order_flip
+group                                                                                                   
+theme                                       0.5 [0.3, 0.9]          16.7 [15.4, 18.1]     8.8 [8.0, 9.5]
+font_size                                   0.7 [0.4, 1.2]          19.6 [18.1, 21.2]   10.4 [9.6, 11.3]
+wrap_width                                  1.4 [0.8, 2.3]          22.3 [20.3, 24.3]  12.0 [10.9, 13.1]
+theme_anchored                              0.3 [0.0, 0.9]          17.7 [15.5, 20.0]    9.1 [8.0, 10.4]
+font_size_anchored                          1.2 [0.4, 2.4]          20.6 [17.9, 23.5]   11.4 [9.9, 13.1]
+wrap_width_anchored                         1.9 [0.7, 3.6]          21.7 [18.9, 24.8]  11.8 [10.2, 13.6]
+no_indent                                   1.1 [0.3, 2.3]          19.8 [17.1, 22.7]   10.4 [9.0, 12.0]
+no_blank_lines                              0.9 [0.1, 2.1]          17.4 [14.7, 20.2]    9.2 [7.8, 10.7]
+gaussian_sigma_1                            0.6 [0.0, 1.6]          15.7 [13.3, 18.3]     8.2 [6.9, 9.6]
+gaussian_sigma_2                            1.0 [0.2, 2.1]          19.2 [16.5, 22.0]   10.2 [8.7, 11.7]
+gaussian_sigma_4                          12.9 [8.1, 18.7]          38.7 [35.2, 42.2]  23.4 [21.0, 25.8]
+   order disagreement within condition by language (%): {'java': 47.1, 'python': 51.8, 'cuda': 39.5}
+-- Gemma4-12B
+measure             accepted_in_both_but_different_snippet accepted_under_exactly_one   fixed_order_flip
+group                                                                                                   
+theme                                       2.8 [2.3, 3.4]          17.6 [16.0, 19.2]  11.7 [10.6, 12.9]
+font_size                                   1.9 [1.4, 2.3]          15.8 [14.4, 17.4]    9.9 [8.9, 10.9]
+wrap_width                               12.2 [10.0, 14.6]          22.3 [20.3, 24.4]  20.7 [18.5, 23.0]
+theme_anchored                              2.2 [1.4, 3.2]          16.4 [14.3, 18.6]   10.7 [9.3, 12.3]
+font_size_anchored                          1.5 [0.7, 2.5]          15.5 [13.2, 17.9]    9.5 [8.0, 11.0]
+wrap_width_anchored                       10.6 [8.2, 13.3]          23.3 [20.4, 26.4]  19.9 [17.5, 22.5]
+no_indent                                   5.8 [4.0, 7.8]          20.0 [17.2, 23.0]  14.9 [12.8, 17.1]
+no_blank_lines                              3.4 [2.1, 4.9]          19.1 [16.4, 22.0]  12.2 [10.4, 14.2]
+gaussian_sigma_1                            1.3 [0.6, 2.2]          15.5 [13.2, 18.1]    9.5 [8.1, 11.1]
+gaussian_sigma_2                            2.4 [1.4, 3.6]          17.2 [14.7, 19.9]  11.7 [10.0, 13.5]
+gaussian_sigma_4                         13.5 [10.5, 16.7]          24.0 [21.1, 27.2]  22.9 [20.2, 25.8]
+   order disagreement within condition by language (%): {'java': 12.1, 'python': 16.7, 'cuda': 15.9}
+-- InternVL3.5-8B
+measure             accepted_in_both_but_different_snippet accepted_under_exactly_one   fixed_order_flip
+group                                                                                                   
+theme                                       1.0 [0.6, 1.4]          16.3 [15.0, 17.7]     8.9 [8.2, 9.8]
+font_size                                   1.1 [0.7, 1.6]          15.9 [14.5, 17.4]     8.8 [8.0, 9.7]
+wrap_width                                  6.3 [4.6, 8.3]          28.9 [26.6, 31.3]  18.3 [16.7, 20.0]
+theme_anchored                              0.8 [0.3, 1.6]          16.6 [14.5, 18.9]    9.1 [7.9, 10.4]
+font_size_anchored                          1.3 [0.5, 2.4]          15.6 [13.2, 18.2]    8.9 [7.5, 10.5]
+wrap_width_anchored                         6.7 [4.4, 9.6]          29.0 [25.8, 32.3]  18.7 [16.6, 20.9]
+no_indent                                   2.1 [1.0, 3.6]          20.5 [17.8, 23.5]  11.9 [10.3, 13.8]
+no_blank_lines                              2.3 [1.2, 3.9]          21.6 [18.7, 24.7]  12.8 [11.1, 14.6]
+gaussian_sigma_1                            0.8 [0.2, 1.6]          15.6 [13.2, 18.2]    8.6 [7.2, 10.0]
+gaussian_sigma_2                            2.9 [1.6, 4.5]          19.8 [17.1, 22.8]  12.1 [10.5, 14.0]
+gaussian_sigma_4                         19.3 [13.8, 25.7]          44.1 [40.4, 48.0]  30.2 [27.5, 33.0]
+   order disagreement within condition by language (%): {'java': 33.9, 'python': 43.7, 'cuda': 32.8}
+-- Gemma-3-12B
+measure             accepted_in_both_but_different_snippet accepted_under_exactly_one   fixed_order_flip
+group                                                                                                   
+theme                                       3.3 [2.6, 4.1]          21.2 [19.3, 23.1]  13.8 [12.6, 15.1]
+font_size                                   3.3 [2.6, 4.2]          21.1 [19.2, 23.1]  13.6 [12.4, 15.0]
+wrap_width                                10.4 [8.3, 12.9]          27.4 [25.0, 29.9]  21.4 [19.4, 23.6]
+theme_anchored                              3.9 [2.6, 5.5]          21.9 [19.1, 24.8]  14.5 [12.6, 16.5]
+font_size_anchored                          4.1 [2.5, 6.0]          20.5 [17.7, 23.4]  13.7 [11.8, 15.8]
+wrap_width_anchored                       10.7 [7.7, 14.4]          28.0 [24.7, 31.4]  21.9 [19.3, 24.8]
+no_indent                                   6.2 [4.3, 8.6]          24.0 [20.9, 27.2]  17.0 [14.9, 19.4]
+no_blank_lines                              5.4 [3.4, 7.9]          23.0 [20.1, 26.1]  15.9 [13.7, 18.3]
+gaussian_sigma_1                            3.9 [2.3, 5.7]          22.0 [19.0, 25.2]  14.4 [12.4, 16.6]
+gaussian_sigma_2                          11.2 [8.3, 14.4]          28.1 [24.9, 31.5]  22.8 [20.1, 25.6]
+gaussian_sigma_4                         29.2 [23.9, 34.8]          40.1 [36.8, 43.6]  39.7 [36.6, 43.0]
+   order disagreement within condition by language (%): {'java': 17.8, 'python': 27.9, 'cuda': 20.5}
+-- Qwen3-VL-8B
+measure             accepted_in_both_but_different_snippet accepted_under_exactly_one   fixed_order_flip
+group                                                                                                   
+theme                                       2.3 [1.8, 3.0]          20.9 [19.3, 22.6]  12.4 [11.4, 13.4]
+font_size                                   3.1 [2.3, 4.1]          23.9 [22.1, 25.7]  14.5 [13.3, 15.7]
+wrap_width                                 9.9 [7.7, 12.6]          29.9 [27.6, 32.2]  21.1 [19.1, 23.1]
+theme_anchored                              2.1 [1.2, 3.2]          22.2 [19.5, 24.9]  13.0 [11.4, 14.6]
+font_size_anchored                          2.7 [1.3, 4.7]          22.9 [19.9, 26.0]  14.0 [12.0, 16.1]
+wrap_width_anchored                       10.0 [7.1, 13.5]          28.2 [25.0, 31.5]  20.2 [17.8, 22.9]
+no_indent                                   4.5 [2.8, 6.7]          25.0 [21.8, 28.1]  15.5 [13.5, 17.6]
+no_blank_lines                              3.7 [2.2, 5.8]          21.9 [18.8, 25.1]  13.8 [11.8, 15.9]
+gaussian_sigma_1                            1.8 [0.9, 3.1]          21.1 [18.2, 24.1]  12.1 [10.4, 13.9]
+gaussian_sigma_2                           7.4 [5.0, 10.3]          27.9 [24.7, 31.2]  19.2 [16.9, 21.6]
+gaussian_sigma_4                         17.6 [13.3, 22.4]          39.1 [35.4, 42.7]  29.2 [26.4, 32.1]
+   order disagreement within condition by language (%): {'java': 32.2, 'python': 26.1, 'cuda': 32.7}
+
+== fixed-order flip rate differences against the theme group (pp)
+         model    family                             contrast  diff_pp     lo     hi  bootstrap_p  holm_p
+ Qwen2.5-VL-7B all_cells                   wrap_width - theme    3.201  2.422  4.044        0.000   0.001
+ Qwen2.5-VL-7B all_cells                    no_indent - theme    1.651  0.299  3.058        0.016   0.033
+ Qwen2.5-VL-7B all_cells               no_blank_lines - theme    0.429 -0.950  1.834        0.541   0.541
+ Qwen2.5-VL-7B all_cells                    font_size - theme    1.652  1.099  2.224        0.000   0.001
+ Qwen2.5-VL-7B  anchored wrap_width_anchored - theme_anchored    2.664  0.926  4.440        0.004   0.015
+ Qwen2.5-VL-7B  anchored           no_indent - theme_anchored    1.257 -0.207  2.727        0.092   0.185
+ Qwen2.5-VL-7B  anchored      no_blank_lines - theme_anchored    0.036 -1.450  1.467        0.971   0.971
+ Qwen2.5-VL-7B  anchored  font_size_anchored - theme_anchored    2.299  0.668  3.932        0.007   0.020
+    Gemma4-12B all_cells                   wrap_width - theme    8.966  7.396 10.650        0.000   0.001
+    Gemma4-12B all_cells                    no_indent - theme    3.156  1.407  4.987        0.000   0.001
+    Gemma4-12B all_cells               no_blank_lines - theme    0.454 -1.081  2.092        0.560   0.560
+    Gemma4-12B all_cells                    font_size - theme   -1.841 -2.477 -1.236        0.000   0.001
+    Gemma4-12B  anchored wrap_width_anchored - theme_anchored    9.205  7.003 11.487        0.000   0.001
+    Gemma4-12B  anchored           no_indent - theme_anchored    4.154  2.287  6.087        0.000   0.001
+    Gemma4-12B  anchored      no_blank_lines - theme_anchored    1.453 -0.119  3.058        0.072   0.130
+    Gemma4-12B  anchored  font_size_anchored - theme_anchored   -1.282 -2.662  0.074        0.065   0.130
+InternVL3.5-8B all_cells                   wrap_width - theme    9.347  8.010 10.776        0.000   0.001
+InternVL3.5-8B all_cells                    no_indent - theme    3.010  1.517  4.651        0.000   0.001
+InternVL3.5-8B all_cells               no_blank_lines - theme    3.816  2.195  5.486        0.000   0.001
+InternVL3.5-8B all_cells                    font_size - theme   -0.139 -0.803  0.525        0.674   0.674
+InternVL3.5-8B  anchored wrap_width_anchored - theme_anchored    9.598  7.446 11.845        0.000   0.001
+InternVL3.5-8B  anchored           no_indent - theme_anchored    2.847  1.184  4.573        0.001   0.001
+InternVL3.5-8B  anchored      no_blank_lines - theme_anchored    3.654  1.931  5.463        0.000   0.001
+InternVL3.5-8B  anchored  font_size_anchored - theme_anchored   -0.161 -1.581  1.272        0.816   0.816
+   Gemma-3-12B all_cells                   wrap_width - theme    7.637  6.274  9.138        0.000   0.001
+   Gemma-3-12B all_cells                    no_indent - theme    3.241  1.386  5.153        0.001   0.002
+   Gemma-3-12B all_cells               no_blank_lines - theme    2.104  0.304  4.033        0.021   0.042
+   Gemma-3-12B all_cells                    font_size - theme   -0.151 -0.738  0.440        0.630   0.630
+   Gemma-3-12B  anchored wrap_width_anchored - theme_anchored    7.409  5.069  9.859        0.000   0.001
+   Gemma-3-12B  anchored           no_indent - theme_anchored    2.526  0.433  4.577        0.019   0.056
+   Gemma-3-12B  anchored      no_blank_lines - theme_anchored    1.390 -0.455  3.284        0.142   0.284
+   Gemma-3-12B  anchored  font_size_anchored - theme_anchored   -0.810 -2.513  0.874        0.353   0.353
+   Qwen3-VL-8B all_cells                   wrap_width - theme    8.682  7.206 10.303        0.000   0.001
+   Qwen3-VL-8B all_cells                    no_indent - theme    3.127  1.403  4.968        0.000   0.001
+   Qwen3-VL-8B all_cells               no_blank_lines - theme    1.419 -0.344  3.321        0.122   0.122
+   Qwen3-VL-8B all_cells                    font_size - theme    2.127  1.467  2.814        0.000   0.001
+   Qwen3-VL-8B  anchored wrap_width_anchored - theme_anchored    7.268  4.895  9.753        0.000   0.001
+   Qwen3-VL-8B  anchored           no_indent - theme_anchored    2.531  0.759  4.374        0.006   0.018
+   Qwen3-VL-8B  anchored      no_blank_lines - theme_anchored    0.824 -0.991  2.755        0.368   0.416
+   Qwen3-VL-8B  anchored  font_size_anchored - theme_anchored    1.064 -0.559  2.735        0.208   0.416
+FLIPS_OK

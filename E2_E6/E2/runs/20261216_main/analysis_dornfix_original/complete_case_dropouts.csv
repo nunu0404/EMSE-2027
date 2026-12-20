@@ -1,0 +1,6 @@
+model,pairs,image_complete4,source_complete4,complete8,dropped_from_image,dropped_from_source,dropped_from_common8
+qwen,900,885,900,885,15,0,15
+gemma4,900,867,856,825,33,44,75
+qwen3,900,900,900,900,0,0,0
+gemma,900,900,900,900,0,0,0
+internvl3_5,900,900,900,900,0,0,0

@@ -1,0 +1,10 @@
+== e12_freeze.py
+16c16
+< MODELS = ("qwen", "internvl3_5")
+---
+> MODELS = ("gemma4", "gemma", "qwen3")  # run 20261219_three_models; the only change from run 20261218_main
+== e12_throughput.py
+13c13
+< MODELS = ("qwen", "internvl3_5")
+---
+> MODELS = ("gemma4", "gemma", "qwen3")  # run 20261219_three_models; the only change from run 20261218_main

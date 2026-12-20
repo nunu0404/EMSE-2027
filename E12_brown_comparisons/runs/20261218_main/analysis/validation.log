@@ -1,0 +1,8 @@
+FROZEN.json verified (frozen_at 2026-12-18T14:31:13.154833+00:00, gpu NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb); reading heldout.csv now
+heldout: 800 pairs, winners all in {X, Y}, 20 participants
+qwen         strict  AA=144 BB=112 same=544 fail=0 (sum 800); accept 544/800; agreed 351/800; among accepted 351/544; score 484/771 decided (unavailable 0, ties 29)
+qwen         lenient AA=144 BB=112 same=544 fail=0 (sum 800); accept 544/800; agreed 351/800; among accepted 351/544; score 484/771 decided (unavailable 0, ties 29)
+internvl3_5  strict  AA=2 BB=497 same=301 fail=0 (sum 800); accept 301/800; agreed 192/800; among accepted 192/301; score 463/783 decided (unavailable 0, ties 17)
+internvl3_5  lenient AA=2 BB=497 same=301 fail=0 (sum 800); accept 301/800; agreed 192/800; among accepted 192/301; score 463/783 decided (unavailable 0, ties 17)
+written per_call=3200 pair_outcomes=3200 per_participant=80 lomo=320
+E12_ANALYZE_OK

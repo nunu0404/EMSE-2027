@@ -1,0 +1,14 @@
+Data, model outputs, analysis outputs and documentation in this package that were produced for the study are
+licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Summary: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code (*.py, *.sh) is licensed under the MIT licence (LICENSE).
+
+Not covered by either licence (third-party material, under its original terms):
+- the human readability ratings of the Buse and Weimer, Dorn, and Scalabrino et al. benchmarks, which the label files
+  contain as published (with standardised scores and pairs derived from them);
+- the benchmark snippets, which are not included and are restored from the publishers' archives
+  (benchmarks/fetch_benchmarks.sh);
+- the data of OSF project cyudn (Brown et al.), which are not included and are downloaded by
+  E12_brown_comparisons/runs/20261218_main/code/comparisons.py.

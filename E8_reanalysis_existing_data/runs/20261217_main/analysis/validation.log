@@ -1,0 +1,117 @@
+pairs without a content margin (ranked last, counted as errors as in the package): {'gemma': 0, 'gemma4': 11, 'internvl3_5': 1, 'qwen': 0, 'qwen3': 0}
+== primary: order-averaged top-V by |c| minus reference-best baseline top-V by score gap (pp)
+         judge language  diff_pp      lo     hi  bootstrap_p  holm_p
+   Gemma-3-12B     java   -2.136  -8.363  4.180        0.504   1.000
+   Gemma-3-12B     cuda  -14.310 -22.698 -6.145        0.001   0.014
+   Gemma-3-12B   python   -4.115 -15.932  7.509        0.493   1.000
+    Gemma4-12B     java   -2.166  -8.013  3.498        0.458   1.000
+    Gemma4-12B     cuda   -9.337 -16.870 -2.028        0.013   0.161
+    Gemma4-12B   python    1.602  -8.342 11.790        0.760   1.000
+InternVL3.5-8B     java   -4.441 -11.845  2.726        0.232   1.000
+InternVL3.5-8B     cuda  -15.985 -24.424 -7.307        0.001   0.016
+InternVL3.5-8B   python    1.597 -10.407 13.403        0.802   1.000
+ Qwen2.5-VL-7B     java   -4.174 -12.652  3.928        0.312   1.000
+ Qwen2.5-VL-7B     cuda   -9.296 -17.395 -1.459        0.021   0.229
+ Qwen2.5-VL-7B   python    5.980  -6.423 18.136        0.336   1.000
+   Qwen3-VL-8B     java   -2.967 -10.424  4.304        0.439   1.000
+   Qwen3-VL-8B     cuda  -19.300 -28.491 -9.925        0.000   0.003
+   Qwen3-VL-8B   python   -6.310 -17.167  4.590        0.265   1.000
+
+== equal-weight language means against the reference best
+         judge                 contrast  diff_pp      lo     hi  bootstrap_p
+    Gemma4-12B                b_minus_c   -3.300  -7.892  1.266        0.153
+    Gemma4-12B                a_minus_c   -3.585  -8.168  0.985        0.121
+    Gemma4-12B                a_minus_d   -1.754  -6.098  2.565        0.413
+    Gemma4-12B D_all_minus_baseline_all   -3.256  -7.378  0.908        0.121
+ Qwen2.5-VL-7B                b_minus_c   -2.497  -8.092  2.986        0.377
+ Qwen2.5-VL-7B                a_minus_c   -4.317 -10.146  1.341        0.125
+ Qwen2.5-VL-7B                a_minus_d    0.752  -4.263  5.482        0.754
+ Qwen2.5-VL-7B D_all_minus_baseline_all   -3.722  -7.786  0.167        0.062
+InternVL3.5-8B                b_minus_c   -6.277 -11.722 -0.858        0.023
+InternVL3.5-8B                a_minus_c   -7.200 -12.783 -1.724        0.012
+InternVL3.5-8B                a_minus_d   -2.015  -7.255  3.022        0.439
+InternVL3.5-8B D_all_minus_baseline_all   -5.578  -9.809 -1.438        0.009
+   Gemma-3-12B                b_minus_c   -6.854 -12.007 -1.718        0.008
+   Gemma-3-12B                a_minus_c   -6.996 -12.209 -1.909        0.007
+   Gemma-3-12B                a_minus_d   -3.548  -8.449  1.286        0.158
+   Gemma-3-12B D_all_minus_baseline_all   -5.867 -10.260 -1.557        0.008
+   Qwen3-VL-8B                b_minus_c   -9.525 -14.970 -4.137        0.001
+   Qwen3-VL-8B                a_minus_c  -10.299 -15.736 -4.943        0.000
+   Qwen3-VL-8B                a_minus_d   -6.440 -11.483 -1.554        0.012
+   Qwen3-VL-8B D_all_minus_baseline_all   -7.967 -12.366 -3.660        0.000
+
+== strict rejection vs |c| selection at the same coverage (a - b)
+         judge          language  diff_pp    lo    hi
+   Gemma-3-12B              java     0.13 -0.86  1.11
+   Gemma-3-12B            python    -0.15 -1.44  1.23
+   Gemma-3-12B              cuda    -0.40 -1.56  0.77
+   Gemma-3-12B equal_weight_mean    -0.14 -0.80  0.52
+    Gemma4-12B              java    -0.38 -1.18  0.39
+    Gemma4-12B            python    -0.07 -0.96  0.83
+    Gemma4-12B              cuda    -0.41 -1.47  0.69
+    Gemma4-12B equal_weight_mean    -0.28 -0.80  0.26
+InternVL3.5-8B              java    -0.66 -2.40  1.11
+InternVL3.5-8B            python    -0.80 -3.17  1.55
+InternVL3.5-8B              cuda    -1.31 -3.34  0.60
+InternVL3.5-8B equal_weight_mean    -0.92 -2.08  0.26
+ Qwen2.5-VL-7B              java    -1.41 -4.37  1.46
+ Qwen2.5-VL-7B            python    -3.07 -6.79  0.52
+ Qwen2.5-VL-7B              cuda    -0.97 -3.52  1.51
+ Qwen2.5-VL-7B equal_weight_mean    -1.82 -3.61 -0.08
+   Qwen3-VL-8B              java     0.02 -1.74  1.79
+   Qwen3-VL-8B            python    -0.54 -2.32  1.19
+   Qwen3-VL-8B              cuda    -1.80 -3.86  0.18
+   Qwen3-VL-8B equal_weight_mean    -0.77 -1.82  0.27
+
+== D (all pairs) minus each baseline (all pairs)
+baseline                          multilayer_perceptron    svr  voting_lr_nb_rf
+judge          language                                                        
+Gemma-3-12B    cuda                               -6.03 -12.87            -8.47
+               equal_weight_mean                  -3.01  -3.52            -3.68
+               java                               -2.40  -0.50            -0.23
+               python                             -0.60   2.80            -2.33
+Gemma4-12B     cuda                               -1.70  -8.53            -4.13
+               equal_weight_mean                  -0.40  -0.91            -1.07
+               java                               -2.37  -0.47            -0.20
+               python                              2.87   6.27             1.13
+InternVL3.5-8B cuda                               -6.17 -13.00            -8.60
+               equal_weight_mean                  -2.72  -3.23            -3.39
+               java                               -4.93  -3.03            -2.77
+               python                              2.93   6.33             1.20
+Qwen2.5-VL-7B  cuda                               -1.80  -8.63            -4.23
+               equal_weight_mean                  -0.87  -1.38            -1.53
+               java                               -4.63  -2.73            -2.47
+               python                              3.83   7.23             2.10
+Qwen3-VL-8B    cuda                               -8.43 -15.27           -10.87
+               equal_weight_mean                  -5.11  -5.62            -5.78
+               java                               -3.70  -1.80            -1.53
+               python                             -3.20   0.20            -4.93
+
+== baseline selection
+language                       row  value                                                              note
+    java best_of_three_optimism_pp  0.304 mean over bootstrap replicates of max accuracy minus observed max
+  python best_of_three_optimism_pp  0.643 mean over bootstrap replicates of max accuracy minus observed max
+    cuda best_of_three_optimism_pp -0.018 mean over bootstrap replicates of max accuracy minus observed max
+language          judge                                 quantity   mean   p2_5  p97_5                                                             chosen_share
+    java                held_out_accuracy_of_chosen_baseline_pct  62.30  57.41  66.85 {"multilayer_perceptron": 0.763, "svr": 0.126, "voting_lr_nb_rf": 0.111}
+    java                 held_out_accuracy_of_reference_best_pct  63.23  59.03  67.41                                                                         
+    java     Gemma4-12B      D_minus_chosen_baseline_held_out_pp  -1.41  -6.77   3.69                                                                         
+    java  Qwen2.5-VL-7B      D_minus_chosen_baseline_held_out_pp  -3.75  -9.45   2.08                                                                         
+    java InternVL3.5-8B      D_minus_chosen_baseline_held_out_pp  -4.04  -9.90   1.84                                                                         
+    java    Gemma-3-12B      D_minus_chosen_baseline_held_out_pp  -1.52  -7.23   3.82                                                                         
+    java    Qwen3-VL-8B      D_minus_chosen_baseline_held_out_pp  -2.80  -8.93   3.36                                                                         
+  python                held_out_accuracy_of_chosen_baseline_pct  62.80  54.92  70.05 {"voting_lr_nb_rf": 0.654, "multilayer_perceptron": 0.335, "svr": 0.011}
+  python                 held_out_accuracy_of_reference_best_pct  64.68  57.46  71.43                                                                         
+  python     Gemma4-12B      D_minus_chosen_baseline_held_out_pp   2.95  -6.91  12.89                                                                         
+  python  Qwen2.5-VL-7B      D_minus_chosen_baseline_held_out_pp   3.89  -4.26  12.27                                                                         
+  python InternVL3.5-8B      D_minus_chosen_baseline_held_out_pp   3.00  -6.04  12.42                                                                         
+  python    Gemma-3-12B      D_minus_chosen_baseline_held_out_pp  -0.61  -9.70   8.96                                                                         
+  python    Qwen3-VL-8B      D_minus_chosen_baseline_held_out_pp  -3.11 -12.21   6.28                                                                         
+    cuda                held_out_accuracy_of_chosen_baseline_pct  75.70  71.02  80.28 {"svr": 0.992, "voting_lr_nb_rf": 0.007, "multilayer_perceptron": 0.001}
+    cuda                 held_out_accuracy_of_reference_best_pct  75.77  71.30  80.29                                                                         
+    cuda     Gemma4-12B      D_minus_chosen_baseline_held_out_pp  -8.54 -15.16  -1.87                                                                         
+    cuda  Qwen2.5-VL-7B      D_minus_chosen_baseline_held_out_pp  -8.58 -14.94  -1.91                                                                         
+    cuda InternVL3.5-8B      D_minus_chosen_baseline_held_out_pp -12.99 -19.70  -5.74                                                                         
+    cuda    Gemma-3-12B      D_minus_chosen_baseline_held_out_pp -12.71 -20.19  -5.53                                                                         
+    cuda    Qwen3-VL-8B      D_minus_chosen_baseline_held_out_pp -15.23 -22.47  -7.95                                                                         
+E8_ANALYSIS_OK

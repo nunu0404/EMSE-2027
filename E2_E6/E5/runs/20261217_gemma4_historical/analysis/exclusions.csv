@@ -1,0 +1,15 @@
+contrast_id,base_id,source_id,language,contrast_type,variant_i,variant_j,target,ab_choice,ba_choice,category,ab_raw,ba_raw
+rq3g_cuda_020__c5,rq3g_cuda_020,dorn_cuda_058,cuda,semantic_only_under_ugly,ugly_gold,ugly_trash,ugly_gold,,B,parse_failure,"thought
+FINAL_VERDICT: A",FINAL_VERDICT: B
+rq3g_cuda_060__c4,rq3g_cuda_060,dorn_cuda_085,cuda,semantic_visual_conflict_primary,ugly_gold,beautiful_trash,ugly_gold,A,,parse_failure,FINAL_VERDICT: A,"thought
+FINAL_VERDICT: B"
+rq3g_cuda_073__c5,rq3g_cuda_073,dorn_cuda_049,cuda,semantic_only_under_ugly,ugly_gold,ugly_trash,ugly_gold,A,,parse_failure,FINAL_VERDICT: A,"thought
+FINAL_VERDICT: B"
+rq3g_java_047__c2,rq3g_java_047,rq0_0041,java,semantic_and_visual_aligned,golden,beautiful_trash,golden,A,,parse_failure,FINAL_VERDICT: A,"thought
+FINAL_VERDICT: B"
+rq3g_java_053__c2,rq3g_java_053,rq0_0060,java,semantic_and_visual_aligned,golden,beautiful_trash,golden,,B,parse_failure,"- Code A uses meaningful variable names (`channelId`, `version`, `dataServiceId`) and clear logic.",FINAL_VERDICT: B
+rq3g_java_087__c5,rq3g_java_087,rq0_0280,java,semantic_only_under_ugly,ugly_gold,ugly_trash,ugly_gold,,,parse_failure,"thought
+FINAL_VERDICT: A","thought
+FINAL_VERDICT: B"
+rq3g_python_035__c6,rq3g_python_035,dorn_python_112,python,visual_only_trash,beautiful_trash,ugly_trash,beautiful_trash,,B,parse_failure,"thought
+FINAL_VERDICT: A",FINAL_VERDICT: B

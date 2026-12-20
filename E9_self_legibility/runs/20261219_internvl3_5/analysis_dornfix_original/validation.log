@@ -1,0 +1,93 @@
+DORNFIX: LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original; totals reference <REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_other_models/analysis/condition_metrics.csv
+InternVL3.5-8B: expected 2208 transcripts, present 2208, unexpected 0
+status counts:
+status                    ok  truncated
+model          sigma_px                
+InternVL3.5-8B 0         550          2
+               1         551          1
+               2         549          3
+               4         400        152
+== transcript metrics, equal-weight language mean [95% interval] ==
+         model              metric  sigma_px  mean    lo    hi  java  python  cuda  n_scored
+InternVL3.5-8B            token_f1         0 0.960 0.952 0.966 0.961   0.964 0.954       552
+InternVL3.5-8B            token_f1         1 0.959 0.952 0.965 0.964   0.959 0.953       552
+InternVL3.5-8B            token_f1         2 0.929 0.920 0.937 0.947   0.933 0.907       552
+InternVL3.5-8B            token_f1         4 0.177 0.166 0.188 0.172   0.216 0.144       552
+InternVL3.5-8B    token_f1_nofence         0 0.972 0.964 0.978 0.978   0.978 0.961       552
+InternVL3.5-8B    token_f1_nofence         1 0.972 0.966 0.978 0.981   0.975 0.962       552
+InternVL3.5-8B    token_f1_nofence         2 0.945 0.936 0.953 0.967   0.950 0.918       552
+InternVL3.5-8B    token_f1_nofence         4 0.181 0.170 0.192 0.177   0.220 0.146       552
+InternVL3.5-8B                 cer         0 0.208 0.122 0.342 0.300   0.084 0.240       552
+InternVL3.5-8B                 cer         1 0.132 0.118 0.152 0.161   0.092 0.144       552
+InternVL3.5-8B                 cer         2 0.242 0.144 0.391 0.177   0.111 0.439       552
+InternVL3.5-8B                 cer         4 5.152 4.290 6.181 6.393   3.533 5.531       552
+InternVL3.5-8B     cer_capped_at_1         0 0.128 0.119 0.138 0.167   0.084 0.134       552
+InternVL3.5-8B     cer_capped_at_1         1 0.126 0.118 0.135 0.161   0.092 0.125       552
+InternVL3.5-8B     cer_capped_at_1         2 0.152 0.141 0.164 0.177   0.111 0.169       552
+InternVL3.5-8B     cer_capped_at_1         4 0.958 0.950 0.965 0.942   0.949 0.983       552
+InternVL3.5-8B identifier_recovery         0 0.976 0.968 0.981 0.980   0.984 0.964       552
+InternVL3.5-8B identifier_recovery         1 0.975 0.967 0.980 0.983   0.983 0.959       552
+InternVL3.5-8B identifier_recovery         2 0.945 0.935 0.954 0.963   0.967 0.906       552
+InternVL3.5-8B identifier_recovery         4 0.072 0.064 0.080 0.064   0.105 0.045       552
+InternVL3.5-8B   operator_recovery         0 0.971 0.962 0.979 0.983   0.968 0.961       552
+InternVL3.5-8B   operator_recovery         1 0.970 0.962 0.978 0.984   0.961 0.964       552
+InternVL3.5-8B   operator_recovery         2 0.944 0.933 0.955 0.976   0.926 0.930       552
+InternVL3.5-8B   operator_recovery         4 0.510 0.485 0.535 0.519   0.583 0.429       552
+== contrasts vs baseline ==
+         model              metric        contrast   diff     lo     hi   java  python   cuda  primary  n_paired
+InternVL3.5-8B            token_f1 sigma1-baseline -0.001 -0.008  0.007  0.003  -0.005 -0.001    False       552
+InternVL3.5-8B            token_f1 sigma2-baseline -0.031 -0.038 -0.025 -0.014  -0.031 -0.047    False       552
+InternVL3.5-8B            token_f1 sigma4-baseline -0.782 -0.795 -0.770 -0.789  -0.748 -0.810     True       552
+InternVL3.5-8B    token_f1_nofence sigma1-baseline  0.000 -0.007  0.008  0.003  -0.004  0.001    False       552
+InternVL3.5-8B    token_f1_nofence sigma2-baseline -0.027 -0.034 -0.021 -0.011  -0.028 -0.043    False       552
+InternVL3.5-8B    token_f1_nofence sigma4-baseline -0.792 -0.804 -0.779 -0.801  -0.759 -0.815    False       552
+InternVL3.5-8B     cer_capped_at_1 sigma1-baseline -0.002 -0.010  0.006 -0.006   0.009 -0.009    False       552
+InternVL3.5-8B     cer_capped_at_1 sigma2-baseline  0.024  0.017  0.033  0.010   0.028  0.035    False       552
+InternVL3.5-8B     cer_capped_at_1 sigma4-baseline  0.830  0.818  0.841  0.775   0.865  0.849    False       552
+InternVL3.5-8B identifier_recovery sigma1-baseline -0.001 -0.005  0.004  0.004  -0.001 -0.005    False       552
+InternVL3.5-8B identifier_recovery sigma2-baseline -0.030 -0.039 -0.023 -0.016  -0.017 -0.058    False       552
+InternVL3.5-8B identifier_recovery sigma4-baseline -0.904 -0.914 -0.894 -0.915  -0.879 -0.918    False       552
+InternVL3.5-8B   operator_recovery sigma1-baseline -0.001 -0.007  0.005  0.001  -0.006  0.003    False       552
+InternVL3.5-8B   operator_recovery sigma2-baseline -0.027 -0.036 -0.018 -0.008  -0.042 -0.031    False       552
+InternVL3.5-8B   operator_recovery sigma4-baseline -0.460 -0.484 -0.436 -0.465  -0.385 -0.532    False       552
+DORNFIX: 3000 pairs in the label file {'java': 1000, 'python': 1000, 'cuda': 1000}
+archived accepted/correct totals restored: 12/12 cells match (cells without archive reference: 0)
+                            n  accepted  correct
+model          sigma_px                         
+InternVL3.5-8B 0         3000      2060     1361
+               1         3000      2093     1371
+               2         3000      2039     1312
+               4         3000      1320      749
+== baseline -> sigma 4, nine cells, all pairs ==
+         model state_baseline state_blurred  n_pairs  n_with_f1  min_f1_baseline  min_f1_blurred  delta_min_f1  delta_min_lo  delta_min_hi  delta_mean_f1  delta_mean_lo  delta_mean_hi
+InternVL3.5-8B        correct       correct      533        533            0.933           0.123        -0.809        -0.835        -0.777         -0.764         -0.787         -0.739
+InternVL3.5-8B        correct         wrong      124        124            0.877           0.101        -0.776        -0.865        -0.659         -0.755         -0.809         -0.694
+InternVL3.5-8B        correct      deferred      704        704            0.928           0.113        -0.815        -0.837        -0.792         -0.780         -0.795         -0.765
+InternVL3.5-8B          wrong       correct       72         72            0.953           0.089        -0.864        -0.898        -0.802         -0.804         -0.840         -0.765
+InternVL3.5-8B          wrong         wrong      297        297            0.926           0.096        -0.830        -0.862        -0.786         -0.787         -0.811         -0.756
+InternVL3.5-8B          wrong      deferred      330        330            0.943           0.116        -0.827        -0.852        -0.799         -0.792         -0.813         -0.771
+InternVL3.5-8B       deferred       correct      144        144            0.943           0.132        -0.811        -0.846        -0.775         -0.773         -0.803         -0.744
+InternVL3.5-8B       deferred         wrong      150        150            0.942           0.124        -0.818        -0.853        -0.782         -0.779         -0.812         -0.744
+InternVL3.5-8B       deferred      deferred      646        646            0.947           0.113        -0.833        -0.854        -0.811         -0.790         -0.808         -0.772
+== acceptance groups, baseline -> sigma 4 ==
+         model  to_sigma_px                     group  n_pairs  min_f1_baseline  min_f1_blurred  delta_min_f1     lo     hi  delta_mean_f1  lo_mean  hi_mean  mean_f1_level
+InternVL3.5-8B            4 both_accepted_same_choice      830            0.932           0.114        -0.818 -0.842 -0.790         -0.772   -0.793   -0.749            NaN
+InternVL3.5-8B            4    both_accepted_reversed      196            0.903           0.097        -0.806 -0.868 -0.714         -0.772   -0.810   -0.721            NaN
+InternVL3.5-8B            4            newly_accepted      294            0.942           0.126        -0.817 -0.842 -0.790         -0.778   -0.801   -0.755            NaN
+InternVL3.5-8B            4            newly_deferred     1034            0.933           0.114        -0.819 -0.838 -0.800         -0.784   -0.798   -0.770            NaN
+InternVL3.5-8B            4            never_accepted      646            0.947           0.113        -0.833 -0.854 -0.811         -0.790   -0.808   -0.772            NaN
+== min F1 by verdict state within condition ==
+         model  to_sigma_px                        group  n_pairs  min_f1_blurred    lo    hi
+InternVL3.5-8B            0  state_correct_at_this_sigma     1361           0.926 0.905 0.943
+InternVL3.5-8B            0    state_wrong_at_this_sigma      699           0.938 0.919 0.950
+InternVL3.5-8B            0 state_deferred_at_this_sigma      940           0.945 0.931 0.955
+InternVL3.5-8B            1  state_correct_at_this_sigma     1371           0.926 0.906 0.941
+InternVL3.5-8B            1    state_wrong_at_this_sigma      722           0.933 0.917 0.946
+InternVL3.5-8B            1 state_deferred_at_this_sigma      907           0.946 0.937 0.954
+InternVL3.5-8B            2  state_correct_at_this_sigma     1312           0.888 0.865 0.906
+InternVL3.5-8B            2    state_wrong_at_this_sigma      727           0.888 0.867 0.906
+InternVL3.5-8B            2 state_deferred_at_this_sigma      961           0.910 0.895 0.923
+InternVL3.5-8B            4  state_correct_at_this_sigma      749           0.122 0.104 0.140
+InternVL3.5-8B            4    state_wrong_at_this_sigma      571           0.104 0.087 0.123
+InternVL3.5-8B            4 state_deferred_at_this_sigma     1680           0.114 0.101 0.128
+E9X_ANALYZE_OK

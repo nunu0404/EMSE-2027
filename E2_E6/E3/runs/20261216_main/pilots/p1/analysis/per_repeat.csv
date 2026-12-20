@@ -1,0 +1,7 @@
+repeat,route,language,N,V,K,unjudgeable,invalid_output,order_discordant,V_over_N,K_over_V,K_over_N,random_completion,logit_correct_over_N,logit_ties,logit_missing
+1,easy,java,40,15,7,0,0,25,0.375,0.4666666666666667,0.175,0.4875,0.45,3,0
+1,easy_pre,java,40,20,10,0,0,20,0.5,0.5,0.25,0.5,0.475,2,0
+1,image,java,40,29,23,0,0,11,0.725,0.7931034482758621,0.575,0.7124999999999999,0.675,4,0
+1,rapid,java,40,12,8,10,0,18,0.3,0.6666666666666666,0.2,0.55,0.475,2,10
+1,self,java,40,22,14,0,0,18,0.55,0.6363636363636364,0.35,0.575,0.575,0,0
+1,source,java,40,34,20,0,0,6,0.85,0.5882352941176471,0.5,0.575,0.575,0,0

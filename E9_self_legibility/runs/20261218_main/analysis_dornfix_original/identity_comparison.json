@@ -1,0 +1,105 @@
+{
+ "original_dir": "<REPRO_ROOT>/E9_self_legibility/runs/20261218_main/analysis",
+ "identity_dir": "<REPRO_ROOT>/E9_self_legibility/runs/20261218_main/analysis_dornfix_original",
+ "files": {
+  "acceptance_groups.csv": {
+   "rows": 54,
+   "cols": 13,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 702,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "archived_totals_check.csv": {
+   "rows": 24,
+   "cols": 8,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 192,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "failure_table.csv": {
+   "rows": 24,
+   "cols": 11,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 264,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "pair_level.csv": {
+   "rows": 24000,
+   "cols": 14,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 336000,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transcript_contrasts.csv": {
+   "rows": 48,
+   "cols": 11,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 528,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transcript_level.csv": {
+   "rows": 4416,
+   "cols": 26,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 114816,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transcript_summary.csv": {
+   "rows": 64,
+   "cols": 10,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 640,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transitions.csv": {
+   "rows": 378,
+   "cols": 16,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 6048,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "validation.log": {
+   "lines_original": 165,
+   "lines_identity": 168,
+   "removed_or_changed": [],
+   "added": [
+    "DORNFIX: LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original",
+    "DORNFIX: 3000 pairs in the label file {'java': 1000, 'python': 1000, 'cuda': 1000}",
+    "DORNFIX label-free: accepted over all 3000 spec pairs equal the archived accepted counts in 24/24 cells"
+   ],
+   "ok": true
+  }
+ },
+ "extra_files_in_identity_run": [
+  "archived_totals_check_all_pairs.csv",
+  "identity_comparison.log",
+  "independent_check.log"
+ ],
+ "csv_values_compared": 459190,
+ "max_abs_deviation": 0.0,
+ "ok": true
+}

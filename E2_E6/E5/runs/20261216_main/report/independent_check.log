@@ -1,0 +1,19 @@
+qwen    composite         changed   n=300 base=163 chg=  2 disc=135 fail=  0 net=+53.67 | dev 0
+qwen    font              changed   n=300 base= 23 chg= 87 disc=190 fail=  0 net=-21.33 | dev 0
+qwen    gaussian_sigma_4  changed   n=300 base=291 chg=  0 disc=  9 fail=  0 net=+97.00 | dev 0
+qwen    no_blank_lines    changed   n=246 base=106 chg=  2 disc=138 fail=  0 net=+42.28 | dev 0
+qwen    no_blank_lines    identical n= 54 base=  0 chg=  0 disc= 54 fail=  0 net=+0.00 | dev 0
+qwen    no_indent         changed   n=297 base= 65 chg= 33 disc=199 fail=  0 net=+10.77 | dev 0
+qwen    no_indent         identical n=  3 base=  0 chg=  0 disc=  3 fail=  0 net=+0.00 | dev 0
+qwen    theme             changed   n=300 base= 19 chg=206 disc= 75 fail=  0 net=-62.33 | dev 0
+qwen    wrap              changed   n=300 base=118 chg= 19 disc=163 fail=  0 net=+33.00 | dev 0
+gemma4  composite         changed   n=300 base=287 chg=  0 disc= 13 fail=  0 net=+95.67 | dev 0
+gemma4  font              changed   n=300 base= 14 chg= 11 disc= 42 fail=233 net=+1.00 | dev 0
+gemma4  gaussian_sigma_4  changed   n=300 base=288 chg=  0 disc= 12 fail=  0 net=+96.00 | dev 0
+gemma4  no_blank_lines    changed   n=246 base= 82 chg= 10 disc=107 fail= 47 net=+29.27 | dev 0
+gemma4  no_blank_lines    identical n= 54 base=  0 chg=  0 disc= 17 fail= 37 net=+0.00 | dev 0
+gemma4  no_indent         changed   n=297 base= 79 chg= 74 disc=102 fail= 42 net=+1.68 | dev 0
+gemma4  no_indent         identical n=  3 base=  0 chg=  0 disc=  2 fail=  1 net=+0.00 | dev 0
+gemma4  theme             changed   n=300 base= 14 chg= 40 disc= 80 fail=166 net=-8.67 | dev 0
+gemma4  wrap              changed   n=300 base=186 chg= 39 disc= 67 fail=  8 net=+49.00 | dev 0
+max count deviation from analysis/summary.csv: 0

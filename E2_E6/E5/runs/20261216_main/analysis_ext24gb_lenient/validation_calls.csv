@@ -1,0 +1,3 @@
+model,calls,duplicate_calls,missing_calls,unexpected_calls,error_log_lines,label_sequence_not_AB,calls_without_2_image_runs,strict_invalid_calls,lenient_invalid_calls,reached_max_new_tokens,logit_missing_calls
+qwen3,4200,0,0,0,0,0,0,0,0,0,0
+internvl3_5,4200,0,0,0,0,0,0,2,2,2,2

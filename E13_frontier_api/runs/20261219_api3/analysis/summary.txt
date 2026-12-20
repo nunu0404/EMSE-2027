@@ -1,0 +1,278 @@
+#### lenient parser — PRIMARY (Amendment 1); design pairs: 883; reps 10000; equal-weight language mean
+
+== opus55 (Claude Opus 5.5)
+  base:E                       62.99 [56.43, 68.98]
+  base:K                       72.68 [66.28, 78.56]
+  base:S                       13.28 [9.15, 18.24]
+  base:parse_failure           5.11 [2.19, 8.98]
+  dE_image_minus_source        6.22 [0.89, 11.73]
+  dS_image_minus_source        -7.43 [-12.50, -2.38]  holm p=0.0078
+  excess_flip_blur4            8.65 [5.76, 11.90]  holm p=0.0010
+  excess_flip_wrap60           11.05 [7.83, 14.68]  holm p=0.0010
+  flip_blur4                   11.01 [8.07, 14.28]
+  flip_repeat                  2.36 [1.19, 3.84]
+  flip_wrap60                  13.41 [10.17, 17.13]
+  label_effect                 0.15 [-1.65, 2.02]  holm p=0.8589
+  position_effect              3.32 [0.25, 6.56]  holm p=0.0652
+  source:E                     56.77 [50.47, 62.90]
+  source:S                     20.71 [15.57, 26.30]
+  source:parse_failure         6.33 [2.80, 10.74]
+== haiku55 (Claude Haiku 5.5)
+  base:E                       56.44 [50.13, 62.68]
+  base:K                       69.86 [63.31, 75.92]
+  base:S                       19.22 [14.83, 24.04]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        2.39 [-3.47, 7.93]
+  dS_image_minus_source        0.66 [-5.04, 6.62]  holm p=0.8211
+  excess_flip_blur4            14.24 [10.45, 18.33]  holm p=0.0010
+  excess_flip_wrap60           12.37 [8.74, 16.17]  holm p=0.0010
+  flip_blur4                   23.38 [19.33, 27.66]
+  flip_repeat                  9.14 [6.79, 11.65]
+  flip_wrap60                  21.51 [17.83, 25.43]
+  label_effect                 9.28 [5.82, 12.96]  holm p=0.0010
+  position_effect              2.67 [-0.95, 6.39]  holm p=0.3132
+  source:E                     54.05 [47.69, 60.24]
+  source:S                     18.56 [14.18, 23.20]
+  source:parse_failure         0.00 [0.00, 0.00]
+== sol62 (GPT-6.2 Sol)
+  base:E                       66.67 [60.26, 72.60]
+  base:K                       74.53 [68.26, 80.14]
+  base:S                       10.50 [7.20, 14.16]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        5.29 [-0.24, 10.67]
+  dS_image_minus_source        -6.52 [-11.46, -1.60]  holm p=0.0172
+  excess_flip_blur4            7.38 [4.60, 10.49]  holm p=0.0010
+  excess_flip_wrap60           12.62 [8.98, 16.61]  holm p=0.0010
+  flip_blur4                   10.43 [7.73, 13.59]
+  flip_repeat                  3.05 [1.78, 4.62]
+  flip_wrap60                  15.67 [12.04, 19.71]
+  label_effect                 -0.72 [-2.37, 0.84]  holm p=0.3718
+  position_effect              10.78 [7.71, 14.26]  holm p=0.0010
+  source:E                     61.38 [55.38, 67.24]
+  source:S                     17.02 [12.77, 21.57]
+  source:parse_failure         0.00 [0.00, 0.00]
+== qwen (Qwen2.5-VL-7B)
+  base:E                       42.67 [36.30, 48.93]
+  base:K                       77.24 [69.94, 83.68]
+  base:S                       44.62 [38.14, 51.15]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        -3.89 [-11.37, 3.56]
+  dS_image_minus_source        21.47 [13.58, 29.17]  holm p=0.0010
+  excess_flip_blur4            25.28 [21.67, 28.98]  holm p=0.0010
+  excess_flip_wrap60           12.56 [9.86, 15.52]  holm p=0.0010
+  flip_blur4                   25.28 [21.67, 28.98]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  12.56 [9.86, 15.52]
+  label_effect                 -40.63 [-46.71, -34.47]  holm p=0.0010
+  position_effect              -2.85 [-8.05, 2.08]  holm p=0.2652
+  source:E                     46.56 [40.31, 52.87]
+  source:S                     23.15 [18.35, 28.29]
+  source:parse_failure         0.00 [0.00, 0.00]
+== gemma4 (Gemma-4-12B)
+  base:E                       61.21 [54.59, 67.57]
+  base:K                       71.37 [64.48, 77.65]
+  base:S                       14.19 [10.30, 18.35]
+  base:parse_failure           0.11 [0.00, 0.67]
+  dE_image_minus_source        4.24 [-2.50, 11.15]
+  dS_image_minus_source        -3.83 [-9.79, 1.90]  holm p=0.1976
+  excess_flip_blur4            21.19 [17.06, 25.47]  holm p=0.0010
+  excess_flip_wrap60           18.90 [15.06, 22.94]  holm p=0.0010
+  flip_blur4                   21.19 [17.06, 25.47]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  18.90 [15.06, 22.94]
+  label_effect                 5.12 [2.62, 7.81]  holm p=0.0016
+  position_effect              -10.86 [-14.86, -7.21]  holm p=0.0010
+  source:E                     56.97 [50.56, 63.27]
+  source:S                     18.01 [13.46, 22.88]
+  source:parse_failure         0.78 [0.00, 2.19]
+== qwen3 (Qwen3-VL-8B)
+  base:E                       47.41 [41.03, 53.61]
+  base:K                       65.78 [58.73, 72.51]
+  base:S                       27.97 [22.64, 33.69]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        -2.71 [-9.19, 3.58]
+  dS_image_minus_source        5.58 [-1.37, 12.53]  holm p=0.1110
+  excess_flip_blur4            25.98 [21.74, 30.39]  holm p=0.0010
+  excess_flip_wrap60           15.19 [11.61, 19.05]  holm p=0.0010
+  flip_blur4                   30.18 [26.10, 34.41]
+  flip_repeat                  4.20 [2.68, 5.89]
+  flip_wrap60                  19.39 [15.83, 23.15]
+  label_effect                 -26.73 [-30.95, -22.63]  holm p=0.0010
+  position_effect              9.28 [4.73, 13.96]  holm p=0.0010
+  source:E                     50.12 [43.84, 56.35]
+  source:S                     22.39 [17.61, 27.40]
+  source:parse_failure         0.00 [0.00, 0.00]
+== gemma (Gemma-3-12B)
+  base:E                       53.62 [46.97, 60.07]
+  base:K                       66.89 [59.72, 73.58]
+  base:S                       19.90 [15.11, 25.24]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        12.95 [5.68, 20.20]
+  dS_image_minus_source        -20.60 [-28.17, -13.05]  holm p=0.0010
+  excess_flip_blur4            40.40 [35.55, 45.30]  holm p=0.0010
+  excess_flip_wrap60           21.19 [17.21, 25.50]  holm p=0.0010
+  flip_blur4                   40.40 [35.55, 45.30]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  21.19 [17.21, 25.50]
+  label_effect                 19.90 [14.26, 25.35]  holm p=0.0010
+  position_effect              -9.07 [-14.38, -3.46]  holm p=0.0030
+  source:E                     40.67 [34.21, 47.29]
+  source:S                     40.50 [34.00, 47.21]
+  source:parse_failure         0.00 [0.00, 0.00]
+== internvl3_5 (InternVL3.5-8B)
+  base:E                       49.36 [42.84, 55.70]
+  base:K                       70.37 [63.06, 76.80]
+  base:S                       29.83 [24.11, 35.89]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        0.01 [-7.23, 7.02]
+  dS_image_minus_source        5.11 [-2.71, 13.25]  holm p=0.1988
+  excess_flip_blur4            30.59 [26.43, 34.90]  holm p=0.0010
+  excess_flip_wrap60           18.66 [15.34, 22.15]  holm p=0.0010
+  flip_blur4                   30.59 [26.43, 34.90]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  18.66 [15.34, 22.15]
+  label_effect                 -59.60 [-63.24, -56.04]  holm p=0.0010
+  position_effect              36.43 [32.93, 39.74]  holm p=0.0010
+  source:E                     49.35 [42.91, 55.62]
+  source:S                     24.71 [19.67, 30.04]
+  source:parse_failure         0.00 [0.00, 0.00]
+
+#### strict parser — sensitivity / format compliance; design pairs: 883; reps 10000; equal-weight language mean
+
+== opus55 (Claude Opus 5.5)
+  base:E                       56.38 [49.95, 62.54]
+  base:K                       72.97 [66.23, 79.04]
+  base:S                       22.61 [17.79, 27.98]
+  base:parse_failure           15.21 [11.05, 19.84]
+  dE_image_minus_source        37.45 [30.28, 44.44]
+  dS_image_minus_source        -53.33 [-60.21, -45.98]  holm p=0.0010
+  excess_flip_blur4            9.01 [5.93, 12.48]  holm p=0.0010
+  excess_flip_wrap60           11.60 [8.09, 15.53]  holm p=0.0010
+  flip_blur4                   11.40 [8.30, 14.86]
+  flip_repeat                  2.39 [1.19, 3.90]
+  flip_wrap60                  13.98 [10.40, 17.98]
+  label_effect                 -0.04 [-2.15, 2.14]  holm p=0.9799
+  position_effect              3.18 [-0.34, 6.81]  holm p=0.1524
+  source:E                     18.93 [14.44, 23.79]
+  source:S                     75.93 [70.88, 80.77]
+  source:parse_failure         70.43 [65.09, 75.53]
+== haiku55 (Claude Haiku 5.5)
+  base:E                       2.88 [1.16, 5.10]
+  base:K                       66.46 [33.16, 91.99]
+  base:S                       95.50 [92.79, 97.72]
+  base:parse_failure           95.15 [92.31, 97.49]
+  dE_image_minus_source        -50.83 [-57.18, -44.42]
+  dS_image_minus_source        76.59 [71.23, 81.71]  holm p=0.0010
+  excess_flip_blur4            16.55 [4.33, 29.31]  holm p=0.0440
+  excess_flip_wrap60           12.60 [-1.12, 29.35]  holm p=0.2108
+  flip_blur4                   26.06 [15.75, 37.95]
+  flip_repeat                  9.52 [3.01, 19.65]
+  flip_wrap60                  22.12 [10.28, 39.80]
+  label_effect                 -5.60 [-19.23, 3.79]  holm p=0.7757
+  position_effect              4.17 [-10.95, 18.51]  holm p=0.7757
+  source:E                     53.71 [47.41, 59.86]
+  source:S                     18.90 [14.47, 23.57]
+  source:parse_failure         0.45 [0.00, 1.43]
+== sol62 (GPT-6.2 Sol)
+  base:E                       66.67 [60.26, 72.60]
+  base:K                       74.53 [68.26, 80.14]
+  base:S                       10.50 [7.20, 14.16]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        5.29 [-0.24, 10.67]
+  dS_image_minus_source        -6.52 [-11.46, -1.60]  holm p=0.0172
+  excess_flip_blur4            7.38 [4.60, 10.49]  holm p=0.0010
+  excess_flip_wrap60           12.62 [8.98, 16.61]  holm p=0.0010
+  flip_blur4                   10.43 [7.73, 13.59]
+  flip_repeat                  3.05 [1.78, 4.62]
+  flip_wrap60                  15.67 [12.04, 19.71]
+  label_effect                 -0.72 [-2.37, 0.84]  holm p=0.3718
+  position_effect              10.78 [7.71, 14.26]  holm p=0.0010
+  source:E                     61.38 [55.38, 67.24]
+  source:S                     17.02 [12.77, 21.57]
+  source:parse_failure         0.00 [0.00, 0.00]
+== qwen (Qwen2.5-VL-7B)
+  base:E                       42.67 [36.30, 48.93]
+  base:K                       77.24 [69.94, 83.68]
+  base:S                       44.62 [38.14, 51.15]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        -3.89 [-11.37, 3.56]
+  dS_image_minus_source        21.47 [13.58, 29.17]  holm p=0.0010
+  excess_flip_blur4            25.28 [21.67, 28.98]  holm p=0.0010
+  excess_flip_wrap60           12.56 [9.86, 15.52]  holm p=0.0010
+  flip_blur4                   25.28 [21.67, 28.98]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  12.56 [9.86, 15.52]
+  label_effect                 -40.63 [-46.71, -34.47]  holm p=0.0010
+  position_effect              -2.85 [-8.05, 2.08]  holm p=0.2652
+  source:E                     46.56 [40.31, 52.87]
+  source:S                     23.15 [18.35, 28.29]
+  source:parse_failure         0.00 [0.00, 0.00]
+== gemma4 (Gemma-4-12B)
+  base:E                       60.99 [54.36, 67.35]
+  base:K                       71.39 [64.48, 77.68]
+  base:S                       14.53 [10.61, 18.74]
+  base:parse_failure           0.80 [0.00, 2.06]
+  dE_image_minus_source        5.15 [-1.68, 12.22]
+  dS_image_minus_source        -4.96 [-10.99, 1.03]  holm p=0.1056
+  excess_flip_blur4            21.07 [16.93, 25.43]  holm p=0.0010
+  excess_flip_wrap60           18.87 [15.01, 22.94]  holm p=0.0010
+  flip_blur4                   21.07 [16.93, 25.43]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  18.87 [15.01, 22.94]
+  label_effect                 4.89 [2.45, 7.52]  holm p=0.0016
+  position_effect              -10.91 [-14.88, -7.26]  holm p=0.0010
+  source:E                     55.84 [49.53, 62.21]
+  source:S                     19.49 [14.67, 24.53]
+  source:parse_failure         3.05 [1.29, 5.36]
+== qwen3 (Qwen3-VL-8B)
+  base:E                       47.41 [41.03, 53.61]
+  base:K                       65.78 [58.73, 72.51]
+  base:S                       27.97 [22.64, 33.69]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        -2.71 [-9.19, 3.58]
+  dS_image_minus_source        5.58 [-1.37, 12.53]  holm p=0.1110
+  excess_flip_blur4            25.98 [21.74, 30.39]  holm p=0.0010
+  excess_flip_wrap60           15.19 [11.61, 19.05]  holm p=0.0010
+  flip_blur4                   30.18 [26.10, 34.41]
+  flip_repeat                  4.20 [2.68, 5.89]
+  flip_wrap60                  19.39 [15.83, 23.15]
+  label_effect                 -26.73 [-30.95, -22.63]  holm p=0.0010
+  position_effect              9.28 [4.73, 13.96]  holm p=0.0010
+  source:E                     50.12 [43.84, 56.35]
+  source:S                     22.39 [17.61, 27.40]
+  source:parse_failure         0.00 [0.00, 0.00]
+== gemma (Gemma-3-12B)
+  base:E                       53.62 [46.97, 60.07]
+  base:K                       66.89 [59.72, 73.58]
+  base:S                       19.90 [15.11, 25.24]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        12.95 [5.68, 20.20]
+  dS_image_minus_source        -20.60 [-28.17, -13.05]  holm p=0.0010
+  excess_flip_blur4            40.40 [35.55, 45.30]  holm p=0.0010
+  excess_flip_wrap60           21.19 [17.21, 25.50]  holm p=0.0010
+  flip_blur4                   40.40 [35.55, 45.30]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  21.19 [17.21, 25.50]
+  label_effect                 19.90 [14.26, 25.35]  holm p=0.0010
+  position_effect              -9.07 [-14.38, -3.46]  holm p=0.0030
+  source:E                     40.67 [34.21, 47.29]
+  source:S                     40.50 [34.00, 47.21]
+  source:parse_failure         0.00 [0.00, 0.00]
+== internvl3_5 (InternVL3.5-8B)
+  base:E                       49.36 [42.84, 55.70]
+  base:K                       70.37 [63.06, 76.80]
+  base:S                       29.83 [24.11, 35.89]
+  base:parse_failure           0.00 [0.00, 0.00]
+  dE_image_minus_source        0.01 [-7.23, 7.02]
+  dS_image_minus_source        5.11 [-2.71, 13.25]  holm p=0.1988
+  excess_flip_blur4            30.59 [26.43, 34.90]  holm p=0.0010
+  excess_flip_wrap60           18.66 [15.34, 22.15]  holm p=0.0010
+  flip_blur4                   30.59 [26.43, 34.90]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  18.66 [15.34, 22.15]
+  label_effect                 -59.60 [-63.24, -56.04]  holm p=0.0010
+  position_effect              36.43 [32.93, 39.74]  holm p=0.0010
+  source:E                     49.35 [42.91, 55.62]
+  source:S                     24.71 [19.67, 30.04]
+  source:parse_failure         0.00 [0.00, 0.00]
+

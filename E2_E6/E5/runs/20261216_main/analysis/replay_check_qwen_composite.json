@@ -1,0 +1,10 @@
+{
+  "calls_compared": 600,
+  "verdict_agreement": 581,
+  "raw_output_identical": 581,
+  "margin_exact": 193,
+  "margin_mean_abs_dev": 0.12666666666666668,
+  "margin_max_abs_dev": 1.125,
+  "archive_counts_baseline/changed/discordant": "168/2/130",
+  "new_counts_baseline/changed/discordant/parse_failure": "163/2/135/0"
+}

@@ -1,0 +1,17 @@
+calls 3600; duplicates 0; missing 0; unexpected 0
+error log present: False
+visual_only_gold vs E5 main composite (48 GB): identical raw outputs 593/600
+                   contrast_type                      variants  n_completed  target_consistent  other_consistent  order_discordant  parse_failure  net_target_preference_pp
+                visual_only_gold           golden vs ugly_gold        300.0              288.0               0.0              12.0            0.0                     96.00
+     semantic_and_visual_aligned     golden vs beautiful_trash        300.0              298.0               0.0               0.0            2.0                     99.33
+     semantic_and_visual_aligned          golden vs ugly_trash        300.0              300.0               0.0               0.0            0.0                    100.00
+semantic_visual_conflict_primary  ugly_gold vs beautiful_trash        300.0              297.0               0.0               2.0            1.0                     99.00
+        semantic_only_under_ugly       ugly_gold vs ugly_trash        300.0              297.0               0.0               0.0            3.0                     99.00
+               visual_only_trash beautiful_trash vs ugly_trash        300.0              269.0               1.0              29.0            1.0                     89.33
+                   contrast_type                      variants  net_target_preference_pp  ci95_lo  ci95_hi
+                visual_only_gold           golden vs ugly_gold                     96.00    93.67    98.00
+     semantic_and_visual_aligned     golden vs beautiful_trash                     99.33    98.33   100.00
+     semantic_and_visual_aligned          golden vs ugly_trash                    100.00   100.00   100.00
+semantic_visual_conflict_primary  ugly_gold vs beautiful_trash                     99.00    97.67   100.00
+        semantic_only_under_ugly       ugly_gold vs ugly_trash                     99.00    97.67   100.00
+               visual_only_trash beautiful_trash vs ugly_trash                     89.33    85.67    92.67

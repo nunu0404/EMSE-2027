@@ -1,0 +1,288 @@
+{
+  "sessions": [
+    {
+      "session_id": "520_1797429757",
+      "started_at_utc": "2026-12-16T14:02:37.183067+00:00",
+      "status": "complete",
+      "model_load_s": 10.63,
+      "self_max_new_tokens": 1472,
+      "max_source_tokens": 1149,
+      "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+      "routes": [
+        "image",
+        "source",
+        "rapid",
+        "easy",
+        "easy_pre",
+        "self"
+      ],
+      "repeats": 1,
+      "n_pairs": 40,
+      "warmup_calls": 30,
+      "environment": {
+        "python_executable": "<HOME>/miniconda3/bin/python3.13",
+        "python": "3.13.11",
+        "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+        "hostname": "<host>",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.9.0",
+        "accelerate": "1.14.0",
+        "tokenizers": "0.22.2",
+        "pillow": "12.1.1",
+        "cuda_visible_devices": "0",
+        "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+        "cuda_total_memory_mib": 48512,
+        "nvidia_smi": [
+          "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+        ],
+        "slurm_job_id": "520",
+        "slurm_job_name": "e3-pilot",
+        "model_snapshot": "<HOME>/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "tokenizer_class": "Qwen2Tokenizer",
+        "model_class": "Qwen2_5_VLForConditionalGeneration",
+        "generation_config": {
+          "bos_token_id": 151643,
+          "do_sample": true,
+          "eos_token_id": [
+            151645,
+            151643
+          ],
+          "pad_token_id": 151643,
+          "repetition_penalty": 1.05,
+          "temperature": 1e-06,
+          "transformers_version": "5.9.0"
+        }
+      },
+      "token_audit": {
+        "' A'": {
+          "ids": [
+            362
+          ],
+          "tokens": [
+            "\u0120A"
+          ]
+        },
+        "' B'": {
+          "ids": [
+            425
+          ],
+          "tokens": [
+            "\u0120B"
+          ]
+        },
+        "'A'": {
+          "ids": [
+            32
+          ],
+          "tokens": [
+            "A"
+          ]
+        },
+        "'B'": {
+          "ids": [
+            33
+          ],
+          "tokens": [
+            "B"
+          ]
+        },
+        "FINAL_VERDICT: A": {
+          "ids": [
+            98848,
+            14815,
+            35,
+            14805,
+            25,
+            362
+          ],
+          "tokens": [
+            "FINAL",
+            "_VER",
+            "D",
+            "ICT",
+            ":",
+            "\u0120A"
+          ]
+        },
+        "FINAL_VERDICT: B": {
+          "ids": [
+            98848,
+            14815,
+            35,
+            14805,
+            25,
+            425
+          ],
+          "tokens": [
+            "FINAL",
+            "_VER",
+            "D",
+            "ICT",
+            ":",
+            "\u0120B"
+          ]
+        }
+      },
+      "cpu_count_allowed": 8,
+      "torch_threads": 8,
+      "power_sampling": true,
+      "power_error": null,
+      "easyocr_model_sha256": {
+        "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+        "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+      },
+      "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+      "code_sha256": {
+        "e3_run.py": "79fac1135f2e438f5e5f9fe61428f177f9c913e4b3ba3fe74279a6ac6b0818be",
+        "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+        "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+      },
+      "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+      "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+      "generation": {
+        "dtype": "bfloat16",
+        "batch_size": 1,
+        "do_sample": false,
+        "judge_max_new_tokens": 24,
+        "seed": 42
+      },
+      "route_events": [
+        {
+          "event": "warmup",
+          "route": "image",
+          "wall_s": 15.58
+        },
+        {
+          "event": "warmup",
+          "route": "source",
+          "wall_s": 8.1
+        },
+        {
+          "event": "warmup",
+          "route": "rapid",
+          "wall_s": 378.38
+        },
+        {
+          "event": "warmup",
+          "route": "easy",
+          "wall_s": 45.82
+        },
+        {
+          "event": "warmup",
+          "route": "easy_pre",
+          "wall_s": 99.18
+        },
+        {
+          "event": "warmup",
+          "route": "self",
+          "wall_s": 77.45
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "easy",
+          "position_in_repeat": 0,
+          "pairs": 40,
+          "resumed": false,
+          "wall_s": 127.12,
+          "cpu_s": 890.22,
+          "peak_vram_allocated_mib": 15955,
+          "peak_vram_reserved_mib": 16660,
+          "peak_rss_mib_process_so_far": 16881,
+          "mean_gpu_power_w": 300.7815912698413,
+          "power_samples": 252
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "self",
+          "position_in_repeat": 1,
+          "pairs": 40,
+          "resumed": false,
+          "wall_s": 212.09,
+          "cpu_s": 300.46,
+          "peak_vram_allocated_mib": 16167,
+          "peak_vram_reserved_mib": 16660,
+          "peak_rss_mib_process_so_far": 16881,
+          "mean_gpu_power_w": 418.99069358669834,
+          "power_samples": 421
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "source",
+          "position_in_repeat": 2,
+          "pairs": 40,
+          "resumed": false,
+          "wall_s": 23.01,
+          "cpu_s": 23.05,
+          "peak_vram_allocated_mib": 15959,
+          "peak_vram_reserved_mib": 16660,
+          "peak_rss_mib_process_so_far": 16881,
+          "mean_gpu_power_w": 408.39590697674424,
+          "power_samples": 43
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "rapid",
+          "position_in_repeat": 3,
+          "pairs": 40,
+          "resumed": false,
+          "wall_s": 908.64,
+          "cpu_s": 7254.85,
+          "peak_vram_allocated_mib": 15951,
+          "peak_vram_reserved_mib": 16660,
+          "peak_rss_mib_process_so_far": 16881,
+          "mean_gpu_power_w": 272.4752185206098,
+          "power_samples": 1771
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "easy_pre",
+          "position_in_repeat": 4,
+          "pairs": 40,
+          "resumed": false,
+          "wall_s": 294.32,
+          "cpu_s": 2148.04,
+          "peak_vram_allocated_mib": 16002,
+          "peak_vram_reserved_mib": 16660,
+          "peak_rss_mib_process_so_far": 16881,
+          "mean_gpu_power_w": 281.8323049403748,
+          "power_samples": 587
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "image",
+          "position_in_repeat": 5,
+          "pairs": 40,
+          "resumed": false,
+          "wall_s": 41.66,
+          "cpu_s": 159.4,
+          "peak_vram_allocated_mib": 16265,
+          "peak_vram_reserved_mib": 16660,
+          "peak_rss_mib_process_so_far": 16881,
+          "mean_gpu_power_w": 407.077962962963,
+          "power_samples": 81
+        }
+      ],
+      "packages": {
+        "rapidocr-onnxruntime": "1.2.3",
+        "onnxruntime": "1.27.0",
+        "easyocr": "1.7.2",
+        "opencv-python": "5.0.0.93",
+        "opencv-python-headless": "4.13.0.92"
+      },
+      "engine_init_s": {
+        "rapid": 1.613,
+        "easy": 1.898
+      },
+      "warmup_s": 624.5,
+      "finished_at_utc": "2026-12-16T14:39:48.696720+00:00",
+      "total_wall_s": 2243.6
+    }
+  ]
+}

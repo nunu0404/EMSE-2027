@@ -1,0 +1,254 @@
+E7b analysis 2026-12-20T01:36:12.519717+00:00 models ['qwen', 'gemma4', 'internvl3_5', 'gemma', 'qwen3']
+== Qwen2.5-VL-7B (qwen)
+  raw_qwen: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['cc594898137f460bfe9f0759e9844b3ce807cfb5']; session status ['complete']
+  strict parse failures: 0 of 102000
+  lenient parse failures: 0 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 0
+== Gemma4-12B (gemma4)
+  raw_gemma4: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7']; session status ['complete']
+  strict parse failures: 609 of 102000
+  lenient parse failures: 43 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 43
+== InternVL3.5-8B (internvl3_5)
+  raw_internvl3_5: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['741a7d03020411e666c6109218ab71e08151ef86']; session status ['complete']
+  strict parse failures: 13 of 102000
+  lenient parse failures: 13 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 13
+== Gemma-3-12B (gemma)
+  raw_gemma: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb']; revisions ['96b6f1eccf38110c56df3a15bffe176da04bfd80']; session status ['complete']
+  strict parse failures: 0 of 102000
+  lenient parse failures: 0 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 0
+== Qwen3-VL-8B (qwen3)
+  raw: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb']; revisions ['0c351dd01ed87e9c1b53cbc748cba10e6187ff3b']; session status ['complete']
+  strict parse failures: 0 of 102000
+  lenient parse failures: 0 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 0
+== replication checks
+  raw: 102000 calls, 17 conditions x 6,000, ids equal to the frozen call files; devices ['NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb']; revisions ['707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7']; session status ['complete']
+  strict parse failures: 589 of 102000
+  lenient parse failures: 45 of 102000
+  lenient verdict differs from effective verdict-token argmax: 0; missing margins: 45
+  Gemma4 48 GB vs 24 GB: identical raw output in 98304 of 102000 calls
+
+-- Qwen2.5-VL-7B strict: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  49.7      77.3  38.9  67.9
+friendly_light__fs20__wrap80__lnon  49.2      75.7  38.5  67.9
+friendly_light__fs24__wrap60__lnon  47.1      74.6  39.5  67.5
+friendly_light__fs24__wrap80__lnon  40.3      74.1  44.3  67.9
+gaussian_sigma_1                    47.0      76.4  40.5  68.3
+gaussian_sigma_2                    48.4      75.5  39.0  67.0
+gaussian_sigma_4                    56.4      72.1  31.7  64.2
+mono_light__fs20__wrap60__lnon      51.2      78.3  38.2  67.7
+mono_light__fs20__wrap80__lnon      50.6      76.5  37.8  68.3
+mono_light__fs24__wrap60__lnon      51.2      76.5  37.4  67.0
+mono_light__fs24__wrap80__lnon      40.9      74.0  43.9  67.3
+monokai_dark__fs20__wrap60__lnon    45.0      76.1  41.8  68.3
+monokai_dark__fs20__wrap80__lnon    46.7      75.7  40.3  67.8
+monokai_dark__fs24__wrap60__lnon    45.5      74.8  40.7  67.9
+monokai_dark__fs24__wrap80__lnon    36.4      74.2  47.2  68.5
+no_blank_lines                      51.1      75.3  36.9  67.7
+no_indent                           48.8      76.4  39.2  68.5
+
+-- Qwen2.5-VL-7B lenient: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  49.7      77.3  38.9  67.9
+friendly_light__fs20__wrap80__lnon  49.2      75.7  38.5  67.9
+friendly_light__fs24__wrap60__lnon  47.1      74.6  39.5  67.5
+friendly_light__fs24__wrap80__lnon  40.3      74.1  44.3  67.9
+gaussian_sigma_1                    47.0      76.4  40.5  68.3
+gaussian_sigma_2                    48.4      75.5  39.0  67.0
+gaussian_sigma_4                    56.4      72.1  31.7  64.2
+mono_light__fs20__wrap60__lnon      51.2      78.3  38.2  67.7
+mono_light__fs20__wrap80__lnon      50.6      76.5  37.8  68.3
+mono_light__fs24__wrap60__lnon      51.2      76.5  37.4  67.0
+mono_light__fs24__wrap80__lnon      40.9      74.0  43.9  67.3
+monokai_dark__fs20__wrap60__lnon    45.0      76.1  41.8  68.3
+monokai_dark__fs20__wrap80__lnon    46.7      75.7  40.3  67.8
+monokai_dark__fs24__wrap60__lnon    45.5      74.8  40.7  67.9
+monokai_dark__fs24__wrap80__lnon    36.4      74.2  47.2  68.5
+no_blank_lines                      51.1      75.3  36.9  67.7
+no_indent                           48.8      76.4  39.2  68.5
+
+-- Gemma4-12B strict: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  14.6      70.8  60.6  68.5
+friendly_light__fs20__wrap80__lnon  15.8      69.9  58.9  66.8
+friendly_light__fs24__wrap60__lnon  15.9      71.1  59.9  68.3
+friendly_light__fs24__wrap80__lnon  15.8      70.7  59.6  67.8
+gaussian_sigma_1                    16.0      70.6  59.3  67.6
+gaussian_sigma_2                    16.0      70.5  59.2  68.1
+gaussian_sigma_4                    18.9      69.6  56.5  66.2
+mono_light__fs20__wrap60__lnon      15.7      70.7  59.7  67.4
+mono_light__fs20__wrap80__lnon      15.3      70.8  60.0  68.5
+mono_light__fs24__wrap60__lnon      16.5      71.5  59.7  68.7
+mono_light__fs24__wrap80__lnon      15.0      69.9  59.4  67.7
+monokai_dark__fs20__wrap60__lnon    15.9      70.7  59.5  68.9
+monokai_dark__fs20__wrap80__lnon    15.8      70.2  59.2  67.9
+monokai_dark__fs24__wrap60__lnon    14.8      70.5  60.1  67.8
+monokai_dark__fs24__wrap80__lnon    16.9      70.8  58.9  67.7
+no_blank_lines                      16.2      69.6  58.3  67.3
+no_indent                           17.5      70.3  58.0  67.4
+
+-- Gemma4-12B lenient: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  13.7      70.8  61.1  68.5
+friendly_light__fs20__wrap80__lnon  14.9      69.8  59.4  66.8
+friendly_light__fs24__wrap60__lnon  15.7      71.2  60.1  68.3
+friendly_light__fs24__wrap80__lnon  15.4      70.6  59.8  67.8
+gaussian_sigma_1                    14.8      70.4  60.0  67.6
+gaussian_sigma_2                    14.8      70.4  60.0  68.1
+gaussian_sigma_4                    17.5      69.2  57.1  66.2
+mono_light__fs20__wrap60__lnon      15.1      70.8  60.1  67.4
+mono_light__fs20__wrap80__lnon      14.7      70.8  60.4  68.5
+mono_light__fs24__wrap60__lnon      16.3      71.4  59.8  68.7
+mono_light__fs24__wrap80__lnon      14.4      69.8  59.8  67.7
+monokai_dark__fs20__wrap60__lnon    14.8      70.5  60.2  68.9
+monokai_dark__fs20__wrap80__lnon    15.2      70.1  59.4  67.9
+monokai_dark__fs24__wrap60__lnon    14.6      70.5  60.2  67.8
+monokai_dark__fs24__wrap80__lnon    16.3      70.7  59.2  67.7
+no_blank_lines                      15.0      69.5  59.1  67.3
+no_indent                           16.9      70.2  58.4  67.4
+
+-- InternVL3.5-8B strict: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  40.0      72.5  43.4  66.5
+friendly_light__fs20__wrap80__lnon  31.6      71.3  48.7  67.4
+friendly_light__fs24__wrap60__lnon  42.1      73.8  42.6  67.6
+friendly_light__fs24__wrap80__lnon  32.7      70.8  47.6  66.4
+gaussian_sigma_1                    30.3      69.3  48.2  66.2
+gaussian_sigma_2                    32.0      68.4  46.5  65.0
+gaussian_sigma_4                    55.9      58.7  26.3  55.7
+mono_light__fs20__wrap60__lnon      41.5      71.3  41.6  66.7
+mono_light__fs20__wrap80__lnon      33.2      71.7  47.8  66.7
+mono_light__fs24__wrap60__lnon      42.6      73.1  41.9  67.9
+mono_light__fs24__wrap80__lnon      34.4      71.5  46.8  67.8
+monokai_dark__fs20__wrap60__lnon    40.9      70.0  41.4  65.5
+monokai_dark__fs20__wrap80__lnon    31.3      69.8  47.9  65.7
+monokai_dark__fs24__wrap60__lnon    40.1      71.5  42.8  66.0
+monokai_dark__fs24__wrap80__lnon    31.1      69.7  48.0  65.5
+no_blank_lines                      36.4      68.8  43.7  65.8
+no_indent                           34.8      70.1  45.7  66.0
+
+-- InternVL3.5-8B lenient: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  40.0      72.5  43.4  66.5
+friendly_light__fs20__wrap80__lnon  31.6      71.3  48.7  67.4
+friendly_light__fs24__wrap60__lnon  42.1      73.8  42.6  67.6
+friendly_light__fs24__wrap80__lnon  32.7      70.8  47.6  66.4
+gaussian_sigma_1                    30.3      69.3  48.2  66.2
+gaussian_sigma_2                    32.0      68.4  46.5  65.0
+gaussian_sigma_4                    55.9      58.7  26.3  55.7
+mono_light__fs20__wrap60__lnon      41.5      71.3  41.6  66.7
+mono_light__fs20__wrap80__lnon      33.2      71.7  47.8  66.7
+mono_light__fs24__wrap60__lnon      42.6      73.1  41.9  67.9
+mono_light__fs24__wrap80__lnon      34.4      71.5  46.8  67.8
+monokai_dark__fs20__wrap60__lnon    40.9      70.0  41.4  65.5
+monokai_dark__fs20__wrap80__lnon    31.3      69.8  47.9  65.7
+monokai_dark__fs24__wrap60__lnon    40.1      71.5  42.8  66.0
+monokai_dark__fs24__wrap80__lnon    31.1      69.7  48.0  65.5
+no_blank_lines                      36.4      68.8  43.7  65.8
+no_indent                           34.8      70.1  45.7  66.0
+
+-- Gemma-3-12B strict: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  22.0      67.2  52.5  64.4
+friendly_light__fs20__wrap80__lnon  21.1      65.3  51.7  62.8
+friendly_light__fs24__wrap60__lnon  23.3      69.7  53.5  65.4
+friendly_light__fs24__wrap80__lnon  21.4      66.3  52.3  64.4
+gaussian_sigma_1                    22.7      67.6  52.3  64.3
+gaussian_sigma_2                    21.8      68.4  53.5  66.1
+gaussian_sigma_4                    32.1      66.6  45.3  63.6
+mono_light__fs20__wrap60__lnon      22.2      66.7  51.9  64.7
+mono_light__fs20__wrap80__lnon      21.1      66.1  52.3  63.4
+mono_light__fs24__wrap60__lnon      21.9      66.0  51.7  63.7
+mono_light__fs24__wrap80__lnon      21.1      67.8  53.6  64.3
+monokai_dark__fs20__wrap60__lnon    23.6      67.3  51.6  65.1
+monokai_dark__fs20__wrap80__lnon    20.8      65.5  51.9  63.4
+monokai_dark__fs24__wrap60__lnon    23.4      67.9  52.2  65.1
+monokai_dark__fs24__wrap80__lnon    23.3      66.7  51.4  64.2
+no_blank_lines                      22.3      66.6  51.9  63.9
+no_indent                           23.5      66.6  51.1  63.8
+
+-- Gemma-3-12B lenient: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  22.0      67.2  52.5  64.4
+friendly_light__fs20__wrap80__lnon  21.1      65.3  51.7  62.8
+friendly_light__fs24__wrap60__lnon  23.3      69.7  53.5  65.4
+friendly_light__fs24__wrap80__lnon  21.4      66.3  52.3  64.4
+gaussian_sigma_1                    22.7      67.6  52.3  64.3
+gaussian_sigma_2                    21.8      68.4  53.5  66.1
+gaussian_sigma_4                    32.1      66.6  45.3  63.6
+mono_light__fs20__wrap60__lnon      22.2      66.7  51.9  64.7
+mono_light__fs20__wrap80__lnon      21.1      66.1  52.3  63.4
+mono_light__fs24__wrap60__lnon      21.9      66.0  51.7  63.7
+mono_light__fs24__wrap80__lnon      21.1      67.8  53.6  64.3
+monokai_dark__fs20__wrap60__lnon    23.6      67.3  51.6  65.1
+monokai_dark__fs20__wrap80__lnon    20.8      65.5  51.9  63.4
+monokai_dark__fs24__wrap60__lnon    23.4      67.9  52.2  65.1
+monokai_dark__fs24__wrap80__lnon    23.3      66.7  51.4  64.2
+no_blank_lines                      22.3      66.6  51.9  63.9
+no_indent                           23.5      66.6  51.1  63.8
+
+-- Qwen3-VL-8B strict: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  34.6      66.9  43.5  63.1
+friendly_light__fs20__wrap80__lnon  29.9      65.1  45.5  61.9
+friendly_light__fs24__wrap60__lnon  31.9      64.8  43.9  62.1
+friendly_light__fs24__wrap80__lnon  26.3      64.8  47.7  62.3
+gaussian_sigma_1                    27.3      62.9  45.7  60.6
+gaussian_sigma_2                    29.8      64.0  44.8  61.2
+gaussian_sigma_4                    37.7      64.9  40.4  63.1
+mono_light__fs20__wrap60__lnon      32.8      65.7  44.0  62.0
+mono_light__fs20__wrap80__lnon      29.8      64.7  45.4  61.7
+mono_light__fs24__wrap60__lnon      33.9      64.2  42.4  61.2
+mono_light__fs24__wrap80__lnon      28.0      65.6  47.2  63.5
+monokai_dark__fs20__wrap60__lnon    32.5      65.0  43.8  62.1
+monokai_dark__fs20__wrap80__lnon    28.0      63.9  46.0  61.5
+monokai_dark__fs24__wrap60__lnon    30.1      65.4  45.7  62.7
+monokai_dark__fs24__wrap80__lnon    26.0      64.0  47.3  61.7
+no_blank_lines                      32.6      64.4  43.5  61.3
+no_indent                           30.2      64.1  44.8  61.4
+
+-- Qwen3-VL-8B lenient: equal-weight language mean (%)
+                                       S  cond_acc     E     D
+condition                                                     
+friendly_light__fs20__wrap60__lnon  34.6      66.9  43.5  63.1
+friendly_light__fs20__wrap80__lnon  29.9      65.1  45.5  61.9
+friendly_light__fs24__wrap60__lnon  31.9      64.8  43.9  62.1
+friendly_light__fs24__wrap80__lnon  26.3      64.8  47.7  62.3
+gaussian_sigma_1                    27.3      62.9  45.7  60.6
+gaussian_sigma_2                    29.8      64.0  44.8  61.2
+gaussian_sigma_4                    37.7      64.9  40.4  63.1
+mono_light__fs20__wrap60__lnon      32.8      65.7  44.0  62.0
+mono_light__fs20__wrap80__lnon      29.8      64.7  45.4  61.7
+mono_light__fs24__wrap60__lnon      33.9      64.2  42.4  61.2
+mono_light__fs24__wrap80__lnon      28.0      65.6  47.2  63.5
+monokai_dark__fs20__wrap60__lnon    32.5      65.0  43.8  62.1
+monokai_dark__fs20__wrap80__lnon    28.0      63.9  46.0  61.5
+monokai_dark__fs24__wrap60__lnon    30.1      65.4  45.7  62.7
+monokai_dark__fs24__wrap80__lnon    26.0      64.0  47.3  61.7
+no_blank_lines                      32.6      64.4  43.5  61.3
+no_indent                           30.2      64.1  44.8  61.4
+
+-- replication: share of presentations with the same chosen snippet, pooled over languages
+                                                                            min    median       max
+                                                                      share_pct share_pct share_pct
+model         reference                                    parser_new                              
+Gemma4-12B    24 GB container run (20261217_main)          lenient         96.3     96.50      97.0
+                                                           strict          96.2     96.40      96.8
+              archived reduced grid + extensions (package) lenient         94.9     95.35      96.3
+                                                           strict          93.9     94.90      95.9
+Qwen2.5-VL-7B archived full grid (package)                 lenient         96.2     96.60      97.1
+                                                           strict          96.2     96.60      97.1
+E7B_ANALYZE_OK

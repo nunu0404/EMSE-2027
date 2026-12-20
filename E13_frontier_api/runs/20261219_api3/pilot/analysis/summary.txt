@@ -1,0 +1,47 @@
+design pairs: 20; reps 500; strict parser; equal-weight language mean
+
+== opus55 (Claude Opus 5.5)
+  base:E                       43.65 [11.59, 77.70]
+  base:K                       49.60 [13.33, 86.29]
+  base:S                       15.87 [0.00, 41.08]
+  dE_image_minus_source        34.13 [4.29, 70.30]
+  dS_image_minus_source        -69.84 [-96.30, -33.48]  holm p=0.0204
+  excess_flip_blur4            12.54 [0.00, 40.81]  holm p=1.0000
+  excess_flip_wrap60           5.13 [0.00, 26.67]  holm p=1.0000
+  flip_blur4                   12.54 [0.00, 40.81]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  5.13 [0.00, 26.67]
+  label_effect                 -5.56 [-16.67, 0.00]  holm p=1.0000
+  position_effect              5.56 [0.00, 16.67]  holm p=1.0000
+  source:E                     9.52 [0.00, 36.57]
+  source:S                     85.71 [57.14, 100.00]
+== haiku55 (Claude Haiku 5.5)
+  base:E                       4.76 [0.00, 23.49]
+  base:K                       nan
+  base:S                       85.71 [55.90, 100.00]
+  dE_image_minus_source        -50.00 [-86.67, -17.58]
+  dS_image_minus_source        75.40 [37.10, 100.00]  holm p=0.0204
+  excess_flip_blur4            nan  holm p=1.0000
+  excess_flip_wrap60           nan  holm p=1.0000
+  flip_blur4                   nan
+  flip_repeat                  nan
+  flip_wrap60                  nan
+  label_effect                 nan  holm p=1.0000
+  position_effect              nan  holm p=1.0000
+  source:E                     54.76 [19.52, 88.89]
+  source:S                     10.32 [0.00, 38.67]
+== sol62 (GPT-6.2 Sol)
+  base:E                       59.52 [21.52, 93.33]
+  base:K                       62.86 [21.47, 97.76]
+  base:S                       5.56 [0.00, 32.59]
+  dE_image_minus_source        9.52 [-22.22, 42.11]
+  dS_image_minus_source        -4.76 [-33.33, 22.22]  holm p=1.0000
+  excess_flip_blur4            10.32 [0.00, 25.00]  holm p=0.8980
+  excess_flip_wrap60           9.92 [0.00, 33.65]  holm p=1.0000
+  flip_blur4                   10.32 [0.00, 25.00]
+  flip_repeat                  0.00 [0.00, 0.00]
+  flip_wrap60                  9.92 [0.00, 33.65]
+  label_effect                 0.00 [0.00, 0.00]  holm p=1.0000
+  position_effect              5.56 [0.00, 32.59]  holm p=1.0000
+  source:E                     50.00 [16.67, 87.50]
+  source:S                     10.32 [0.00, 38.10]

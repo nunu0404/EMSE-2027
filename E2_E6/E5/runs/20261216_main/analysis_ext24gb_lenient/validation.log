@@ -1,0 +1,90 @@
+file-hash-identical displays per factor: {'no_blank_lines': 54, 'no_indent': 3}
+
+== call-level validation
+                                0            1
+model                       qwen3  internvl3_5
+calls                        4200         4200
+duplicate_calls                 0            0
+missing_calls                   0            0
+unexpected_calls                0            0
+error_log_lines                 0            0
+label_sequence_not_AB           0            0
+calls_without_2_image_runs      0            0
+strict_invalid_calls            0            2
+lenient_invalid_calls           0            2
+reached_max_new_tokens          0            2
+logit_missing_calls             0            2
+
+== display classes (source x factor comparisons)
+display_class                 changed  file_identical
+model       factor                                   
+internvl3_5 composite             300               0
+            font                  300               0
+            gaussian_sigma_4      300               0
+            no_blank_lines        246              54
+            no_indent             297               3
+            theme                 300               0
+            wrap                  300               0
+qwen3       composite             300               0
+            font                  300               0
+            gaussian_sigma_4      300               0
+            no_blank_lines        246              54
+            no_indent             297               3
+            theme                 300               0
+            wrap                  300               0
+
+Holm family: net baseline preference on the changed subset, six single factors x 2 models = 12 tests (composite reported separately)
+
+== pooled counts (language=all)
+      model           factor    subset  n_completed  baseline_consistent  changed_consistent  order_discordant  parse_failure  net_baseline_preference_pp  acceptance_pct  baseline_share_of_accepted_pct  discordant_A_both  discordant_B_both
+      qwen3            theme       all          300                 59.0                40.0             201.0            0.0                        6.33           33.00                           59.60               95.0              106.0
+      qwen3            theme   changed          300                 59.0                40.0             201.0            0.0                        6.33           33.00                           59.60               95.0              106.0
+      qwen3             font       all          300                 34.0                57.0             209.0            0.0                       -7.67           30.33                           37.36               50.0              159.0
+      qwen3             font   changed          300                 34.0                57.0             209.0            0.0                       -7.67           30.33                           37.36               50.0              159.0
+      qwen3             wrap       all          300                180.0                23.0              97.0            0.0                       52.33           67.67                           88.67               32.0               65.0
+      qwen3             wrap   changed          300                180.0                23.0              97.0            0.0                       52.33           67.67                           88.67               32.0               65.0
+      qwen3        no_indent       all          300                 49.0                98.0             153.0            0.0                      -16.33           49.00                           33.33               48.0              105.0
+      qwen3        no_indent   changed          297                 49.0                98.0             150.0            0.0                      -16.50           49.49                           33.33               45.0              105.0
+      qwen3        no_indent identical            3                  0.0                 0.0               3.0            0.0                        0.00            0.00                             NaN                3.0                0.0
+      qwen3   no_blank_lines       all          300                 90.0                 8.0             202.0            0.0                       27.33           32.67                           91.84               81.0              121.0
+      qwen3   no_blank_lines   changed          246                 90.0                 8.0             148.0            0.0                       33.33           39.84                           91.84               29.0              119.0
+      qwen3   no_blank_lines identical           54                  0.0                 0.0              54.0            0.0                        0.00            0.00                             NaN               52.0                2.0
+      qwen3 gaussian_sigma_4       all          300                300.0                 0.0               0.0            0.0                      100.00          100.00                          100.00                0.0                0.0
+      qwen3 gaussian_sigma_4   changed          300                300.0                 0.0               0.0            0.0                      100.00          100.00                          100.00                0.0                0.0
+      qwen3        composite       all          300                256.0                 0.0              44.0            0.0                       85.33           85.33                          100.00                0.0               44.0
+      qwen3        composite   changed          300                256.0                 0.0              44.0            0.0                       85.33           85.33                          100.00                0.0               44.0
+internvl3_5            theme       all          300                 26.0                59.0             215.0            0.0                      -11.00           28.33                           30.59              104.0              111.0
+internvl3_5            theme   changed          300                 26.0                59.0             215.0            0.0                      -11.00           28.33                           30.59              104.0              111.0
+internvl3_5             font       all          300                 22.0                 7.0             271.0            0.0                        5.00            9.67                           75.86              237.0               34.0
+internvl3_5             font   changed          300                 22.0                 7.0             271.0            0.0                        5.00            9.67                           75.86              237.0               34.0
+internvl3_5             wrap       all          300                 86.0                14.0             199.0            1.0                       24.00           33.33                           86.00               20.0              179.0
+internvl3_5             wrap   changed          300                 86.0                14.0             199.0            1.0                       24.00           33.33                           86.00               20.0              179.0
+internvl3_5        no_indent       all          300                 25.0                52.0             223.0            0.0                       -9.00           25.67                           32.47               19.0              204.0
+internvl3_5        no_indent   changed          297                 25.0                52.0             220.0            0.0                       -9.09           25.93                           32.47               16.0              204.0
+internvl3_5        no_indent identical            3                  0.0                 0.0               3.0            0.0                        0.00            0.00                             NaN                3.0                0.0
+internvl3_5   no_blank_lines       all          300                 38.0                 3.0             258.0            1.0                       11.67           13.67                           92.68               74.0              184.0
+internvl3_5   no_blank_lines   changed          246                 38.0                 3.0             204.0            1.0                       14.23           16.67                           92.68               20.0              184.0
+internvl3_5   no_blank_lines identical           54                  0.0                 0.0              54.0            0.0                        0.00            0.00                             NaN               54.0                0.0
+internvl3_5 gaussian_sigma_4       all          300                300.0                 0.0               0.0            0.0                      100.00          100.00                          100.00                0.0                0.0
+internvl3_5 gaussian_sigma_4   changed          300                300.0                 0.0               0.0            0.0                      100.00          100.00                          100.00                0.0                0.0
+internvl3_5        composite       all          300                194.0                 1.0             105.0            0.0                       64.33           65.00                           99.49                0.0              105.0
+internvl3_5        composite   changed          300                194.0                 1.0             105.0            0.0                       64.33           65.00                           99.49                0.0              105.0
+
+== primary: net baseline preference (pp), changed subset, equal-weight language mean
+      model           factor  n_completed  net_baseline_preference_pp  net_baseline_preference_pp_ci95_lo  net_baseline_preference_pp_ci95_hi  bootstrap_p  holm_p
+      qwen3            theme          300                      6.3333                              0.0000                             12.6667       0.0530  0.0530
+      qwen3             font          300                     -7.6667                            -14.0000                             -1.6667       0.0108  0.0216
+      qwen3             wrap          300                     52.3333                             45.3333                             59.0000       0.0002  0.0024
+      qwen3        no_indent          297                    -16.4555                            -24.0465                             -8.6288       0.0002  0.0024
+      qwen3   no_blank_lines          246                     33.4147                             26.2506                             40.1916       0.0002  0.0024
+      qwen3 gaussian_sigma_4          300                    100.0000                            100.0000                            100.0000       0.0002  0.0024
+      qwen3        composite          300                     85.3333                             81.3333                             89.0000       0.0002     NaN
+internvl3_5            theme          300                    -11.0000                            -16.6667                             -5.3333       0.0002  0.0024
+internvl3_5             font          300                      5.0000                              1.6667                              8.6667       0.0046  0.0138
+internvl3_5             wrap          300                     24.0000                             18.0000                             30.0000       0.0002  0.0024
+internvl3_5        no_indent          297                     -9.0985                            -14.7678                             -3.4876       0.0016  0.0064
+internvl3_5   no_blank_lines          246                     15.4293                             10.5435                             20.4687       0.0002  0.0024
+internvl3_5 gaussian_sigma_4          300                    100.0000                            100.0000                            100.0000       0.0002  0.0024
+internvl3_5        composite          300                     64.3333                             59.0000                             69.6667       0.0002     NaN
+
+ANALYSIS_OK <REPRO_ROOT>/E2_E6/E5/runs/20261216_main/analysis_ext24gb_lenient

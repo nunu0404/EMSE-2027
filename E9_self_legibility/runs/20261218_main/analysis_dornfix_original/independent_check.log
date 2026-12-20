@@ -1,0 +1,11 @@
+archive reference compared in 24 of 24 cells; label-free all-pairs cells 24
+totals ('Gemma4-12B', 0) accepted 2565 correct 1729
+totals ('Gemma4-12B', 1) accepted 2567 correct 1730
+totals ('Gemma4-12B', 2) accepted 2555 correct 1706
+totals ('Gemma4-12B', 4) accepted 2454 correct 1629
+totals ('InternVL3-8B', 0) accepted 1396 correct 667
+totals ('InternVL3-8B', 1) accepted 1480 correct 750
+totals ('InternVL3-8B', 2) accepted 1733 correct 901
+totals ('InternVL3-8B', 4) accepted 1860 correct 1075
+compared 4808 numbers; max abs deviation 2.22e-16
+E9_CHECK_OK

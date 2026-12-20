@@ -1,0 +1,9 @@
+model,sigma_px,language,n,accepted,correct,october_accepted,october_correct,match
+InternVL3-8B,0,java,938,598,286,598,286,True
+InternVL3-8B,1,java,938,625,314,625,314,True
+InternVL3-8B,2,java,938,688,368,688,368,True
+InternVL3-8B,4,java,938,585,321,585,321,True
+Gemma4-12B,0,java,938,820,589,820,589,True
+Gemma4-12B,1,java,938,820,585,820,585,True
+Gemma4-12B,2,java,938,826,598,826,598,True
+Gemma4-12B,4,java,938,767,544,767,544,True

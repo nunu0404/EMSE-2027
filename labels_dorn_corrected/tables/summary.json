@@ -1,0 +1,65 @@
+{
+ "snippets_rating_changed": 90,
+ "sets": {
+  "rq1_9000": {
+   "pairs": 9000,
+   "kept": 8809,
+   "excluded": 191,
+   "java_pairs": 3000,
+   "java_kept": 2809,
+   "java_kept_preference_changed": 482,
+   "java_kept_stratum_changed": 874,
+   "excluded_preference_would_change": 90,
+   "corrected_strata_kept_java": {
+    "easy": 1244,
+    "medium": 860,
+    "hard": 705
+   }
+  },
+  "rq2_3000": {
+   "pairs": 3000,
+   "kept": 2938,
+   "excluded": 62,
+   "java_pairs": 1000,
+   "java_kept": 938,
+   "java_kept_preference_changed": 158,
+   "java_kept_stratum_changed": 296,
+   "excluded_preference_would_change": 24,
+   "corrected_strata_kept_java": {
+    "easy": 414,
+    "medium": 280,
+    "hard": 244
+   }
+  },
+  "E2_900": {
+   "pairs": 900,
+   "kept": 883,
+   "excluded": 17,
+   "java_pairs": 300,
+   "java_kept": 283,
+   "java_kept_preference_changed": 50,
+   "java_kept_stratum_changed": 84,
+   "excluded_preference_would_change": 5,
+   "corrected_strata_kept_java": {
+    "easy": 134,
+    "medium": 81,
+    "hard": 68
+   }
+  },
+  "E3_900": {
+   "pairs": 900,
+   "kept": 883,
+   "excluded": 17,
+   "java_pairs": 300,
+   "java_kept": 283,
+   "java_kept_preference_changed": 50,
+   "java_kept_stratum_changed": 84,
+   "excluded_preference_would_change": 5,
+   "corrected_strata_kept_java": {
+    "easy": 134,
+    "medium": 81,
+    "hard": 68
+   }
+  }
+ }
+}

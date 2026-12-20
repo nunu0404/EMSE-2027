@@ -1,0 +1,676 @@
+model,language,group,rubric,n_contrasts,measure,value_pct,lo,hi,denominator
+Qwen2.5-VL-7B,java,order_disagreement_within_condition,reference,12,share_of_pairs,47.00833333333333,41.39575165132671,52.841249931174985,12000
+Qwen2.5-VL-7B,java,theme,not mentioned,12,fixed_order_flip,8.975,7.740500484532708,10.296333541211931,24000
+Qwen2.5-VL-7B,java,theme,not mentioned,12,accepted_in_both_but_different_snippet,0.8783404971033452,0.3758024298318812,1.5899878283346522,5351
+Qwen2.5-VL-7B,java,theme,not mentioned,12,accepted_under_exactly_one,16.8,14.611105441811503,19.08083145159961,12000
+Qwen2.5-VL-7B,java,font_size,not mentioned (scale),6,fixed_order_flip,11.091666666666667,9.555634958379802,12.78183398905246,12000
+Qwen2.5-VL-7B,java,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,1.2095200936402652,0.41363590293426994,2.4739631416174297,2563
+Qwen2.5-VL-7B,java,font_size,not mentioned (scale),6,accepted_under_exactly_one,20.55,17.81153226363132,23.494364774895466,6000
+Qwen2.5-VL-7B,java,wrap_width,"named (line breaks, density)",6,fixed_order_flip,13.925,11.862758362053414,16.114681191573936,12000
+Qwen2.5-VL-7B,java,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,2.7949034114262226,1.1504762009631775,5.034475933061625,2433
+Qwen2.5-VL-7B,java,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,24.883333333333333,21.510662878882023,28.442093921790455,6000
+Qwen2.5-VL-7B,java,theme_anchored,not mentioned,2,fixed_order_flip,9.35,7.552059131040892,11.318995423285179,4000
+Qwen2.5-VL-7B,java,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.35714285714285715,0.0,1.2926730694436936,840
+Qwen2.5-VL-7B,java,theme_anchored,not mentioned,2,accepted_under_exactly_one,18.1,14.637819949436395,21.9193605649506,2000
+Qwen2.5-VL-7B,java,font_size_anchored,not mentioned (scale),1,fixed_order_flip,12.85,10.271869267235378,15.695543364224514,2000
+Qwen2.5-VL-7B,java,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,2.3504273504273505,0.42191872085276483,5.4245283018867925,468
+Qwen2.5-VL-7B,java,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,22.3,17.813690069329166,27.01619164496093,1000
+Qwen2.5-VL-7B,java,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,13.25,10.512522584632942,16.32236959033147,2000
+Qwen2.5-VL-7B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,3.6855036855036856,0.7832388218015666,7.823960880195599,407
+Qwen2.5-VL-7B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,23.3,18.70076771653543,28.408358766451475,1000
+Qwen2.5-VL-7B,java,no_indent,named (indentation),1,fixed_order_flip,10.8,8.374628344895935,13.410963614657948,2000
+Qwen2.5-VL-7B,java,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,1.2315270935960592,0.0,3.5177539680782743,406
+Qwen2.5-VL-7B,java,no_indent,named (indentation),1,accepted_under_exactly_one,20.6,16.139232425233704,25.494232539348683,1000
+Qwen2.5-VL-7B,java,no_blank_lines,named (spacing),1,fixed_order_flip,7.6,5.592659459724469,9.834472989827702,2000
+Qwen2.5-VL-7B,java,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,0.6944444444444444,0.0,2.6726355656658285,432
+Qwen2.5-VL-7B,java,no_blank_lines,named (spacing),1,accepted_under_exactly_one,14.4,10.553693086913828,18.502513685879116,1000
+Qwen2.5-VL-7B,java,gaussian_sigma_1,legibility,1,fixed_order_flip,8.95,6.666666666666667,11.538561076604555,2000
+Qwen2.5-VL-7B,java,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.9195402298850575,0.0,3.1415197190776185,435
+Qwen2.5-VL-7B,java,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,17.1,12.734674511292464,21.921950796950796,1000
+Qwen2.5-VL-7B,java,gaussian_sigma_2,legibility,1,fixed_order_flip,9.8,7.549879117959617,12.294204711090316,2000
+Qwen2.5-VL-7B,java,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,0.6993006993006993,0.0,2.5582886106141896,429
+Qwen2.5-VL-7B,java,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,18.8,14.44805940119437,23.3808165800768,1000
+Qwen2.5-VL-7B,java,gaussian_sigma_4,legibility,1,fixed_order_flip,25.25,21.34344528710726,29.358435597044913,2000
+Qwen2.5-VL-7B,java,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,19.40928270042194,9.688302265877887,31.795454545454533,237
+Qwen2.5-VL-7B,java,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,40.5,34.61538461538461,46.44670260811993,1000
+Qwen2.5-VL-7B,python,order_disagreement_within_condition,reference,12,share_of_pairs,51.8,44.26495329989043,59.742928136506826,12000
+Qwen2.5-VL-7B,python,theme,not mentioned,12,fixed_order_flip,8.933333333333334,7.681083112815687,10.283936387068215,24000
+Qwen2.5-VL-7B,python,theme,not mentioned,12,accepted_in_both_but_different_snippet,0.3162555344718533,0.018422737479523034,0.8894059674558641,4743
+Qwen2.5-VL-7B,python,theme,not mentioned,12,accepted_under_exactly_one,17.35,14.98455200823893,19.80931413289008,12000
+Qwen2.5-VL-7B,python,font_size,not mentioned (scale),6,fixed_order_flip,10.35,8.950274237414895,11.760612386917188,12000
+Qwen2.5-VL-7B,python,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,0.4366812227074236,0.0,1.1459535396291665,2290
+Qwen2.5-VL-7B,python,font_size,not mentioned (scale),6,accepted_under_exactly_one,20.066666666666666,17.445029317697227,22.681824638445296,6000
+Qwen2.5-VL-7B,python,wrap_width,"named (line breaks, density)",6,fixed_order_flip,11.666666666666666,9.811662799698775,13.652691880038144,12000
+Qwen2.5-VL-7B,python,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,0.6772009029345373,0.10120946305156832,1.5787073672157832,2215
+Qwen2.5-VL-7B,python,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,22.566666666666666,19.13570198105082,26.251940734687164,6000
+Qwen2.5-VL-7B,python,theme_anchored,not mentioned,2,fixed_order_flip,9.25,7.1942086690288125,11.552120627610067,4000
+Qwen2.5-VL-7B,python,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.4048582995951417,0.0,1.8159134971046618,741
+Qwen2.5-VL-7B,python,theme_anchored,not mentioned,2,accepted_under_exactly_one,17.8,13.99216730426112,21.964671947356596,2000
+Qwen2.5-VL-7B,python,font_size_anchored,not mentioned (scale),1,fixed_order_flip,11.2,8.740840997084494,13.853044541865478,2000
+Qwen2.5-VL-7B,python,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,0.24509803921568626,0.0,1.4563106796116505,408
+Qwen2.5-VL-7B,python,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,22.0,17.190693789308177,27.110228401191662,1000
+Qwen2.5-VL-7B,python,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,11.25,8.484678243105211,14.431562803692907,2000
+Qwen2.5-VL-7B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,1.0695187165775402,0.0,3.5191609247470765,374
+Qwen2.5-VL-7B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,21.3,16.200422426885403,27.133520610325863,1000
+Qwen2.5-VL-7B,python,no_indent,named (indentation),1,fixed_order_flip,9.4,7.24561411376397,11.816450639204545,2000
+Qwen2.5-VL-7B,python,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,0.546448087431694,0.0,2.292263610315186,366
+Qwen2.5-VL-7B,python,no_indent,named (indentation),1,accepted_under_exactly_one,18.4,14.18359843937575,23.11515937019969,1000
+Qwen2.5-VL-7B,python,no_blank_lines,named (spacing),1,fixed_order_flip,10.95,8.361774744027302,13.776219778209347,2000
+Qwen2.5-VL-7B,python,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,1.1594202898550725,0.0,3.819499734607218,345
+Qwen2.5-VL-7B,python,no_blank_lines,named (spacing),1,accepted_under_exactly_one,20.7,15.779273910695785,25.99257891375213,1000
+Qwen2.5-VL-7B,python,gaussian_sigma_1,legibility,1,fixed_order_flip,8.15,6.0790169368147895,10.468934471971778,2000
+Qwen2.5-VL-7B,python,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.5194805194805194,0.0,2.515723270440252,385
+Qwen2.5-VL-7B,python,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,15.7,11.764573872637026,20.064472033742486,1000
+Qwen2.5-VL-7B,python,gaussian_sigma_2,legibility,1,fixed_order_flip,10.5,8.133145275834455,13.089283299336213,2000
+Qwen2.5-VL-7B,python,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,1.0899182561307903,0.0,3.599025130136937,367
+Qwen2.5-VL-7B,python,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,19.6,15.262470575686118,24.19187134181978,1000
+Qwen2.5-VL-7B,python,gaussian_sigma_4,legibility,1,fixed_order_flip,22.3,18.416297392554064,26.553769262434447,2000
+Qwen2.5-VL-7B,python,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,9.293680297397769,2.1857326938220343,20.886184324605512,269
+Qwen2.5-VL-7B,python,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,38.8,32.688588007736946,45.00983593296122,1000
+Qwen2.5-VL-7B,cuda,order_disagreement_within_condition,reference,12,share_of_pairs,39.516666666666666,32.12599560097362,47.728868624692964,12000
+Qwen2.5-VL-7B,cuda,theme,not mentioned,12,fixed_order_flip,8.483333333333333,7.230942040167972,9.837347674378222,24000
+Qwen2.5-VL-7B,cuda,theme,not mentioned,12,accepted_in_both_but_different_snippet,0.4292527821939587,0.15011593880670468,0.8188941300249364,6290
+Qwen2.5-VL-7B,cuda,theme,not mentioned,12,accepted_under_exactly_one,16.133333333333333,13.822456776543119,18.6390898481467,12000
+Qwen2.5-VL-7B,cuda,font_size,not mentioned (scale),6,fixed_order_flip,9.9,8.382929514257235,11.573610273738916,12000
+Qwen2.5-VL-7B,cuda,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,0.5844155844155844,0.16149870801033592,1.1951275909296684,3080
+Qwen2.5-VL-7B,cuda,font_size,not mentioned (scale),6,accepted_under_exactly_one,18.3,15.58392876815814,21.21754000192439,6000
+Qwen2.5-VL-7B,cuda,wrap_width,"named (line breaks, density)",6,fixed_order_flip,10.333333333333334,8.739783798154438,12.03082475406704,12000
+Qwen2.5-VL-7B,cuda,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,0.7876599934361668,0.2728938604458467,1.4972329684599166,3047
+Qwen2.5-VL-7B,cuda,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,19.4,16.32539198437595,22.640929452620778,6000
+Qwen2.5-VL-7B,cuda,theme_anchored,not mentioned,2,fixed_order_flip,9.0,6.999973488865324,11.324158547171889,4000
+Qwen2.5-VL-7B,cuda,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.20100502512562815,0.0,1.1696191698759089,995
+Qwen2.5-VL-7B,cuda,theme_anchored,not mentioned,2,accepted_under_exactly_one,17.4,13.599935760171308,21.739187106134107,2000
+Qwen2.5-VL-7B,cuda,font_size_anchored,not mentioned (scale),1,fixed_order_flip,10.35,7.664867871501619,13.436586850649352,2000
+Qwen2.5-VL-7B,cuda,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,0.8771929824561403,0.0,2.5044722719141324,570
+Qwen2.5-VL-7B,cuda,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,17.9,13.318771234290866,23.084394000489425,1000
+Qwen2.5-VL-7B,cuda,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,10.7,8.187113003095975,13.507906850860394,2000
+Qwen2.5-VL-7B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,0.9615384615384616,0.0,2.7243841719077566,520
+Qwen2.5-VL-7B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,20.0,15.321595855303721,25.22891452963921,1000
+Qwen2.5-VL-7B,cuda,no_indent,named (indentation),1,fixed_order_flip,11.05,8.41486090065257,13.960720812933502,2000
+Qwen2.5-VL-7B,cuda,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,1.3972055888223553,0.0,3.6608973426277425,501
+Qwen2.5-VL-7B,cuda,no_indent,named (indentation),1,accepted_under_exactly_one,20.5,15.627852680374238,25.633924899763542,1000
+Qwen2.5-VL-7B,cuda,no_blank_lines,named (spacing),1,fixed_order_flip,9.3,6.88475703713882,12.171052631578947,2000
+Qwen2.5-VL-7B,cuda,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,0.8048289738430584,0.0,2.603461747956002,497
+Qwen2.5-VL-7B,cuda,no_blank_lines,named (spacing),1,accepted_under_exactly_one,17.6,12.932790224032587,23.169688368860054,1000
+Qwen2.5-VL-7B,cuda,gaussian_sigma_1,legibility,1,fixed_order_flip,7.3,5.324052070130968,9.70724798766605,2000
+Qwen2.5-VL-7B,cuda,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.18518518518518517,0.0,1.1090573012939002,540
+Qwen2.5-VL-7B,cuda,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,14.2,10.370192307692308,18.8173624288425,1000
+Qwen2.5-VL-7B,cuda,gaussian_sigma_2,legibility,1,fixed_order_flip,10.25,7.765056518191418,13.041554507882422,2000
+Qwen2.5-VL-7B,cuda,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,1.0121457489878543,0.0,2.898550724637681,494
+Qwen2.5-VL-7B,cuda,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,19.3,14.589877601922968,24.552717796056818,1000
+Qwen2.5-VL-7B,cuda,gaussian_sigma_4,legibility,1,fixed_order_flip,22.95,18.908739655137634,27.435801059030428,2000
+Qwen2.5-VL-7B,cuda,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,10.109289617486338,4.637592788971368,17.61006289308176,366
+Qwen2.5-VL-7B,cuda,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,37.3,31.21146627604337,43.64005668398677,1000
+Qwen2.5-VL-7B,equal_weight_mean,theme,not mentioned,12,fixed_order_flip,8.79722222222222,8.076150487774795,9.560460070095854,
+Qwen2.5-VL-7B,equal_weight_mean,font_size,not mentioned (scale),6,fixed_order_flip,10.447222222222223,9.605014680534657,11.354415950907601,
+Qwen2.5-VL-7B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,fixed_order_flip,11.975000000000001,10.910473893542642,13.100308646962342,
+Qwen2.5-VL-7B,equal_weight_mean,theme_anchored,not mentioned,2,fixed_order_flip,9.200000000000001,8.075280612977302,10.454984395310346,
+Qwen2.5-VL-7B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,fixed_order_flip,11.466666666666665,9.958650080667114,13.074668180369468,
+Qwen2.5-VL-7B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,11.733333333333333,10.177230736001782,13.457340273237287,
+Qwen2.5-VL-7B,equal_weight_mean,no_indent,named (indentation),1,fixed_order_flip,10.416666666666668,9.01477788129949,11.961013274363598,
+Qwen2.5-VL-7B,equal_weight_mean,no_blank_lines,named (spacing),1,fixed_order_flip,9.283333333333331,7.897803558294633,10.798863878122772,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_1,legibility,1,fixed_order_flip,8.133333333333333,6.918597710530265,9.518418951082513,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_2,legibility,1,fixed_order_flip,10.183333333333334,8.802833712724526,11.689647190436574,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_4,legibility,1,fixed_order_flip,23.5,21.19321679392236,25.933821499364644,
+Qwen2.5-VL-7B,equal_weight_mean,theme,not mentioned,12,accepted_in_both_but_different_snippet,0.5412829379230523,0.3041612397118085,0.8488608423885314,
+Qwen2.5-VL-7B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,0.7435389669210912,0.37972694450512645,1.2422848273986762,
+Qwen2.5-VL-7B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,1.4199214359323091,0.7986590466409096,2.236064887725154,
+Qwen2.5-VL-7B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.32100206062120895,0.0,0.9304806902774561,
+Qwen2.5-VL-7B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.1575727906997255,0.3545987157612586,2.2924103656996926,
+Qwen2.5-VL-7B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,1.9055202878732291,0.7067121273609995,3.5272469621325624,
+Qwen2.5-VL-7B,equal_weight_mean,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,1.058393589950036,0.29714764734710825,2.2092633765326672,
+Qwen2.5-VL-7B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,0.8862312360475251,0.13411669814578633,2.0614865709557146,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.5414019781835874,0.0,1.5199836333956889,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,0.9337882348064479,0.2167696847735038,2.0450867782075344,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,12.93741753843535,8.169849167820017,18.67155596821334,
+Qwen2.5-VL-7B,equal_weight_mean,theme,not mentioned,12,accepted_under_exactly_one,16.761111111111113,15.426407237677008,18.12368757119461,
+Qwen2.5-VL-7B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_under_exactly_one,19.638888888888886,18.12170022739733,21.26567594451595,
+Qwen2.5-VL-7B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,22.28333333333333,20.381559615628802,24.26242716081054,
+Qwen2.5-VL-7B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_under_exactly_one,17.766666666666666,15.629845273657928,20.13909229795954,
+Qwen2.5-VL-7B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,20.733333333333334,18.050623578178516,23.563097673983957,
+Qwen2.5-VL-7B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,21.533333333333335,18.773867856581766,24.638613098362843,
+Qwen2.5-VL-7B,equal_weight_mean,no_indent,named (indentation),1,accepted_under_exactly_one,19.833333333333332,17.178352462113125,22.691121086665152,
+Qwen2.5-VL-7B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_under_exactly_one,17.566666666666663,14.90683370979621,20.366400017102045,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,15.666666666666664,13.357882794444462,18.284803229953756,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,19.233333333333334,16.61128590905607,22.030797167977635,
+Qwen2.5-VL-7B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,38.86666666666667,35.38653199201638,42.340832179442536,
+Gemma4-12B,java,order_disagreement_within_condition,reference,12,share_of_pairs,12.283333333333333,10.36686753410236,14.317366290270279,12000
+Gemma4-12B,java,theme,not mentioned,12,fixed_order_flip,10.032308144169848,8.477064694714352,11.640254960578712,23833
+Gemma4-12B,java,theme,not mentioned,12,accepted_in_both_but_different_snippet,2.453087325715484,1.70905955955798,3.3067531398502408,9539
+Gemma4-12B,java,theme,not mentioned,12,accepted_under_exactly_one,14.9,12.852328337860799,17.01518371013387,12000
+Gemma4-12B,java,font_size,not mentioned (scale),6,fixed_order_flip,7.906234246345152,6.576868521126738,9.307534809315019,11902
+Gemma4-12B,java,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,1.2040689225659125,0.6897978055628645,1.8393640129014095,4817
+Gemma4-12B,java,font_size,not mentioned (scale),6,accepted_under_exactly_one,13.316666666666666,11.27865286601912,15.477434330121401,6000
+Gemma4-12B,java,wrap_width,"named (line breaks, density)",6,fixed_order_flip,21.785924493399477,18.105619252328186,25.803885612442873,11893
+Gemma4-12B,java,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,14.963187527067994,11.132105359758613,19.460226139201836,4618
+Gemma4-12B,java,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,19.95,17.06626427264011,23.035522120599584,6000
+Gemma4-12B,java,theme_anchored,not mentioned,2,fixed_order_flip,9.095490047871,7.048181053160999,11.437680523933853,3969
+Gemma4-12B,java,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.2332506203473947,1.0410800538443266,3.835500804470376,1612
+Gemma4-12B,java,theme_anchored,not mentioned,2,accepted_under_exactly_one,13.35,10.441467126367103,16.43080066539592,2000
+Gemma4-12B,java,font_size_anchored,not mentioned (scale),1,fixed_order_flip,7.568113017154389,5.510568486603256,9.81630967059552,1982
+Gemma4-12B,java,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,0.9987515605493134,0.0,2.5362632265182286,801
+Gemma4-12B,java,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,12.9,9.393856143856143,16.73668686062097,1000
+Gemma4-12B,java,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,20.63894523326572,16.556600925455676,25.080420916801955,1972
+Gemma4-12B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,13.753213367609254,9.322846337098882,18.788052693361156,778
+Gemma4-12B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,19.2,15.097946725860153,23.64384538977769,1000
+Gemma4-12B,java,no_indent,named (indentation),1,fixed_order_flip,14.754926730672057,11.481748507909469,18.304987860330513,1979
+Gemma4-12B,java,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,6.709677419354839,3.7037037037037033,10.278113663845224,775
+Gemma4-12B,java,no_indent,named (indentation),1,accepted_under_exactly_one,18.5,14.379683891100301,22.959296328933927,1000
+Gemma4-12B,java,no_blank_lines,named (spacing),1,fixed_order_flip,8.660213958227203,6.1650644890034805,11.449376490772899,1963
+Gemma4-12B,java,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,2.8500619578686495,1.1334300596179891,5.066344993968637,807
+Gemma4-12B,java,no_blank_lines,named (spacing),1,accepted_under_exactly_one,12.7,9.127168904253745,16.73773987206823,1000
+Gemma4-12B,java,gaussian_sigma_1,legibility,1,fixed_order_flip,7.2727272727272725,5.210791075281781,9.60951820534109,1980
+Gemma4-12B,java,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.6165228113440198,0.0,1.779781949502491,811
+Gemma4-12B,java,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,12.1,8.783690113403607,15.66871887957679,1000
+Gemma4-12B,java,gaussian_sigma_2,legibility,1,fixed_order_flip,10.172064777327936,7.661487190463115,12.96969959269307,1976
+Gemma4-12B,java,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,2.6348808030112925,0.984009840098401,4.863703408878066,797
+Gemma4-12B,java,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,14.4,10.7382197103497,18.181818181818183,1000
+Gemma4-12B,java,gaussian_sigma_4,legibility,1,fixed_order_flip,24.21319796954315,19.91729767976471,28.65601097439308,1970
+Gemma4-12B,java,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,15.607734806629834,10.865894916805125,20.907972116937078,724
+Gemma4-12B,java,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,23.6,18.626169641353936,28.970208593813247,1000
+Gemma4-12B,python,order_disagreement_within_condition,reference,12,share_of_pairs,16.7,13.96348662078073,19.75745246367238,12000
+Gemma4-12B,python,theme,not mentioned,12,fixed_order_flip,13.066319240144574,10.938909205145563,15.310692160790563,23794
+Gemma4-12B,python,theme,not mentioned,12,accepted_in_both_but_different_snippet,3.0977512620468106,2.1357680755372606,4.22537733564712,8716
+Gemma4-12B,python,theme,not mentioned,12,accepted_under_exactly_one,19.566666666666666,16.571888541388418,22.733698538214963,12000
+Gemma4-12B,python,font_size,not mentioned (scale),6,fixed_order_flip,11.32345512712578,9.396175864764276,13.351614736064866,11878
+Gemma4-12B,python,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,2.288692499433492,1.4393373006806864,3.327959261688441,4413
+Gemma4-12B,python,font_size,not mentioned (scale),6,accepted_under_exactly_one,17.733333333333334,14.935685596300774,20.593991891285672,6000
+Gemma4-12B,python,wrap_width,"named (line breaks, density)",6,fixed_order_flip,23.69396697000337,19.555972710635984,28.1410229053401,11868
+Gemma4-12B,python,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,14.851957975167144,10.48861990522715,20.116058926721685,4188
+Gemma4-12B,python,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,25.233333333333334,21.41278466419964,29.223037653301947,6000
+Gemma4-12B,python,theme_anchored,not mentioned,2,fixed_order_flip,12.458850341858698,9.849196226254673,15.48258153800049,3949
+Gemma4-12B,python,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.6952315134761577,1.3103372985996085,4.635369431848492,1447
+Gemma4-12B,python,theme_anchored,not mentioned,2,accepted_under_exactly_one,18.9,15.00972361844266,23.221593121247892,2000
+Gemma4-12B,python,font_size_anchored,not mentioned (scale),1,fixed_order_flip,10.773899848254931,7.961345906343845,13.96417146475534,1977
+Gemma4-12B,python,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.5193370165745856,0.277373326964432,3.3900924737379787,724
+Gemma4-12B,python,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,17.4,13.05333054543282,22.100131578947366,1000
+Gemma4-12B,python,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,22.919857069933638,18.600876519482064,27.603213304768477,1959
+Gemma4-12B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,11.826347305389222,7.388500178622774,17.278478902046803,668
+Gemma4-12B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,29.1,23.20361380798274,35.13806326498791,1000
+Gemma4-12B,python,no_indent,named (indentation),1,fixed_order_flip,15.353535353535353,11.731272723169027,19.46347548343971,1980
+Gemma4-12B,python,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,5.6417489421720735,2.694610778443114,9.55024800835396,709
+Gemma4-12B,python,no_indent,named (indentation),1,accepted_under_exactly_one,20.9,15.96884128529698,26.467677533924405,1000
+Gemma4-12B,python,no_blank_lines,named (spacing),1,fixed_order_flip,14.576962283384301,11.314324752513365,18.222483272743865,1962
+Gemma4-12B,python,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,3.6879432624113475,1.4473684210526316,6.69296946856002,705
+Gemma4-12B,python,no_blank_lines,named (spacing),1,accepted_under_exactly_one,23.5,18.542691800165258,29.00475174313292,1000
+Gemma4-12B,python,gaussian_sigma_1,legibility,1,fixed_order_flip,11.914460285132384,9.00048483341621,15.305089398251015,1964
+Gemma4-12B,python,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.8207282913165266,0.4172461752433936,3.957882765978919,714
+Gemma4-12B,python,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,19.4,14.942448243665282,24.38834884994523,1000
+Gemma4-12B,python,gaussian_sigma_2,legibility,1,fixed_order_flip,13.652572592969944,10.437836345747213,17.364947613042933,1963
+Gemma4-12B,python,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,2.9166666666666665,1.0217864114751316,5.530716602562965,720
+Gemma4-12B,python,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,19.5,14.839389426398247,24.82209681298192,1000
+Gemma4-12B,python,gaussian_sigma_4,legibility,1,fixed_order_flip,23.05327868852459,18.162117542070373,28.33732250753988,1952
+Gemma4-12B,python,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,13.733905579399142,8.491878824904937,19.84499105545617,699
+Gemma4-12B,python,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,24.1,19.18750327071014,29.225128489834372,1000
+Gemma4-12B,cuda,order_disagreement_within_condition,reference,12,share_of_pairs,15.9,13.123270618211643,18.990032468327232,12000
+Gemma4-12B,cuda,theme,not mentioned,12,fixed_order_flip,12.3156836461126,10.14385188345676,14.708366589341496,23872
+Gemma4-12B,cuda,theme,not mentioned,12,accepted_in_both_but_different_snippet,3.051722203522944,2.116578931803395,4.217025920479989,8913
+Gemma4-12B,cuda,theme,not mentioned,12,accepted_under_exactly_one,18.433333333333334,15.356679191104593,21.860039645478654,12000
+Gemma4-12B,cuda,font_size,not mentioned (scale),6,fixed_order_flip,10.611013326628111,8.773529700898662,12.679614879150893,11931
+Gemma4-12B,cuda,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,2.173430915945886,1.3580242938260132,3.1951905226274917,4509
+Gemma4-12B,cuda,font_size,not mentioned (scale),6,accepted_under_exactly_one,16.683333333333334,14.083357029117376,19.580076784101173,6000
+Gemma4-12B,cuda,wrap_width,"named (line breaks, density)",6,fixed_order_flip,17.115529826327712,13.94749276277607,20.727225817329266,11919
+Gemma4-12B,cuda,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,7.206999769744416,4.682119100866162,10.496149702648195,4343
+Gemma4-12B,cuda,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,22.216666666666665,18.69270864288726,26.028316684051994,6000
+Gemma4-12B,cuda,theme_anchored,not mentioned,2,fixed_order_flip,11.166875784190715,8.518480725623583,14.164376888566451,3985
+Gemma4-12B,cuda,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.0598006644518274,0.8185819667917544,3.8015107742899144,1505
+Gemma4-12B,cuda,theme_anchored,not mentioned,2,accepted_under_exactly_one,17.2,13.408065485883208,21.544563642031406,2000
+Gemma4-12B,cuda,font_size_anchored,not mentioned (scale),1,fixed_order_flip,10.261569416498993,7.649971765913757,13.171052285197456,1988
+Gemma4-12B,cuda,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,2.1361815754339117,0.6578731240058094,4.177906959283424,749
+Gemma4-12B,cuda,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,16.5,12.5,21.030621828836278,1000
+Gemma4-12B,cuda,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,16.860171630489653,12.916166700097524,21.32981065495274,1981
+Gemma4-12B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,6.767955801104972,3.6198943384324243,10.771128589813724,724
+Gemma4-12B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,22.3,17.12456704601682,28.083024806943857,1000
+Gemma4-12B,cuda,no_indent,named (indentation),1,fixed_order_flip,14.859437751004016,11.27026713678362,18.780081687243417,1992
+Gemma4-12B,cuda,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,5.174825174825175,2.4146443729463307,8.759255180803757,715
+Gemma4-12B,cuda,no_indent,named (indentation),1,accepted_under_exactly_one,20.8,15.959492888064316,26.293995859213247,1000
+Gemma4-12B,cuda,no_blank_lines,named (spacing),1,fixed_order_flip,13.990941117262205,10.458186818449246,17.96200090011207,1987
+Gemma4-12B,cuda,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,3.8942976356050067,1.5978695073235687,6.997721240303694,719
+Gemma4-12B,cuda,no_blank_lines,named (spacing),1,accepted_under_exactly_one,21.2,16.109900734153655,26.97370107962213,1000
+Gemma4-12B,cuda,gaussian_sigma_1,legibility,1,fixed_order_flip,9.859154929577464,7.420282163463611,12.64606840815245,1988
+Gemma4-12B,cuda,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.5768725361366622,0.3475447435254426,3.4616495507060323,761
+Gemma4-12B,cuda,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,15.7,11.678727342576748,20.30624392614188,1000
+Gemma4-12B,cuda,gaussian_sigma_2,legibility,1,fixed_order_flip,11.41851106639839,8.588907041877833,14.61587084816856,1988
+Gemma4-12B,cuda,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,1.7473118279569892,0.41205968688845407,3.689064558629776,744
+Gemma4-12B,cuda,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,18.2,13.748696136828567,23.33341608738828,1000
+Gemma4-12B,cuda,gaussian_sigma_4,legibility,1,fixed_order_flip,22.30035158211954,17.688025683993423,27.385918180112178,1991
+Gemma4-12B,cuda,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,11.73913043478261,6.942287084132596,17.56756756756757,690
+Gemma4-12B,cuda,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,25.0,20.103092783505154,30.461538461538463,1000
+Gemma4-12B,equal_weight_mean,theme,not mentioned,12,fixed_order_flip,11.804770343475674,10.667574145017545,12.985511209521977,
+Gemma4-12B,equal_weight_mean,font_size,not mentioned (scale),6,fixed_order_flip,9.946900900033013,8.958271584034074,10.991883096644353,
+Gemma4-12B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,fixed_order_flip,20.86514042991019,18.721494791990747,23.122075128080727,
+Gemma4-12B,equal_weight_mean,theme_anchored,not mentioned,2,fixed_order_flip,10.90707205797347,9.477690325216455,12.466180468764756,
+Gemma4-12B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,fixed_order_flip,9.53452742730277,8.066330675977234,11.097899577603156,
+Gemma4-12B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,20.139657977896338,17.71904693214625,22.680235486484747,
+Gemma4-12B,equal_weight_mean,no_indent,named (indentation),1,fixed_order_flip,14.989299945070474,12.929561558822012,17.205427092136027,
+Gemma4-12B,equal_weight_mean,no_blank_lines,named (spacing),1,fixed_order_flip,12.409372452957902,10.573957145893472,14.396398005261357,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_1,legibility,1,fixed_order_flip,9.68211416247904,8.23258618140403,11.296818442707082,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_2,legibility,1,fixed_order_flip,11.747716145565423,10.04261331920862,13.529787864790643,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_4,legibility,1,fixed_order_flip,23.18894274672909,20.443571160285067,25.996083086702882,
+Gemma4-12B,equal_weight_mean,theme,not mentioned,12,accepted_in_both_but_different_snippet,2.867520263761746,2.3365819460722004,3.4649022780322634,
+Gemma4-12B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,1.8887307793150967,1.4418815663798135,2.3899928103232977,
+Gemma4-12B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,12.340715090659852,10.13760570206198,14.789865365304935,
+Gemma4-12B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.3294275994251263,1.5387914950021349,3.3000096869768702,
+Gemma4-12B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.5514233841859368,0.7343593086470006,2.5592659639875817,
+Gemma4-12B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,10.782505491367814,8.356045208737475,13.485416696276564,
+Gemma4-12B,equal_weight_mean,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,5.842083845450697,4.065969002501562,7.899404275278049,
+Gemma4-12B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,3.477434285295001,2.202281827102898,5.060051142310756,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.3380412129324026,0.6033369692018931,2.286241747369018,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,2.432953099211649,1.4111563228840014,3.664622065416947,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,13.693590273603862,10.71527570444309,16.909985738699042,
+Gemma4-12B,equal_weight_mean,theme,not mentioned,12,accepted_under_exactly_one,17.633333333333333,16.041834578824705,19.286951175455343,
+Gemma4-12B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_under_exactly_one,15.911111111111111,14.462130196350051,17.459631978989773,
+Gemma4-12B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,22.46666666666667,20.455318249839017,24.519222980207264,
+Gemma4-12B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_under_exactly_one,16.483333333333334,14.409431368840833,18.70741916066489,
+Gemma4-12B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,15.6,13.288620979122948,18.047794329482073,
+Gemma4-12B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,23.53333333333333,20.560611477104175,26.635094197000214,
+Gemma4-12B,equal_weight_mean,no_indent,named (indentation),1,accepted_under_exactly_one,20.066666666666666,17.363346715536444,23.039040712290607,
+Gemma4-12B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_under_exactly_one,19.133333333333333,16.439216204639578,22.048213919190648,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,15.733333333333333,13.407233783770739,18.24825379258717,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,17.366666666666664,14.790688509072517,20.022654234621715,
+Gemma4-12B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,24.23333333333333,21.377528530418978,27.311758772912025,
+InternVL3.5-8B,java,order_disagreement_within_condition,reference,12,share_of_pairs,34.075,29.344944014088696,38.99160654453091,12000
+InternVL3.5-8B,java,theme,not mentioned,12,fixed_order_flip,9.157219073024342,7.903884485404597,10.508202224247032,23992
+InternVL3.5-8B,java,theme,not mentioned,12,accepted_in_both_but_different_snippet,1.2286788089043077,0.6640170785316849,1.959941255549568,6918
+InternVL3.5-8B,java,theme,not mentioned,12,accepted_under_exactly_one,16.5,14.355146661259798,18.821024831764696,12000
+InternVL3.5-8B,java,font_size,not mentioned (scale),6,fixed_order_flip,8.877959319773257,7.510973460608559,10.339525833987858,11996
+InternVL3.5-8B,java,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,1.264367816091954,0.5348711687576958,2.3421807933660648,3480
+InternVL3.5-8B,java,font_size,not mentioned (scale),6,accepted_under_exactly_one,15.8,13.568139647272206,18.213898501497123,6000
+InternVL3.5-8B,java,wrap_width,"named (line breaks, density)",6,fixed_order_flip,21.49883294431477,18.596749019532787,24.702781439728067,11996
+InternVL3.5-8B,java,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,9.256801592568015,5.976588334279062,13.270159014907565,3014
+InternVL3.5-8B,java,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,31.333333333333332,27.34346608090569,35.75992199548478,6000
+InternVL3.5-8B,java,theme_anchored,not mentioned,2,fixed_order_flip,9.52976488244122,7.599322623786356,11.632457754114938,3998
+InternVL3.5-8B,java,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.975609756097561,0.19227099236641226,2.1739130434782608,1230
+InternVL3.5-8B,java,theme_anchored,not mentioned,2,accepted_under_exactly_one,17.65,14.115208650441103,21.543259018036068,2000
+InternVL3.5-8B,java,font_size_anchored,not mentioned (scale),1,fixed_order_flip,9.25925925925926,7.01565951338389,11.638517918178934,1998
+InternVL3.5-8B,java,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.932367149758454,0.4658204535605951,4.056234205087759,621
+InternVL3.5-8B,java,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,15.7,11.844794769943727,19.8466507294104,1000
+InternVL3.5-8B,java,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,22.061030515257627,18.440918218412712,25.922234526131394,1999
+InternVL3.5-8B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,8.488612836438923,4.400953545232274,13.709855837853265,483
+InternVL3.5-8B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,33.0,27.690549461347437,38.62858923008456,1000
+InternVL3.5-8B,java,no_indent,named (indentation),1,fixed_order_flip,14.614614614614615,11.569290661406091,18.228264329567526,1998
+InternVL3.5-8B,java,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,4.370629370629371,1.5558533747176095,8.362401013620525,572
+InternVL3.5-8B,java,no_indent,named (indentation),1,accepted_under_exactly_one,22.3,17.868323085159385,27.16709947062455,1000
+InternVL3.5-8B,java,no_blank_lines,named (spacing),1,fixed_order_flip,10.955477738869435,8.316906113412019,13.78679188122689,1999
+InternVL3.5-8B,java,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,2.003338898163606,0.46578450948956973,4.306392069339772,599
+InternVL3.5-8B,java,no_blank_lines,named (spacing),1,accepted_under_exactly_one,17.9,13.59987915407855,22.638368983957218,1000
+InternVL3.5-8B,java,gaussian_sigma_1,legibility,1,fixed_order_flip,9.004502251125563,6.787693050771006,11.435022679243337,1999
+InternVL3.5-8B,java,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.322061191626409,0.0,1.3740589176569344,621
+InternVL3.5-8B,java,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,17.0,12.922370085705861,21.40051975051975,1000
+InternVL3.5-8B,java,gaussian_sigma_2,legibility,1,fixed_order_flip,13.226452905811623,10.477472089314194,16.283728407514815,1996
+InternVL3.5-8B,java,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,2.2375215146299485,0.46152073732718896,5.025170736988352,581
+InternVL3.5-8B,java,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,21.8,17.22786492360841,26.81096412644611,1000
+InternVL3.5-8B,java,gaussian_sigma_4,legibility,1,fixed_order_flip,32.81563126252505,28.549095848969092,37.28532288105929,1996
+InternVL3.5-8B,java,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,22.337662337662337,14.325032334436724,31.46349593495935,385
+InternVL3.5-8B,java,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,44.4,38.7485731530737,50.16332097197404,1000
+InternVL3.5-8B,python,order_disagreement_within_condition,reference,12,share_of_pairs,43.708333333333336,36.945563605230106,50.89142321261259,12000
+InternVL3.5-8B,python,theme,not mentioned,12,fixed_order_flip,9.308333333333334,7.936045988560002,10.83833914879393,24000
+InternVL3.5-8B,python,theme,not mentioned,12,accepted_in_both_but_different_snippet,0.9438909281594127,0.34251157078690103,1.826022594087518,5721
+InternVL3.5-8B,python,theme,not mentioned,12,accepted_under_exactly_one,17.233333333333334,14.7773678671938,19.907997187934722,12000
+InternVL3.5-8B,python,font_size,not mentioned (scale),6,fixed_order_flip,8.758333333333333,7.373542646609799,10.247139428679915,12000
+InternVL3.5-8B,python,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,0.8301625735039778,0.2787429477567664,1.6457996631564622,2891
+InternVL3.5-8B,python,font_size,not mentioned (scale),6,accepted_under_exactly_one,16.216666666666665,13.761243669825596,18.824946412296914,6000
+InternVL3.5-8B,python,wrap_width,"named (line breaks, density)",6,fixed_order_flip,17.991666666666667,15.297571044546851,20.854548536461806,12000
+InternVL3.5-8B,python,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,4.775510204081633,2.196338292276542,8.366038169511942,2450
+InternVL3.5-8B,python,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,30.916666666666668,26.632133858813738,35.28099508231198,6000
+InternVL3.5-8B,python,theme_anchored,not mentioned,2,fixed_order_flip,9.35,7.2177430677430685,11.794361832681806,4000
+InternVL3.5-8B,python,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.8348794063079777,0.0,2.6018360744801696,1078
+InternVL3.5-8B,python,theme_anchored,not mentioned,2,accepted_under_exactly_one,17.0,13.160982220968334,21.45359356849916,2000
+InternVL3.5-8B,python,font_size_anchored,not mentioned (scale),1,fixed_order_flip,9.45,7.034186374247548,12.112130105769486,2000
+InternVL3.5-8B,python,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,0.7207207207207207,0.0,2.4351639214444076,555
+InternVL3.5-8B,python,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,16.7,12.47482817905353,21.25830599166858,1000
+InternVL3.5-8B,python,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,17.35,13.89407954569591,21.06092844166213,2000
+InternVL3.5-8B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,4.943820224719101,1.8220142446324947,9.111123766135156,445
+InternVL3.5-8B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,28.9,23.076923076923077,35.02694539459245,1000
+InternVL3.5-8B,python,no_indent,named (indentation),1,fixed_order_flip,9.7,7.217368892873151,12.566594574984647,2000
+InternVL3.5-8B,python,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,0.3824091778202677,0.0,1.6364381520119216,523
+InternVL3.5-8B,python,no_indent,named (indentation),1,accepted_under_exactly_one,18.2,13.64866147522075,23.356342203059892,1000
+InternVL3.5-8B,python,no_blank_lines,named (spacing),1,fixed_order_flip,14.85,11.770609973710878,18.18192074171316,2000
+InternVL3.5-8B,python,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,1.7391304347826086,0.0,4.5238364576599865,460
+InternVL3.5-8B,python,no_blank_lines,named (spacing),1,accepted_under_exactly_one,27.3,21.55804519692056,33.54702818627451,1000
+InternVL3.5-8B,python,gaussian_sigma_1,legibility,1,fixed_order_flip,8.6,6.424245677839102,11.073517055107338,2000
+InternVL3.5-8B,python,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.8880994671403197,0.0,2.533844986290638,563
+InternVL3.5-8B,python,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,15.8,11.672261687098482,20.45210179695702,1000
+InternVL3.5-8B,python,gaussian_sigma_2,legibility,1,fixed_order_flip,11.45,8.656483349752412,14.63817823025665,2000
+InternVL3.5-8B,python,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,2.6365348399246704,0.6437768240343348,5.704114775867637,531
+InternVL3.5-8B,python,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,19.9,15.137366846307746,25.302511932192235,1000
+InternVL3.5-8B,python,gaussian_sigma_4,legibility,1,fixed_order_flip,28.85,23.99594953496753,33.98941975936656,2000
+InternVL3.5-8B,python,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,19.305019305019304,8.294454155410774,33.99019646021145,259
+InternVL3.5-8B,python,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,45.9,39.195968147566646,52.94117647058824,1000
+InternVL3.5-8B,cuda,order_disagreement_within_condition,reference,12,share_of_pairs,32.75,26.728369346838633,39.53696635486333,12000
+InternVL3.5-8B,cuda,theme,not mentioned,12,fixed_order_flip,8.575,7.224461531377136,10.032936633340995,24000
+InternVL3.5-8B,cuda,theme,not mentioned,12,accepted_in_both_but_different_snippet,0.8404538450763412,0.3660604628527142,1.5449128923292061,7139
+InternVL3.5-8B,cuda,theme,not mentioned,12,accepted_under_exactly_one,15.516666666666667,13.195929913517984,17.89914960182025,12000
+InternVL3.5-8B,cuda,font_size,not mentioned (scale),6,fixed_order_flip,8.933333333333334,7.404588229635924,10.598206320015487,12000
+InternVL3.5-8B,cuda,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,1.2071869736103313,0.5105093608156395,2.1853978482175034,3562
+InternVL3.5-8B,cuda,font_size,not mentioned (scale),6,accepted_under_exactly_one,15.766666666666667,13.27002275388546,18.33169357551295,6000
+InternVL3.5-8B,cuda,wrap_width,"named (line breaks, density)",6,fixed_order_flip,15.833333333333334,12.920791341868773,18.989792853388256,12000
+InternVL3.5-8B,cuda,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,5.1063829787234045,2.734357776675485,8.375588464759348,3290
+InternVL3.5-8B,cuda,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,24.833333333333332,20.983821182098193,28.70282133446627,6000
+InternVL3.5-8B,cuda,theme_anchored,not mentioned,2,fixed_order_flip,8.575,6.632586210584863,10.69029907508823,4000
+InternVL3.5-8B,cuda,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.7053291536050157,0.07423492534851109,1.8181818181818181,1276
+InternVL3.5-8B,cuda,theme_anchored,not mentioned,2,accepted_under_exactly_one,15.45,11.99773543718524,19.198820541023885,2000
+InternVL3.5-8B,cuda,font_size_anchored,not mentioned (scale),1,fixed_order_flip,8.2,5.782297192697616,11.019522590016052,2000
+InternVL3.5-8B,cuda,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.3761467889908257,0.1447125720452055,3.413048777902613,654
+InternVL3.5-8B,cuda,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,14.2,10.080610912212764,18.811931806677602,1000
+InternVL3.5-8B,cuda,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,16.95,13.33011158735091,21.092334935492033,2000
+InternVL3.5-8B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,6.871609403254973,2.8661606293879363,12.371341200649715,553
+InternVL3.5-8B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,25.5,20.4187396576513,30.79211021310899,1000
+InternVL3.5-8B,cuda,no_indent,named (indentation),1,fixed_order_flip,11.65,8.915770609318995,14.788149393916777,2000
+InternVL3.5-8B,cuda,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,1.6501650165016502,0.2958144796380091,3.826955074875208,606
+InternVL3.5-8B,cuda,no_indent,named (indentation),1,accepted_under_exactly_one,20.9,16.11936910227523,26.287692393073847,1000
+InternVL3.5-8B,cuda,no_blank_lines,named (spacing),1,fixed_order_flip,12.65,9.691820725133734,16.060307816609107,2000
+InternVL3.5-8B,cuda,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,3.1879194630872485,0.9310554297937739,6.433847506393861,596
+InternVL3.5-8B,cuda,no_blank_lines,named (spacing),1,accepted_under_exactly_one,20.3,15.539787703513056,25.43590449954086,1000
+InternVL3.5-8B,cuda,gaussian_sigma_1,legibility,1,fixed_order_flip,8.15,5.756034225820874,10.763529883940143,2000
+InternVL3.5-8B,cuda,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.0638297872340425,0.0,2.8944108987474415,658
+InternVL3.5-8B,cuda,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,14.1,10.05464480874317,18.48850618149807,1000
+InternVL3.5-8B,cuda,gaussian_sigma_2,legibility,1,fixed_order_flip,11.9,8.92386026324323,15.201680804382459,2000
+InternVL3.5-8B,cuda,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,3.761755485893417,1.5384615384615385,6.741667771946111,638
+InternVL3.5-8B,cuda,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,18.2,13.394406245665486,23.3739837398374,1000
+InternVL3.5-8B,cuda,gaussian_sigma_4,legibility,1,fixed_order_flip,28.75,23.900108256851706,33.85529302394171,2000
+InternVL3.5-8B,cuda,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,15.706806282722512,7.799334330080463,25.519287833827892,382
+InternVL3.5-8B,cuda,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,42.5,35.48717693836978,49.849755427419694,1000
+InternVL3.5-8B,equal_weight_mean,theme,not mentioned,12,fixed_order_flip,9.013517468785892,8.238275681066234,9.842769330468068,
+InternVL3.5-8B,equal_weight_mean,font_size,not mentioned (scale),6,fixed_order_flip,8.856541995479976,8.034871131426666,9.753569691884541,
+InternVL3.5-8B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,fixed_order_flip,18.441277648104926,16.816126296210573,20.171408679708097,
+InternVL3.5-8B,equal_weight_mean,theme_anchored,not mentioned,2,fixed_order_flip,9.151588294147073,7.965379742835248,10.40870848093715,
+InternVL3.5-8B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,fixed_order_flip,8.969753086419754,7.572421639291786,10.494690151618224,
+InternVL3.5-8B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,18.78701017175254,16.692566234149638,20.988104812758436,
+InternVL3.5-8B,equal_weight_mean,no_indent,named (indentation),1,fixed_order_flip,11.988204871538205,10.379251246620743,13.813586604423978,
+InternVL3.5-8B,equal_weight_mean,no_blank_lines,named (spacing),1,fixed_order_flip,12.818492579623145,11.15742016459082,14.654708578663925,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_1,legibility,1,fixed_order_flip,8.58483408370852,7.260323580616876,10.017171587755135,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_2,legibility,1,fixed_order_flip,12.192150968603874,10.515874978052423,14.014772191340114,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_4,legibility,1,fixed_order_flip,30.13854375417501,27.468460449731026,32.8986335316791,
+InternVL3.5-8B,equal_weight_mean,theme,not mentioned,12,accepted_in_both_but_different_snippet,1.004341194046687,0.6604992341468707,1.4362936668647002,
+InternVL3.5-8B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,1.1005724544020878,0.6926868561188694,1.6257104273585214,
+InternVL3.5-8B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,6.379564925124351,4.702846352847394,8.422564330799831,
+InternVL3.5-8B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,0.8386061053368516,0.33414152192850277,1.586716748130569,
+InternVL3.5-8B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.3430782198233335,0.5574594301491501,2.4068351530491676,
+InternVL3.5-8B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,6.768014154804332,4.461031287246135,9.58242289356914,
+InternVL3.5-8B,equal_weight_mean,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,2.134401188317096,0.9865891699403369,3.6604182623066475,
+InternVL3.5-8B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,2.310129598677821,1.1516042993651867,3.8388814546592362,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,0.7579968153335903,0.1773074190121293,1.575817172677986,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,2.8786039468160123,1.5825477956702698,4.5220791515330605,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,19.11649597513472,13.644004076064887,25.43661546836724,
+InternVL3.5-8B,equal_weight_mean,theme,not mentioned,12,accepted_under_exactly_one,16.416666666666668,15.072198191313635,17.84007321202912,
+InternVL3.5-8B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_under_exactly_one,15.927777777777777,14.54494364262811,17.381685859699864,
+InternVL3.5-8B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,29.02777777777778,26.706601390773326,31.428512217950516,
+InternVL3.5-8B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_under_exactly_one,16.7,14.539117432963817,18.996544956651988,
+InternVL3.5-8B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,15.533333333333331,13.166388743219464,18.108075011472042,
+InternVL3.5-8B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,29.133333333333333,25.880430433128325,32.34902884744678,
+InternVL3.5-8B,equal_weight_mean,no_indent,named (indentation),1,accepted_under_exactly_one,20.466666666666665,17.80296896757089,23.391005703523515,
+InternVL3.5-8B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_under_exactly_one,21.833333333333336,18.90855475606695,24.936178973624255,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,15.633333333333333,13.227347207887233,18.17974825899804,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,19.966666666666665,17.19541760016306,22.91151378802856,
+InternVL3.5-8B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,44.26666666666667,40.572319078588194,48.14652253644612,
+Gemma-3-12B,java,order_disagreement_within_condition,reference,12,share_of_pairs,18.275,15.47117151947435,21.227255140221768,12000
+Gemma-3-12B,java,theme,not mentioned,12,fixed_order_flip,11.291666666666666,9.73152230997981,12.881679389312978,24000
+Gemma-3-12B,java,theme,not mentioned,12,accepted_in_both_but_different_snippet,2.104540775477525,1.4037159483553885,2.918857187244405,8743
+Gemma-3-12B,java,theme,not mentioned,12,accepted_under_exactly_one,17.733333333333334,15.343616591078943,20.16779060444245,12000
+Gemma-3-12B,java,font_size,not mentioned (scale),6,fixed_order_flip,11.341666666666667,9.69371109752891,13.066067374772594,12000
+Gemma-3-12B,java,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,2.3250512878960565,1.4718731560399525,3.3816513276208604,4387
+Gemma-3-12B,java,font_size,not mentioned (scale),6,accepted_under_exactly_one,17.216666666666665,14.859235645041014,19.686061609753065,6000
+Gemma-3-12B,java,wrap_width,"named (line breaks, density)",6,fixed_order_flip,20.241666666666667,17.19151307203918,23.438057966018714,12000
+Gemma-3-12B,java,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,9.474694171264092,6.652384604015952,12.75560956078542,4169
+Gemma-3-12B,java,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,24.483333333333334,21.0674300342767,27.977605460051752,6000
+Gemma-3-12B,java,theme_anchored,not mentioned,2,fixed_order_flip,11.825,9.457952436872292,14.435156893315886,4000
+Gemma-3-12B,java,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.1423635107118177,0.7845333553064129,4.00014306151645,1447
+Gemma-3-12B,java,theme_anchored,not mentioned,2,accepted_under_exactly_one,18.95,15.103040667049456,23.192574377622062,2000
+Gemma-3-12B,java,font_size_anchored,not mentioned (scale),1,fixed_order_flip,10.1,7.6765501379251715,12.816463407111309,2000
+Gemma-3-12B,java,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.9047619047619047,0.5376163671790432,3.8926594543129434,735
+Gemma-3-12B,java,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,15.8,11.935776048067206,19.978520591772472,1000
+Gemma-3-12B,java,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,20.25,16.683118232660455,24.087663013443002,2000
+Gemma-3-12B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,8.333333333333334,4.840940525587829,12.519358642559858,684
+Gemma-3-12B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,25.3,20.317250078839482,30.522194039315153,1000
+Gemma-3-12B,java,no_indent,named (indentation),1,fixed_order_flip,16.9,13.670309204602917,20.394193396151376,2000
+Gemma-3-12B,java,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,6.599713055954089,3.524210596339769,10.31530077630439,697
+Gemma-3-12B,java,no_indent,named (indentation),1,accepted_under_exactly_one,23.0,18.38309668408913,27.89590965908857,1000
+Gemma-3-12B,java,no_blank_lines,named (spacing),1,fixed_order_flip,10.4,7.873543741684945,13.080568720379146,2000
+Gemma-3-12B,java,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,2.0661157024793386,0.5673357609317163,4.26672703751617,726
+Gemma-3-12B,java,no_blank_lines,named (spacing),1,accepted_under_exactly_one,17.0,12.658162193392512,21.692630538471196,1000
+Gemma-3-12B,java,gaussian_sigma_1,legibility,1,fixed_order_flip,11.5,8.841735165029704,14.460823845667301,2000
+Gemma-3-12B,java,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,2.9085872576177287,1.0457272461223295,5.457227138643068,722
+Gemma-3-12B,java,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,18.0,13.849503716848751,22.587139763693703,1000
+Gemma-3-12B,java,gaussian_sigma_2,legibility,1,fixed_order_flip,21.9,17.752882312987822,26.370535413759416,2000
+Gemma-3-12B,java,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,10.164424514200299,5.898655803282546,15.362571487631776,669
+Gemma-3-12B,java,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,26.6,21.686746987951807,31.699814537405775,1000
+Gemma-3-12B,java,gaussian_sigma_4,legibility,1,fixed_order_flip,39.3,34.9189071934579,43.881650224936415,2000
+Gemma-3-12B,java,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,26.74897119341564,18.986885031971816,35.25379034931089,486
+Gemma-3-12B,java,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,44.4,38.553022794846385,50.28363520043951,1000
+Gemma-3-12B,python,order_disagreement_within_condition,reference,12,share_of_pairs,27.925,22.73384763741562,33.557486324926714,12000
+Gemma-3-12B,python,theme,not mentioned,12,fixed_order_flip,15.466666666666667,13.254522943806338,17.878181836576594,24000
+Gemma-3-12B,python,theme,not mentioned,12,accepted_in_both_but_different_snippet,3.9393095768374167,2.685186373320204,5.479914982165206,7184
+Gemma-3-12B,python,theme,not mentioned,12,accepted_under_exactly_one,24.416666666666668,20.9357372757423,28.12128641021758,12000
+Gemma-3-12B,python,font_size,not mentioned (scale),6,fixed_order_flip,15.108333333333333,12.950981416328553,17.461168157493915,12000
+Gemma-3-12B,python,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,3.8546866333887966,2.5191343075038586,5.5486053992716995,3606
+Gemma-3-12B,python,font_size,not mentioned (scale),6,accepted_under_exactly_one,23.95,20.51993896384557,27.7394630594906,6000
+Gemma-3-12B,python,wrap_width,"named (line breaks, density)",6,fixed_order_flip,24.558333333333334,20.6124856070561,28.84552347957412,12000
+Gemma-3-12B,python,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,13.901212658976634,9.376645033254087,19.615301800298816,3381
+Gemma-3-12B,python,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,31.45,26.812195740630845,36.28911639258875,6000
+Gemma-3-12B,python,theme_anchored,not mentioned,2,fixed_order_flip,16.6,12.980234006004421,20.551866095689473,4000
+Gemma-3-12B,python,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,4.697986577181208,2.261677812376838,8.177859007832899,1192
+Gemma-3-12B,python,theme_anchored,not mentioned,2,accepted_under_exactly_one,25.9,20.471688153856494,31.73194004960922,2000
+Gemma-3-12B,python,font_size_anchored,not mentioned (scale),1,fixed_order_flip,15.3,11.960580340728031,18.9434781434921,2000
+Gemma-3-12B,python,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,4.915254237288136,1.981855826172136,8.818149210903872,590
+Gemma-3-12B,python,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,23.8,18.703486802424102,29.38097133757961,1000
+Gemma-3-12B,python,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,25.35,19.77496644163739,31.44778137221766,2000
+Gemma-3-12B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,16.344463971880494,9.152223437215236,25.352112676056336,569
+Gemma-3-12B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,29.9,24.10418064937224,36.05579859212388,1000
+Gemma-3-12B,python,no_indent,named (indentation),1,fixed_order_flip,17.65,13.610969387755102,22.22788063388912,2000
+Gemma-3-12B,python,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,6.8728522336769755,3.260869565217391,11.718779727929984,582
+Gemma-3-12B,python,no_indent,named (indentation),1,accepted_under_exactly_one,25.5,20.037035526131756,31.495269333286302,1000
+Gemma-3-12B,python,no_blank_lines,named (spacing),1,fixed_order_flip,20.35,15.926555816337974,25.16714208892473,2000
+Gemma-3-12B,python,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,8.23327615780446,3.9668676941404217,14.100441626734348,583
+Gemma-3-12B,python,no_blank_lines,named (spacing),1,accepted_under_exactly_one,28.3,22.799421537841237,33.9459133065516,1000
+Gemma-3-12B,python,gaussian_sigma_1,legibility,1,fixed_order_flip,17.9,13.697219361483008,22.446029194172542,2000
+Gemma-3-12B,python,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,5.201342281879195,2.0304200691532404,9.538014444571822,596
+Gemma-3-12B,python,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,27.6,21.66306451823853,34.05530265748031,1000
+Gemma-3-12B,python,gaussian_sigma_2,legibility,1,fixed_order_flip,25.95,20.438318935690532,31.603011006475057,2000
+Gemma-3-12B,python,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,14.382402707275803,8.51063829787234,21.530820140882394,591
+Gemma-3-12B,python,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,30.7,24.586972628484688,37.295795714877464,1000
+Gemma-3-12B,python,gaussian_sigma_4,legibility,1,fixed_order_flip,45.9,40.02944506014251,51.94615638852166,2000
+Gemma-3-12B,python,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,38.14229249011858,27.533296325993543,49.487101446406406,506
+Gemma-3-12B,python,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,42.0,36.211888855969285,47.7700851571525,1000
+Gemma-3-12B,cuda,order_disagreement_within_condition,reference,12,share_of_pairs,20.516666666666666,17.018479695066226,24.495387583929812,12000
+Gemma-3-12B,cuda,theme,not mentioned,12,fixed_order_flip,14.708333333333334,12.186187075726414,17.511618102331283,24000
+Gemma-3-12B,cuda,theme,not mentioned,12,accepted_in_both_but_different_snippet,3.882552778451832,2.5816921268021216,5.570838059506151,8242
+Gemma-3-12B,cuda,theme,not mentioned,12,accepted_under_exactly_one,21.6,18.15497374058462,25.335719755197445,12000
+Gemma-3-12B,cuda,font_size,not mentioned (scale),6,fixed_order_flip,14.55,12.014697896644945,17.427433688410353,12000
+Gemma-3-12B,cuda,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,3.7551816630090222,2.401303043865469,5.547177428219122,4101
+Gemma-3-12B,cuda,font_size,not mentioned (scale),6,accepted_under_exactly_one,22.266666666666666,18.65943507722678,26.2918474807475,6000
+Gemma-3-12B,cuda,wrap_width,"named (line breaks, density)",6,fixed_order_flip,19.883333333333333,16.40439088071777,23.773886566952722,12000
+Gemma-3-12B,cuda,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,8.02017654476671,5.204859858574642,11.76850223478274,3965
+Gemma-3-12B,cuda,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,26.8,22.65000622570862,31.142245315071403,6000
+Gemma-3-12B,cuda,theme_anchored,not mentioned,2,fixed_order_flip,15.275,11.743227324088645,19.242137317757233,4000
+Gemma-3-12B,cuda,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,4.758572428271519,2.4818069457719782,7.762632344824125,1429
+Gemma-3-12B,cuda,theme_anchored,not mentioned,2,accepted_under_exactly_one,21.15,16.403335921446832,26.48681691839731,2000
+Gemma-3-12B,cuda,font_size_anchored,not mentioned (scale),1,fixed_order_flip,15.85,12.116793924466338,20.188360890248475,2000
+Gemma-3-12B,cuda,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,5.300859598853868,2.3002937643257573,9.491148671563474,698
+Gemma-3-12B,cuda,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,22.3,17.451766236005923,27.810929169840055,1000
+Gemma-3-12B,cuda,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,20.65,16.309955651247968,25.452264063340007,2000
+Gemma-3-12B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,7.680491551459293,3.903849658907463,12.750740370377493,651
+Gemma-3-12B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,29.7,23.434184645645093,36.28874112934382,1000
+Gemma-3-12B,cuda,no_indent,named (indentation),1,fixed_order_flip,16.9,13.340552946529947,20.94305654338549,2000
+Gemma-3-12B,cuda,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,5.232558139534884,2.4575878738592216,8.918322185948984,688
+Gemma-3-12B,cuda,no_indent,named (indentation),1,accepted_under_exactly_one,24.2,18.717532879502098,29.959919839679362,1000
+Gemma-3-12B,cuda,no_blank_lines,named (spacing),1,fixed_order_flip,17.4,13.493661906588128,21.937803079538067,2000
+Gemma-3-12B,cuda,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,5.942028985507246,2.623882808392678,10.40731118946001,690
+Gemma-3-12B,cuda,no_blank_lines,named (spacing),1,accepted_under_exactly_one,24.2,18.944939844461445,29.83429195063919,1000
+Gemma-3-12B,cuda,gaussian_sigma_1,legibility,1,fixed_order_flip,14.2,11.157787932691326,17.647137717748045,2000
+Gemma-3-12B,cuda,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,3.4782608695652173,1.3061794297803253,6.398955734040339,690
+Gemma-3-12B,cuda,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,21.0,16.102476780185757,26.52902225438928,1000
+Gemma-3-12B,cuda,gaussian_sigma_2,legibility,1,fixed_order_flip,20.7,16.405337567074042,25.630678946273004,2000
+Gemma-3-12B,cuda,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,9.077380952380953,4.913245510965311,14.384766854177359,672
+Gemma-3-12B,cuda,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,27.2,21.590760972604038,33.23442868095915,1000
+Gemma-3-12B,cuda,gaussian_sigma_4,legibility,1,fixed_order_flip,34.2,28.169644799572357,40.507289937454935,2000
+Gemma-3-12B,cuda,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,22.975206611570247,14.748159997347743,32.50422450430065,605
+Gemma-3-12B,cuda,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,34.6,28.936564359355394,40.84778918172526,1000
+Gemma-3-12B,equal_weight_mean,theme,not mentioned,12,fixed_order_flip,13.822222222222221,12.585332600707458,15.16718313409987,
+Gemma-3-12B,equal_weight_mean,font_size,not mentioned (scale),6,fixed_order_flip,13.666666666666663,12.433967087760967,15.018193532683602,
+Gemma-3-12B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,fixed_order_flip,21.56111111111111,19.50378835515681,23.735183484991104,
+Gemma-3-12B,equal_weight_mean,theme_anchored,not mentioned,2,fixed_order_flip,14.566666666666666,12.691306798033668,16.577880499082745,
+Gemma-3-12B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,fixed_order_flip,13.749999999999998,11.854606779650881,15.806899130652685,
+Gemma-3-12B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,22.083333333333332,19.447317943671447,24.97343703905716,
+Gemma-3-12B,equal_weight_mean,no_indent,named (indentation),1,fixed_order_flip,17.150000000000002,15.019839489655954,19.453815702451354,
+Gemma-3-12B,equal_weight_mean,no_blank_lines,named (spacing),1,fixed_order_flip,16.05,13.873530390790595,18.418564748160435,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_1,legibility,1,fixed_order_flip,14.533333333333331,12.528196685408876,16.63088889151885,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_2,legibility,1,fixed_order_flip,22.85,20.155894926140764,25.696511249841368,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_4,legibility,1,fixed_order_flip,39.800000000000004,36.68413454169284,43.09918010805663,
+Gemma-3-12B,equal_weight_mean,theme,not mentioned,12,accepted_in_both_but_different_snippet,3.308801043588925,2.631445892364567,4.097142058193586,
+Gemma-3-12B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,3.3116398614312916,2.5892146511122944,4.173006156846649,
+Gemma-3-12B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,10.465361125002477,8.379199930256082,12.948477197735889,
+Gemma-3-12B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,3.8663075053881815,2.5892554654634714,5.453752540387502,
+Gemma-3-12B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,4.040291913634636,2.4796856962628833,5.990908963485941,
+Gemma-3-12B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,10.786096285557706,7.753004156792871,14.443355535684619,
+Gemma-3-12B,equal_weight_mean,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,6.235041143055317,4.30909396839583,8.557187340004328,
+Gemma-3-12B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,5.413806948597015,3.4271719832619785,7.89479560004855,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,3.862730136354047,2.342207218694161,5.700649454217134,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,11.208069391285685,8.274659391752243,14.492488692405455,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,29.288823431701488,23.99923410527013,34.89085709157456,
+Gemma-3-12B,equal_weight_mean,theme,not mentioned,12,accepted_under_exactly_one,21.25,19.4243698303723,23.15784007792403,
+Gemma-3-12B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_under_exactly_one,21.144444444444442,19.31000454254603,23.127041518132042,
+Gemma-3-12B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,27.57777777777778,25.20446082426997,30.023629062209235,
+Gemma-3-12B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_under_exactly_one,22.0,19.24831498740885,24.91351720246965,
+Gemma-3-12B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,20.633333333333333,17.912369840707477,23.56762532761291,
+Gemma-3-12B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,28.299999999999997,25.059493750147617,31.7094912404838,
+Gemma-3-12B,equal_weight_mean,no_indent,named (indentation),1,accepted_under_exactly_one,24.23333333333333,21.203130669652055,27.45184211849505,
+Gemma-3-12B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_under_exactly_one,23.166666666666664,20.20779961092238,26.231320886529115,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,22.2,19.241768308973644,25.374111389859838,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,28.166666666666668,24.953447689369696,31.527571687752452,
+Gemma-3-12B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,40.33333333333333,36.999059585668554,43.817790766758044,
+Qwen3-VL-8B,java,order_disagreement_within_condition,reference,12,share_of_pairs,31.966666666666665,28.198349288168878,36.108284040825794,12000
+Qwen3-VL-8B,java,theme,not mentioned,12,fixed_order_flip,13.0,11.647671416982895,14.474117509363296,24000
+Qwen3-VL-8B,java,theme,not mentioned,12,accepted_in_both_but_different_snippet,2.6869158878504673,1.7781393608227694,3.8104027311728945,6848
+Qwen3-VL-8B,java,theme,not mentioned,12,accepted_under_exactly_one,21.933333333333334,19.777284376104628,24.189484932099766,12000
+Qwen3-VL-8B,java,font_size,not mentioned (scale),6,fixed_order_flip,14.833333333333334,13.239701021302903,16.535474519766662,12000
+Qwen3-VL-8B,java,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,3.0312124849939974,1.881920710868079,4.496796141836441,3332
+Qwen3-VL-8B,java,font_size,not mentioned (scale),6,accepted_under_exactly_one,25.0,22.42298047913045,27.67539605560944,6000
+Qwen3-VL-8B,java,wrap_width,"named (line breaks, density)",6,fixed_order_flip,24.2,21.3606054547732,27.2248767646434,12000
+Qwen3-VL-8B,java,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,13.687600644122384,9.856215110060203,18.30881019674271,3105
+Qwen3-VL-8B,java,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,32.56666666666667,29.232419154770195,36.0373538031154,6000
+Qwen3-VL-8B,java,theme_anchored,not mentioned,2,fixed_order_flip,14.025,11.62341762410547,16.558449642986496,4000
+Qwen3-VL-8B,java,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.3728813559322033,0.9041387128759775,4.376607343025542,1180
+Qwen3-VL-8B,java,theme_anchored,not mentioned,2,accepted_under_exactly_one,24.05,19.853640602582498,28.516089046612304,2000
+Qwen3-VL-8B,java,font_size_anchored,not mentioned (scale),1,fixed_order_flip,13.85,11.235298339793218,16.588530835066386,2000
+Qwen3-VL-8B,java,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.80623973727422,0.346005820798298,3.9682842602689923,609
+Qwen3-VL-8B,java,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,24.5,19.84491436708655,29.36259143155695,1000
+Qwen3-VL-8B,java,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,25.7,21.612256198246392,30.05785389496251,2000
+Qwen3-VL-8B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,16.75874769797422,10.695829796264855,23.689739402014297,543
+Qwen3-VL-8B,java,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,31.4,26.06115728579316,36.94673000946877,1000
+Qwen3-VL-8B,java,no_indent,named (indentation),1,fixed_order_flip,18.85,15.507119802544144,22.474095975332588,2000
+Qwen3-VL-8B,java,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,7.300509337860781,3.7953795379537953,11.730219377396796,589
+Qwen3-VL-8B,java,no_indent,named (indentation),1,accepted_under_exactly_one,28.1,23.162378244861817,33.19839078017951,1000
+Qwen3-VL-8B,java,no_blank_lines,named (spacing),1,fixed_order_flip,13.2,10.217731631413825,16.473072861668427,2000
+Qwen3-VL-8B,java,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,4.15335463258786,1.6693795214245966,7.371891080617495,626
+Qwen3-VL-8B,java,no_blank_lines,named (spacing),1,accepted_under_exactly_one,19.6,15.090434850482204,24.467254635431043,1000
+Qwen3-VL-8B,java,gaussian_sigma_1,legibility,1,fixed_order_flip,13.15,10.43113406424808,16.037780223291147,2000
+Qwen3-VL-8B,java,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,2.7113237639553427,0.8333333333333334,5.397039897039894,627
+Qwen3-VL-8B,java,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,21.9,17.3833351798376,26.692096922001795,1000
+Qwen3-VL-8B,java,gaussian_sigma_2,legibility,1,fixed_order_flip,21.9,18.39024260231941,25.653186839350088,2000
+Qwen3-VL-8B,java,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,9.65391621129326,5.671077504725898,14.476809254775347,549
+Qwen3-VL-8B,java,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,30.4,25.434072282946975,35.52090284907597,1000
+Qwen3-VL-8B,java,gaussian_sigma_4,legibility,1,fixed_order_flip,32.2,28.1217443038509,36.359039041870986,2000
+Qwen3-VL-8B,java,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,18.734793187347933,11.98040826202119,26.470749131162307,411
+Qwen3-VL-8B,java,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,43.6,37.77314915899593,49.64177878749544,1000
+Qwen3-VL-8B,python,order_disagreement_within_condition,reference,12,share_of_pairs,26.125,21.812243398768512,30.76727642276423,12000
+Qwen3-VL-8B,python,theme,not mentioned,12,fixed_order_flip,12.575,10.62613582326829,14.557088972884236,24000
+Qwen3-VL-8B,python,theme,not mentioned,12,accepted_in_both_but_different_snippet,2.4803149606299213,1.534892183000037,3.677734484390068,7620
+Qwen3-VL-8B,python,theme,not mentioned,12,accepted_under_exactly_one,20.75,17.72800857744694,23.82302078806316,12000
+Qwen3-VL-8B,python,font_size,not mentioned (scale),6,fixed_order_flip,15.325,12.856002138975603,17.95716421127605,12000
+Qwen3-VL-8B,python,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,4.1420118343195265,2.4523062513099982,6.324548965221892,3718
+Qwen3-VL-8B,python,font_size,not mentioned (scale),6,accepted_under_exactly_one,23.816666666666666,20.408101478556908,27.321426803895132,6000
+Qwen3-VL-8B,python,wrap_width,"named (line breaks, density)",6,fixed_order_flip,21.958333333333332,18.223167585306914,25.932438197430578,12000
+Qwen3-VL-8B,python,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,10.667798528579514,6.809364822838014,15.611904780360755,3534
+Qwen3-VL-8B,python,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,29.95,25.612235700656726,34.344441979377955,6000
+Qwen3-VL-8B,python,theme_anchored,not mentioned,2,fixed_order_flip,13.8,10.626311113765482,17.19247344674456,4000
+Qwen3-VL-8B,python,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.7624309392265194,1.010061828525754,5.162304273477331,1267
+Qwen3-VL-8B,python,theme_anchored,not mentioned,2,accepted_under_exactly_one,22.1,17.201106130255546,27.484501739842997,2000
+Qwen3-VL-8B,python,font_size_anchored,not mentioned (scale),1,fixed_order_flip,16.65,12.26872634738353,21.64170905391657,2000
+Qwen3-VL-8B,python,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,4.976671850699844,1.3489591452095173,10.355041017714898,643
+Qwen3-VL-8B,python,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,23.7,18.19072635906807,29.702028523961822,1000
+Qwen3-VL-8B,python,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,19.95,15.609837252363254,24.688408795248307,2000
+Qwen3-VL-8B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,8.732876712328768,4.173448803561492,14.751356747181058,584
+Qwen3-VL-8B,python,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,28.9,23.274891523108813,34.79763513513513,1000
+Qwen3-VL-8B,python,no_indent,named (indentation),1,fixed_order_flip,14.45,10.710403128641687,18.647709132977006,2000
+Qwen3-VL-8B,python,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,2.9702970297029703,0.6309148264984227,6.525980476056577,606
+Qwen3-VL-8B,python,no_indent,named (indentation),1,accepted_under_exactly_one,24.1,18.248775921658986,30.259201839099127,1000
+Qwen3-VL-8B,python,no_blank_lines,named (spacing),1,fixed_order_flip,17.35,13.143381403795177,21.956748934701594,2000
+Qwen3-VL-8B,python,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,6.040268456375839,2.5542352697525117,10.973094047160997,596
+Qwen3-VL-8B,python,no_blank_lines,named (spacing),1,accepted_under_exactly_one,25.9,20.0,32.28942212998694,1000
+Qwen3-VL-8B,python,gaussian_sigma_1,legibility,1,fixed_order_flip,12.25,9.163523878552313,15.634979331458384,2000
+Qwen3-VL-8B,python,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.5479876160990713,0.26559544316104283,3.6367588932806263,646
+Qwen3-VL-8B,python,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,21.7,16.24732337322272,27.586572955560428,1000
+Qwen3-VL-8B,python,gaussian_sigma_2,legibility,1,fixed_order_flip,18.7,14.525986329187365,23.358276209205865,2000
+Qwen3-VL-8B,python,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,6.98051948051948,3.0871996004823448,12.12724174426394,616
+Qwen3-VL-8B,python,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,27.4,21.717149604627714,33.5106956162876,1000
+Qwen3-VL-8B,python,gaussian_sigma_4,legibility,1,fixed_order_flip,28.45,23.053508384929184,34.23085585585586,2000
+Qwen3-VL-8B,python,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,17.137809187279153,10.11390617667434,25.909356947400425,566
+Qwen3-VL-8B,python,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,34.9,28.847881956752925,41.13498583900943,1000
+Qwen3-VL-8B,cuda,order_disagreement_within_condition,reference,12,share_of_pairs,32.68333333333333,27.41387162088954,38.56213928066353,12000
+Qwen3-VL-8B,cuda,theme,not mentioned,12,fixed_order_flip,11.566666666666666,9.800751476555112,13.389976281359777,24000
+Qwen3-VL-8B,cuda,theme,not mentioned,12,accepted_in_both_but_different_snippet,1.8760907504363002,0.9934512431933041,2.9997250623719807,6876
+Qwen3-VL-8B,cuda,theme,not mentioned,12,accepted_under_exactly_one,20.033333333333335,17.125973412189115,22.898884340578665,12000
+Qwen3-VL-8B,cuda,font_size,not mentioned (scale),6,fixed_order_flip,13.2,11.217572630375741,15.161005724927143,12000
+Qwen3-VL-8B,cuda,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,2.1156138259833135,1.1385019323173173,3.3457278131545967,3356
+Qwen3-VL-8B,cuda,font_size,not mentioned (scale),6,accepted_under_exactly_one,22.766666666666666,19.45943445968673,26.003274367169986,6000
+Qwen3-VL-8B,cuda,wrap_width,"named (line breaks, density)",6,fixed_order_flip,17.133333333333333,13.982625546472411,20.712316084350636,12000
+Qwen3-VL-8B,cuda,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,5.729327965314339,2.5964899265969077,10.266830865171416,3229
+Qwen3-VL-8B,cuda,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,27.0,22.95258877159309,31.01293516956009,6000
+Qwen3-VL-8B,cuda,theme_anchored,not mentioned,2,fixed_order_flip,11.0,8.61464382828057,13.713205127526443,4000
+Qwen3-VL-8B,cuda,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,1.206896551724138,0.1926459606715159,2.81979145020434,1160
+Qwen3-VL-8B,cuda,theme_anchored,not mentioned,2,accepted_under_exactly_one,19.9,15.730879850840275,24.380686124346123,2000
+Qwen3-VL-8B,cuda,font_size_anchored,not mentioned (scale),1,fixed_order_flip,11.45,8.595226871094175,14.534909176068098,2000
+Qwen3-VL-8B,cuda,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,1.5025041736227045,0.18867924528301888,3.4602076124567476,599
+Qwen3-VL-8B,cuda,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,20.1,15.046203221906865,25.59765014725375,1000
+Qwen3-VL-8B,cuda,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,15.3,11.44062505291319,19.591467227559548,2000
+Qwen3-VL-8B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,4.954128440366972,1.4598540145985401,10.183765395155445,545
+Qwen3-VL-8B,cuda,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,24.2,18.90225373938822,29.7975331269803,1000
+Qwen3-VL-8B,cuda,no_indent,named (indentation),1,fixed_order_flip,13.2,10.12656803655049,16.526843529188113,2000
+Qwen3-VL-8B,cuda,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,3.3868092691622103,0.8960272786317385,6.950681501002416,561
+Qwen3-VL-8B,cuda,no_indent,named (indentation),1,accepted_under_exactly_one,22.4,17.490024082593575,27.698609979633403,1000
+Qwen3-VL-8B,cuda,no_blank_lines,named (spacing),1,fixed_order_flip,11.2,8.231939296454298,14.368975338458723,2000
+Qwen3-VL-8B,cuda,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,1.1090573012939002,0.0,2.9915418746533544,541
+Qwen3-VL-8B,cuda,no_blank_lines,named (spacing),1,accepted_under_exactly_one,20.6,15.205296269451177,26.46261230069954,1000
+Qwen3-VL-8B,cuda,gaussian_sigma_1,legibility,1,fixed_order_flip,11.0,8.270217424128038,14.05970631724172,2000
+Qwen3-VL-8B,cuda,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.36986301369863,0.0,3.534512773643206,584
+Qwen3-VL-8B,cuda,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,19.6,15.028874923590035,24.65074253716848,1000
+Qwen3-VL-8B,cuda,gaussian_sigma_2,legibility,1,fixed_order_flip,16.8,12.996458109447584,21.04314044714775,2000
+Qwen3-VL-8B,cuda,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,5.555555555555555,1.9230769230769231,11.06797969317424,558
+Qwen3-VL-8B,cuda,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,25.4,19.98011176131907,31.07120400482406,1000
+Qwen3-VL-8B,cuda,gaussian_sigma_4,legibility,1,fixed_order_flip,26.9,21.957135236238624,31.906704698032552,2000
+Qwen3-VL-8B,cuda,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,16.774193548387096,9.251883164170954,25.87073374386807,465
+Qwen3-VL-8B,cuda,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,37.6,31.01008261596191,44.18859246815352,1000
+Qwen3-VL-8B,equal_weight_mean,theme,not mentioned,12,fixed_order_flip,12.380555555555556,11.37708988096998,13.390738277893261,
+Qwen3-VL-8B,equal_weight_mean,font_size,not mentioned (scale),6,fixed_order_flip,14.452777777777778,13.269446338996241,15.656718075367138,
+Qwen3-VL-8B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,fixed_order_flip,21.09722222222222,19.184826440831344,23.10775758383982,
+Qwen3-VL-8B,equal_weight_mean,theme_anchored,not mentioned,2,fixed_order_flip,12.941666666666665,11.361954090337274,14.555932884371847,
+Qwen3-VL-8B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,fixed_order_flip,13.983333333333334,11.985612396930383,16.082726979037336,
+Qwen3-VL-8B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,fixed_order_flip,20.31666666666667,17.904234862493144,22.910297594447833,
+Qwen3-VL-8B,equal_weight_mean,no_indent,named (indentation),1,fixed_order_flip,15.5,13.511518880202885,17.610094690798302,
+Qwen3-VL-8B,equal_weight_mean,no_blank_lines,named (spacing),1,fixed_order_flip,13.916666666666666,11.869631875122293,16.095751869272046,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_1,legibility,1,fixed_order_flip,12.133333333333333,10.440680361202979,13.87589589911395,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_2,legibility,1,fixed_order_flip,19.133333333333336,16.80141580011776,21.48500645080413,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_4,legibility,1,fixed_order_flip,29.183333333333334,26.37042435300856,32.113848939667186,
+Qwen3-VL-8B,equal_weight_mean,theme,not mentioned,12,accepted_in_both_but_different_snippet,2.3477738663055625,1.8010122436870377,2.9868262591368344,
+Qwen3-VL-8B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_in_both_but_different_snippet,3.0962793817656125,2.3066914400993483,4.0173532305284825,
+Qwen3-VL-8B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_in_both_but_different_snippet,10.028242379338746,7.814968393856997,12.698880407798773,
+Qwen3-VL-8B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_in_both_but_different_snippet,2.11406961562762,1.203429082713439,3.205637396389164,
+Qwen3-VL-8B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_in_both_but_different_snippet,2.7618052538655893,1.3111248275202934,4.675407094683495,
+Qwen3-VL-8B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_in_both_but_different_snippet,10.148584283556652,7.229485047331423,13.593590338106354,
+Qwen3-VL-8B,equal_weight_mean,no_indent,named (indentation),1,accepted_in_both_but_different_snippet,4.552538545575321,2.814640590506448,6.698994745159535,
+Qwen3-VL-8B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_in_both_but_different_snippet,3.7675601300858665,2.1880294979735284,5.7873203137183875,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_in_both_but_different_snippet,1.8763914645843478,0.8965413508228732,3.1334790142180955,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_in_both_but_different_snippet,7.396663749122766,5.081633845920256,10.184586410130049,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_in_both_but_different_snippet,17.548931974338057,13.257620022550078,22.44873995772855,
+Qwen3-VL-8B,equal_weight_mean,theme,not mentioned,12,accepted_under_exactly_one,20.905555555555555,19.30936103924555,22.50944313445718,
+Qwen3-VL-8B,equal_weight_mean,font_size,not mentioned (scale),6,accepted_under_exactly_one,23.86111111111111,22.03197567167174,25.651965441022245,
+Qwen3-VL-8B,equal_weight_mean,wrap_width,"named (line breaks, density)",6,accepted_under_exactly_one,29.83888888888889,27.566918648301236,32.09446682798679,
+Qwen3-VL-8B,equal_weight_mean,theme_anchored,not mentioned,2,accepted_under_exactly_one,22.01666666666667,19.418501785152838,24.75786701701189,
+Qwen3-VL-8B,equal_weight_mean,font_size_anchored,not mentioned (scale),1,accepted_under_exactly_one,22.76666666666667,19.7803363583555,25.842315893848237,
+Qwen3-VL-8B,equal_weight_mean,wrap_width_anchored,"named (line breaks, density)",1,accepted_under_exactly_one,28.166666666666668,24.965877388152062,31.390399826221383,
+Qwen3-VL-8B,equal_weight_mean,no_indent,named (indentation),1,accepted_under_exactly_one,24.866666666666667,21.7809936974981,28.0140594997344,
+Qwen3-VL-8B,equal_weight_mean,no_blank_lines,named (spacing),1,accepted_under_exactly_one,22.033333333333335,18.942939083102413,25.255121122307898,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_1,legibility,1,accepted_under_exactly_one,21.066666666666666,18.201696044318542,24.02065410871764,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_2,legibility,1,accepted_under_exactly_one,27.733333333333338,24.6030385134651,30.980961545096736,
+Qwen3-VL-8B,equal_weight_mean,gaussian_sigma_4,legibility,1,accepted_under_exactly_one,38.7,35.06394831415595,42.321343036875106,

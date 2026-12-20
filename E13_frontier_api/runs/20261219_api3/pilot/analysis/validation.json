@@ -1,0 +1,208 @@
+[
+ {
+  "model": "opus55",
+  "responses": 240,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-opus-5-5"
+  ],
+  "refusals": 7,
+  "empty_output": 7,
+  "truncated": 0,
+  "strict_invalid": 41,
+  "lenient_invalid": 7,
+  "strict_invalid_but_lenient_valid": 34,
+  "retried_calls": 0,
+  "input_tokens": 365992,
+  "output_tokens": 10807,
+  "output_tokens_median": 14.0,
+  "output_tokens_p95": 171.14999999999995,
+  "cost_usd_list_price": 1.68,
+  "latency_s_median": 1.203,
+  "stop_reasons": {
+   "end_turn": 233,
+   "refusal": 7
+  },
+  "per_condition_responses": {
+   "repeat": 40,
+   "wrap60": 40,
+   "blur4": 40,
+   "labelswap": 40,
+   "source": 40,
+   "base": 40
+  },
+  "parser": "strict"
+ },
+ {
+  "model": "haiku55",
+  "responses": 240,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-haiku-5-5"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 126,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 126,
+  "retried_calls": 0,
+  "input_tokens": 365992,
+  "output_tokens": 48168,
+  "output_tokens_median": 190.0,
+  "output_tokens_p95": 357.04999999999995,
+  "cost_usd_list_price": 0.06,
+  "latency_s_median": 1.7389999999999999,
+  "stop_reasons": {
+   "end_turn": 240
+  },
+  "per_condition_responses": {
+   "wrap60": 40,
+   "blur4": 40,
+   "repeat": 40,
+   "source": 40,
+   "labelswap": 40,
+   "base": 40
+  },
+  "parser": "strict"
+ },
+ {
+  "model": "sol62",
+  "responses": 240,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "gpt-6.2-sol"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 0,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 0,
+  "retried_calls": 0,
+  "input_tokens": 312438,
+  "output_tokens": 2160,
+  "output_tokens_median": 9.0,
+  "output_tokens_p95": 9.0,
+  "cost_usd_list_price": 0.65,
+  "latency_s_median": 1.0955,
+  "stop_reasons": {
+   "completed": 240
+  },
+  "per_condition_responses": {
+   "wrap60": 40,
+   "blur4": 40,
+   "repeat": 40,
+   "source": 40,
+   "labelswap": 40,
+   "base": 40
+  },
+  "parser": "strict"
+ },
+ {
+  "model": "opus55",
+  "responses": 240,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-opus-5-5"
+  ],
+  "refusals": 7,
+  "empty_output": 7,
+  "truncated": 0,
+  "strict_invalid": 41,
+  "lenient_invalid": 7,
+  "strict_invalid_but_lenient_valid": 34,
+  "retried_calls": 0,
+  "input_tokens": 365992,
+  "output_tokens": 10807,
+  "output_tokens_median": 14.0,
+  "output_tokens_p95": 171.14999999999995,
+  "cost_usd_list_price": 1.68,
+  "latency_s_median": 1.203,
+  "stop_reasons": {
+   "end_turn": 233,
+   "refusal": 7
+  },
+  "per_condition_responses": {
+   "repeat": 40,
+   "wrap60": 40,
+   "blur4": 40,
+   "labelswap": 40,
+   "source": 40,
+   "base": 40
+  },
+  "parser": "lenient"
+ },
+ {
+  "model": "haiku55",
+  "responses": 240,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "claude-haiku-5-5"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 126,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 126,
+  "retried_calls": 0,
+  "input_tokens": 365992,
+  "output_tokens": 48168,
+  "output_tokens_median": 190.0,
+  "output_tokens_p95": 357.04999999999995,
+  "cost_usd_list_price": 0.06,
+  "latency_s_median": 1.7389999999999999,
+  "stop_reasons": {
+   "end_turn": 240
+  },
+  "per_condition_responses": {
+   "wrap60": 40,
+   "blur4": 40,
+   "repeat": 40,
+   "source": 40,
+   "labelswap": 40,
+   "base": 40
+  },
+  "parser": "lenient"
+ },
+ {
+  "model": "sol62",
+  "responses": 240,
+  "duplicate_call_ids": 0,
+  "rejected_without_response": 0,
+  "response_models": [
+   "gpt-6.2-sol"
+  ],
+  "refusals": 0,
+  "empty_output": 0,
+  "truncated": 0,
+  "strict_invalid": 0,
+  "lenient_invalid": 0,
+  "strict_invalid_but_lenient_valid": 0,
+  "retried_calls": 0,
+  "input_tokens": 312438,
+  "output_tokens": 2160,
+  "output_tokens_median": 9.0,
+  "output_tokens_p95": 9.0,
+  "cost_usd_list_price": 0.65,
+  "latency_s_median": 1.0955,
+  "stop_reasons": {
+   "completed": 240
+  },
+  "per_condition_responses": {
+   "wrap60": 40,
+   "blur4": 40,
+   "repeat": 40,
+   "source": 40,
+   "labelswap": 40,
+   "base": 40
+  },
+  "parser": "lenient"
+ }
+]

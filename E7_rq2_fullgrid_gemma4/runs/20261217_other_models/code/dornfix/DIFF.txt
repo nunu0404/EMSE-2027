@@ -1,0 +1,336 @@
+Unified diff of each script in E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/dornfix/ against the script of the same name it was copied from,
+computed on the files as shipped in this package (generated when the package was built).
+Copies: analyze_job_dornfix.sh, e7_flips.py, e7b_analyze.py, e7b_independent_check.py, e7b_tables.py
+New files (no original): compare_identity.py
+
+--- E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/analyze_job.sh
++++ E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/dornfix/analyze_job_dornfix.sh
+@@ -1,14 +1,33 @@
+ #!/usr/bin/env bash
+-: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../.." && pwd)}"; export REPRO_ROOT  # package root
+-# usage: analyze_job.sh <model> [<model> ...]   -> analysis/ + flips
+-set -u
++: "${REPRO_ROOT:=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../.." && pwd)}"; export REPRO_ROOT  # package root
++# Re-scoring with the corrected Dorn-Java labels (../../../../labels_dorn_corrected/README.md).
++# usage: analyze_job_dornfix.sh corrected|original <model> [<model> ...]
++#   corrected: LABEL_DIR=labels_dorn_corrected          -> analysis_dornfix/ (+ flips_*), report_dornfix/
++#   original:  LABEL_DIR=labels_dorn_corrected/original -> analysis_dornfix_original/, report_dornfix_original/
++#              (identity test: must equal analysis/ and report/ of code/analyze_job.sh run with the same models;
++#               compare with code/dornfix/compare_identity.py)
++# Five models (after all grids are complete):
++#   bash $PWD/code/dornfix/analyze_job_dornfix.sh corrected qwen gemma4 internvl3_5 gemma qwen3
++# Success marker: E7B_DORNFIX_JOB_OK in the job output
++set -uo pipefail
+ R=${REPRO_ROOT}/E7_rq2_fullgrid_gemma4/runs
+-O=$R/20261217_other_models; PY=${PYTHON:-python3}
++O=$R/20261217_other_models; C=$O/code/dornfix; PY=${PYTHON:-python3}
++L=${REPRO_ROOT}/labels_dorn_corrected
++case "${1:-}" in
++  corrected) export LABEL_DIR=$L; SUF=_dornfix ;;
++  original)  export LABEL_DIR=$L/original; SUF=_dornfix_original ;;
++  *) echo "usage: analyze_job_dornfix.sh corrected|original <model> ..."; exit 2 ;;
++esac
++shift
++A=$O/analysis$SUF
++echo "E7B_DORNFIX_JOB_START mode=$SUF LABEL_DIR=$LABEL_DIR models=$* job=${SLURM_JOB_ID:-} $(date -u +%FT%TZ)"
+ declare -A N=([qwen]="Qwen2.5-VL-7B" [gemma4]="Gemma4-12B" [internvl3_5]="InternVL3.5-8B" [gemma]="Gemma-3-12B" [qwen3]="Qwen3-VL-8B")
+ E7=(); for m in "$@"; do d=$O/raw_$m; [ "$m" = qwen3 ] && d=$R/20261219_qwen3_24gb/raw; E7+=("${N[$m]}=$d"); done   # Addendum 3
+-$PY $O/code/e7b_analyze.py --out $O/analysis --models "$@" || { echo E7B_JOB_FAIL analyze; exit 1; }
++$PY $C/e7b_analyze.py --out $A --models "$@" || { echo E7B_DORNFIX_JOB_FAIL analyze; exit 1; }
+ for p in lenient strict; do
+-  $PY $R/20261217_main/code/e7_flips.py --out $O/analysis/flips_$p --parser $p --e7 "${E7[@]}" || { echo E7B_JOB_FAIL flips_$p; exit 1; }
++  $PY $C/e7_flips.py --out $A/flips_$p --parser $p --e7 "${E7[@]}" || { echo E7B_DORNFIX_JOB_FAIL flips_$p; exit 1; }
+ done
+-$PY $O/code/e7b_independent_check.py --models "$@" || { echo E7B_JOB_FAIL check; exit 1; }
+-echo E7B_JOB_OK $(date -u +%FT%TZ)
++$PY $C/e7b_independent_check.py --analysis $A --models "$@" | tee $A/independent_check.log || { echo E7B_DORNFIX_JOB_FAIL check; exit 1; }
++grep -q E7B_CHECK_OK $A/independent_check.log || { echo E7B_DORNFIX_JOB_FAIL check; exit 1; }
++$PY $C/e7b_tables.py $A $O/report$SUF || { echo E7B_DORNFIX_JOB_FAIL tables; exit 1; }
++echo "E7B_DORNFIX_JOB_OK mode=$SUF $(date -u +%FT%TZ)"
+
+--- E7_rq2_fullgrid_gemma4/runs/20261217_main/code/e7_flips.py
++++ E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/dornfix/e7_flips.py
+@@ -1,8 +1,10 @@
+ #!/usr/bin/env python3
+ """Fixed-order flip rates by kind of rendering change (protocol Addendum 1).
+-usage: e7_flips.py --out DIR [--archive] [--e7 name=raw_dir ...] [--parser lenient|strict]"""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../.."))  # package root
+-import argparse, json, sys, itertools
++usage: LABEL_DIR=<dir> e7_flips.py --out DIR [--archive] [--e7 name=raw_dir ...] [--parser lenient|strict]
++dornfix copy (2026-12-19): only the pairs of $LABEL_DIR/rq2_pairs_3000_seed42.csv are analysed (no label is used);
++pair counts come from that file."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
++import argparse, json, os, sys, itertools
+ from pathlib import Path
+ import numpy as np, pandas as pd
+ sys.dont_write_bytecode = True
+@@ -29,6 +31,8 @@
+ VS_THEME_ANCH = [("wrap_width_anchored", "theme_anchored"), ("no_indent", "theme_anchored"),
+                  ("no_blank_lines", "theme_anchored"), ("font_size_anchored", "theme_anchored")]
+ LANGS = ["java", "python", "cuda"]
++_LAB = pd.read_csv(Path(os.environ["LABEL_DIR"]) / "rq2_pairs_3000_seed42.csv", usecols=["protocol_pair_id", "language"])  # dornfix
++KEEP, NL = set(_LAB.protocol_pair_id), _LAB.language.value_counts().to_dict()
+ assert len(GROUPS["theme"]) == 12 and len(GROUPS["font_size"]) == 6 and len(GROUPS["wrap_width"]) == 6
+ 
+ 
+@@ -62,14 +66,14 @@
+ 
+ def analyse(name, d, clus, rows, crow, log):
+     have = set(d.condition.unique())
+-    complete = {c for c in have if (d.condition == c).sum() == 3000}
++    complete = {c for c in have if (d.condition == c).sum() == len(KEEP)}
+     log(f"{name}: complete conditions {len(complete)}/17" + ("" if len(complete) == 17 else f"; missing {sorted(set(GRID + PERT) - complete)}"))
+     boot = {}
+     for lang in LANGS:
+         dl = d[(d.language == lang) & d.condition.isin(complete)]
+         if dl.empty:
+             continue
+-        ids = sorted(dl.pair_id.unique()); assert len(ids) == 1000
++        ids = sorted(dl.pair_id.unique()); assert len(ids) == NL[lang]; n = len(ids)
+         t = {c: g.set_index("pair_id").loc[ids] for c, g in dl.groupby("condition")}
+         first = next(iter(t.values()))
+         W = S.pair_weights(clus[first.snippet_i].to_numpy(), clus[first.snippet_j].to_numpy(), np.random.default_rng(S.SEED))
+@@ -79,7 +83,7 @@
+         gc = [c for c in GRID if c in sel]
+         if len(gc) == 12:
+             num = sum((ok(sel[c][0]) & ok(sel[c][1]) & (sel[c][0] != sel[c][1])).astype(float) for c in gc)
+-            den = np.full(1000, 12.0)
++            den = np.full(n, 12.0)
+             bt = (W @ num) / (W @ den)
+             rows.append(dict(model=name, language=lang, group="order_disagreement_within_condition", rubric="reference",
+                              n_contrasts=12, measure="share_of_pairs", value_pct=100 * num.sum() / den.sum(),
+@@ -87,7 +91,7 @@
+         for g, contrasts in GROUPS.items():
+             if not all(a in sel and b in sel for a, b in contrasts):
+                 continue
+-            fn = np.zeros(1000); fd = np.zeros(1000); cn = np.zeros(1000); cd = np.zeros(1000); tn = np.zeros(1000)
++            fn = np.zeros(n); fd = np.zeros(n); cn = np.zeros(n); cd = np.zeros(n); tn = np.zeros(n)
+             for a, b in contrasts:
+                 for o in (0, 1):
+                     both = ok(sel[a][o]) & ok(sel[b][o])
+@@ -95,7 +99,7 @@
+                 va = ok(sel[a][0]) & ok(sel[a][1]) & (sel[a][0] == sel[a][1])
+                 vb = ok(sel[b][0]) & ok(sel[b][1]) & (sel[b][0] == sel[b][1])
+                 cd += va & vb; cn += va & vb & (sel[a][0] != sel[b][0]); tn += va ^ vb
+-            tot = np.full(1000, float(len(contrasts)))
++            tot = np.full(n, float(len(contrasts)))
+             for meas, num, den in (("fixed_order_flip", fn, fd), ("accepted_in_both_but_different_snippet", cn, cd),
+                                    ("accepted_under_exactly_one", tn, tot)):
+                 with np.errstate(invalid="ignore", divide="ignore"):
+@@ -139,6 +143,7 @@
+     data = load_archive() if args.archive else {}
+     for spec in args.e7:
+         n, p = spec.split("=", 1); data[n] = load_e7(p, args.parser)
++    data = {n: d[d.pair_id.isin(KEEP)] for n, d in data.items()}   # dornfix: analysed pair set = pairs of the label file
+     clus = S.snippet_clusters(); rows, crow = [], []
+     for n, d in data.items():
+         analyse(n, d, clus, rows, crow, log)
+
+--- E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/e7b_analyze.py
++++ E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/dornfix/e7b_analyze.py
+@@ -1,12 +1,15 @@
+ #!/usr/bin/env python3
+ """E7b five-model RQ2 grid: validation, per-condition metrics, change against the baseline rendering and
+ replication checks (protocol Addendum 2).
+-usage: e7b_analyze.py --out DIR --models qwen gemma4 [internvl3_5 gemma qwen3]
+-Prints E7B_ANALYZE_OK at the end."""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../.."))  # package root
++usage: LABEL_DIR=<dir> e7b_analyze.py --out DIR --models qwen gemma4 [internvl3_5 gemma qwen3]
++Prints E7B_ANALYZE_OK at the end.
++dornfix copy (2026-12-19): gold and the analysed pair set come from $LABEL_DIR/rq2_pairs_3000_seed42.csv (pairs not
++in that file are dropped from every metric, including the replication checks); pair counts come from that file."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
+ import argparse
+ import hashlib
+ import json
++import os
+ import sys
+ from datetime import datetime, timezone
+ from pathlib import Path
+@@ -30,6 +33,7 @@
+ DELTA_METRICS = ["S", "E", "D"]
+ # Qwen3-VL ran on the two 24 GB container slices (protocol Addendum 3); every other model in raw_<model>/ here.
+ RAW = {"qwen3": RUNS / "20261219_qwen3_24gb/raw"}
++LABELS = Path(os.environ["LABEL_DIR"]) / "rq2_pairs_3000_seed42.csv"   # dornfix: no default
+ 
+ 
+ def raw_dir(key: str) -> Path:
+@@ -41,9 +45,14 @@
+ 
+ 
+ def gold() -> pd.Series:
+-    p = pd.read_csv(S.PKG / "data/pairs/rq2_pairs_3000_seed42.csv", usecols=["protocol_pair_id", "language", "human_preference"])
+-    assert len(p) == 3000 and p.protocol_pair_id.is_unique
++    p = pd.read_csv(LABELS, usecols=["protocol_pair_id", "language", "human_preference"])
++    assert p.protocol_pair_id.is_unique
+     return p.set_index("protocol_pair_id").human_preference
++
++
++def n_label() -> dict:
++    """language -> number of pairs in the label file (dornfix)"""
++    return pd.read_csv(LABELS, usecols=["language"]).language.value_counts().to_dict()
+ 
+ 
+ def queue():
+@@ -96,6 +105,7 @@
+ 
+ 
+ def pair_measures(p: pd.DataFrame, g: pd.Series) -> pd.DataFrame:
++    p = p[p.pair_id.isin(g.index)]   # dornfix: analysed pair set = pairs of the label file
+     gp = g.loc[p.pair_id].to_numpy()
+     ok_ab = p.sel_ab.notna().to_numpy(); ok_ba = p.sel_ba.notna().to_numpy()
+     both = ok_ab & ok_ba
+@@ -113,19 +123,20 @@
+ 
+ def metrics(name, parser, P, clus, rows, drows):
+     boots = {}
++    nl = n_label()
+     for lang in LANGS:
+         L = P[P.language == lang]
+-        ids = sorted(L.pair_id.unique()); assert len(ids) == 1000
++        ids = sorted(L.pair_id.unique()); assert len(ids) == nl[lang]
+         t = {c: q.set_index("pair_id").loc[ids] for c, q in L.groupby("condition")}
+         assert len(t) == 17
+         f = t[BASE]
+         W = S.pair_weights(clus[f.snippet_i].to_numpy(), clus[f.snippet_j].to_numpy(), np.random.default_rng(S.SEED))
+         for cnd, q in t.items():
+             assert (q.snippet_i == f.snippet_i).all()
+-            r = dict(model=name, parser=parser, condition=cnd, language=lang, n_pairs=1000,
++            r = dict(model=name, parser=parser, condition=cnd, language=lang, n_pairs=len(ids),
+                      n_parsed_both=int(q.parsed_both.sum()), n_accepted=int(q.accepted.sum()), n_correct=int(q.correct.sum()),
+                      n_AA=int(q.AA.sum()), n_BB=int(q.BB.sum()), n_D_ties=int(q.d_tie.sum()), invalid_calls=int(q.invalid.sum()),
+-                     first_position_rate=float(q.first_pos.sum() / 2000))
++                     first_position_rate=float(q.first_pos.sum() / (2 * len(ids))))
+             for k, (num, den) in RATIO.items():
+                 n_, d_ = q[num].to_numpy(dtype=float), q[den].to_numpy(dtype=float)
+                 with np.errstate(invalid="ignore", divide="ignore"):
+@@ -230,7 +241,7 @@
+         calls[key] = load_calls(raw_dir(key), key, log, check=True)
+         for parser in ("strict", "lenient"):
+             P = pair_measures(to_pairs(calls[key], parser), g)
+-            assert len(P) == 17 * 3000
++            assert len(P) == 17 * len(g)
+             metrics(NAMES[key], parser, P, clus, rows, drows)
+     log("== replication checks")
+     if "qwen" in calls:
+
+--- E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/e7b_independent_check.py
++++ E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/dornfix/e7b_independent_check.py
+@@ -1,12 +1,15 @@
+ #!/usr/bin/env python3
+ """Independent recomputation for e7b_analyze.py and the flip tables (shares no code with either).
+ Point estimates are recomputed with plain loops over the raw JSONL; bootstrap intervals are recomputed for a
+-random sample of rows with a separately written cluster-weight routine. Prints E7B_CHECK_OK."""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../.."))  # package root
++random sample of rows with a separately written cluster-weight routine. Prints E7B_CHECK_OK.
++dornfix copy (2026-12-19): usage LABEL_DIR=<dir> e7b_independent_check.py --analysis DIR --models ...; gold and the
++pair set come from $LABEL_DIR/rq2_pairs_3000_seed42.csv (other pairs are skipped); flips are read from DIR/flips_lenient."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
+ import argparse
+ import csv
+ import itertools
+ import json
++import os
+ import random
+ import re
+ from collections import defaultdict
+@@ -22,6 +25,7 @@
+ BASE = "monokai_dark__fs20__wrap80__lnon"
+ LANGS = ("java", "python", "cuda")
+ TOL = 1e-9
++LABELS = Path(os.environ["LABEL_DIR"]) / "rq2_pairs_3000_seed42.csv"   # dornfix: no default
+ 
+ 
+ def read_csv(p):
+@@ -30,7 +34,14 @@
+ 
+ 
+ def gold():
+-    return {r["protocol_pair_id"]: r["human_preference"] for r in read_csv(PKG / "data/pairs/rq2_pairs_3000_seed42.csv")}
++    return {r["protocol_pair_id"]: r["human_preference"] for r in read_csv(LABELS)}
++
++
++def n_label():
++    n = defaultdict(int)
++    for r in read_csv(LABELS):
++        n[r["language"]] += 1
++    return n
+ 
+ 
+ def clusters():
+@@ -60,7 +71,7 @@
+     """(condition, language) -> {pair_id: dict}"""
+     out = defaultdict(dict)
+     for (cnd, pid, order), r in calls.items():
+-        if order != "AB":
++        if order != "AB" or pid not in g:   # dornfix: pairs outside the label file are not analysed
+             continue
+         s = calls[(cnd, pid, "BA")]
+         i, j = r["snippet_first"], r["snippet_second"]
+@@ -95,9 +106,10 @@
+ 
+ def main():
+     ap = argparse.ArgumentParser(); ap.add_argument("--models", nargs="+", required=True)
++    ap.add_argument("--analysis", type=Path, required=True)   # dornfix
+     args = ap.parse_args()
+-    g, clus = gold(), clusters()
+-    out = RUN / "analysis"
++    g, clus = gold(), clusters(); nl = n_label()
++    out = args.analysis
+     met = read_csv(out / "condition_metrics.csv")
+     delta = read_csv(out / "delta_vs_baseline.csv")
+     flips = read_csv(out / "flips_lenient/flips_by_group.csv")
+@@ -115,7 +127,7 @@
+             pv = pair_values(calls, parser, g)
+             point = {}
+             for (cnd, lang), v in pv.items():
+-                n = len(v); assert n == 1000
++                n = len(v); assert n == nl[lang]
+                 acc = sum(x["accepted"] for x in v.values()); cor = sum(x["correct"] for x in v.values())
+                 point[(cnd, lang)] = dict(S=1 - acc / n, E=cor / n, D=sum(x["d"] for x in v.values()) / n,
+                                           cond_acc=cor / acc if acc else float("nan"))
+
+--- E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/e7b_tables.py
++++ E7_rq2_fullgrid_gemma4/runs/20261217_other_models/code/dornfix/e7b_tables.py
+@@ -1,13 +1,16 @@
+ #!/usr/bin/env python3
+ """Paper tables (Markdown + LaTeX) from analysis/*.csv. No new numbers: formatting only.
+-usage: e7b_tables.py   -> report/tables.md, report/tables.tex"""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../.."))  # package root
++usage: e7b_tables.py   -> report/tables.md, report/tables.tex
++dornfix copy (2026-12-19): usage e7b_tables.py ANALYSIS_DIR OUT_DIR; the pair counts in the caption come from
++condition_metrics.csv."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../../../.."))  # package root
++import sys
+ from pathlib import Path
+ 
+ import pandas as pd
+ 
+ RUN = Path(_REPRO_ROOT + "/E7_rq2_fullgrid_gemma4/runs/20261217_other_models")
+-A, OUT = RUN / "analysis", RUN / "report"
++A, OUT = Path(sys.argv[1]), Path(sys.argv[2])   # dornfix
+ ORDER = ["Qwen2.5-VL-7B", "Gemma4-12B", "InternVL3.5-8B", "Gemma-3-12B", "Qwen3-VL-8B"]
+ COND = ["monokai_dark__fs20__wrap80__lnon", "monokai_dark__fs20__wrap60__lnon", "monokai_dark__fs24__wrap80__lnon",
+         "monokai_dark__fs24__wrap60__lnon", "friendly_light__fs20__wrap80__lnon", "friendly_light__fs20__wrap60__lnon",
+@@ -38,6 +41,11 @@
+     m = pd.read_csv(A / "condition_metrics.csv"); d = pd.read_csv(A / "delta_vs_baseline.csv")
+     fl = pd.read_csv(A / "flips_lenient/flips_by_group.csv")
+     models = [x for x in ORDER if x in set(m.model)]
++    npairs = m[m.language != "equal_weight_mean"].groupby("language").n_pairs.unique()   # dornfix
++    assert all(len(v) == 1 for v in npairs)
++    npairs = {k: int(v[0]) for k, v in npairs.items()}
++    ncap = ("1,000 pairs each" if all(v == 1000 for v in npairs.values()) else
++            ", ".join(f"{k} {npairs[k.lower()]:,}" for k in ("Java", "Python", "CUDA")) + " pairs")
+     md, tex = [], []
+     # Table 1: per condition, equal-weight language mean, strict parser; delta marker from Holm
+     e = m[(m.parser == "strict") & (m.language == "equal_weight_mean")].set_index(["model", "condition"])
+@@ -57,7 +65,7 @@
+         md.append(f"| {label(c).replace('$', '').replace(chr(92) + 'sigma', 'σ')} | " +
+                   " | ".join(" | ".join(cell(x, c, k) for k in ("S", "E", "D")) for x in models) + " |")
+     tex += ["\\begin{table*}[t]", "\\centering", "\\small",
+-            "\\caption{Full RQ2 rendering grid, equal-weight mean over Java, Python and CUDA (1,000 pairs each, both orders, "
++            "\\caption{Full RQ2 rendering grid, equal-weight mean over Java, Python and CUDA (" + ncap + ", both orders, "
+             "strict parser). S: share of pairs not accepted (order-inconsistent or unparsed); E: correct accepted pairs / all "
+             "pairs; D: order-averaged verdict-token logit accuracy. * differs from the baseline rendering "
+             "(Holm over 16 conditions; snippet-cluster bootstrap).}",
+

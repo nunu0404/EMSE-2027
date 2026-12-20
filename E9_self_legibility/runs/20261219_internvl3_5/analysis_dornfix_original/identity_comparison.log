@@ -1,0 +1,13 @@
+acceptance_groups.csv ok {'values_compared': 351, 'max_abs_deviation': 0.0, 'differing_columns': []}
+archived_totals_check.csv ok {'values_compared': 96, 'max_abs_deviation': 0.0, 'differing_columns': []}
+failure_table.csv ok {'values_compared': 132, 'max_abs_deviation': 0.0, 'differing_columns': []}
+independent_check.log ok {'removed_or_changed': [], 'added': []}
+pair_level.csv ok {'values_compared': 168000, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transcript_contrasts.csv ok {'values_compared': 264, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transcript_level.csv ok {'values_compared': 57408, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transcript_summary.csv ok {'values_compared': 320, 'max_abs_deviation': 0.0, 'differing_columns': []}
+transitions.csv ok {'values_compared': 3024, 'max_abs_deviation': 0.0, 'differing_columns': []}
+validation.log ok {'removed_or_changed': [], 'added': ['DORNFIX: LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original; totals reference <REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_other_models/analysis/condition_metrics.csv', "DORNFIX: 3000 pairs in the label file {'java': 1000, 'python': 1000, 'cuda': 1000}"]}
+extra files in identity run: ['identity_comparison.log']
+compared 229595 CSV values; max abs deviation 0
+IDENTITY_OK

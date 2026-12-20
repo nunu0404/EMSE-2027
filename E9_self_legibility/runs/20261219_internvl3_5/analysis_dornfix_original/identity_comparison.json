@@ -1,0 +1,109 @@
+{
+ "original_dir": "<REPRO_ROOT>/E9_self_legibility/runs/20261219_internvl3_5/analysis",
+ "identity_dir": "<REPRO_ROOT>/E9_self_legibility/runs/20261219_internvl3_5/analysis_dornfix_original",
+ "files": {
+  "acceptance_groups.csv": {
+   "rows": 27,
+   "cols": 13,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 351,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "archived_totals_check.csv": {
+   "rows": 12,
+   "cols": 8,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 96,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "failure_table.csv": {
+   "rows": 12,
+   "cols": 11,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 132,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "independent_check.log": {
+   "lines_original": 6,
+   "lines_identity": 6,
+   "removed_or_changed": [],
+   "added": [],
+   "ok": true
+  },
+  "pair_level.csv": {
+   "rows": 12000,
+   "cols": 14,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 168000,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transcript_contrasts.csv": {
+   "rows": 24,
+   "cols": 11,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 264,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transcript_level.csv": {
+   "rows": 2208,
+   "cols": 26,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 57408,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transcript_summary.csv": {
+   "rows": 32,
+   "cols": 10,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 320,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "transitions.csv": {
+   "rows": 189,
+   "cols": 16,
+   "same_columns": true,
+   "same_shape": true,
+   "values_compared": 3024,
+   "max_abs_deviation": 0.0,
+   "differing_columns": [],
+   "ok": true
+  },
+  "validation.log": {
+   "lines_original": 91,
+   "lines_identity": 93,
+   "removed_or_changed": [],
+   "added": [
+    "DORNFIX: LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original; totals reference <REPRO_ROOT>/E7_rq2_fullgrid_gemma4/runs/20261217_other_models/analysis/condition_metrics.csv",
+    "DORNFIX: 3000 pairs in the label file {'java': 1000, 'python': 1000, 'cuda': 1000}"
+   ],
+   "ok": true
+  }
+ },
+ "extra_files_in_identity_run": [
+  "identity_comparison.log"
+ ],
+ "csv_values_compared": 229595,
+ "max_abs_deviation": 0.0,
+ "ok": true
+}

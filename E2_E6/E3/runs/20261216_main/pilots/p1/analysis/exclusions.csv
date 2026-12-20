@@ -1,0 +1,109 @@
+repeat,route,pair,language,outcome,transcript_status,raw_AB,raw_BA
+1,easy,rq1_0062,java,order_discordant,"{""rq0_0010"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0072,java,order_discordant,"{""rq0_0012"": ""ok"", ""rq0_0231"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0075,java,order_discordant,"{""rq0_0013"": ""ok"", ""rq0_0026"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0106,java,order_discordant,"{""rq0_0016"": ""ok"", ""rq0_0169"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0111,java,order_discordant,"{""rq0_0016"": ""ok"", ""rq0_0297"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0120,java,order_discordant,"{""rq0_0018"": ""ok"", ""rq0_0225"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0133,java,order_discordant,"{""rq0_0021"": ""ok"", ""rq0_0218"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0139,java,order_discordant,"{""rq0_0022"": ""ok"", ""rq0_0208"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0153,java,order_discordant,"{""rq0_0024"": ""ok"", ""rq0_0083"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0164,java,order_discordant,"{""rq0_0026"": ""ok"", ""rq0_0087"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0192,java,order_discordant,"{""rq0_0032"": ""ok"", ""rq0_0134"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0230,java,order_discordant,"{""rq0_0037"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0235,java,order_discordant,"{""rq0_0038"": ""ok"", ""rq0_0230"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0238,java,order_discordant,"{""rq0_0039"": ""ok"", ""rq0_0199"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,easy,rq1_0239,java,order_discordant,"{""rq0_0039"": ""ok"", ""rq0_0237"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0255,java,order_discordant,"{""rq0_0043"": ""ok"", ""rq0_0100"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0290,java,order_discordant,"{""rq0_0048"": ""ok"", ""rq0_0269"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0293,java,order_discordant,"{""rq0_0048"": ""ok"", ""rq0_0312"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0300,java,order_discordant,"{""rq0_0050"": ""ok"", ""rq0_0062"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0303,java,order_discordant,"{""rq0_0050"": ""ok"", ""rq0_0227"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0307,java,order_discordant,"{""rq0_0051"": ""ok"", ""rq0_0122"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0317,java,order_discordant,"{""rq0_0053"": ""ok"", ""rq0_0082"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0323,java,order_discordant,"{""rq0_0053"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0329,java,order_discordant,"{""rq0_0054"": ""ok"", ""rq0_0302"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy,rq1_0345,java,order_discordant,"{""rq0_0056"": ""ok"", ""rq0_0192"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,self,rq1_0056,java,order_discordant,"{""rq0_0009"": ""ok"", ""rq0_0151"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0057,java,order_discordant,"{""rq0_0009"": ""ok"", ""rq0_0248"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0072,java,order_discordant,"{""rq0_0012"": ""ok"", ""rq0_0231"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0075,java,order_discordant,"{""rq0_0013"": ""ok"", ""rq0_0026"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0111,java,order_discordant,"{""rq0_0016"": ""ok"", ""rq0_0297"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0129,java,order_discordant,"{""rq0_0021"": ""ok"", ""rq0_0041"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0139,java,order_discordant,"{""rq0_0022"": ""ok"", ""rq0_0208"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0141,java,order_discordant,"{""rq0_0022"": ""ok"", ""rq0_0244"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0192,java,order_discordant,"{""rq0_0032"": ""ok"", ""rq0_0134"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0255,java,order_discordant,"{""rq0_0043"": ""ok"", ""rq0_0100"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0267,java,order_discordant,"{""rq0_0046"": ""ok"", ""rq0_0214"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0275,java,order_discordant,"{""rq0_0047"": ""ok"", ""rq0_0111"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0290,java,order_discordant,"{""rq0_0048"": ""ok"", ""rq0_0269"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0300,java,order_discordant,"{""rq0_0050"": ""ok"", ""rq0_0062"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0317,java,order_discordant,"{""rq0_0053"": ""ok"", ""rq0_0082"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0329,java,order_discordant,"{""rq0_0054"": ""ok"", ""rq0_0302"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0343,java,order_discordant,"{""rq0_0056"": ""ok"", ""rq0_0141"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,self,rq1_0345,java,order_discordant,"{""rq0_0056"": ""ok"", ""rq0_0192"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,source,rq1_0086,java,order_discordant,,FINAL_VERDICT: A,FINAL_VERDICT: A
+1,source,rq1_0111,java,order_discordant,,FINAL_VERDICT: A,FINAL_VERDICT: A
+1,source,rq1_0164,java,order_discordant,,FINAL_VERDICT: A,FINAL_VERDICT: A
+1,source,rq1_0258,java,order_discordant,,FINAL_VERDICT: A,FINAL_VERDICT: A
+1,source,rq1_0275,java,order_discordant,,FINAL_VERDICT: A,FINAL_VERDICT: A
+1,source,rq1_0317,java,order_discordant,,FINAL_VERDICT: A,FINAL_VERDICT: A
+1,rapid,rq1_0028,java,unjudgeable,"{""rq0_0005"": ""empty"", ""rq0_0042"": ""empty""}",,
+1,rapid,rq1_0029,java,unjudgeable,"{""rq0_0005"": ""empty"", ""rq0_0049"": ""ok""}",,
+1,rapid,rq1_0056,java,order_discordant,"{""rq0_0009"": ""ok"", ""rq0_0151"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0057,java,order_discordant,"{""rq0_0009"": ""ok"", ""rq0_0248"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,rapid,rq1_0062,java,order_discordant,"{""rq0_0010"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0064,java,order_discordant,"{""rq0_0011"": ""ok"", ""rq0_0048"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0075,java,order_discordant,"{""rq0_0013"": ""ok"", ""rq0_0026"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0086,java,unjudgeable,"{""rq0_0014"": ""empty"", ""rq0_0046"": ""ok""}",,
+1,rapid,rq1_0106,java,order_discordant,"{""rq0_0016"": ""ok"", ""rq0_0169"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0111,java,order_discordant,"{""rq0_0016"": ""ok"", ""rq0_0297"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,rapid,rq1_0120,java,unjudgeable,"{""rq0_0018"": ""empty"", ""rq0_0225"": ""ok""}",,
+1,rapid,rq1_0129,java,unjudgeable,"{""rq0_0021"": ""ok"", ""rq0_0041"": ""empty""}",,
+1,rapid,rq1_0133,java,order_discordant,"{""rq0_0021"": ""ok"", ""rq0_0218"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0164,java,order_discordant,"{""rq0_0026"": ""ok"", ""rq0_0087"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0192,java,order_discordant,"{""rq0_0032"": ""ok"", ""rq0_0134"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0230,java,unjudgeable,"{""rq0_0037"": ""empty"", ""rq0_0266"": ""ok""}",,
+1,rapid,rq1_0239,java,order_discordant,"{""rq0_0039"": ""ok"", ""rq0_0237"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0267,java,order_discordant,"{""rq0_0046"": ""ok"", ""rq0_0214"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0272,java,order_discordant,"{""rq0_0046"": ""ok"", ""rq0_0312"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0275,java,order_discordant,"{""rq0_0047"": ""ok"", ""rq0_0111"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0276,java,order_discordant,"{""rq0_0047"": ""ok"", ""rq0_0142"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0300,java,unjudgeable,"{""rq0_0050"": ""empty"", ""rq0_0062"": ""empty""}",,
+1,rapid,rq1_0303,java,unjudgeable,"{""rq0_0050"": ""empty"", ""rq0_0227"": ""ok""}",,
+1,rapid,rq1_0307,java,order_discordant,"{""rq0_0051"": ""ok"", ""rq0_0122"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0317,java,order_discordant,"{""rq0_0053"": ""ok"", ""rq0_0082"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0329,java,order_discordant,"{""rq0_0054"": ""ok"", ""rq0_0302"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,rapid,rq1_0343,java,unjudgeable,"{""rq0_0056"": ""empty"", ""rq0_0141"": ""ok""}",,
+1,rapid,rq1_0345,java,unjudgeable,"{""rq0_0056"": ""empty"", ""rq0_0192"": ""ok""}",,
+1,easy_pre,rq1_0028,java,order_discordant,"{""rq0_0005"": ""ok"", ""rq0_0042"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0029,java,order_discordant,"{""rq0_0005"": ""ok"", ""rq0_0049"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0062,java,order_discordant,"{""rq0_0010"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0072,java,order_discordant,"{""rq0_0012"": ""ok"", ""rq0_0231"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0075,java,order_discordant,"{""rq0_0013"": ""ok"", ""rq0_0026"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0120,java,order_discordant,"{""rq0_0018"": ""ok"", ""rq0_0225"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0133,java,order_discordant,"{""rq0_0021"": ""ok"", ""rq0_0218"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0153,java,order_discordant,"{""rq0_0024"": ""ok"", ""rq0_0083"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0192,java,order_discordant,"{""rq0_0032"": ""ok"", ""rq0_0134"": ""ok""}",FINAL_VERDICT: A,FINAL_VERDICT: A
+1,easy_pre,rq1_0230,java,order_discordant,"{""rq0_0037"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0235,java,order_discordant,"{""rq0_0038"": ""ok"", ""rq0_0230"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0255,java,order_discordant,"{""rq0_0043"": ""ok"", ""rq0_0100"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0258,java,order_discordant,"{""rq0_0043"": ""ok"", ""rq0_0245"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0267,java,order_discordant,"{""rq0_0046"": ""ok"", ""rq0_0214"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0276,java,order_discordant,"{""rq0_0047"": ""ok"", ""rq0_0142"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0290,java,order_discordant,"{""rq0_0048"": ""ok"", ""rq0_0269"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0300,java,order_discordant,"{""rq0_0050"": ""ok"", ""rq0_0062"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0303,java,order_discordant,"{""rq0_0050"": ""ok"", ""rq0_0227"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0307,java,order_discordant,"{""rq0_0051"": ""ok"", ""rq0_0122"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,easy_pre,rq1_0323,java,order_discordant,"{""rq0_0053"": ""ok"", ""rq0_0266"": ""ok""}",FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0072,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0075,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0106,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0120,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0129,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0133,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0139,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0141,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0300,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0313,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B
+1,image,rq1_0345,java,order_discordant,,FINAL_VERDICT: B,FINAL_VERDICT: B

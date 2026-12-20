@@ -1,0 +1,248 @@
+Unified diff of each script in E1_text_vs_image/code/dornfix/ against the script of the same name it was copied from,
+computed on the files as shipped in this package (generated when the package was built).
+Copies: e1_analyze.py, e1_independent_check.py, e1_report.py, e1_strict_parser_sensitivity.py
+New files (no original): compare_identity.py, run_dornfix.sh
+
+--- E1_text_vs_image/code/e1_analyze.py
++++ E1_text_vs_image/code/dornfix/e1_analyze.py
+@@ -10,10 +10,18 @@
+   full    : all 3,000 pairs per language
+ A scope is analysed for a model only when every call of that scope exists.
+ All rates are percentages; all contrasts are percentage points (image - text).
++
++dornfix copy (2026-12-19): human preference and rating-gap stratum are read from
++$LABEL_DIR/rq1_pairs_9000_seed42.csv (instead of inputs/scoring_key.csv, which was
++derived from the same file) and the snippet table from $LABEL_DIR; only the pairs in that
++file are analysed. Raw calls and manifests are read from results/; outputs go to
++results_dornfix_original/ (LABEL_DIR = labels_dorn_corrected/original) or results_dornfix/
++(LABEL_DIR = labels_dorn_corrected).
+ """
+ from __future__ import annotations
+ 
+ import json
++import os
+ import re
+ import sys
+ from pathlib import Path
+@@ -22,10 +30,14 @@
+ import pandas as pd
+ 
+ sys.dont_write_bytecode = True
+-E1 = Path(__file__).resolve().parents[1]
++E1 = Path(__file__).resolve().parents[2]
+ PKG = E1.parent / "original_archive"
+ SPEC = E1 / "inputs"
+-RES = E1 / "results"
++RES = E1 / "results"                      # inputs: raw/ and manifests/ (read only)
++LABEL_DIR = Path(os.environ["LABEL_DIR"]).resolve()
++_LBL = E1.parent / "labels_dorn_corrected"
++OUT = {_LBL / "original": E1 / "results_dornfix_original", _LBL: E1 / "results_dornfix"}[LABEL_DIR]
++OUT.mkdir(exist_ok=True)
+ MODELS = ["qwen", "qwen3", "gemma", "gemma4", "internvl3_5"]
+ LABEL = {"qwen": "Qwen2.5-VL-7B", "qwen3": "Qwen3-VL-8B", "gemma": "Gemma-3-12B",
+          "gemma4": "Gemma4-12B", "internvl3_5": "InternVL3.5-8B"}
+@@ -52,23 +64,24 @@
+ def load_design() -> pd.DataFrame:
+     ab = pd.read_csv(SPEC / "jobs_AB.csv")
+     ba = pd.read_csv(SPEC / "jobs_BA.csv")
+-    key = pd.read_csv(SPEC / "scoring_key.csv")
++    key = pd.read_csv(LABEL_DIR / "rq1_pairs_9000_seed42.csv",
++                      usecols=["protocol_pair_id", "human_preference", "difficulty"])
+     assert (ab.protocol_pair_id == ba.protocol_pair_id).all()
+     assert (ab["first"] == ba["second"]).all() and (ab["second"] == ba["first"]).all()
+     d = ab.rename(columns={"first": "snippet_i", "second": "snippet_j"})[
+         ["protocol_pair_id", "language", "pilot", "snippet_i", "snippet_j"]]
+     d = d.merge(key[["protocol_pair_id", "human_preference", "difficulty"]],
+                 on="protocol_pair_id", validate="one_to_one")
+-    assert len(d) == 9000 and d.human_preference.isin(set(d.snippet_i) | set(d.snippet_j)).all()
++    assert len(d) == len(key) and d.human_preference.isin(set(d.snippet_i) | set(d.snippet_j)).all()
+     assert ((d.human_preference == d.snippet_i) | (d.human_preference == d.snippet_j)).all()
+-    snip = pd.read_csv(PKG / "data/snippets/snippets_552_with_human_ratings.csv",
++    snip = pd.read_csv(LABEL_DIR / "snippets_552_with_human_ratings.csv",
+                        usecols=["rq0_id", "language", "raw_code"])
+     snip["ws_key"] = snip.language + "\x00" + snip.raw_code.map(lambda s: re.sub(r"\s+", " ", s).strip())
+     snip["cluster"] = snip.groupby("ws_key").ngroup()
+     cl = snip.set_index("rq0_id").cluster
+     d["cluster_i"] = d.snippet_i.map(cl)
+     d["cluster_j"] = d.snippet_j.map(cl)
+-    log(f"design: 9000 pairs; whitespace-normalised clusters per language: "
++    log(f"design: {len(d)} pairs; whitespace-normalised clusters per language: "
+         f"{snip.groupby('language').cluster.nunique().to_dict()} (552 snippets)")
+     return d
+ 
+@@ -240,7 +253,7 @@
+                 "content_tie_pairs": int(p.content_tie.sum()),
+             })
+     validation = pd.DataFrame(val_rows)
+-    validation.to_csv(RES / "validation_calls.csv", index=False)
++    validation.to_csv(OUT / "validation_calls.csv", index=False)
+     log("\n== call-level validation\n" + validation.drop(columns=["token_families", "verdict_token_ids"]).to_string(index=False))
+ 
+     # ---- step 1: reproduce the archived image numbers from the archive
+@@ -263,8 +276,8 @@
+             "pair_level_debiased_agree": int((deb == p.avg_correct.to_numpy()).sum()),
+         })
+     rep = pd.DataFrame(rep_rows)
+-    rep.to_csv(RES / "image_reproduction_check.csv", index=False)
+-    log("\n== reproduction of archived image numbers (archive, 9,000 pairs)\n" + rep.to_string(index=False))
++    rep.to_csv(OUT / "image_reproduction_check.csv", index=False)
++    log(f"\n== reproduction of archived image numbers (archive, {len(design):,} pairs)\n" + rep.to_string(index=False))
+ 
+     # ---- scopes
+     def scope_mask(scope: str) -> np.ndarray:
+@@ -402,14 +415,14 @@
+             paired_frames.append(f)
+ 
+     if metric_rows:
+-        pd.DataFrame(metric_rows).to_csv(RES / "metrics_by_model_language.csv", index=False)
++        pd.DataFrame(metric_rows).to_csv(OUT / "metrics_by_model_language.csv", index=False)
+         deltas = pd.DataFrame(delta_rows)
+-        deltas.to_csv(RES / "paired_deltas_ci.csv", index=False)
+-        pd.DataFrame(trans_rows).to_csv(RES / "transitions.csv", index=False)
++        deltas.to_csv(OUT / "paired_deltas_ci.csv", index=False)
++        pd.DataFrame(trans_rows).to_csv(OUT / "transitions.csv", index=False)
+         paired = pd.concat(paired_frames, ignore_index=True)
+         # the widest scope per model is the definitive paired table
+         best = paired.groupby("model_key").scope.transform(lambda s: "full" if (s == "full").any() else "pilot")
+-        paired[paired.scope == best].to_csv(RES / "paired.csv", index=False)
++        paired[paired.scope == best].to_csv(OUT / "paired.csv", index=False)
+         prim = deltas[deltas.primary_comparison]
+         log("\n== primary contrast: rejection, image - text (pp), equal-weight language mean\n"
+             + prim[["scope", "image_arm", "model_key", "image_minus_text_pp", "ci95_lo", "ci95_hi",
+@@ -450,13 +463,13 @@
+                 })
+     if trows:
+         timing = pd.DataFrame(trows)
+-        timing.to_csv(RES / "timing.csv", index=False)
++        timing.to_csv(OUT / "timing.csv", index=False)
+         log("\n== timing\n" + timing[["model_key", "input", "order", "calls", "gpu_seconds_generation",
+                                      "calls_per_second", "peak_memory_mib", "max_input_tokens"]].to_string(index=False))
+         log(f"total generation GPU-hours: {timing.gpu_seconds_generation.sum() / 3600:.2f}; "
+             f"session wall GPU-hours incl. model load: {timing.session_wall_seconds_incl_load.sum() / 3600:.2f}")
+-    (RES / "logs").mkdir(exist_ok=True)
+-    (RES / "logs/analysis_validation.log").write_text("\n".join(LOG) + "\n")
++    (OUT / "logs").mkdir(exist_ok=True)
++    (OUT / "logs/analysis_validation.log").write_text("\n".join(LOG) + "\n")
+ 
+ 
+ if __name__ == "__main__":
+
+--- E1_text_vs_image/code/e1_independent_check.py
++++ E1_text_vs_image/code/dornfix/e1_independent_check.py
+@@ -1,17 +1,25 @@
+ #!/usr/bin/env python3
+ """Independent recomputation of the main E1 numbers straight from the raw JSONL files.
+-Shares no code with e1_analyze.py: own parser, own pair assembly, plain means (no bootstrap)."""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../.."))  # package root
+-import json, csv, re, collections
++Shares no code with e1_analyze.py: own parser, own pair assembly, plain means (no bootstrap).
++dornfix copy (2026-12-19): raw JSONL from results/; pipeline outputs and the log in
++results_dornfix_original/ or results_dornfix/ (chosen by LABEL_DIR); the pair count and the human
++preference of every pair are checked against $LABEL_DIR/rq1_pairs_9000_seed42.csv; raw calls of
++pairs that are not in the label file are skipped."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../.."))  # package root
++import json, csv, re, collections, os
+ from pathlib import Path
+-R = Path(_REPRO_ROOT + "/E1_text_vs_image/results")
++RAW = Path(_REPRO_ROOT + "/E1_text_vs_image/results")
++LABEL_DIR = Path(os.environ["LABEL_DIR"]).resolve()
++_LBL = Path(_REPRO_ROOT + "/labels_dorn_corrected")
++R = {_LBL / "original": RAW.parent / "results_dornfix_original", _LBL: RAW.parent / "results_dornfix"}[LABEL_DIR]
++label_pref = {r["protocol_pair_id"]: r["human_preference"] for r in csv.DictReader(open(LABEL_DIR / "rq1_pairs_9000_seed42.csv"))}
+ LANGS = ["java", "python", "cuda"]
+ pref, lang = {}, {}
+ with open(R / "paired.csv") as f:           # only the design columns are used (pair -> language, human preference)
+     for r in csv.DictReader(f):
+         if r["scope"] == "full" and r["model_key"] == "qwen":
+             pref[r["protocol_pair_id"]] = r["human_preference"]; lang[r["protocol_pair_id"]] = r["language"]
+-assert len(pref) == 9000
++assert len(pref) == len(label_pref) and pref == label_pref
+ VALID = re.compile(r"FINAL_VERDICT: ([AB])")
+ ORIG = re.compile(r"FINAL_VERDICT\s*:\s*([AB])\b", re.I)   # archived parser: last match anywhere in the output
+ PARSER = "original"
+@@ -23,18 +31,20 @@
+     d = {}
+     for o in ("AB", "BA"):
+         seen = set()
+-        for l in open(R / f"raw/{model}/{stem}_{o}.jsonl"):
++        for l in open(RAW / f"raw/{model}/{stem}_{o}.jsonl"):
+             r = json.loads(l); k = r["protocol_pair_id"]
+             assert k not in seen; seen.add(k)
+             m = choice(r["raw_output"])
+             ch = None if not m else (r["snippet_first"] if m == "A" else r["snippet_second"])
+             mg = r.get("effective_margin", r.get("margin"))
+             d.setdefault(k, {})[o] = (ch, mg, r["snippet_first"], r["snippet_second"])
+-        assert len(seen) == 9000
++        assert len(seen) == 9000          # raw call files are complete (9,000 calls per order)
+     return d
+ def metrics(d):
+     per = collections.defaultdict(lambda: collections.Counter())
+     for k, v in d.items():
++        if k not in pref:
++            continue
+         c = per[lang[k]]; c["n"] += 1
+         (a, ma, f, s), (b, mb, f2, s2) = v["AB"], v["BA"]
+         assert (f, s) == (s2, f2)
+
+--- E1_text_vs_image/code/e1_report.py
++++ E1_text_vs_image/code/dornfix/e1_report.py
+@@ -1,5 +1,9 @@
+ #!/usr/bin/env python3
+-"""E1 LaTeX tables and the paired-difference figure, from the analysis CSVs."""
++"""E1 LaTeX tables and the paired-difference figure, from the analysis CSVs.
++
++dornfix copy (2026-12-19): reads and writes results_dornfix_original/ (LABEL_DIR =
++labels_dorn_corrected/original) or results_dornfix/ (LABEL_DIR = labels_dorn_corrected)."""
++import os
+ import sys
+ from pathlib import Path
+ 
+@@ -9,8 +13,10 @@
+ import pandas as pd
+ 
+ sys.dont_write_bytecode = True
+-E1 = Path(__file__).resolve().parents[1]
+-RES = E1 / "results"
++E1 = Path(__file__).resolve().parents[2]
++LABEL_DIR = Path(os.environ["LABEL_DIR"]).resolve()
++_LBL = E1.parent / "labels_dorn_corrected"
++RES = {_LBL / "original": E1 / "results_dornfix_original", _LBL: E1 / "results_dornfix"}[LABEL_DIR]
+ OUT = RES / "paper"
+ OUT.mkdir(exist_ok=True)
+ MODELS = ["qwen", "qwen3", "gemma", "gemma4", "internvl3_5"]
+
+--- E1_text_vs_image/code/e1_strict_parser_sensitivity.py
++++ E1_text_vs_image/code/dornfix/e1_strict_parser_sensitivity.py
+@@ -1,13 +1,18 @@
+ #!/usr/bin/env python3
+ """Sensitivity: primary contrast (image re-run - text rejection, pp) under the strict one-line parser,
+-with the same snippet-cluster bootstrap design as the main analysis (seed 20261216, 10,000 replicates)."""
+-_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../.."))  # package root
+-import json, csv, re, sys
++with the same snippet-cluster bootstrap design as the main analysis (seed 20261216, 10,000 replicates).
++dornfix copy (2026-12-19): raw JSONL from results/; design (pairs, language, clusters) from paired.csv in
++results_dornfix_original/ or results_dornfix/ (chosen by LABEL_DIR); output written there."""
++_REPRO_ROOT = __import__("os").environ.get("REPRO_ROOT") or __import__("os").path.normpath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "../../.."))  # package root
++import json, csv, re, sys, os
+ import numpy as np
+ from pathlib import Path
+ sys.path.insert(0, _REPRO_ROOT + "/E2_E6/common")
+ import stats
+-R = Path(_REPRO_ROOT + "/E1_text_vs_image/results")
++RAW = Path(_REPRO_ROOT + "/E1_text_vs_image/results")
++LABEL_DIR = Path(os.environ["LABEL_DIR"]).resolve()
++_LBL = Path(_REPRO_ROOT + "/labels_dorn_corrected")
++R = {_LBL / "original": RAW.parent / "results_dornfix_original", _LBL: RAW.parent / "results_dornfix"}[LABEL_DIR]
+ LANGS = ["java", "python", "cuda"]
+ des = {}
+ for r in csv.DictReader(open(R / "paired.csv")):
+@@ -20,7 +25,7 @@
+ def rejected(model, stem):
+     d = {}
+     for o in ("AB", "BA"):
+-        for l in open(R / f"raw/{model}/{stem}_{o}.jsonl"):
++        for l in open(RAW / f"raw/{model}/{stem}_{o}.jsonl"):
+             r = json.loads(l); m = V.fullmatch(r["raw_output"].strip())
+             d.setdefault(r["protocol_pair_id"], {})[o] = None if not m else (r["snippet_first"] if m.group(1) == "A" else r["snippet_second"])
+     return {k: float(not (v["AB"] is not None and v["AB"] == v["BA"])) for k, v in d.items()}
+

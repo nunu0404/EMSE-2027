@@ -1,0 +1,27 @@
+analysis/adoption.csv vs analysis_dornfix_original/adoption.csv: 1134 values
+analysis/cells.csv vs analysis_dornfix_original/cells.csv: 1452 values
+analysis/cells_pooled.csv vs analysis_dornfix_original/cells_pooled.csv: 369 values
+analysis/complete_case_dropouts.csv vs analysis_dornfix_original/complete_case_dropouts.csv: 48 values
+analysis/exclusions.csv vs analysis_dornfix_original/exclusions.csv: 1827 values
+analysis/figure_data.csv vs analysis_dornfix_original/figure_data.csv: 1452 values
+analysis/figure_data_README.txt vs analysis_dornfix_original/figure_data_README.txt: 8 values
+analysis/pair_level.csv vs analysis_dornfix_original/pair_level.csv: 243054 values
+analysis/summary.csv vs analysis_dornfix_original/summary.csv: 14412 values
+analysis/tables.tex vs analysis_dornfix_original/tables.tex: 125 values
+analysis/validation.log vs analysis_dornfix_original/validation.log: 847 values
+analysis/validation_calls.csv vs analysis_dornfix_original/validation_calls.csv: 132 values
+analysis_lenient/adoption.csv vs analysis_lenient_dornfix_original/adoption.csv: 1134 values
+analysis_lenient/cells.csv vs analysis_lenient_dornfix_original/cells.csv: 1452 values
+analysis_lenient/cells_pooled.csv vs analysis_lenient_dornfix_original/cells_pooled.csv: 369 values
+analysis_lenient/complete_case_dropouts.csv vs analysis_lenient_dornfix_original/complete_case_dropouts.csv: 48 values
+analysis_lenient/exclusions.csv vs analysis_lenient_dornfix_original/exclusions.csv: 483 values
+analysis_lenient/figure_data.csv vs analysis_lenient_dornfix_original/figure_data.csv: 1452 values
+analysis_lenient/figure_data_README.txt vs analysis_lenient_dornfix_original/figure_data_README.txt: 8 values
+analysis_lenient/pair_level.csv vs analysis_lenient_dornfix_original/pair_level.csv: 243054 values
+analysis_lenient/summary.csv vs analysis_lenient_dornfix_original/summary.csv: 14412 values
+analysis_lenient/tables.tex vs analysis_lenient_dornfix_original/tables.tex: 125 values
+analysis_lenient/validation.log vs analysis_lenient_dornfix_original/validation.log: 847 values
+analysis_lenient/validation_calls.csv vs analysis_lenient_dornfix_original/validation_calls.csv: 132 values
+report/independent_check.log vs analysis_dornfix_original/independent_check.log: 77 values
+values compared 528453 (numeric 195659), max numeric deviation 0.000e+00, mismatches 0
+IDENTITY_OK

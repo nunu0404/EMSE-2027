@@ -1,0 +1,22 @@
+language,judge,quantity,mean,p2_5,p97_5,chosen_share
+java,,held_out_accuracy_of_chosen_baseline_pct,70.12482433135013,65.01876197292803,74.74847626405699,"{""svr"": 0.77, ""multilayer_perceptron"": 0.22, ""voting_lr_nb_rf"": 0.01}"
+java,,held_out_accuracy_of_reference_best_pct,69.23205181692484,64.71366995073892,73.97921542224188,
+java,Gemma4-12B,D_minus_chosen_baseline_held_out_pp,-1.6950339378210375,-7.224098383506271,4.755411255411258,
+java,Qwen2.5-VL-7B,D_minus_chosen_baseline_held_out_pp,-5.42243163374529,-11.162097983669382,1.3179414658140494,
+java,InternVL3.5-8B,D_minus_chosen_baseline_held_out_pp,-4.074478651347675,-10.172284617250355,2.113732283993458,
+java,Gemma-3-12B,D_minus_chosen_baseline_held_out_pp,-3.181029702393302,-8.720909140029802,2.9014507169760657,
+java,Qwen3-VL-8B,D_minus_chosen_baseline_held_out_pp,-6.752420059019713,-12.846817755447496,0.2794587442485137,
+python,,held_out_accuracy_of_chosen_baseline_pct,62.80087576934809,54.91582060357676,70.05425795783381,"{""voting_lr_nb_rf"": 0.654, ""multilayer_perceptron"": 0.335, ""svr"": 0.011}"
+python,,held_out_accuracy_of_reference_best_pct,64.68224777164926,57.46120010812843,71.4290457218744,
+python,Gemma4-12B,D_minus_chosen_baseline_held_out_pp,2.9520297581820407,-6.909560023061853,12.894328273283348,
+python,Qwen2.5-VL-7B,D_minus_chosen_baseline_held_out_pp,3.886182107684044,-4.264500452261035,12.265494189678861,
+python,InternVL3.5-8B,D_minus_chosen_baseline_held_out_pp,3.0040380650091145,-6.044785194571616,12.423482343922164,
+python,Gemma-3-12B,D_minus_chosen_baseline_held_out_pp,-0.6064871666337296,-9.699285025829843,8.957389167522702,
+python,Qwen3-VL-8B,D_minus_chosen_baseline_held_out_pp,-3.1080275764366214,-12.2146552688019,6.279246861924668,
+cuda,,held_out_accuracy_of_chosen_baseline_pct,75.69922183813198,71.02045533569351,80.27796692607005,"{""svr"": 0.992, ""voting_lr_nb_rf"": 0.007, ""multilayer_perceptron"": 0.001}"
+cuda,,held_out_accuracy_of_reference_best_pct,75.76662878581506,71.29513888888889,80.28548524900665,
+cuda,Gemma4-12B,D_minus_chosen_baseline_held_out_pp,-8.54188615398123,-15.160079114372332,-1.8687262028383549,
+cuda,Qwen2.5-VL-7B,D_minus_chosen_baseline_held_out_pp,-8.581083224692003,-14.9359021481663,-1.9149889852652333,
+cuda,InternVL3.5-8B,D_minus_chosen_baseline_held_out_pp,-12.987725093074795,-19.704499091523285,-5.737028792543895,
+cuda,Gemma-3-12B,D_minus_chosen_baseline_held_out_pp,-12.706244770274205,-20.192478662873405,-5.53234876610614,
+cuda,Qwen3-VL-8B,D_minus_chosen_baseline_held_out_pp,-15.230368985649426,-22.468423169750608,-7.947916666666675,

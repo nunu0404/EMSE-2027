@@ -1,0 +1,40 @@
+{
+ "environment": {
+  "python_executable": "<HOME>/miniconda3/bin/python3.13",
+  "python": "3.13.11",
+  "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+  "hostname": "<host>",
+  "torch": "2.11.0+cu130",
+  "torch_cuda": "13.0",
+  "transformers": "5.9.0",
+  "accelerate": "1.14.0",
+  "tokenizers": "0.22.2",
+  "pillow": "12.1.1",
+  "cuda_visible_devices": "0",
+  "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+  "cuda_total_memory_mib": 48512,
+  "nvidia_smi": [
+   "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+  ],
+  "slurm_job_id": "602",
+  "slurm_job_name": "e3-selfstrip",
+  "model_snapshot": "<HOME>/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "tokenizer_class": "Qwen2Tokenizer",
+  "model_class": "Qwen2_5_VLForConditionalGeneration",
+  "generation_config": {
+   "bos_token_id": 151643,
+   "do_sample": true,
+   "eos_token_id": [
+    151645,
+    151643
+   ],
+   "pad_token_id": 151643,
+   "repetition_penalty": 1.05,
+   "temperature": 1e-06,
+   "transformers_version": "5.9.0"
+  }
+ },
+ "rows_written": 2700,
+ "code_sha256": "43910345e4dd7e8c5f946d16ab1a4b5d5795512ce7e0dcd3848019d57cbd7cf9",
+ "finished_at_utc": "2026-12-17T18:26:39.170287+00:00"
+}
