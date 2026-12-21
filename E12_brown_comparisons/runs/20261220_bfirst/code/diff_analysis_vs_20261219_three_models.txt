@@ -1,0 +1,40 @@
+23,24c23,27
+< OUT = RUN / "analysis"
+< MODELS = ("gemma4", "gemma", "qwen3")  # run 20261219_three_models; the only change from run 20261218_main
+---
+> COND = sys.argv[1]  # run 20261220_bfirst: one condition per call (bfirst | p0plus_afirst | p0plus_bfirst)
+> OUT = RUN / "analysis" / COND
+> FROZEN = {"bfirst": "FROZEN_bfirst.json", "p0plus_afirst": "FROZEN_p0plus_afirst_p0plus_bfirst.json",
+>           "p0plus_bfirst": "FROZEN_p0plus_afirst_p0plus_bfirst.json"}
+> MODELS = ("qwen", "internvl3_5", "gemma4", "gemma", "qwen3")  # run 20261220_bfirst: the five judges
+45c48
+<     rows = [json.loads(l) for l in open(RUN / f"raw/{model}__e12_calls.jsonl") if l.strip()]
+---
+>     rows = [json.loads(l) for l in open(RUN / f"raw/{model}__e12_{COND}_calls.jsonl") if l.strip()]
+99,100c102,104
+<     OUT.mkdir(exist_ok=True)
+<     frozen = json.loads((RUN / "raw/FROZEN.json").read_text())
+---
+>     OUT.mkdir(parents=True, exist_ok=True)
+>     frozen = json.loads((RUN / "raw" / FROZEN[COND]).read_text())
+>     frozen["models"] = frozen["conditions"][COND]["models"]
+102c106
+<         actual = sha(RUN / f"raw/{m}__e12_calls.jsonl")
+---
+>         actual = sha(RUN / f"raw/{m}__e12_{COND}_calls.jsonl")
+120c124
+<         man = json.loads((RUN / f"raw/{m}__e12_calls.manifest.json").read_text())
+---
+>         man = json.loads((RUN / f"raw/{m}__e12_{COND}_calls.manifest.json").read_text())
+130c134
+<                 "model": m, "model_id": man["sessions"][0]["model_id"], "model_revision": revision,
+---
+>                 "condition": COND, "model": m, "model_id": man["sessions"][0]["model_id"], "model_revision": revision,
+148c152
+<                 rows.append({"model": m, "parser": parser, "pair": p["pair"], "judge": h["judge"],
+---
+>                 rows.append({"condition": COND, "model": m, "parser": parser, "pair": p["pair"], "judge": h["judge"],
+164c168
+<             summary.append({"model": m, "parser": parser, **s})
+---
+>             summary.append({"condition": COND, "model": m, "parser": parser, **s})

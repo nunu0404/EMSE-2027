@@ -1,0 +1,13 @@
+% E3: quality and cost per route (Gemma4-12B). Percentages; intervals are 95% cluster-bootstrap.
+\begin{tabular}{lrrrrrr}
+\hline
+Route & $V/N$ (\%) & $K/V$ (\%) & $K/N$ (\%) & $\Delta$ vs.\ image (pp) & Median s/pair & s per 1,000 pairs \\
+\hline
+Direct image & 85.47 & 71.39 & 60.99 [54.40, 67.37] & -- & 1.44 & 1,437 \\
+Source text & 80.51 & 69.44 & 55.84 [49.55, 62.11] & -5.15 [-11.99, +1.83] & 1.24 & 1,287 \\
+RapidOCR & 65.64 & 58.73 & 38.66 [32.50, 44.71] & -22.33 [-31.40, -13.12] & 1.54 & 2,532 \\
+EasyOCR & 50.11 & 61.76 & 30.92 [25.29, 36.70] & -30.07 [-38.09, -21.93] & 2.31 & 3,222 \\
+EasyOCR + preprocessing & 42.87 & 60.15 & 24.35 [18.95, 30.23] & -36.63 [-44.92, -28.12] & 3.32 & 5,679 \\
+Self-transcription & 77.88 & 71.57 & 55.84 [49.60, 62.01] & -5.14 [-11.55, +1.14] & 1.53 & 9,144 \\
+\hline
+\end{tabular}

@@ -1,0 +1,5 @@
+session,status,model_load_s,warmup_s,total_wall_s,engine_init_s,gpu,gpu_mem_mib,cpu_allowed,self_max_new_tokens
+721_1797733970,complete,16.44,444.1,21282.4,"{""rapid"": 0.388, ""easy"": 1.422}",NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb,48512,8,1600
+722_1797745605,complete,15.77,439.1,21504.3,"{""rapid"": 0.415, ""easy"": 1.436}",NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb,48512,8,1600
+721_1797755253,complete,15.82,429.7,21227.8,"{""rapid"": 0.538, ""easy"": 1.309}",NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb,48512,8,1600
+708_1797736583,complete,14.34,45.4,9017.6,"{""tess"": 0.024}",NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb,48512,8,1600

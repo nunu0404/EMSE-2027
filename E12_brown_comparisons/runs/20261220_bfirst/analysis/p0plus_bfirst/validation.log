@@ -1,0 +1,14 @@
+FROZEN.json verified (frozen_at 2026-12-20T18:12:05.241112+00:00, gpu NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb); reading heldout.csv now
+heldout: 800 pairs, winners all in {X, Y}, 20 participants
+qwen         strict  AA=476 BB=57 same=267 fail=0 (sum 800); accept 267/800; agreed 139/800; among accepted 139/267; score 323/618 decided (unavailable 0, ties 182)
+qwen         lenient AA=476 BB=57 same=267 fail=0 (sum 800); accept 267/800; agreed 139/800; among accepted 139/267; score 323/618 decided (unavailable 0, ties 182)
+internvl3_5  strict  AA=78 BB=205 same=517 fail=0 (sum 800); accept 517/800; agreed 319/800; among accepted 319/517; score 463/791 decided (unavailable 0, ties 9)
+internvl3_5  lenient AA=78 BB=205 same=517 fail=0 (sum 800); accept 517/800; agreed 319/800; among accepted 319/517; score 463/791 decided (unavailable 0, ties 9)
+gemma4       strict  AA=25 BB=94 same=674 fail=7 (sum 800); accept 674/800; agreed 417/800; among accepted 417/674; score 486/798 decided (unavailable 1, ties 1)
+gemma4       lenient AA=25 BB=94 same=680 fail=1 (sum 800); accept 680/800; agreed 423/800; among accepted 423/680; score 486/798 decided (unavailable 1, ties 1)
+gemma        strict  AA=555 BB=1 same=244 fail=0 (sum 800); accept 244/800; agreed 175/800; among accepted 175/244; score 500/780 decided (unavailable 0, ties 20)
+gemma        lenient AA=555 BB=1 same=244 fail=0 (sum 800); accept 244/800; agreed 175/800; among accepted 175/244; score 500/780 decided (unavailable 0, ties 20)
+qwen3        strict  AA=190 BB=41 same=569 fail=0 (sum 800); accept 569/800; agreed 367/800; among accepted 367/569; score 482/794 decided (unavailable 0, ties 6)
+qwen3        lenient AA=190 BB=41 same=569 fail=0 (sum 800); accept 569/800; agreed 367/800; among accepted 367/569; score 482/794 decided (unavailable 0, ties 6)
+written per_call=8000 pair_outcomes=8000 per_participant=200 lomo=800
+E12_ANALYZE_OK

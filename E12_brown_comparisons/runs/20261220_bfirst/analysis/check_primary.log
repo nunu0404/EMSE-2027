@@ -1,0 +1,6 @@
+bfirst         qwen         OK recount={'AA': 230, 'BB': 145, 'same_method': 425, 'parse_failure': 0, 'agreed_accept_n': 159}
+bfirst         internvl3_5  OK recount={'AA': 3, 'BB': 690, 'same_method': 107, 'parse_failure': 0, 'agreed_accept_n': 70}
+bfirst         gemma4       OK recount={'AA': 237, 'BB': 4, 'same_method': 559, 'parse_failure': 0, 'agreed_accept_n': 365}
+bfirst         gemma        OK recount={'AA': 184, 'BB': 239, 'same_method': 377, 'parse_failure': 0, 'agreed_accept_n': 175}
+bfirst         qwen3        OK recount={'AA': 45, 'BB': 150, 'same_method': 605, 'parse_failure': 0, 'agreed_accept_n': 379}
+E12B_CHECK_OK

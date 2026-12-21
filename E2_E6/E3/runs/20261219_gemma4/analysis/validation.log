@@ -1,0 +1,50 @@
+pair rows 16200; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 0
+route image: pairs with outcome differing between repeats 0/900
+route source: pairs with outcome differing between repeats 0/900
+route rapid: pairs with outcome differing between repeats 0/900
+route easy: pairs with outcome differing between repeats 0/900
+route easy_pre: pairs with outcome differing between repeats 0/900
+route self: pairs with outcome differing between repeats 0/900
+transcript rows 6048; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 0/504
+
+== equal-weight language mean ==
+   route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+   image      900     85.44     69.06     58.89        52.48        65.10              66.17           65.78
+  source      900     80.78     66.37     53.56        47.24        59.75              63.17           63.56
+   rapid      900     65.67     57.67     38.00        32.12        43.97              55.17           47.89
+    easy      900     50.22     59.44     29.33        23.84        35.21              54.22           42.89
+easy_pre      900     42.89     59.23     23.78        18.53        29.49              52.33           36.56
+    self      900     77.89     69.45     54.11        47.78        60.18              65.17           64.33
+   route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+  source     mean route_minus_image_K_over_N_pp   -5.3333 -12.0164   1.2789  0.1158          0.2316
+   rapid     mean route_minus_image_K_over_N_pp  -20.8889 -29.7592 -11.8696  0.0002          0.0010
+    easy     mean route_minus_image_K_over_N_pp  -29.5556 -37.5360 -21.3930  0.0002          0.0010
+easy_pre     mean route_minus_image_K_over_N_pp  -35.1111 -43.1591 -26.8106  0.0002          0.0010
+    self     mean route_minus_image_K_over_N_pp   -4.7778 -10.9865   1.2928  0.1210          0.2316
+   route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+    easy        3          2.300         2.294         2.312       8.600         3205.908        3120.660        3260.216       13897.848                           7033.917
+easy_pre        3          3.323         3.307         3.345      17.934         5652.771        5632.380        5693.196       30595.292                          15270.506
+   image        3          1.437         1.426         1.447       1.479         1436.719        1425.457        1449.236        4427.148                           1436.719
+   rapid        3          1.545         1.502         1.582       5.881         2529.772        2500.058        2563.276       11807.547                           5498.676
+    self        3          1.535         1.511         1.560      34.024         9092.716        9027.643        9139.942        9883.308                          29040.816
+  source        3          1.232         1.215         1.257       1.621         1283.390        1265.332        1308.071        1285.078                           1283.390
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 496      0          8       0    0.2909      0.1268          0.2030            0.0065          171    0.2617      0.2205
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 496      0          8       0    0.2909      0.1268          0.2030            0.0065          171    0.2617      0.2205
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 496      0          8       0    0.2909      0.1268          0.2030            0.0065          171    0.2617      0.2205

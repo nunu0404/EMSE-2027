@@ -1,0 +1,19 @@
+ok   gate forest_dornfix_original/snippet_predictions.csv: 108864 values, max |dev| 2e-15, 7010 numbers not bit-identical, wall-clock columns excluded ['t_features_s', 't_predict_s']
+ok   gate forest_dornfix_original/timing.csv: 108 values, max |dev| 0, 0 numbers not bit-identical, wall-clock columns excluded ['features_median_s', 'features_p95_s', 'predict_median_s', 'predict_p95_s', 'features_total_s', 'predict_total_s']
+ok   gate forest_dornfix_original/forest_reproduction_check.json: 9 values
+info forest_dornfix_original/forest_run_meta.json: fit times only (not compared); java target <REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv
+ok   gate forest_plus_dornfix_original/snippet_predictions.csv: 36288 values, max |dev| 1.78e-15, 2253 numbers not bit-identical, wall-clock columns excluded ['t_features_s', 't_predict_s']
+ok   gate forest_plus_dornfix_original/timing.csv: 36 values, max |dev| 0, 0 numbers not bit-identical, wall-clock columns excluded ['features_median_s', 'features_p95_s', 'predict_median_s', 'predict_p95_s', 'features_total_s', 'predict_total_s']
+ok   gate forest_plus_dornfix_original/forest_reproduction_check.json: 9 values
+info forest_plus_dornfix_original/forest_run_meta.json: fit times only (not compared); java target <REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv
+ok   gate analysis_supplement_dornfix_rf_original/forest_contrasts.csv: 484 values, max |dev| 0, 0 numbers not bit-identical
+ok   gate analysis_supplement_dornfix_rf_original/forest_pairs.csv: 21600 values, max |dev| 0, 0 numbers not bit-identical
+ok   gate analysis_supplement_dornfix_rf_original/independent_recount.csv: 648 values, max |dev| 0, 0 numbers not bit-identical
+ok   gate analysis_supplement_dornfix_rf_original/logit_accuracy_contrasts.csv: 320 values, max |dev| 0, 0 numbers not bit-identical
+info validation.log lines differing from analysis_supplement: ['easy                 0.0012            0.1503', 'easy                 0.0013            0.1461', 'easy_pre             0.0014            0.1522', 'easy_pre             0.0015            0.1504', "forest: largest difference of a snippet's score between repeats 1.55e-15", "forest: largest difference of a snippet's score between repeats 1.78e-15", 'independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus: 0', 'independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix_original: 0', 'rapid                0.0013            0.1484', 'rapid                0.0013            0.1533', 'self                 0.0012            0.1513', 'self                 0.0013            0.1512', 'source               0.0012            0.1524', 'source               0.0013            0.1493', 'tess                 0.0015            0.1521', 'tess                 0.0015            0.1530']
+RF_GATE_PASS
+ok   forest_dornfix/snippet_predictions.csv: same rows True; Python/CUDA rows 6453, max |dev| vs forest/ 1.78e-15; Java rows 7035, changed 7035, max |change| 1.423
+ok   forest_plus_dornfix/snippet_predictions.csv: same rows True; Python/CUDA rows 2151, max |dev| vs forest_plus/ 1.33e-15; Java rows 2385, changed 2385, max |change| 1.319
+ok   analysis_supplement_dornfix_rf/logit_accuracy_contrasts.csv byte-identical to analysis_supplement_dornfix/logit_accuracy_contrasts.csv
+ok   analysis_supplement_dornfix_rf/independent_recount.csv byte-identical to analysis_supplement_dornfix/independent_recount.csv
+RF_CORRECTED_PASS

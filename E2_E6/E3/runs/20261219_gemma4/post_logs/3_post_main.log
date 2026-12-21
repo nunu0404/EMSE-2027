@@ -1,0 +1,119 @@
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+ repeat    route  images  empty  truncated  t_image_total_s_median  cer__raw_mean  cer__nofence_mean  token_f1__raw_mean  token_f1__nofence_mean  token_f1__nolinenum_mean  identifier_recovery__raw_mean  operator_recovery__raw_mean
+      1     easy     504      0          0                   2.326          0.347              0.347               0.747                   0.747                     0.780                          0.856                        0.560
+      1 easy_pre     504      0          0                   6.416          0.403              0.403               0.788                   0.788                     0.823                          0.847                        0.721
+      1    rapid     504     20          0                   2.060          0.272              0.272               0.817                   0.817                     0.831                          0.846                        0.745
+      1     self     504      0          8                  10.782          0.291              0.291               0.952                   0.952                     0.952                          0.944                        0.970
+      2     easy     504      0          0                   2.553          0.347              0.347               0.747                   0.747                     0.780                          0.856                        0.560
+      2 easy_pre     504      0          0                   6.581          0.403              0.403               0.788                   0.788                     0.823                          0.847                        0.721
+      2    rapid     504     20          0                   2.168          0.272              0.272               0.817                   0.817                     0.831                          0.846                        0.745
+      2     self     504      0          8                  10.706          0.291              0.291               0.952                   0.952                     0.952                          0.944                        0.970
+      3     easy     504      0          0                   2.407          0.347              0.347               0.747                   0.747                     0.780                          0.856                        0.560
+      3 easy_pre     504      0          0                   6.587          0.403              0.403               0.788                   0.788                     0.823                          0.847                        0.721
+      3    rapid     504     20          0                   2.090          0.272              0.272               0.817                   0.817                     0.831                          0.846                        0.745
+      3     self     504      0          8                  10.628          0.291              0.291               0.952                   0.952                     0.952                          0.944                        0.970
+LEGIBILITY_OK rows=6048 out=<REPRO_ROOT>/E2_E6/E3/runs/20261219_gemma4/legibility
+LEGIBILITY_JOB_END rc=0
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+fitted 15 fold models in 13.6 s
+{
+  "java_max_abs_dev_vs_archived_ocr_predictions": 1.2212453270876722e-15,
+  "python_max_abs_dev_vs_archived_ocr_predictions": 1.6653345369377348e-15,
+  "cuda_max_abs_dev_vs_archived_ocr_predictions": 1.3322676295501878e-15,
+  "source_feature_recomputation_max_abs_dev": {
+    "java": 2.2737367544323206e-13,
+    "python": 4.547473508864641e-13,
+    "cuda": 4.547473508864641e-13
+  },
+  "leakage": {
+    "test_ids_in_own_training_fold": 0,
+    "test_snippets_with_whitespace_identical_code_in_training_fold": 0
+  },
+  "sklearn": "1.9.0"
+}
+ repeat    route        variant   n  features_median_s  features_p95_s  predict_median_s  predict_p95_s  features_total_s  predict_total_s
+      1     easy  archived_call 504           0.001234        0.002554          0.138909       0.162442          0.695953        66.322804
+      1     easy language_aware 504           0.001205        0.002647          0.138914       0.160913          0.697377        65.811695
+      1 easy_pre  archived_call 504           0.001441        0.003055          0.149436       0.164534          0.809709        73.734522
+      1 easy_pre language_aware 504           0.001452        0.003024          0.148880       0.162799          0.805263        73.264987
+      1    rapid  archived_call 484           0.001257        0.002505          0.146900       0.163561          0.676109        69.713689
+      1    rapid language_aware 484           0.001250        0.002466          0.146530       0.161935          0.672377        69.733115
+      1     self  archived_call 504           0.001263        0.002520          0.150028       0.166655          0.845036        74.597744
+      1     self language_aware 504           0.001277        0.002532          0.149641       0.163179          0.843056        74.279721
+      1   source  archived_call 504           0.001254        0.002366          0.147773       0.165162          0.668725        73.085647
+      2     easy  archived_call 504           0.001336        0.002750          0.147332       0.161178          0.744562        72.819829
+      2     easy language_aware 504           0.001344        0.002695          0.146680       0.161435          0.743673        72.659491
+      2 easy_pre  archived_call 504           0.001449        0.003050          0.150736       0.164567          0.807845        75.097340
+      2 easy_pre language_aware 504           0.001436        0.002998          0.149851       0.163823          0.803578        74.488286
+      2    rapid  archived_call 484           0.001261        0.002535          0.146168       0.161433          0.677563        69.486251
+      2    rapid language_aware 484           0.001260        0.002502          0.146600       0.161591          0.675149        69.469747
+      2     self  archived_call 504           0.001273        0.002478          0.150726       0.164531          0.830063        74.765144
+      2     self language_aware 504           0.001267        0.002444          0.150407       0.163980          0.824606        74.813977
+      2   source  archived_call 504           0.001262        0.002442          0.148099       0.162569          0.683275        73.969736
+      3     easy  archived_call 504           0.001352        0.002716          0.152041       0.163732          0.747311        76.064615
+      3     easy language_aware 504           0.001340        0.002715          0.151542       0.163225          0.745609        75.861092
+      3 easy_pre  archived_call 504           0.001462        0.003079          0.151018       0.163538          0.812943        75.656303
+      3 easy_pre language_aware 504           0.001446        0.003040          0.151804       0.163774          0.811029        75.837569
+      3    rapid  archived_call 484           0.001287        0.002475          0.152009       0.165850          0.680411        72.899194
+      3    rapid language_aware 484           0.001277        0.002483          0.151130       0.163708          0.679230        72.289370
+      3     self  archived_call 504           0.001283        0.002567          0.152755       0.165988          0.856647        76.434907
+      3     self language_aware 504           0.001305        0.002535          0.152020       0.164824          0.855580        76.130678
+      3   source  archived_call 504           0.001275        0.002418          0.150497       0.163603          0.684862        75.120411
+FOREST_RUN_OK
+FOREST_JOB_END rc=0
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-20T15:59:22Z
+pair rows 16200; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 0
+route image: pairs with outcome differing between repeats 0/900
+route source: pairs with outcome differing between repeats 0/900
+route rapid: pairs with outcome differing between repeats 0/900
+route easy: pairs with outcome differing between repeats 0/900
+route easy_pre: pairs with outcome differing between repeats 0/900
+route self: pairs with outcome differing between repeats 0/900
+transcript rows 6048; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 0/504
+
+== equal-weight language mean ==
+   route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+   image      900     85.44     69.06     58.89        52.48        65.10              66.17           65.78
+  source      900     80.78     66.37     53.56        47.24        59.75              63.17           63.56
+   rapid      900     65.67     57.67     38.00        32.12        43.97              55.17           47.89
+    easy      900     50.22     59.44     29.33        23.84        35.21              54.22           42.89
+easy_pre      900     42.89     59.23     23.78        18.53        29.49              52.33           36.56
+    self      900     77.89     69.45     54.11        47.78        60.18              65.17           64.33
+   route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+  source     mean route_minus_image_K_over_N_pp   -5.3333 -12.0164   1.2789  0.1158          0.2316
+   rapid     mean route_minus_image_K_over_N_pp  -20.8889 -29.7592 -11.8696  0.0002          0.0010
+    easy     mean route_minus_image_K_over_N_pp  -29.5556 -37.5360 -21.3930  0.0002          0.0010
+easy_pre     mean route_minus_image_K_over_N_pp  -35.1111 -43.1591 -26.8106  0.0002          0.0010
+    self     mean route_minus_image_K_over_N_pp   -4.7778 -10.9865   1.2928  0.1210          0.2316
+   route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+    easy        3          2.300         2.294         2.312       8.600         3205.908        3120.660        3260.216       13897.848                           7033.917
+easy_pre        3          3.323         3.307         3.345      17.934         5652.771        5632.380        5693.196       30595.292                          15270.506
+   image        3          1.437         1.426         1.447       1.479         1436.719        1425.457        1449.236        4427.148                           1436.719
+   rapid        3          1.545         1.502         1.582       5.881         2529.772        2500.058        2563.276       11807.547                           5498.676
+    self        3          1.535         1.511         1.560      34.024         9092.716        9027.643        9139.942        9883.308                          29040.816
+  source        3          1.232         1.215         1.257       1.621         1283.390        1265.332        1308.071        1285.078                           1283.390
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 496      0          8       0    0.2909      0.1268          0.2030            0.0065          171    0.2617      0.2205
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 496      0          8       0    0.2909      0.1268          0.2030            0.0065          171    0.2617      0.2205
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 496      0          8       0    0.2909      0.1268          0.2030            0.0065          171    0.2617      0.2205
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-20T15:59:37Z
+POST_MAIN_END

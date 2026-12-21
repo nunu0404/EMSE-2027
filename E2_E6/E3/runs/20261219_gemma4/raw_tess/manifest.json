@@ -1,0 +1,280 @@
+{
+  "sessions": [
+    {
+      "session_id": "708_1797736583",
+      "started_at_utc": "2026-12-20T03:16:23.096366+00:00",
+      "status": "complete",
+      "model_load_s": 14.34,
+      "self_max_new_tokens": 1600,
+      "max_source_tokens": 1258,
+      "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+      "routes": [
+        "tess",
+        "source"
+      ],
+      "repeats": 3,
+      "n_pairs": 900,
+      "warmup_calls": 30,
+      "environment": {
+        "python_executable": "<HOME>/miniconda3/bin/python3.13",
+        "python": "3.13.11",
+        "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+        "hostname": "<host>",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0",
+        "transformers": "5.16.1",
+        "accelerate": "1.14.0",
+        "tokenizers": "0.23.1",
+        "pillow": "12.1.1",
+        "cuda_visible_devices": "0",
+        "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+        "cuda_total_memory_mib": 48512,
+        "nvidia_smi": [
+          "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+        ],
+        "slurm_job_id": "708",
+        "slurm_job_name": "e3-gemma4-tess",
+        "model_snapshot": "<hf-cache>/hub/models--google--gemma-4-12B-it/snapshots/707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+        "tokenizer_class": "GemmaTokenizer",
+        "model_class": "Gemma4UnifiedForConditionalGeneration",
+        "generation_config": {
+          "bos_token_id": 2,
+          "do_sample": true,
+          "eos_token_id": [
+            1,
+            106,
+            50
+          ],
+          "pad_token_id": 0,
+          "suppress_tokens": [
+            258883,
+            258882
+          ],
+          "temperature": 1.0,
+          "top_k": 64,
+          "top_p": 0.95,
+          "transformers_version": "5.16.1"
+        }
+      },
+      "token_audit": {
+        "' A'": {
+          "ids": [
+            562
+          ],
+          "tokens": [
+            "\u2581A"
+          ]
+        },
+        "' B'": {
+          "ids": [
+            603
+          ],
+          "tokens": [
+            "\u2581B"
+          ]
+        },
+        "'A'": {
+          "ids": [
+            236776
+          ],
+          "tokens": [
+            "A"
+          ]
+        },
+        "'B'": {
+          "ids": [
+            236799
+          ],
+          "tokens": [
+            "B"
+          ]
+        },
+        "FINAL_VERDICT: A": {
+          "ids": [
+            139403,
+            236779,
+            7619,
+            150213,
+            236787,
+            562
+          ],
+          "tokens": [
+            "FINAL",
+            "_",
+            "VER",
+            "DICT",
+            ":",
+            "\u2581A"
+          ]
+        },
+        "FINAL_VERDICT: B": {
+          "ids": [
+            139403,
+            236779,
+            7619,
+            150213,
+            236787,
+            603
+          ],
+          "tokens": [
+            "FINAL",
+            "_",
+            "VER",
+            "DICT",
+            ":",
+            "\u2581B"
+          ]
+        }
+      },
+      "cpu_count_allowed": 8,
+      "torch_threads": 8,
+      "power_sampling": true,
+      "power_error": null,
+      "easyocr_model_sha256": {
+        "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+        "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+      },
+      "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+      "tesseract": {
+        "bin": "<REPRO_ROOT>/E2_E6/E3/env/tesseract/bin/tesseract",
+        "args": [
+          "-l",
+          "eng",
+          "--psm",
+          "6",
+          "-c",
+          "preserve_interword_spaces=1"
+        ]
+      },
+      "code_sha256": {
+        "e3_run_tess.py": "323f9a10579f1b986347c8d1cdc0c9f66addcfcb8d43aa6d85d282b33fd2e805",
+        "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+        "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+      },
+      "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+      "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+      "generation": {
+        "dtype": "bfloat16",
+        "batch_size": 1,
+        "do_sample": false,
+        "judge_max_new_tokens": 24,
+        "seed": 42
+      },
+      "route_events": [
+        {
+          "event": "warmup",
+          "route": "tess",
+          "wall_s": 28.75
+        },
+        {
+          "event": "warmup",
+          "route": "source",
+          "wall_s": 16.69
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "source",
+          "position_in_repeat": 0,
+          "pairs": 900,
+          "resumed": false,
+          "wall_s": 1150.58,
+          "cpu_s": 1151.01,
+          "peak_vram_allocated_mib": 23889,
+          "peak_vram_reserved_mib": 25276,
+          "peak_rss_mib_process_so_far": 24032,
+          "mean_gpu_power_w": 318.0103325548809,
+          "power_samples": 2141
+        },
+        {
+          "event": "route",
+          "repeat": 1,
+          "route": "tess",
+          "position_in_repeat": 1,
+          "pairs": 900,
+          "resumed": false,
+          "wall_s": 1811.49,
+          "cpu_s": 1398.96,
+          "peak_vram_allocated_mib": 23995,
+          "peak_vram_reserved_mib": 25668,
+          "peak_rss_mib_process_so_far": 24032,
+          "mean_gpu_power_w": 299.9511044476327,
+          "power_samples": 3485
+        },
+        {
+          "event": "route",
+          "repeat": 2,
+          "route": "tess",
+          "position_in_repeat": 0,
+          "pairs": 900,
+          "resumed": false,
+          "wall_s": 1873.62,
+          "cpu_s": 1428.21,
+          "peak_vram_allocated_mib": 23995,
+          "peak_vram_reserved_mib": 25668,
+          "peak_rss_mib_process_so_far": 24032,
+          "mean_gpu_power_w": 297.8702559955382,
+          "power_samples": 3586
+        },
+        {
+          "event": "route",
+          "repeat": 2,
+          "route": "source",
+          "position_in_repeat": 1,
+          "pairs": 900,
+          "resumed": false,
+          "wall_s": 1175.23,
+          "cpu_s": 1176.44,
+          "peak_vram_allocated_mib": 23889,
+          "peak_vram_reserved_mib": 25668,
+          "peak_rss_mib_process_so_far": 24032,
+          "mean_gpu_power_w": 325.4083917910448,
+          "power_samples": 2144
+        },
+        {
+          "event": "route",
+          "repeat": 3,
+          "route": "tess",
+          "position_in_repeat": 0,
+          "pairs": 900,
+          "resumed": false,
+          "wall_s": 1788.86,
+          "cpu_s": 1388.46,
+          "peak_vram_allocated_mib": 23995,
+          "peak_vram_reserved_mib": 25668,
+          "peak_rss_mib_process_so_far": 24032,
+          "mean_gpu_power_w": 307.69914748409485,
+          "power_samples": 3458
+        },
+        {
+          "event": "route",
+          "repeat": 3,
+          "route": "source",
+          "position_in_repeat": 1,
+          "pairs": 900,
+          "resumed": false,
+          "wall_s": 1156.23,
+          "cpu_s": 1157.47,
+          "peak_vram_allocated_mib": 23889,
+          "peak_vram_reserved_mib": 25668,
+          "peak_rss_mib_process_so_far": 24032,
+          "mean_gpu_power_w": 329.35544101123594,
+          "power_samples": 2136
+        }
+      ],
+      "packages": {
+        "rapidocr-onnxruntime": "1.2.3",
+        "onnxruntime": "1.27.0",
+        "easyocr": "1.7.2",
+        "opencv-python": "5.0.0.93",
+        "opencv-python-headless": "4.13.0.92"
+      },
+      "engine_init_s": {
+        "tess": 0.024
+      },
+      "warmup_s": 45.4,
+      "finished_at_utc": "2026-12-20T05:46:24.801314+00:00",
+      "total_wall_s": 9017.6
+    }
+  ]
+}

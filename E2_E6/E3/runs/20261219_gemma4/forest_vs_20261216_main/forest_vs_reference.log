@@ -1,0 +1,11 @@
+run <REPRO_ROOT>/E2_E6/E3/runs/20261219_gemma4
+ref <REPRO_ROOT>/E2_E6/E3/runs/20261216_main
+OCR transcripts: run 6048, ref 6048, byte-identical 6048
+ok   forest: rows_compared 10584, rows_only_one_side 0, source_rows 1512, ocr_rows_same_transcript 9072, ocr_rows_other_transcript 0, max_abs_dev_required 1.33e-15, required_rows_failing 0, other_transcript_rows_with_different_prediction 0
+ok   forest_plus: rows_compared 4536, rows_only_one_side 0, source_rows 1512, ocr_rows_same_transcript 3024, ocr_rows_other_transcript 0, max_abs_dev_required 1.33e-15, required_rows_failing 0, other_transcript_rows_with_different_prediction 0
+ok   forest_dornfix_original: rows_compared 10584, rows_only_one_side 0, source_rows 1512, ocr_rows_same_transcript 9072, ocr_rows_other_transcript 0, max_abs_dev_required 1.33e-15, required_rows_failing 0, other_transcript_rows_with_different_prediction 0
+ok   forest_plus_dornfix_original: rows_compared 4536, rows_only_one_side 0, source_rows 1512, ocr_rows_same_transcript 3024, ocr_rows_other_transcript 0, max_abs_dev_required 1.78e-15, required_rows_failing 0, other_transcript_rows_with_different_prediction 0
+ok   forest_dornfix: rows_compared 10584, rows_only_one_side 0, source_rows 1512, ocr_rows_same_transcript 9072, ocr_rows_other_transcript 0, max_abs_dev_required 1.33e-15, required_rows_failing 0, other_transcript_rows_with_different_prediction 0
+ok   forest_plus_dornfix: rows_compared 4536, rows_only_one_side 0, source_rows 1512, ocr_rows_same_transcript 3024, ocr_rows_other_transcript 0, max_abs_dev_required 1.78e-15, required_rows_failing 0, other_transcript_rows_with_different_prediction 0
+self route rows are not compared (transcripts depend on the judge)
+FOREST_REF_OK

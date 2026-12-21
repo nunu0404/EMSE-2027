@@ -1,0 +1,21 @@
+{
+  "fit_seconds_per_fold": {
+    "java_0": 0.769,
+    "java_1": 0.863,
+    "java_2": 0.859,
+    "java_3": 0.888,
+    "java_4": 0.881,
+    "python_0": 0.924,
+    "python_1": 0.928,
+    "python_2": 0.926,
+    "python_3": 0.927,
+    "python_4": 0.927,
+    "cuda_0": 0.926,
+    "cuda_1": 0.937,
+    "cuda_2": 0.929,
+    "cuda_3": 0.943,
+    "cuda_4": 0.947
+  },
+  "fit_total_s": 13.57,
+  "note": "prediction timed one snippet per call (forest with n_jobs=-1, as archived)"
+}

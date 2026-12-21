@@ -1,0 +1,21 @@
+qwen         afirst_P0   parsed 1600/1600 letterA 0.520 first 0.520 AA 144 BB 112 same 544 agreed/800 0.439
+qwen         bfirst_P0   parsed 1600/1600 letterA 0.553 first 0.447 AA 230 BB 145 same 425 agreed/800 0.199
+qwen         afirst_P0+  parsed 1594/1600 letterA 0.767 first 0.767 AA 434 BB 7 same 353 agreed/800 0.300
+qwen         bfirst_P0+  parsed 1600/1600 letterA 0.762 first 0.238 AA 476 BB 57 same 267 agreed/800 0.174
+internvl3_5  afirst_P0   parsed 1600/1600 letterA 0.191 first 0.191 AA 2 BB 497 same 301 agreed/800 0.240
+internvl3_5  bfirst_P0   parsed 1600/1600 letterA 0.071 first 0.929 AA 3 BB 690 same 107 agreed/800 0.087
+internvl3_5  afirst_P0+  parsed 1600/1600 letterA 0.276 first 0.276 AA 17 BB 375 same 408 agreed/800 0.316
+internvl3_5  bfirst_P0+  parsed 1600/1600 letterA 0.421 first 0.579 AA 78 BB 205 same 517 agreed/800 0.399
+gemma4       afirst_P0   parsed 1600/1600 letterA 0.468 first 0.468 AA 30 BB 82 same 688 agreed/800 0.559
+gemma4       bfirst_P0   parsed 1600/1600 letterA 0.646 first 0.354 AA 237 BB 4 same 559 agreed/800 0.456
+gemma4       afirst_P0+  parsed 1587/1600 letterA 0.467 first 0.467 AA 33 BB 86 same 673 agreed/800 0.536
+gemma4       bfirst_P0+  parsed 1587/1600 letterA 0.456 first 0.544 AA 25 BB 94 same 674 agreed/800 0.521
+gemma        afirst_P0   parsed 1600/1600 letterA 0.439 first 0.439 AA 36 BB 133 same 631 agreed/800 0.527
+gemma        bfirst_P0   parsed 1600/1600 letterA 0.466 first 0.534 AA 184 BB 239 same 377 agreed/800 0.219
+gemma        afirst_P0+  parsed 1600/1600 letterA 0.421 first 0.421 AA 34 BB 161 same 605 agreed/800 0.502
+gemma        bfirst_P0+  parsed 1600/1600 letterA 0.846 first 0.154 AA 555 BB 1 same 244 agreed/800 0.219
+qwen3        afirst_P0   parsed 1600/1600 letterA 0.315 first 0.315 AA 6 BB 302 same 492 agreed/800 0.385
+qwen3        bfirst_P0   parsed 1600/1600 letterA 0.434 first 0.566 AA 45 BB 150 same 605 agreed/800 0.474
+qwen3        afirst_P0+  parsed 1600/1600 letterA 0.246 first 0.246 AA 0 BB 407 same 393 agreed/800 0.319
+qwen3        bfirst_P0+  parsed 1600/1600 letterA 0.593 first 0.407 AA 190 BB 41 same 569 agreed/800 0.459
+E12B_LABEL_POSITION_OK conditions=['afirst_P0', 'bfirst_P0', 'afirst_P0+', 'bfirst_P0+']

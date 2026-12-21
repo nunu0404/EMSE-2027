@@ -1,0 +1,22 @@
+this run: ['<REPRO_ROOT>/E2_E6/E3/runs/20261219_gemma4/raw/transcripts.jsonl', '<REPRO_ROOT>/E2_E6/E3/runs/20261219_gemma4/raw_tess/transcripts.jsonl']
+reference: ['<REPRO_ROOT>/E2_E6/E3/runs/20261216_main/raw/transcripts.jsonl', '<REPRO_ROOT>/E2_E6/E3/runs/20261216_main/raw_tess/transcripts.jsonl']
+repeats [1, 2, 3]; keys this run 6048, reference 6048
+           route           repeat            n_run            n_ref        identical        different   missing_in_run   missing_in_ref status_different
+           rapid                1              504              504              504                0                0                0                0
+           rapid                2              504              504              504                0                0                0                0
+           rapid                3              504              504              504                0                0                0                0
+           rapid              all             1512             1512             1512                0                0                0                0
+            easy                1              504              504              504                0                0                0                0
+            easy                2              504              504              504                0                0                0                0
+            easy                3              504              504              504                0                0                0                0
+            easy              all             1512             1512             1512                0                0                0                0
+        easy_pre                1              504              504              504                0                0                0                0
+        easy_pre                2              504              504              504                0                0                0                0
+        easy_pre                3              504              504              504                0                0                0                0
+        easy_pre              all             1512             1512             1512                0                0                0                0
+            tess                1              504              504              504                0                0                0                0
+            tess                2              504              504              504                0                0                0                0
+            tess                3              504              504              504                0                0                0                0
+            tess              all             1512             1512             1512                0                0                0                0
+total: {'identical': 6048, 'different': 0, 'missing_in_run': 0, 'missing_in_ref': 0, 'status_different': 0}
+OCR_IDENTITY_OK

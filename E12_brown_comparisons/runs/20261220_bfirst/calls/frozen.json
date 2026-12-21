@@ -1,0 +1,22 @@
+{
+  "source_calls": "20261218_main/calls/e12_calls.jsonl",
+  "source_calls_sha256": "2be550b361526d4b66de274886195a6ffc3a0c227561ab5147cfa9ebb211eac8",
+  "added_sentence": "Choose the label printed before the preferred snippet. Labels may appear in either order.",
+  "conditions": {
+    "bfirst": {
+      "file": "e12_bfirst_calls.jsonl",
+      "n_calls": 1600,
+      "sha256": "0c489e4d06c48492c5bbc2a05c4da054cf9e440ce238cf72110e28e6a05c2c6d"
+    },
+    "p0plus_afirst": {
+      "file": "e12_p0plus_afirst_calls.jsonl",
+      "n_calls": 1600,
+      "sha256": "a9c57b9d49a22ebb764ae8ee283ac803fab28843c7e529fd163f458788f5c7a7"
+    },
+    "p0plus_bfirst": {
+      "file": "e12_p0plus_bfirst_calls.jsonl",
+      "n_calls": 1600,
+      "sha256": "00f6438d68e0c85ac7a370c7b12618fd8fcd6a337638acc8a2283256c0b3ee75"
+    }
+  }
+}

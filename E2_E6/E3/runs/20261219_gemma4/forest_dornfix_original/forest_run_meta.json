@@ -1,0 +1,22 @@
+{
+  "fit_seconds_per_fold": {
+    "java_0": 0.809,
+    "java_1": 0.873,
+    "java_2": 0.85,
+    "java_3": 0.858,
+    "java_4": 0.839,
+    "python_0": 0.9,
+    "python_1": 0.925,
+    "python_2": 0.937,
+    "python_3": 0.93,
+    "python_4": 0.924,
+    "cuda_0": 0.925,
+    "cuda_1": 0.94,
+    "cuda_2": 0.933,
+    "cuda_3": 0.947,
+    "cuda_4": 0.932
+  },
+  "fit_total_s": 13.52,
+  "note": "prediction timed one snippet per call (forest with n_jobs=-1, as archived)",
+  "dornfix_java_target": "<REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv"
+}

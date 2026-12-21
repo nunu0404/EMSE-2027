@@ -1,0 +1,36 @@
+pairs 883 per language [283, 300, 300]
+== order-averaged-logit accuracy (all 883 pairs; missing/tie = wrong), route - image, descriptive ==
+     route language               measure  value_pct    lo    hi  diff_vs_image_pp  diff_lo  diff_hi  p_boot
+      easy     mean logit_accuracy_over_N      44.28 37.90 50.81            -23.70   -32.11   -15.34    0.00
+  easy_pre     mean logit_accuracy_over_N      37.59 31.61 43.90            -30.39   -38.97   -21.79    0.00
+     image     mean logit_accuracy_over_N      67.99 61.54 74.10               NaN      NaN      NaN     NaN
+     rapid     mean logit_accuracy_over_N      48.79 42.41 55.11            -19.20   -28.36   -10.07    0.00
+      self     mean logit_accuracy_over_N      66.23 60.24 71.99             -1.76    -8.08     4.43    0.58
+self_strip     mean logit_accuracy_over_N      66.56 60.55 72.27             -1.42    -7.75     4.81    0.65
+    source     mean logit_accuracy_over_N      65.91 59.98 71.61             -2.08    -8.99     4.94    0.54
+      tess     mean logit_accuracy_over_N      51.90 45.31 58.35            -16.09   -24.07    -8.44    0.00
+forest: largest difference of a snippet's score between repeats 1.78e-15
+== source-feature forest, pair accuracy over all 883 pairs (invalid = wrong), route - source ==
+                  route language                     measure  value_pct    lo    hi  diff_vs_source|archived_call_pp  diff_lo  diff_hi  p_boot  valid_pairs
+     easy|archived_call     mean forest_pair_accuracy_over_N      53.87 47.37 60.20                           -15.31   -22.78    -7.70    0.00          883
+    easy|language_aware     mean forest_pair_accuracy_over_N      54.09 47.63 60.37                           -15.08   -22.67    -7.45    0.00          883
+ easy_pre|archived_call     mean forest_pair_accuracy_over_N      59.13 52.96 65.24                           -10.04   -17.01    -3.10    0.01          883
+easy_pre|language_aware     mean forest_pair_accuracy_over_N      58.80 52.57 64.92                           -10.38   -17.30    -3.34    0.01          883
+    rapid|archived_call     mean forest_pair_accuracy_over_N      52.57 46.27 58.95                           -16.60   -24.19    -8.93    0.00          846
+   rapid|language_aware     mean forest_pair_accuracy_over_N      52.13 45.79 58.51                           -17.05   -24.58    -9.37    0.00          846
+     self|archived_call     mean forest_pair_accuracy_over_N      64.69 58.41 70.85                            -4.48    -9.97     0.82    0.10          883
+    self|language_aware     mean forest_pair_accuracy_over_N      65.25 59.10 71.25                            -3.93    -9.54     1.51    0.15          883
+   source|archived_call     mean forest_pair_accuracy_over_N      69.18 63.19 74.96                              NaN      NaN      NaN     NaN          883
+     tess|archived_call     mean forest_pair_accuracy_over_N      61.21 55.09 67.01                            -7.97   -14.65    -1.33    0.02          883
+    tess|language_aware     mean forest_pair_accuracy_over_N      60.87 54.85 66.75                            -8.30   -14.91    -1.63    0.02          883
+forest seconds per snippet (median, mean over repeats); a pair needs two snippets:
+          features_median_s  predict_median_s
+route                                        
+easy                 0.0013            0.1461
+easy_pre             0.0015            0.1504
+rapid                0.0013            0.1484
+self                 0.0013            0.1512
+source               0.0013            0.1493
+tess                 0.0015            0.1521
+independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix: 0
+SUPPLEMENT_OK

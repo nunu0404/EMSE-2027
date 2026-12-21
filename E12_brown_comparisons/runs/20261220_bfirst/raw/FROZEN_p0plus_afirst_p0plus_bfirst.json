@@ -1,0 +1,196 @@
+{
+  "conditions": {
+    "p0plus_afirst": {
+      "calls_sha256": "a9c57b9d49a22ebb764ae8ee283ac803fab28843c7e529fd163f458788f5c7a7",
+      "models": {
+        "qwen": {
+          "raw_file": "qwen__e12_p0plus_afirst_calls.jsonl",
+          "raw_sha256": "1ab99ce229040b29dd8eb0df10bade1458f4d49452e8d905635ca02ed04b77b0",
+          "rows": 1600,
+          "manifest_sha256": "d6b2fe1602bb9eeb8175bd5cf90f6c36b584159ad4bc31ed3e2cc3754623f056",
+          "sessions": [
+            {
+              "session_id": "770_1797777462",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1594,
+          "scores_available": 1594
+        },
+        "internvl3_5": {
+          "raw_file": "internvl3_5__e12_p0plus_afirst_calls.jsonl",
+          "raw_sha256": "728ef2642fb0e4f606ba0633706935bf7a629971bf015137e9566c1863a75b0e",
+          "rows": 1600,
+          "manifest_sha256": "9bdfd47d88e64ebcac203e99e7a5ac51d9140d08687eefc041177c0fc0440c57",
+          "sessions": [
+            {
+              "session_id": "770_1797778693",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "741a7d03020411e666c6109218ab71e08151ef86"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        },
+        "gemma4": {
+          "raw_file": "gemma4__e12_p0plus_afirst_calls.jsonl",
+          "raw_sha256": "25b59766c7e755d57cec2af9f484de075e22acf95aa9a8a64079e142eb3488c9",
+          "rows": 1600,
+          "manifest_sha256": "bc8da38ef7f6b503d8684ea287e0a9606c612cd2cdbdfb0f56b79173d45446ef",
+          "sessions": [
+            {
+              "session_id": "770_1797780517",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1587,
+          "scores_available": 1600
+        },
+        "gemma": {
+          "raw_file": "gemma__e12_p0plus_afirst_calls.jsonl",
+          "raw_sha256": "16c4ac03b1ecf244ae2522107ffe74b80b9da6e2d509cb93bfec65784119c659",
+          "rows": 1600,
+          "manifest_sha256": "6649f9ce674ad67ca71b7d174165739f9652d60b6b20496e96683d72fe6e7aec",
+          "sessions": [
+            {
+              "session_id": "770_1797781635",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        },
+        "qwen3": {
+          "raw_file": "qwen3__e12_p0plus_afirst_calls.jsonl",
+          "raw_sha256": "a0ab6d13c18ca28114f6df1ccc5819b161fb2d58ceacb61871df7f8664fff9ac",
+          "rows": 1600,
+          "manifest_sha256": "e7781ea2a673363849fc21d5358b458cf0378d326bc4bd46279d2905b08b2b85",
+          "sessions": [
+            {
+              "session_id": "770_1797782861",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        }
+      }
+    },
+    "p0plus_bfirst": {
+      "calls_sha256": "00f6438d68e0c85ac7a370c7b12618fd8fcd6a337638acc8a2283256c0b3ee75",
+      "models": {
+        "qwen": {
+          "raw_file": "qwen__e12_p0plus_bfirst_calls.jsonl",
+          "raw_sha256": "999debb8282b92c61958fb20217737726da36302f6a548b4525479acf4db7a0e",
+          "rows": 1600,
+          "manifest_sha256": "1fe9b5038ca34e42be81eee749b0ff95859a0121b5dbc176c631791058d35ff5",
+          "sessions": [
+            {
+              "session_id": "770_1797783891",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        },
+        "internvl3_5": {
+          "raw_file": "internvl3_5__e12_p0plus_bfirst_calls.jsonl",
+          "raw_sha256": "5aa4185b16a8f8097a309fde5b7b443936cc899802f7bb78043c4daae0dccfa8",
+          "rows": 1600,
+          "manifest_sha256": "9afce3ad647ad38c26018c4cd18dff3596047ffe0d46a9f54fd4b80b0ad5f451",
+          "sessions": [
+            {
+              "session_id": "770_1797785107",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "741a7d03020411e666c6109218ab71e08151ef86"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        },
+        "gemma4": {
+          "raw_file": "gemma4__e12_p0plus_bfirst_calls.jsonl",
+          "raw_sha256": "d33f675eca795c7ee49e98650312ef7f3f9e05531bd4a89e1247c5f7d5d02401",
+          "rows": 1600,
+          "manifest_sha256": "794d59e8e3113a8d60694d6df01965a8282afe85fe446593beb4b27351c57366",
+          "sessions": [
+            {
+              "session_id": "770_1797786926",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1587,
+          "scores_available": 1599
+        },
+        "gemma": {
+          "raw_file": "gemma__e12_p0plus_bfirst_calls.jsonl",
+          "raw_sha256": "2acdb20fd3dc1f03ff5b8c2bbc9fd1a9a1aaac0da79a1df576c25521febb395c",
+          "rows": 1600,
+          "manifest_sha256": "437e76c416c82d2f73bd6de8570b94c4daed944610449b334d75da3083d2c25a",
+          "sessions": [
+            {
+              "session_id": "770_1797788016",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        },
+        "qwen3": {
+          "raw_file": "qwen3__e12_p0plus_bfirst_calls.jsonl",
+          "raw_sha256": "b784c4543c3c2bf2a9f886ef11b9d6b304158114c2b08a285cab1f4c8aea474b",
+          "rows": 1600,
+          "manifest_sha256": "f870622921cf0a1bdc32642e4b6f0bb33f8c42e1ee0c6baa3678e85e3def28fa",
+          "sessions": [
+            {
+              "session_id": "770_1797789230",
+              "status": "complete",
+              "calls_written": 1600,
+              "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+              "model_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+            }
+          ],
+          "infrastructure_error_lines": 0,
+          "strict_valid": 1600,
+          "scores_available": 1600
+        }
+      }
+    }
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+  "frozen_at_utc": "2026-12-20T18:12:05.241112+00:00"
+}
