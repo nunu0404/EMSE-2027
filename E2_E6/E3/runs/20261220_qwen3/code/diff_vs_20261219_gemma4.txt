@@ -1,0 +1,61 @@
+== e3_run_split.py vs e3_run.py
+4a5,7
+> SPLIT COPY (amendment G1, 2026-12-20): identical to code/e3_run.py except the option --only-repeat R, which runs
+> repeat R alone (route order still random.Random(SEED + R)); the manifest records only_repeat.
+> 
+98a102
+>     ap.add_argument("--only-repeat", type=int, default=0, help="amendment G1: run this repeat only")
+342c346
+<         "routes": routes, "repeats": args.repeats, "n_pairs": len(pairs), "warmup_calls": WARMUP,
+---
+>         "routes": routes, "repeats": args.repeats, "only_repeat": args.only_repeat, "n_pairs": len(pairs), "warmup_calls": WARMUP,
+393c397
+<         for rep in range(1, args.repeats + 1):
+---
+>         for rep in ([args.only_repeat] if args.only_repeat else range(1, args.repeats + 1)):
+== e3_run.py vs ../20261219_gemma4/code/e3_run.py
+2c2
+< """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Gemma4-12B; copy of the Qwen2.5-VL-7B runner
+---
+> """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen3-VL-8B; copy of the Qwen2.5-VL-7B runner
+43c43
+< MODEL = "gemma4"  # judge of this run (E3 run 20261219_gemma4); the only change from the Qwen2.5-VL-7B run 20261216_main
+---
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+== e3_run_split.py vs ../20261219_gemma4/code/e3_run_split.py
+2c2
+< """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Gemma4-12B; copy of the Qwen2.5-VL-7B runner
+---
+> """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen3-VL-8B; copy of the Qwen2.5-VL-7B runner
+46c46
+< MODEL = "gemma4"  # judge of this run (E3 run 20261219_gemma4); the only change from the Qwen2.5-VL-7B run 20261216_main
+---
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+== e3_run_tess.py vs ../20261219_gemma4/code/e3_run_tess.py
+2c2
+< """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Gemma4-12B; copy of the Qwen2.5-VL-7B runner
+---
+> """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen3-VL-8B; copy of the Qwen2.5-VL-7B runner
+43c43
+< MODEL = "gemma4"  # judge of this run (E3 run 20261219_gemma4); the only change from the Qwen2.5-VL-7B run 20261216_main
+---
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+== e3_self_strip.py vs ../20261219_gemma4/code/e3_self_strip.py
+13c13
+< MODEL = "gemma4"  # judge of this run (E3 run 20261219_gemma4); the only change from the Qwen2.5-VL-7B run 20261216_main
+---
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+== e3_merge_reps.py vs ../20261219_gemma4/code/e3_merge_reps.py
+7c7
+< keys are unique and there are exactly n_pairs x routes of them. Writes raw/split_merge.json. Prints E3G_MERGE_OK."""
+---
+> keys are unique and there are exactly n_pairs x routes of them. Writes raw/split_merge.json. Prints E3Q_MERGE_OK."""
+23c23
+<     print(f"E3G_MERGE_FAIL {msg}")
+---
+>     print(f"E3Q_MERGE_FAIL {msg}")
+60c60
+< print(f"E3G_MERGE_OK pair_rows={len(buf['pair_calls.jsonl'])} sessions={len(sessions)}")
+---
+> print(f"E3Q_MERGE_OK pair_rows={len(buf['pair_calls.jsonl'])} sessions={len(sessions)}")
+== pilot_gate.py vs ../20261219_gemma4/code/pilot_gate.py

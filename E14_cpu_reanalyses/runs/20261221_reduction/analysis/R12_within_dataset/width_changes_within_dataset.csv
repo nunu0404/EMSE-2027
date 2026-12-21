@@ -1,0 +1,6 @@
+model,pairs_all,changed_all,pairs_within,changed_within,cross_dataset_java_pairs
+Qwen2.5-VL-7B,2938,659,2320,503,618
+Qwen3-VL-8B,2938,988,2320,749,618
+Gemma-3-12B,2938,1020,2320,857,618
+Gemma4-12B,2938,914,2320,736,618
+InternVL3.5-8B,2938,949,2320,716,618

@@ -1,0 +1,4 @@
+40c40
+<     want = last["n_pairs"] * len(last["routes"])
+---
+>     want = last["n_pairs"] * len(set().union(*(s["routes"] for s in man["sessions"])))  # amendment Q1: routes of all sessions

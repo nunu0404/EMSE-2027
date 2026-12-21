@@ -1,0 +1,1585 @@
+{
+ "sessions": [
+  {
+   "session_id": "local_1797771665",
+   "started_at_utc": "2026-12-20T13:01:05.949760+00:00",
+   "status": "complete",
+   "model_load_s": 11.76,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "image",
+    "source",
+    "rapid",
+    "easy",
+    "easy_pre",
+    "self"
+   ],
+   "repeats": 3,
+   "only_repeat": 1,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "<mig-uuid>",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "cuda_total_memory_mib": 24192,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], 580.95.05"
+    ],
+    "slurm_job_id": null,
+    "slurm_job_name": null,
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run.py": "615ff283fef7d4bbf03129038cccca91e3b667e4c7398bb6590b1496ff5858dc",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "image",
+     "wall_s": 23.23
+    },
+    {
+     "event": "warmup",
+     "route": "source",
+     "wall_s": 14.89
+    },
+    {
+     "event": "warmup",
+     "route": "self",
+     "wall_s": 143.61
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "self",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 6490.78,
+     "cpu_s": 7215.44,
+     "peak_vram_allocated_mib": 17236,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 285.66878154250793,
+     "power_samples": 12927
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "source",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1078.59,
+     "cpu_s": 1079.71,
+     "peak_vram_allocated_mib": 17236,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 301.89763092979126,
+     "power_samples": 2108
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "image",
+     "position_in_repeat": 5,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 2011.07,
+     "cpu_s": 4814.94,
+     "peak_vram_allocated_mib": 17698,
+     "peak_vram_reserved_mib": 19286,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 319.58302309236944,
+     "power_samples": 3984
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {},
+   "warmup_s": 181.9,
+   "finished_at_utc": "2026-12-20T15:43:52.671527+00:00",
+   "total_wall_s": 9780.3,
+   "q1_removed_route_events": [
+    {
+     "event": "warmup",
+     "route": "rapid",
+     "wall_s": 0.05
+    },
+    {
+     "event": "warmup",
+     "route": "easy",
+     "wall_s": 0.07
+    },
+    {
+     "event": "warmup",
+     "route": "easy_pre",
+     "wall_s": 0.07
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "easy",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1.35,
+     "cpu_s": 1.35,
+     "peak_vram_allocated_mib": 16731,
+     "peak_vram_reserved_mib": 17364,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 244.23000000000002,
+     "power_samples": 2
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "rapid",
+     "position_in_repeat": 3,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1.13,
+     "cpu_s": 1.13,
+     "peak_vram_allocated_mib": 16731,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 258.006,
+     "power_samples": 2
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "easy_pre",
+     "position_in_repeat": 4,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1.56,
+     "cpu_s": 1.56,
+     "peak_vram_allocated_mib": 16731,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 223.70766666666668,
+     "power_samples": 3
+    }
+   ],
+   "q1_note": "container session: rapid, easy, easy_pre failed (ImportError libGL.so.1); their rows and route events are removed here and rerun on a Slurm 48 GB slice (amendment Q1)"
+  },
+  {
+   "session_id": "785_1797814685",
+   "started_at_utc": "2026-12-21T00:58:05.424153+00:00",
+   "status": "complete",
+   "model_load_s": 34.25,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "rapid",
+    "easy",
+    "easy_pre"
+   ],
+   "repeats": 3,
+   "only_repeat": 1,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "0",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+    "cuda_total_memory_mib": 48512,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+    ],
+    "slurm_job_id": "785",
+    "slurm_job_name": "e3q-q1-rep1",
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run.py": "615ff283fef7d4bbf03129038cccca91e3b667e4c7398bb6590b1496ff5858dc",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "rapid",
+     "wall_s": 62.93
+    },
+    {
+     "event": "warmup",
+     "route": "easy",
+     "wall_s": 47.62
+    },
+    {
+     "event": "warmup",
+     "route": "easy_pre",
+     "wall_s": 110.37
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "easy_pre",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 4188.73,
+     "cpu_s": 27303.02,
+     "peak_vram_allocated_mib": 17326,
+     "peak_vram_reserved_mib": 18068,
+     "peak_rss_mib_process_so_far": 17782,
+     "mean_gpu_power_w": 135.1726517204172,
+     "power_samples": 8341
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "easy",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1979.25,
+     "cpu_s": 11570.51,
+     "peak_vram_allocated_mib": 17269,
+     "peak_vram_reserved_mib": 18068,
+     "peak_rss_mib_process_so_far": 17782,
+     "mean_gpu_power_w": 175.29042940876656,
+     "power_samples": 3924
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "rapid",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1692.24,
+     "cpu_s": 10250.5,
+     "peak_vram_allocated_mib": 17237,
+     "peak_vram_reserved_mib": 18068,
+     "peak_rss_mib_process_so_far": 17782,
+     "mean_gpu_power_w": 182.1006026292202,
+     "power_samples": 3347
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {
+    "rapid": 0.278,
+    "easy": 1.55
+   },
+   "warmup_s": 220.9,
+   "finished_at_utc": "2026-12-21T03:12:46.791419+00:00",
+   "total_wall_s": 8117.3
+  },
+  {
+   "session_id": "local_1797771693",
+   "started_at_utc": "2026-12-20T13:01:33.076999+00:00",
+   "status": "complete",
+   "model_load_s": 12.18,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "image",
+    "source",
+    "rapid",
+    "easy",
+    "easy_pre",
+    "self"
+   ],
+   "repeats": 3,
+   "only_repeat": 2,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "<mig-uuid>",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "cuda_total_memory_mib": 24192,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], 580.95.05"
+    ],
+    "slurm_job_id": null,
+    "slurm_job_name": null,
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run.py": "615ff283fef7d4bbf03129038cccca91e3b667e4c7398bb6590b1496ff5858dc",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "image",
+     "wall_s": 22.53
+    },
+    {
+     "event": "warmup",
+     "route": "source",
+     "wall_s": 14.34
+    },
+    {
+     "event": "warmup",
+     "route": "self",
+     "wall_s": 143.09
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "self",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 6430.77,
+     "cpu_s": 7147.04,
+     "peak_vram_allocated_mib": 17236,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 285.66264907898847,
+     "power_samples": 12812
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "source",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1031.97,
+     "cpu_s": 1033.15,
+     "peak_vram_allocated_mib": 17236,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 301.1219866534849,
+     "power_samples": 2023
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "image",
+     "position_in_repeat": 4,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1906.22,
+     "cpu_s": 4696.54,
+     "peak_vram_allocated_mib": 17698,
+     "peak_vram_reserved_mib": 19286,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 321.6820230524643,
+     "power_samples": 3774
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {},
+   "warmup_s": 180.2,
+   "finished_at_utc": "2026-12-20T15:40:46.328334+00:00",
+   "total_wall_s": 9567.3,
+   "q1_removed_route_events": [
+    {
+     "event": "warmup",
+     "route": "rapid",
+     "wall_s": 0.06
+    },
+    {
+     "event": "warmup",
+     "route": "easy",
+     "wall_s": 0.07
+    },
+    {
+     "event": "warmup",
+     "route": "easy_pre",
+     "wall_s": 0.07
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "easy_pre",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1.37,
+     "cpu_s": 1.37,
+     "peak_vram_allocated_mib": 16731,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 265.215,
+     "power_samples": 3
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "rapid",
+     "position_in_repeat": 3,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1.08,
+     "cpu_s": 1.07,
+     "peak_vram_allocated_mib": 16731,
+     "peak_vram_reserved_mib": 17648,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 278.8535,
+     "power_samples": 2
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "easy",
+     "position_in_repeat": 5,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1.41,
+     "cpu_s": 1.41,
+     "peak_vram_allocated_mib": 16731,
+     "peak_vram_reserved_mib": 19286,
+     "peak_rss_mib_process_so_far": 17741,
+     "mean_gpu_power_w": 295.84,
+     "power_samples": 3
+    }
+   ],
+   "q1_note": "container session: rapid, easy, easy_pre failed (ImportError libGL.so.1); their rows and route events are removed here and rerun on a Slurm 48 GB slice (amendment Q1)"
+  },
+  {
+   "session_id": "786_1797814685",
+   "started_at_utc": "2026-12-21T00:58:05.416272+00:00",
+   "status": "complete",
+   "model_load_s": 31.42,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "rapid",
+    "easy",
+    "easy_pre"
+   ],
+   "repeats": 3,
+   "only_repeat": 2,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "0",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+    "cuda_total_memory_mib": 48512,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+    ],
+    "slurm_job_id": "786",
+    "slurm_job_name": "e3q-q1-rep2",
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run.py": "615ff283fef7d4bbf03129038cccca91e3b667e4c7398bb6590b1496ff5858dc",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "rapid",
+     "wall_s": 62.0
+    },
+    {
+     "event": "warmup",
+     "route": "easy",
+     "wall_s": 46.99
+    },
+    {
+     "event": "warmup",
+     "route": "easy_pre",
+     "wall_s": 104.55
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "easy_pre",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 4188.24,
+     "cpu_s": 27144.96,
+     "peak_vram_allocated_mib": 17326,
+     "peak_vram_reserved_mib": 18068,
+     "peak_rss_mib_process_so_far": 17779,
+     "mean_gpu_power_w": 134.99418664588825,
+     "power_samples": 8342
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "rapid",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1681.75,
+     "cpu_s": 10157.62,
+     "peak_vram_allocated_mib": 17237,
+     "peak_vram_reserved_mib": 18068,
+     "peak_rss_mib_process_so_far": 17779,
+     "mean_gpu_power_w": 173.44981676179032,
+     "power_samples": 3329
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "easy",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1995.49,
+     "cpu_s": 11682.67,
+     "peak_vram_allocated_mib": 17269,
+     "peak_vram_reserved_mib": 18068,
+     "peak_rss_mib_process_so_far": 17779,
+     "mean_gpu_power_w": 182.8927845415509,
+     "power_samples": 3959
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {
+    "rapid": 0.373,
+    "easy": 1.439
+   },
+   "warmup_s": 213.5,
+   "finished_at_utc": "2026-12-21T03:12:44.678887+00:00",
+   "total_wall_s": 8112.4
+  },
+  {
+   "session_id": "771_1797780116",
+   "started_at_utc": "2026-12-20T15:21:56.891961+00:00",
+   "status": "complete",
+   "model_load_s": 12.44,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "image",
+    "source",
+    "rapid",
+    "easy",
+    "easy_pre",
+    "self"
+   ],
+   "repeats": 3,
+   "only_repeat": 3,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "0",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+    "cuda_total_memory_mib": 48512,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 580.95.05"
+    ],
+    "slurm_job_id": "771",
+    "slurm_job_name": "e3-qwen3",
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run.py": "615ff283fef7d4bbf03129038cccca91e3b667e4c7398bb6590b1496ff5858dc",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "image",
+     "wall_s": 14.46
+    },
+    {
+     "event": "warmup",
+     "route": "source",
+     "wall_s": 8.82
+    },
+    {
+     "event": "warmup",
+     "route": "rapid",
+     "wall_s": 53.16
+    },
+    {
+     "event": "warmup",
+     "route": "easy",
+     "wall_s": 46.68
+    },
+    {
+     "event": "warmup",
+     "route": "easy_pre",
+     "wall_s": 100.23
+    },
+    {
+     "event": "warmup",
+     "route": "self",
+     "wall_s": 84.17
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "source",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 605.0,
+     "cpu_s": 605.61,
+     "peak_vram_allocated_mib": 17236,
+     "peak_vram_reserved_mib": 17464,
+     "peak_rss_mib_process_so_far": 17778,
+     "mean_gpu_power_w": 337.1425042158516,
+     "power_samples": 1186
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "image",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1115.69,
+     "cpu_s": 3853.03,
+     "peak_vram_allocated_mib": 17699,
+     "peak_vram_reserved_mib": 19246,
+     "peak_rss_mib_process_so_far": 17778,
+     "mean_gpu_power_w": 350.23083071230343,
+     "power_samples": 2162
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "easy",
+     "position_in_repeat": 2,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1990.17,
+     "cpu_s": 11712.84,
+     "peak_vram_allocated_mib": 17267,
+     "peak_vram_reserved_mib": 19246,
+     "peak_rss_mib_process_so_far": 17778,
+     "mean_gpu_power_w": 277.46106382978724,
+     "power_samples": 3948
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "self",
+     "position_in_repeat": 3,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 3724.32,
+     "cpu_s": 4460.89,
+     "peak_vram_allocated_mib": 17237,
+     "peak_vram_reserved_mib": 19246,
+     "peak_rss_mib_process_so_far": 17778,
+     "mean_gpu_power_w": 382.08364892611104,
+     "power_samples": 7403
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "rapid",
+     "position_in_repeat": 4,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1653.61,
+     "cpu_s": 9965.2,
+     "peak_vram_allocated_mib": 17240,
+     "peak_vram_reserved_mib": 19246,
+     "peak_rss_mib_process_so_far": 17778,
+     "mean_gpu_power_w": 270.817591674319,
+     "power_samples": 3267
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "easy_pre",
+     "position_in_repeat": 5,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 4822.31,
+     "cpu_s": 30285.46,
+     "peak_vram_allocated_mib": 17326,
+     "peak_vram_reserved_mib": 19246,
+     "peak_rss_mib_process_so_far": 17778,
+     "mean_gpu_power_w": 134.72256476468138,
+     "power_samples": 9604
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {
+    "rapid": 0.366,
+    "easy": 1.446
+   },
+   "warmup_s": 307.5,
+   "finished_at_utc": "2026-12-20T19:18:55.752231+00:00",
+   "total_wall_s": 14233.0
+  },
+  {
+   "session_id": "local_1797781261",
+   "started_at_utc": "2026-12-20T15:41:01.689117+00:00",
+   "status": "complete",
+   "model_load_s": 12.1,
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "routes": [
+    "tess",
+    "source"
+   ],
+   "repeats": 3,
+   "n_pairs": 900,
+   "warmup_calls": 30,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "<mig-uuid>",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "cuda_total_memory_mib": 24192,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], 580.95.05"
+    ],
+    "slurm_job_id": null,
+    "slurm_job_name": null,
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   },
+   "cpu_count_allowed": 8,
+   "torch_threads": 8,
+   "power_sampling": true,
+   "power_error": null,
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "tesseract": {
+    "bin": "<REPRO_ROOT>/E2_E6/E3/env/tesseract/bin/tesseract",
+    "args": [
+     "-l",
+     "eng",
+     "--psm",
+     "6",
+     "-c",
+     "preserve_interword_spaces=1"
+    ]
+   },
+   "code_sha256": {
+    "e3_run_tess.py": "c394c86e215ceb89ac34357aae5b035261c892dd6f9d68cbcde36955142fe152",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "route_events": [
+    {
+     "event": "warmup",
+     "route": "tess",
+     "wall_s": 30.88
+    },
+    {
+     "event": "warmup",
+     "route": "source",
+     "wall_s": 14.69
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "source",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 993.91,
+     "cpu_s": 994.84,
+     "peak_vram_allocated_mib": 17235,
+     "peak_vram_reserved_mib": 17878,
+     "peak_rss_mib_process_so_far": 17738,
+     "mean_gpu_power_w": 231.52546687054027,
+     "power_samples": 1962
+    },
+    {
+     "event": "route",
+     "repeat": 1,
+     "route": "tess",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1532.92,
+     "cpu_s": 1077.65,
+     "peak_vram_allocated_mib": 17298,
+     "peak_vram_reserved_mib": 18046,
+     "peak_rss_mib_process_so_far": 17738,
+     "mean_gpu_power_w": 189.62818745874588,
+     "power_samples": 3030
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "tess",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1532.98,
+     "cpu_s": 1080.05,
+     "peak_vram_allocated_mib": 17298,
+     "peak_vram_reserved_mib": 18046,
+     "peak_rss_mib_process_so_far": 17738,
+     "mean_gpu_power_w": 193.3640702043507,
+     "power_samples": 3034
+    },
+    {
+     "event": "route",
+     "repeat": 2,
+     "route": "source",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 976.74,
+     "cpu_s": 977.52,
+     "peak_vram_allocated_mib": 17235,
+     "peak_vram_reserved_mib": 18046,
+     "peak_rss_mib_process_so_far": 17738,
+     "mean_gpu_power_w": 221.44814411157026,
+     "power_samples": 1936
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "tess",
+     "position_in_repeat": 0,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 1538.76,
+     "cpu_s": 1082.74,
+     "peak_vram_allocated_mib": 17298,
+     "peak_vram_reserved_mib": 18046,
+     "peak_rss_mib_process_so_far": 17738,
+     "mean_gpu_power_w": 193.17121827744904,
+     "power_samples": 3042
+    },
+    {
+     "event": "route",
+     "repeat": 3,
+     "route": "source",
+     "position_in_repeat": 1,
+     "pairs": 900,
+     "resumed": false,
+     "wall_s": 993.47,
+     "cpu_s": 994.28,
+     "peak_vram_allocated_mib": 17235,
+     "peak_vram_reserved_mib": 18046,
+     "peak_rss_mib_process_so_far": 17738,
+     "mean_gpu_power_w": 220.52686516853933,
+     "power_samples": 1958
+    }
+   ],
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "engine_init_s": {
+    "tess": 0.023
+   },
+   "warmup_s": 45.6,
+   "finished_at_utc": "2026-12-20T17:47:56.335276+00:00",
+   "total_wall_s": 7628.4
+  }
+ ]
+}

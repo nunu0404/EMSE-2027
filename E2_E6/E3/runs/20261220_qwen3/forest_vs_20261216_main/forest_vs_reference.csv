@@ -1,0 +1,7 @@
+folder,rows_compared,rows_only_one_side,source_rows,ocr_rows_same_transcript,ocr_rows_other_transcript,max_abs_dev_required,required_rows_failing,other_transcript_rows_with_different_prediction
+forest,10584,0,1512,9072,0,2.6645352591003757e-15,0,0
+forest_plus,4536,0,1512,3024,0,2.220446049250313e-15,0,0
+forest_dornfix_original,10584,0,1512,9072,0,1.9984014443252818e-15,0,0
+forest_plus_dornfix_original,4536,0,1512,3024,0,2.220446049250313e-15,0,0
+forest_dornfix,10584,0,1512,9072,0,1.7763568394002505e-15,0,0
+forest_plus_dornfix,4536,0,1512,3024,0,1.9984014443252818e-15,0,0

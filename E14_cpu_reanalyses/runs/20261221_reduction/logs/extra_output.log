@@ -1,0 +1,125 @@
+R7
+         model  parser          metric  delta_pp   lo_pp   hi_pp  holm_p
+   Gemma-3-12B lenient               D    0.8308 -1.8586  3.4629  1.0000
+    Gemma4-12B lenient               D   -0.2711 -2.2220  1.6945  1.0000
+InternVL3.5-8B lenient               D   -0.2365 -1.9474  1.5203  1.0000
+ Qwen2.5-VL-7B lenient               D    0.6762 -1.3959  2.8385  1.0000
+   Qwen3-VL-8B lenient               D    0.1503 -2.1646  2.4885  1.0000
+   Gemma-3-12B lenient               E   -0.5135 -2.9550  1.9865  1.0000
+    Gemma4-12B lenient               E   -0.2110 -2.3445  1.9789  1.0000
+InternVL3.5-8B lenient               E    0.0953 -2.2618  2.4462  1.0000
+ Qwen2.5-VL-7B lenient               E    6.8630  4.2111  9.6310  0.0032
+   Qwen3-VL-8B lenient               E    1.3468 -1.3750  4.0954  1.0000
+   Gemma-3-12B lenient coverage (= -S)   -2.5220 -5.6014  0.6354  1.0000
+    Gemma4-12B lenient coverage (= -S)   -1.0686 -3.5865  1.4238  1.0000
+InternVL3.5-8B lenient coverage (= -S)    0.1931 -2.6920  3.0726  1.0000
+ Qwen2.5-VL-7B lenient coverage (= -S)   10.2801  7.0368 13.5718  0.0032
+   Qwen3-VL-8B lenient coverage (= -S)    2.0223 -1.2458  5.3607  1.0000
+   Gemma-3-12B  strict               D    0.8308 -1.8586  3.4629  1.0000
+    Gemma4-12B  strict               D   -0.2711 -2.2220  1.6945  1.0000
+InternVL3.5-8B  strict               D   -0.2365 -1.9474  1.5203  1.0000
+ Qwen2.5-VL-7B  strict               D    0.6762 -1.3959  2.8385  1.0000
+   Qwen3-VL-8B  strict               D    0.1503 -2.1646  2.4885  1.0000
+   Gemma-3-12B  strict               E   -0.5135 -2.9550  1.9865  1.0000
+    Gemma4-12B  strict               E   -0.2466 -2.4120  1.9535  1.0000
+InternVL3.5-8B  strict               E    0.0953 -2.2618  2.4462  1.0000
+ Qwen2.5-VL-7B  strict               E    6.8630  4.2111  9.6310  0.0032
+   Qwen3-VL-8B  strict               E    1.3468 -1.3750  4.0954  1.0000
+   Gemma-3-12B  strict coverage (= -S)   -2.5220 -5.6014  0.6354  1.0000
+    Gemma4-12B  strict coverage (= -S)   -1.0730 -3.6144  1.4566  1.0000
+InternVL3.5-8B  strict coverage (= -S)    0.1931 -2.6920  3.0726  1.0000
+ Qwen2.5-VL-7B  strict coverage (= -S)   10.2801  7.0368 13.5718  0.0032
+   Qwen3-VL-8B  strict coverage (= -S)    2.0223 -1.2458  5.3607  1.0000
+R8 unique snippets
+   labels              sample language  pairs  unique_snippets  unique_normalised_sources
+ original                main      all   9000              552                        546
+ original                main     java   3000              313                        312
+ original                main   python   3000              119                        116
+ original                main     cuda   3000              120                        118
+ original                grid      all   3000              552                        546
+ original                grid     java   1000              313                        312
+ original                grid   python   1000              119                        116
+ original                grid     cuda   1000              120                        118
+ original label_transcription      all    900              504                        498
+ original label_transcription     java    300              265                        264
+ original label_transcription   python    300              119                        116
+ original label_transcription     cuda    300              120                        118
+corrected                main      all   8809              552                        546
+corrected                main     java   2809              313                        312
+corrected                main   python   3000              119                        116
+corrected                main     cuda   3000              120                        118
+corrected                grid      all   2938              552                        546
+corrected                grid     java    938              313                        312
+corrected                grid   python   1000              119                        116
+corrected                grid     cuda   1000              120                        118
+corrected label_transcription      all    883              500                        494
+corrected label_transcription     java    283              261                        260
+corrected label_transcription   python    300              119                        116
+corrected label_transcription     cuda    300              120                        118
+R8 inclusion
+                                                           labels grid_in_main label_in_grid label_in_main
+                                                         original    3000/3000       900/900       900/900
+                                                        corrected    2938/2938       883/883       883/883
+                              corrected main within original main    8809/8809                            
+                              corrected grid within original grid    2938/2938                            
+corrected label_transcription within original label_transcription      883/883                            
+R8 E3 jobs.csv: 900 pairs, 504 unique snippets (= images); snippets of the 883 retained pairs: 500, all among the E3 images: True
+R8 E5 programs 300, in the 552 snippets: 300, per language {'python': 100, 'cuda': 100, 'java': 100}
+R9 Gemma4 Java pairs reversing 80->60 under both parsers: 98
+R9 u3_0775
+pair_id                           u3_0775
+snippet_i                        rq0_0058
+snippet_j                        rq0_0092
+dataset_i                            Buse
+dataset_j                            Buse
+mean_rating_i                    3.884298
+mean_rating_j                     4.07438
+z_i                              0.953301
+z_j                              1.256171
+higher_rated                     rq0_0092
+reverses_both_parsers                True
+decision_80_strict               rq0_0058
+decision_80_lenient              rq0_0058
+80_AB_first                      rq0_0058
+80_AB_raw                FINAL_VERDICT: A
+80_AB_strict                            A
+80_AB_lenient                           A
+80_BA_first                      rq0_0092
+80_BA_raw                FINAL_VERDICT: B
+80_BA_strict                            B
+80_BA_lenient                           B
+decision_60_strict               rq0_0092
+decision_60_lenient              rq0_0092
+60_AB_first                      rq0_0058
+60_AB_raw                FINAL_VERDICT: B
+60_AB_strict                            B
+60_AB_lenient                           B
+60_BA_first                      rq0_0092
+60_BA_raw                FINAL_VERDICT: A
+60_BA_strict                            A
+60_BA_lenient                           A
+R9 images
+                       condition order position                                                                    path                                                           sha256
+monokai_dark__fs20__wrap80__lnon    AB    first images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon/rq0_0058.png 9a8c8b2826bc6ee2283f86ba8edb2edbabf74910b5dddaf4383cb21dd9dcac27
+monokai_dark__fs20__wrap80__lnon    AB   second images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon/rq0_0092.png 506ac69412e1037bc543cea093d807129a36109d8ee94a071e5cce9b793d676b
+monokai_dark__fs20__wrap80__lnon    BA    first images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon/rq0_0092.png 506ac69412e1037bc543cea093d807129a36109d8ee94a071e5cce9b793d676b
+monokai_dark__fs20__wrap80__lnon    BA   second images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon/rq0_0058.png 9a8c8b2826bc6ee2283f86ba8edb2edbabf74910b5dddaf4383cb21dd9dcac27
+monokai_dark__fs20__wrap60__lnon    AB    first images/rq2_rendering_grid/monokai_dark__fs20__wrap60__lnon/rq0_0058.png 32462adc56fa9acc164053ea48d554634b604572415c7757b9bc15edf5a81a65
+monokai_dark__fs20__wrap60__lnon    AB   second images/rq2_rendering_grid/monokai_dark__fs20__wrap60__lnon/rq0_0092.png ad3dc317116464fac3710eba57da138a9094316944038f5f2ac262706aeaa2e2
+monokai_dark__fs20__wrap60__lnon    BA    first images/rq2_rendering_grid/monokai_dark__fs20__wrap60__lnon/rq0_0092.png ad3dc317116464fac3710eba57da138a9094316944038f5f2ac262706aeaa2e2
+monokai_dark__fs20__wrap60__lnon    BA   second images/rq2_rendering_grid/monokai_dark__fs20__wrap60__lnon/rq0_0058.png 32462adc56fa9acc164053ea48d554634b604572415c7757b9bc15edf5a81a65
+R10 gemma4_E5 other_no_verdict: n = 3
+R10 gemma4_E5 says_identical: n = 802
+R10 haiku55 text_then_final_verdict: n = 5942
+R10 opus55 refusal: n = 427
+R10 opus55 text_then_final_verdict: n = 1461
+R10 opus55 verdict_elsewhere: n = 4
+R11 copied 12 files
+R12
+         model  pairs_all  changed_all  pairs_within  changed_within  cross_dataset_java_pairs
+ Qwen2.5-VL-7B       2938          659          2320             503                       618
+   Qwen3-VL-8B       2938          988          2320             749                       618
+   Gemma-3-12B       2938         1020          2320             857                       618
+    Gemma4-12B       2938          914          2320             736                       618
+InternVL3.5-8B       2938          949          2320             716                       618
+R12 reproduces Table 12 on all 2,938 pairs

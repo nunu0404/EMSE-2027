@@ -1,0 +1,43 @@
+== e3_run.py
+2c2,3
+< """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen2.5-VL-7B).
+---
+> """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen3-VL-8B; copy of the Qwen2.5-VL-7B runner
+> of run 20261216_main with the judge model as the only change).
+41a43
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+132c134
+<     session = e1.Session("qwen")
+---
+>     session = e1.Session(MODEL)
+265c267
+<         info.update(e1.add_effective("qwen", info))
+---
+>         info.update(e1.add_effective(MODEL, info))
+== e3_run_tess.py
+2c2,3
+< """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen2.5-VL-7B).
+---
+> """E3 runner: direct image judging vs. transcribe-then-judge, quality and cost (Qwen3-VL-8B; copy of the Qwen2.5-VL-7B runner
+> of run 20261216_main with the judge model as the only change).
+41a43
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+135c137
+<     session = e1.Session("qwen")
+---
+>     session = e1.Session(MODEL)
+282c284
+<         info.update(e1.add_effective("qwen", info))
+---
+>         info.update(e1.add_effective(MODEL, info))
+== e3_self_strip.py
+12a13
+> MODEL = "qwen3"  # judge of this run (E3 run 20261220_qwen3); the only change from the Qwen2.5-VL-7B run 20261216_main
+44c45
+<     session = e1.Session("qwen")
+---
+>     session = e1.Session(MODEL)
+71c72
+<                     info.update(e1.add_effective("qwen", info))
+---
+>                     info.update(e1.add_effective(MODEL, info))

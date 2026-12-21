@@ -1,0 +1,152 @@
+R1
+ parser          model  E_default  E_gaussian_sigma_1  E_gaussian_sigma_2  E_gaussian_sigma_4  E_lo_base  E_hi_base  sigma4_minus_base_pp    lo    hi  holm_p
+ strict  Qwen2.5-VL-7B       40.3                40.5                39.0                31.7       35.7       44.8                  -8.7 -13.2  -4.0  0.0032
+ strict    Qwen3-VL-8B       46.0                45.7                44.8                40.4       41.7       50.3                  -5.6 -10.0  -1.4  0.1600
+ strict    Gemma-3-12B       51.9                52.3                53.5                45.3       47.7       56.1                  -6.7 -12.0  -1.4  0.2336
+ strict     Gemma4-12B       59.2                59.3                59.2                56.5       54.9       63.4                  -2.7  -6.5   0.9  1.0000
+ strict InternVL3.5-8B       47.9                48.2                46.5                26.3       43.5       52.4                 -21.7 -26.3 -16.9  0.0032
+lenient  Qwen2.5-VL-7B       40.3                40.5                39.0                31.7       35.7       44.8                  -8.7 -13.2  -4.0  0.0032
+lenient    Qwen3-VL-8B       46.0                45.7                44.8                40.4       41.7       50.3                  -5.6 -10.0  -1.4  0.1600
+lenient    Gemma-3-12B       51.9                52.3                53.5                45.3       47.7       56.1                  -6.7 -12.0  -1.4  0.2336
+lenient     Gemma4-12B       59.4                60.0                60.0                57.1       55.2       63.7                  -2.3  -6.1   1.4  1.0000
+lenient InternVL3.5-8B       47.9                48.2                46.5                26.3       43.5       52.4                 -21.7 -26.3 -16.9  0.0032
+R5 lenient: u3_0775 in analysed set; 80 col rq0_0058, 60 col rq0_0092, gold rq0_0092
+R5 lenient: Gemma4 Java reversals 80->60: 99
+R5 strict: u3_0775 in analysed set; 80 col rq0_0058, 60 col rq0_0092, gold rq0_0092
+R5 strict: Gemma4 Java reversals 80->60: 98
+R2_joint_reversals
+ parser          model        setting  decided_both  reversed  pct
+lenient  Qwen2.5-VL-7B       Friendly          1279         4  0.3
+lenient  Qwen2.5-VL-7B     Monochrome          1242         4  0.3
+lenient  Qwen2.5-VL-7B    Larger type          1415        17  1.2
+lenient  Qwen2.5-VL-7B     60 columns          1274        23  1.8
+lenient  Qwen2.5-VL-7B No indentation          1246        14  1.1
+lenient  Qwen2.5-VL-7B No blank lines          1246        11  0.9
+lenient  Qwen2.5-VL-7B    Strong blur           859       105 12.2
+lenient    Qwen3-VL-8B       Friendly          1772        39  2.2
+lenient    Qwen3-VL-8B     Monochrome          1754        35  2.0
+lenient    Qwen3-VL-8B    Larger type          1809        51  2.8
+lenient    Qwen3-VL-8B     60 columns          1636       161  9.8
+lenient    Qwen3-VL-8B No indentation          1716        77  4.5
+lenient    Qwen3-VL-8B No blank lines          1723        66  3.8
+lenient    Qwen3-VL-8B    Strong blur          1404       245 17.5
+lenient    Gemma-3-12B       Friendly          1998        69  3.5
+lenient    Gemma-3-12B     Monochrome          1998        85  4.3
+lenient    Gemma-3-12B    Larger type          1985        80  4.0
+lenient    Gemma-3-12B     60 columns          1872       196 10.5
+lenient    Gemma-3-12B No indentation          1933       120  6.2
+lenient    Gemma-3-12B No blank lines          1963       103  5.2
+lenient    Gemma-3-12B    Strong blur          1574       455 28.9
+lenient     Gemma4-12B       Friendly          2258        39  1.7
+lenient     Gemma4-12B     Monochrome          2249        65  2.9
+lenient     Gemma4-12B    Larger type          2251        35  1.6
+lenient     Gemma4-12B     60 columns          2169       233 10.7
+lenient     Gemma4-12B No indentation          2176       125  5.7
+lenient     Gemma4-12B No blank lines          2226        78  3.5
+lenient     Gemma4-12B    Strong blur          2103       287 13.6
+lenient InternVL3.5-8B       Friendly          1780        12  0.7
+lenient InternVL3.5-8B     Monochrome          1733        17  1.0
+lenient InternVL3.5-8B    Larger type          1791        24  1.3
+lenient InternVL3.5-8B     60 columns          1452        98  6.7
+lenient InternVL3.5-8B No indentation          1665        35  2.1
+lenient InternVL3.5-8B No blank lines          1623        39  2.4
+lenient InternVL3.5-8B    Strong blur          1007       194 19.3
+ strict  Qwen2.5-VL-7B       Friendly          1279         4  0.3
+ strict  Qwen2.5-VL-7B     Monochrome          1242         4  0.3
+ strict  Qwen2.5-VL-7B    Larger type          1415        17  1.2
+ strict  Qwen2.5-VL-7B     60 columns          1274        23  1.8
+ strict  Qwen2.5-VL-7B No indentation          1246        14  1.1
+ strict  Qwen2.5-VL-7B No blank lines          1246        11  0.9
+ strict  Qwen2.5-VL-7B    Strong blur           859       105 12.2
+ strict    Qwen3-VL-8B       Friendly          1772        39  2.2
+ strict    Qwen3-VL-8B     Monochrome          1754        35  2.0
+ strict    Qwen3-VL-8B    Larger type          1809        51  2.8
+ strict    Qwen3-VL-8B     60 columns          1636       161  9.8
+ strict    Qwen3-VL-8B No indentation          1716        77  4.5
+ strict    Qwen3-VL-8B No blank lines          1723        66  3.8
+ strict    Qwen3-VL-8B    Strong blur          1404       245 17.5
+ strict    Gemma-3-12B       Friendly          1998        69  3.5
+ strict    Gemma-3-12B     Monochrome          1998        85  4.3
+ strict    Gemma-3-12B    Larger type          1985        80  4.0
+ strict    Gemma-3-12B     60 columns          1872       196 10.5
+ strict    Gemma-3-12B No indentation          1933       120  6.2
+ strict    Gemma-3-12B No blank lines          1963       103  5.2
+ strict    Gemma-3-12B    Strong blur          1574       455 28.9
+ strict     Gemma4-12B       Friendly          2238        38  1.7
+ strict     Gemma4-12B     Monochrome          2230        61  2.7
+ strict     Gemma4-12B    Larger type          2228        34  1.5
+ strict     Gemma4-12B     60 columns          2127       226 10.6
+ strict     Gemma4-12B No indentation          2153       124  5.8
+ strict     Gemma4-12B No blank lines          2184        73  3.3
+ strict     Gemma4-12B    Strong blur          2074       279 13.5
+ strict InternVL3.5-8B       Friendly          1780        12  0.7
+ strict InternVL3.5-8B     Monochrome          1733        17  1.0
+ strict InternVL3.5-8B    Larger type          1791        24  1.3
+ strict InternVL3.5-8B     60 columns          1452        98  6.7
+ strict InternVL3.5-8B No indentation          1665        35  2.1
+ strict InternVL3.5-8B No blank lines          1623        39  2.4
+ strict InternVL3.5-8B    Strong blur          1007       194 19.3
+R3_four_display
+ parser          model  matched_pairs  Larger type  60 columns  Strong blur
+lenient  Qwen2.5-VL-7B            683            5           7           56
+lenient    Qwen3-VL-8B           1021           26          63          132
+lenient    Gemma-3-12B           1116           45          82          268
+lenient     Gemma4-12B           1720           19         123          185
+lenient InternVL3.5-8B            732            9          35          108
+ strict  Qwen2.5-VL-7B            683            5           7           56
+ strict    Qwen3-VL-8B           1021           26          63          132
+ strict    Gemma-3-12B           1116           45          82          268
+ strict     Gemma4-12B           1669           18         119          176
+ strict InternVL3.5-8B            732            9          35          108
+R4_referral_policy
+ parser          model  pairs  referred_80  referred_two_width  auto_disagree_80  auto_disagree_two_width  per1000_referred_80  per1000_referred_two_width  per1000_disagree_80  per1000_disagree_two_width
+lenient  Qwen2.5-VL-7B   2938         1371                1687               381                      265                  467                         574                  130                          90
+lenient    Qwen3-VL-8B   2938          824                1463               765                      477                  280                         498                  260                         162
+lenient    Gemma-3-12B   2938          613                1262               802                      490                  209                         430                  273                         167
+lenient     Gemma4-12B   2938          450                1002               744                      480                  153                         341                  253                         163
+lenient InternVL3.5-8B   2938          920                1584               611                      361                  313                         539                  208                         123
+ strict  Qwen2.5-VL-7B   2938         1371                1687               381                      265                  467                         574                  130                          90
+ strict    Qwen3-VL-8B   2938          824                1463               765                      477                  280                         498                  260                         162
+ strict    Gemma-3-12B   2938          613                1262               802                      490                  209                         430                  273                         167
+ strict     Gemma4-12B   2938          466                1037               736                      467                  159                         353                  251                         159
+ strict InternVL3.5-8B   2938          920                1584               611                      361                  313                         539                  208                         123
+R6 E5
+        run       model           factor  calls  no_strict_verdict  no_lenient_verdict  says_identical  programs_with_identical
+        raw      gemma4            theme    600                239                 239             239                      166
+        raw      gemma4             font    600                381                 381             381                      233
+        raw      gemma4             wrap    600                  9                   9               9                        8
+        raw      gemma4        no_indent    600                 46                  44              44                       42
+        raw      gemma4   no_blank_lines    600                130                 129             129                       83
+        raw      gemma4 gaussian_sigma_4    600                  0                   0               0                        0
+        raw      gemma4        composite    600                  0                   0               0                        0
+        raw        qwen            theme    600                  0                   0               0                        0
+        raw        qwen             font    600                  0                   0               0                        0
+        raw        qwen             wrap    600                  0                   0               0                        0
+        raw        qwen        no_indent    600                  0                   0               0                        0
+        raw        qwen   no_blank_lines    600                  0                   0               0                        0
+        raw        qwen gaussian_sigma_4    600                  0                   0               0                        0
+        raw        qwen        composite    600                  0                   0               0                        0
+raw_ext48gb       gemma            theme    600                  0                   0               0                        0
+raw_ext48gb       gemma             font    600                  0                   0               0                        0
+raw_ext48gb       gemma             wrap    600                  0                   0               0                        0
+raw_ext48gb       gemma        no_indent    600                  0                   0               0                        0
+raw_ext48gb       gemma   no_blank_lines    600                  0                   0               0                        0
+raw_ext48gb       gemma gaussian_sigma_4    600                  0                   0               0                        0
+raw_ext48gb       gemma        composite    600                  0                   0               0                        0
+raw_ext48gb internvl3_5            theme    600                  0                   0               0                        0
+raw_ext48gb internvl3_5             font    600                  0                   0               0                        0
+raw_ext48gb internvl3_5             wrap    600                  2                   2               1                        1
+raw_ext48gb internvl3_5        no_indent    600                  0                   0               0                        0
+raw_ext48gb internvl3_5   no_blank_lines    600                  1                   1               0                        0
+raw_ext48gb internvl3_5 gaussian_sigma_4    600                  0                   0               0                        0
+raw_ext48gb internvl3_5        composite    600                  0                   0               0                        0
+raw_ext48gb       qwen3            theme    600                  0                   0               0                        0
+raw_ext48gb       qwen3             font    600                  0                   0               0                        0
+raw_ext48gb       qwen3             wrap    600                  0                   0               0                        0
+raw_ext48gb       qwen3        no_indent    600                  0                   0               0                        0
+raw_ext48gb       qwen3   no_blank_lines    600                  0                   0               0                        0
+raw_ext48gb       qwen3 gaussian_sigma_4    600                  0                   0               0                        0
+raw_ext48gb       qwen3        composite    600                  0                   0               0                        0
+R6 E13 {'model': 'opus55', 'calls': 10596, 'refusals': 427, 'refusal_categories': {'cyber': 427}, 'refusal_languages': {'cuda': 427}, 'refusal_routes': {'image': 323, 'source': 104}, 'refusal_conditions': {'base': 71, 'repeat': 74, 'labelswap': 75, 'blur4': 48, 'wrap60': 55, 'source': 104}, 'refusal_pairs': 58, 'refusal_snippets': 59, 'top_refusal_snippets': [('dorn_cuda_092', 61), ('dorn_cuda_016', 51), ('dorn_cuda_098', 48), ('dorn_cuda_043', 48), ('dorn_cuda_024', 43)], 'no_strict_verdict': 1892, 'no_lenient_verdict': 427, 'strict_failure_kinds': {'text_then_final_verdict': 1461, 'refusal': 427, 'verdict_elsewhere': 4}}
+R6 E13 {'model': 'haiku55', 'calls': 10596, 'refusals': 0, 'refusal_categories': {}, 'refusal_languages': {}, 'refusal_routes': {}, 'refusal_conditions': {}, 'refusal_pairs': 0, 'refusal_snippets': 0, 'top_refusal_snippets': [], 'no_strict_verdict': 5942, 'no_lenient_verdict': 0, 'strict_failure_kinds': {'text_then_final_verdict': 5942}}
+R6 E13 {'model': 'sol62', 'calls': 10596, 'refusals': 0, 'refusal_categories': {}, 'refusal_languages': {}, 'refusal_routes': {}, 'refusal_conditions': {}, 'refusal_pairs': 0, 'refusal_snippets': 0, 'top_refusal_snippets': [], 'no_strict_verdict': 0, 'no_lenient_verdict': 0, 'strict_failure_kinds': {}}

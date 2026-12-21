@@ -1,0 +1,11 @@
+parser,model,pairs,referred_80,referred_two_width,auto_disagree_80,auto_disagree_two_width,per1000_referred_80,per1000_referred_two_width,per1000_disagree_80,per1000_disagree_two_width
+lenient,Qwen2.5-VL-7B,2938,1371,1687,381,265,467,574,130,90
+lenient,Qwen3-VL-8B,2938,824,1463,765,477,280,498,260,162
+lenient,Gemma-3-12B,2938,613,1262,802,490,209,430,273,167
+lenient,Gemma4-12B,2938,450,1002,744,480,153,341,253,163
+lenient,InternVL3.5-8B,2938,920,1584,611,361,313,539,208,123
+strict,Qwen2.5-VL-7B,2938,1371,1687,381,265,467,574,130,90
+strict,Qwen3-VL-8B,2938,824,1463,765,477,280,498,260,162
+strict,Gemma-3-12B,2938,613,1262,802,490,209,430,273,167
+strict,Gemma4-12B,2938,466,1037,736,467,159,353,251,159
+strict,InternVL3.5-8B,2938,920,1584,611,361,313,539,208,123

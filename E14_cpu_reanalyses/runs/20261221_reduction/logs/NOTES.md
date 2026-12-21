@@ -1,0 +1,1 @@
+- 2026-12-21: job 808 cancelled before any output (wrong path E2_E6/jobs.csv; the file is E2_E6/E3/jobs.csv, as the E3 protocol states). Path fixed, hashes re-taken, rerun.

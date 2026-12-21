@@ -1,0 +1,15 @@
+{
+  "java_max_abs_dev_vs_archived_ocr_predictions": 1.3322676295501878e-15,
+  "python_max_abs_dev_vs_archived_ocr_predictions": 1.5543122344752192e-15,
+  "cuda_max_abs_dev_vs_archived_ocr_predictions": 8.881784197001252e-16,
+  "source_feature_recomputation_max_abs_dev": {
+    "java": 2.2737367544323206e-13,
+    "python": 4.547473508864641e-13,
+    "cuda": 4.547473508864641e-13
+  },
+  "leakage": {
+    "test_ids_in_own_training_fold": 0,
+    "test_snippets_with_whitespace_identical_code_in_training_fold": 0
+  },
+  "sklearn": "1.9.0"
+}

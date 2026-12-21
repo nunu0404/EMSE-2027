@@ -1,0 +1,71 @@
+parser,model,setting,decided_both,reversed,pct
+lenient,Qwen2.5-VL-7B,Friendly,1279,4,0.3
+lenient,Qwen2.5-VL-7B,Monochrome,1242,4,0.3
+lenient,Qwen2.5-VL-7B,Larger type,1415,17,1.2
+lenient,Qwen2.5-VL-7B,60 columns,1274,23,1.8
+lenient,Qwen2.5-VL-7B,No indentation,1246,14,1.1
+lenient,Qwen2.5-VL-7B,No blank lines,1246,11,0.9
+lenient,Qwen2.5-VL-7B,Strong blur,859,105,12.2
+lenient,Qwen3-VL-8B,Friendly,1772,39,2.2
+lenient,Qwen3-VL-8B,Monochrome,1754,35,2.0
+lenient,Qwen3-VL-8B,Larger type,1809,51,2.8
+lenient,Qwen3-VL-8B,60 columns,1636,161,9.8
+lenient,Qwen3-VL-8B,No indentation,1716,77,4.5
+lenient,Qwen3-VL-8B,No blank lines,1723,66,3.8
+lenient,Qwen3-VL-8B,Strong blur,1404,245,17.5
+lenient,Gemma-3-12B,Friendly,1998,69,3.5
+lenient,Gemma-3-12B,Monochrome,1998,85,4.3
+lenient,Gemma-3-12B,Larger type,1985,80,4.0
+lenient,Gemma-3-12B,60 columns,1872,196,10.5
+lenient,Gemma-3-12B,No indentation,1933,120,6.2
+lenient,Gemma-3-12B,No blank lines,1963,103,5.2
+lenient,Gemma-3-12B,Strong blur,1574,455,28.9
+lenient,Gemma4-12B,Friendly,2258,39,1.7
+lenient,Gemma4-12B,Monochrome,2249,65,2.9
+lenient,Gemma4-12B,Larger type,2251,35,1.6
+lenient,Gemma4-12B,60 columns,2169,233,10.7
+lenient,Gemma4-12B,No indentation,2176,125,5.7
+lenient,Gemma4-12B,No blank lines,2226,78,3.5
+lenient,Gemma4-12B,Strong blur,2103,287,13.6
+lenient,InternVL3.5-8B,Friendly,1780,12,0.7
+lenient,InternVL3.5-8B,Monochrome,1733,17,1.0
+lenient,InternVL3.5-8B,Larger type,1791,24,1.3
+lenient,InternVL3.5-8B,60 columns,1452,98,6.7
+lenient,InternVL3.5-8B,No indentation,1665,35,2.1
+lenient,InternVL3.5-8B,No blank lines,1623,39,2.4
+lenient,InternVL3.5-8B,Strong blur,1007,194,19.3
+strict,Qwen2.5-VL-7B,Friendly,1279,4,0.3
+strict,Qwen2.5-VL-7B,Monochrome,1242,4,0.3
+strict,Qwen2.5-VL-7B,Larger type,1415,17,1.2
+strict,Qwen2.5-VL-7B,60 columns,1274,23,1.8
+strict,Qwen2.5-VL-7B,No indentation,1246,14,1.1
+strict,Qwen2.5-VL-7B,No blank lines,1246,11,0.9
+strict,Qwen2.5-VL-7B,Strong blur,859,105,12.2
+strict,Qwen3-VL-8B,Friendly,1772,39,2.2
+strict,Qwen3-VL-8B,Monochrome,1754,35,2.0
+strict,Qwen3-VL-8B,Larger type,1809,51,2.8
+strict,Qwen3-VL-8B,60 columns,1636,161,9.8
+strict,Qwen3-VL-8B,No indentation,1716,77,4.5
+strict,Qwen3-VL-8B,No blank lines,1723,66,3.8
+strict,Qwen3-VL-8B,Strong blur,1404,245,17.5
+strict,Gemma-3-12B,Friendly,1998,69,3.5
+strict,Gemma-3-12B,Monochrome,1998,85,4.3
+strict,Gemma-3-12B,Larger type,1985,80,4.0
+strict,Gemma-3-12B,60 columns,1872,196,10.5
+strict,Gemma-3-12B,No indentation,1933,120,6.2
+strict,Gemma-3-12B,No blank lines,1963,103,5.2
+strict,Gemma-3-12B,Strong blur,1574,455,28.9
+strict,Gemma4-12B,Friendly,2238,38,1.7
+strict,Gemma4-12B,Monochrome,2230,61,2.7
+strict,Gemma4-12B,Larger type,2228,34,1.5
+strict,Gemma4-12B,60 columns,2127,226,10.6
+strict,Gemma4-12B,No indentation,2153,124,5.8
+strict,Gemma4-12B,No blank lines,2184,73,3.3
+strict,Gemma4-12B,Strong blur,2074,279,13.5
+strict,InternVL3.5-8B,Friendly,1780,12,0.7
+strict,InternVL3.5-8B,Monochrome,1733,17,1.0
+strict,InternVL3.5-8B,Larger type,1791,24,1.3
+strict,InternVL3.5-8B,60 columns,1452,98,6.7
+strict,InternVL3.5-8B,No indentation,1665,35,2.1
+strict,InternVL3.5-8B,No blank lines,1623,39,2.4
+strict,InternVL3.5-8B,Strong blur,1007,194,19.3

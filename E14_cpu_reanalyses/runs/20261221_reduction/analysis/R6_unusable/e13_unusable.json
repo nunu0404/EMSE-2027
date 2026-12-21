@@ -1,0 +1,88 @@
+[
+ {
+  "model": "opus55",
+  "calls": 10596,
+  "refusals": 427,
+  "refusal_categories": {
+   "cyber": 427
+  },
+  "refusal_languages": {
+   "cuda": 427
+  },
+  "refusal_routes": {
+   "image": 323,
+   "source": 104
+  },
+  "refusal_conditions": {
+   "base": 71,
+   "repeat": 74,
+   "labelswap": 75,
+   "blur4": 48,
+   "wrap60": 55,
+   "source": 104
+  },
+  "refusal_pairs": 58,
+  "refusal_snippets": 59,
+  "top_refusal_snippets": [
+   [
+    "dorn_cuda_092",
+    61
+   ],
+   [
+    "dorn_cuda_016",
+    51
+   ],
+   [
+    "dorn_cuda_098",
+    48
+   ],
+   [
+    "dorn_cuda_043",
+    48
+   ],
+   [
+    "dorn_cuda_024",
+    43
+   ]
+  ],
+  "no_strict_verdict": 1892,
+  "no_lenient_verdict": 427,
+  "strict_failure_kinds": {
+   "text_then_final_verdict": 1461,
+   "refusal": 427,
+   "verdict_elsewhere": 4
+  }
+ },
+ {
+  "model": "haiku55",
+  "calls": 10596,
+  "refusals": 0,
+  "refusal_categories": {},
+  "refusal_languages": {},
+  "refusal_routes": {},
+  "refusal_conditions": {},
+  "refusal_pairs": 0,
+  "refusal_snippets": 0,
+  "top_refusal_snippets": [],
+  "no_strict_verdict": 5942,
+  "no_lenient_verdict": 0,
+  "strict_failure_kinds": {
+   "text_then_final_verdict": 5942
+  }
+ },
+ {
+  "model": "sol62",
+  "calls": 10596,
+  "refusals": 0,
+  "refusal_categories": {},
+  "refusal_languages": {},
+  "refusal_routes": {},
+  "refusal_conditions": {},
+  "refusal_pairs": 0,
+  "refusal_snippets": 0,
+  "top_refusal_snippets": [],
+  "no_strict_verdict": 0,
+  "no_lenient_verdict": 0,
+  "strict_failure_kinds": {}
+ }
+]

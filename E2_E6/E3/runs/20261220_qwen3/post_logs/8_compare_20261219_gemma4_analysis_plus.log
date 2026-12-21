@@ -1,0 +1,60 @@
+run <REPRO_ROOT>/E2_E6/E3/runs/20261220_qwen3 [analysis_plus]  vs  ref <REPRO_ROOT>/E2_E6/E3/runs/20261219_gemma4 [analysis_plus]  jobs <REPRO_ROOT>/E2_E6/E3/jobs.csv
+routes ['image', 'source', 'rapid', 'easy', 'easy_pre', 'self', 'self_strip', 'tess']; pairs 900; rows run 21600 ref 21600
+ok   recomputed points and 95% intervals equal the run run's summary.csv: max |dev| 7.11e-15 pp
+ok   recomputed points and 95% intervals equal the ref run's summary.csv: max |dev| 1.42e-14 pp
+
+== K_over_N (%), equal-weight language mean; diff = 20261220_qwen3 - 20261219_gemma4 (pp), 95% paired interval ==
+     route  N_pairs  run_value  run_lo  run_hi  ref_value  ref_lo  ref_hi  diff_pp  diff_lo  diff_hi
+     image      900      45.78   39.55   51.97      58.89   52.48   65.10   -13.11   -19.39    -6.87
+    source      900      47.04   41.00   53.32      53.56   47.24   59.75    -6.52   -12.12    -0.89
+     rapid      900      31.67   25.77   37.97      38.00   32.12   43.97    -6.33   -12.67     0.10
+      easy      900      20.78   15.78   26.19      29.33   23.84   35.21    -8.56   -14.17    -3.04
+  easy_pre      900      17.89   13.08   23.36      23.78   18.53   29.49    -5.89   -11.39    -0.46
+      self      900      45.74   39.55   52.01      54.11   47.78   60.18    -8.37   -14.97    -1.51
+self_strip      900      45.74   39.59   51.98      54.44   48.12   60.41    -8.70   -15.32    -1.87
+      tess      900      43.67   37.43   50.18      43.00   36.66   49.21     0.67    -5.84     7.53
+
+== V_over_N (%), equal-weight language mean; diff = 20261220_qwen3 - 20261219_gemma4 (pp), 95% paired interval ==
+     route  N_pairs  run_value  run_lo  run_hi  ref_value  ref_lo  ref_hi  diff_pp  diff_lo  diff_hi
+     image      900      71.33   65.89   76.49      85.44   81.31   89.28   -14.11   -20.59    -7.72
+    source      900      77.26   72.34   81.96      80.78   75.92   85.43    -3.52    -9.46     2.66
+     rapid      900      52.56   45.72   59.35      65.67   59.60   71.75   -13.11   -20.42    -5.60
+      easy      900      33.00   27.03   39.34      50.22   43.91   56.51   -17.22   -24.07   -10.33
+  easy_pre      900      30.89   24.99   37.33      42.89   36.71   49.28   -12.00   -18.92    -5.16
+      self      900      73.56   68.22   78.64      77.89   72.68   82.75    -4.33   -11.19     2.76
+self_strip      900      73.33   67.95   78.40      77.89   72.60   82.69    -4.56   -11.44     2.46
+      tess      900      71.44   65.77   76.81      68.22   62.35   73.89     3.22    -3.92    10.62
+
+== K_over_V (%), equal-weight language mean; diff = 20261220_qwen3 - 20261219_gemma4 (pp), 95% paired interval ==
+     route  N_pairs  run_value  run_lo  run_hi  ref_value  ref_lo  ref_hi  diff_pp  diff_lo  diff_hi
+     image      900      64.16   56.82   71.25      69.06   62.34   75.47    -4.90   -11.56     1.76
+    source      900      60.94   53.94   67.92      66.37   59.58   72.79    -5.44   -11.20     0.35
+     rapid      900      59.70   51.21   67.98      57.67   50.13   65.07     2.04    -6.50    10.39
+      easy      900      64.25   53.26   74.49      59.44   50.47   68.08     4.81    -5.68    15.26
+  easy_pre      900      58.35   46.39   70.13      59.23   49.44   68.18    -0.88   -12.51    11.07
+      self      900      62.23   55.06   69.16      69.45   62.86   75.56    -7.22   -14.16    -0.25
+self_strip      900      62.44   55.25   69.41      69.88   63.30   75.99    -7.45   -14.49    -0.46
+      tess      900      61.20   53.79   68.50      63.47   56.13   70.48    -2.27    -9.44     4.94
+
+== random_completion (%), equal-weight language mean; diff = 20261220_qwen3 - 20261219_gemma4 (pp), 95% paired interval ==
+     route  N_pairs  run_value  run_lo  run_hi  ref_value  ref_lo  ref_hi  diff_pp  diff_lo  diff_hi
+     image      900      60.11   54.82   65.24      66.17   60.35   71.77    -6.06   -11.15    -0.90
+    source      900      58.41   53.02   63.82      63.17   57.65   68.43    -4.76    -9.22    -0.17
+     rapid      900      55.39   50.90   59.86      55.17   50.17   60.06     0.22    -4.71     5.24
+      easy      900      54.28   50.73   57.95      54.22   49.92   58.48     0.06    -3.92     4.19
+  easy_pre      900      52.44   48.76   56.24      52.33   48.45   56.24     0.11    -3.95     4.21
+      self      900      58.96   53.67   64.15      65.17   59.95   70.03    -6.20   -11.45    -0.87
+self_strip      900      59.07   53.79   64.27      65.50   60.33   70.38    -6.43   -11.82    -1.11
+      tess      900      57.94   52.57   63.29      58.89   53.91   63.81    -0.94    -5.92     4.10
+
+== logit_accuracy (%), equal-weight language mean; diff = 20261220_qwen3 - 20261219_gemma4 (pp), 95% paired interval ==
+     route  N_pairs  run_value  run_lo  run_hi  ref_value  ref_lo  ref_hi  diff_pp  diff_lo  diff_hi
+     image      900      60.52   54.40   66.53      65.78   59.52   71.87    -5.26   -11.35     1.09
+    source      900      60.70   54.62   66.76      63.56   57.64   69.31    -2.85    -8.09     2.57
+     rapid      900      55.78   49.70   61.93      47.89   41.65   54.15     7.89     1.55    14.42
+      easy      900      57.67   51.51   63.77      42.89   36.40   49.37    14.78     8.06    21.78
+  easy_pre      900      58.33   52.25   64.46      36.56   30.43   42.88    21.78    14.70    28.97
+      self      900      58.67   52.69   64.56      64.33   58.42   70.09    -5.67   -11.75     0.52
+self_strip      900      58.89   52.89   64.88      64.67   58.73   70.47    -5.78   -11.89     0.44
+      tess      900      60.44   54.14   66.66      51.67   45.19   57.91     8.78     2.01    15.78
+COMPARE_OK

@@ -1,0 +1,11 @@
+parser,model,matched_pairs,Larger type,60 columns,Strong blur
+lenient,Qwen2.5-VL-7B,683,5,7,56
+lenient,Qwen3-VL-8B,1021,26,63,132
+lenient,Gemma-3-12B,1116,45,82,268
+lenient,Gemma4-12B,1720,19,123,185
+lenient,InternVL3.5-8B,732,9,35,108
+strict,Qwen2.5-VL-7B,683,5,7,56
+strict,Qwen3-VL-8B,1021,26,63,132
+strict,Gemma-3-12B,1116,45,82,268
+strict,Gemma4-12B,1669,18,119,176
+strict,InternVL3.5-8B,732,9,35,108

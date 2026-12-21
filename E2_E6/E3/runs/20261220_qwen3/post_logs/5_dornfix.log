@@ -1,0 +1,549 @@
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+DORNFIX_JOB_START 2026-12-21T04:34:09Z host=<host> python=<HOME>/miniconda3/bin/python
+0d7a9c9466d29c468d217e3ce6023c4b33db77a607822cbc32f5af80b61b15f3  <REPRO_ROOT>/labels_dorn_corrected/E3_scoring_ONLY.csv
+e7aa4a073ad41dae88425fdc8b6a8f99459723427b5e701e0c3914a5f4348e12  <REPRO_ROOT>/labels_dorn_corrected/original/E3_scoring_ONLY.csv
+e7aa4a073ad41dae88425fdc8b6a8f99459723427b5e701e0c3914a5f4348e12  <REPRO_ROOT>/E2_E6/E3/runs/20261220_qwen3/../../scoring_ONLY.csv
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-21T04:34:09Z LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original
+pair rows 16200; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 84
+route image: pairs with outcome differing between repeats 71/900
+route source: pairs with outcome differing between repeats 11/900
+route rapid: pairs with outcome differing between repeats 0/900
+route easy: pairs with outcome differing between repeats 0/900
+route easy_pre: pairs with outcome differing between repeats 0/900
+route self: pairs with outcome differing between repeats 35/900
+transcript rows 6048; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 74/504
+
+== equal-weight language mean ==
+   route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+   image      900     71.33     64.16     45.78        39.55        51.97              60.11           60.52
+  source      900     77.26     60.94     47.04        41.00        53.32              58.41           60.70
+   rapid      900     52.56     59.70     31.67        25.77        37.97              55.39           55.78
+    easy      900     33.00     64.25     20.78        15.78        26.19              54.28           57.67
+easy_pre      900     30.89     58.35     17.89        13.08        23.36              52.44           58.33
+    self      900     73.56     62.23     45.74        39.55        52.01              58.96           58.67
+   route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+  source     mean route_minus_image_K_over_N_pp    1.2593  -4.8607   7.3831  0.6687          1.0000
+   rapid     mean route_minus_image_K_over_N_pp  -14.1111 -21.2137  -6.8770  0.0006          0.0018
+    easy     mean route_minus_image_K_over_N_pp  -25.0000 -32.3224 -17.4077  0.0002          0.0010
+easy_pre     mean route_minus_image_K_over_N_pp  -27.8889 -35.0718 -20.2759  0.0002          0.0010
+    self     mean route_minus_image_K_over_N_pp   -0.0370  -6.3520   6.3001  0.9955          1.0000
+   route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+    easy        3          0.792         0.788         0.797       7.019         2208.978        2198.901        2216.963       12950.159                           6050.900
+easy_pre        3          0.850         0.839         0.871      18.250         4888.207        4653.316        5357.447       31382.499                          15510.638
+   image        3          1.848         1.208         2.226       2.780         1862.586        1239.363        2232.379        4948.356                           1862.586
+   rapid        3          0.769         0.762         0.779       5.277         1861.791        1837.033        1879.997       11249.079                           4873.049
+    self        3          1.140         0.742         1.375      24.083         6164.871        4137.881        7211.704        6971.379                          19462.946
+  source        3          0.972         0.660         1.152       1.287         1005.521         671.990        1198.193        1006.618                           1005.521
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1216      0.1117          0.0115            0.0029          178    0.1957      0.1837
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-21T04:34:24Z
+POST_MAIN_END
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-21T04:34:24Z LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original
+pair rows 16200; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 84
+route image: pairs with outcome differing between repeats 71/900
+route source: pairs with outcome differing between repeats 11/900
+route rapid: pairs with outcome differing between repeats 0/900
+route easy: pairs with outcome differing between repeats 0/900
+route easy_pre: pairs with outcome differing between repeats 0/900
+route self: pairs with outcome differing between repeats 35/900
+transcript rows 6048; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 74/504
+
+== equal-weight language mean ==
+   route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+   image      900     71.33     64.16     45.78        39.55        51.97              60.11           60.52
+  source      900     77.26     60.94     47.04        41.00        53.32              58.41           60.70
+   rapid      900     52.56     59.70     31.67        25.77        37.97              55.39           55.78
+    easy      900     33.00     64.25     20.78        15.78        26.19              54.28           57.67
+easy_pre      900     30.89     58.35     17.89        13.08        23.36              52.44           58.33
+    self      900     73.56     62.23     45.74        39.55        52.01              58.96           58.67
+   route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+  source     mean route_minus_image_K_over_N_pp    1.2593  -4.8607   7.3831  0.6687          1.0000
+   rapid     mean route_minus_image_K_over_N_pp  -14.1111 -21.2137  -6.8770  0.0006          0.0018
+    easy     mean route_minus_image_K_over_N_pp  -25.0000 -32.3224 -17.4077  0.0002          0.0010
+easy_pre     mean route_minus_image_K_over_N_pp  -27.8889 -35.0718 -20.2759  0.0002          0.0010
+    self     mean route_minus_image_K_over_N_pp   -0.0370  -6.3520   6.3001  0.9955          1.0000
+   route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+    easy        3          0.792         0.788         0.797       7.019         2208.978        2198.901        2216.963       12950.159                           6050.900
+easy_pre        3          0.850         0.839         0.871      18.250         4888.207        4653.316        5357.447       31382.499                          15510.638
+   image        3          1.848         1.208         2.226       2.780         1862.586        1239.363        2232.379        4948.356                           1862.586
+   rapid        3          0.769         0.762         0.779       5.277         1861.791        1837.033        1879.997       11249.079                           4873.049
+    self        3          1.140         0.742         1.375      24.083         6164.871        4137.881        7211.704        6971.379                          19462.946
+  source        3          0.972         0.660         1.152       1.287         1005.521         671.990        1198.193        1006.618                           1005.521
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1216      0.1117          0.0115            0.0029          178    0.1957      0.1837
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-21T04:34:39Z
+SAME summary.csv
+SAME contrasts.csv
+SAME per_repeat.csv
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-21T04:34:39Z LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected/original
+pair rows 21600; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 84
+route image: pairs with outcome differing between repeats 71/900
+route source: pairs with outcome differing between repeats 11/900
+route rapid: pairs with outcome differing between repeats 0/900
+route easy: pairs with outcome differing between repeats 0/900
+route easy_pre: pairs with outcome differing between repeats 0/900
+route self: pairs with outcome differing between repeats 35/900
+route self_strip: pairs with outcome differing between repeats 20/900
+route tess: pairs with outcome differing between repeats 0/900
+transcript rows 7560; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 74/504
+route tess: images whose transcript differs between repeats 0/504
+
+== equal-weight language mean ==
+     route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+     image      900     71.33     64.16     45.78        39.55        51.97              60.11           60.52
+    source      900     77.26     60.94     47.04        41.00        53.32              58.41           60.70
+     rapid      900     52.56     59.70     31.67        25.77        37.97              55.39           55.78
+      easy      900     33.00     64.25     20.78        15.78        26.19              54.28           57.67
+  easy_pre      900     30.89     58.35     17.89        13.08        23.36              52.44           58.33
+      self      900     73.56     62.23     45.74        39.55        52.01              58.96           58.67
+self_strip      900     73.33     62.44     45.74        39.59        51.98              59.07           58.89
+      tess      900     71.44     61.20     43.67        37.43        50.18              57.94           60.44
+     route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+    source     mean route_minus_image_K_over_N_pp    1.2593  -4.8607   7.3831  0.6687          1.0000
+     rapid     mean route_minus_image_K_over_N_pp  -14.1111 -21.2137  -6.8770  0.0006          0.0018
+      easy     mean route_minus_image_K_over_N_pp  -25.0000 -32.3224 -17.4077  0.0002          0.0010
+  easy_pre     mean route_minus_image_K_over_N_pp  -27.8889 -35.0718 -20.2759  0.0002          0.0010
+      self     mean route_minus_image_K_over_N_pp   -0.0370  -6.3520   6.3001  0.9955          1.0000
+self_strip     mean route_minus_image_K_over_N_pp   -0.0370  -6.4003   6.2885  0.9951             NaN
+      tess     mean route_minus_image_K_over_N_pp   -2.1111  -9.6628   5.4739  0.5949             NaN
+     route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+      easy        3          0.792         0.788         0.797       7.019         2208.978        2198.901        2216.963       12950.159                           6050.900
+  easy_pre        3          0.850         0.839         0.871      18.250         4888.207        4653.316        5357.447       31382.499                          15510.638
+     image        3          1.848         1.208         2.226       2.780         1862.586        1239.363        2232.379        4948.356                           1862.586
+     rapid        3          0.769         0.762         0.779       5.277         1861.791        1837.033        1879.997       11249.079                           4873.049
+      self        3          1.140         0.742         1.375      24.083         6164.871        4137.881        7211.704        6971.379                          19462.946
+self_strip        3            NaN           NaN           NaN         NaN              NaN             NaN             NaN           0.000                                NaN
+    source        3          0.972         0.660         1.152       1.287         1005.521         671.990        1198.193        1006.618                           1005.521
+      tess        3          1.354         1.350         1.356       3.373         1705.235        1703.049        1709.539        1199.977                           3009.717
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      1     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      2     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1216      0.1117          0.0115            0.0029          178    0.1957      0.1837
+      3     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-21T04:34:58Z
+POST_EXTRA_END
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+pairs 900 per language [300, 300, 300]
+== order-averaged-logit accuracy (all 900 pairs; missing/tie = wrong), route - image, descriptive ==
+     route language               measure  value_pct    lo    hi  diff_vs_image_pp  diff_lo  diff_hi  p_boot
+      easy     mean logit_accuracy_over_N      57.67 51.51 63.77             -2.85    -9.51     3.68    0.38
+  easy_pre     mean logit_accuracy_over_N      58.33 52.25 64.46             -2.19    -9.17     4.74    0.53
+     image     mean logit_accuracy_over_N      60.52 54.40 66.53               NaN      NaN      NaN     NaN
+     rapid     mean logit_accuracy_over_N      55.78 49.70 61.93             -4.74   -11.28     1.95    0.16
+      self     mean logit_accuracy_over_N      58.67 52.69 64.56             -1.85    -7.82     4.10    0.53
+self_strip     mean logit_accuracy_over_N      58.89 52.89 64.88             -1.63    -7.70     4.46    0.58
+    source     mean logit_accuracy_over_N      60.70 54.62 66.76              0.19    -5.88     6.11    0.94
+      tess     mean logit_accuracy_over_N      60.44 54.14 66.66             -0.07    -7.35     7.16    0.99
+forest: largest difference of a snippet's score between repeats 1.24e+00
+== source-feature forest, pair accuracy over all 900 pairs (invalid = wrong), route - source ==
+                  route language                     measure  value_pct    lo    hi  diff_vs_source|archived_call_pp  diff_lo  diff_hi  p_boot  valid_pairs
+     easy|archived_call     mean forest_pair_accuracy_over_N      51.44 45.16 57.51                           -15.22   -22.66    -8.01    0.00          900
+    easy|language_aware     mean forest_pair_accuracy_over_N      51.67 45.39 57.71                           -15.00   -22.51    -7.67    0.00          900
+ easy_pre|archived_call     mean forest_pair_accuracy_over_N      58.44 52.37 64.46                            -8.22   -15.01    -1.31    0.02          900
+easy_pre|language_aware     mean forest_pair_accuracy_over_N      58.11 52.06 64.16                            -8.56   -15.34    -1.72    0.01          900
+    rapid|archived_call     mean forest_pair_accuracy_over_N      51.22 45.07 57.31                           -15.44   -22.84    -8.22    0.00          860
+   rapid|language_aware     mean forest_pair_accuracy_over_N      50.78 44.53 56.97                           -15.89   -23.38    -8.65    0.00          860
+     self|archived_call     mean forest_pair_accuracy_over_N      62.56 56.37 68.42                            -4.11    -9.03     0.57    0.08          900
+    self|language_aware     mean forest_pair_accuracy_over_N      63.11 57.05 68.93                            -3.56    -8.47     1.08    0.13          900
+   source|archived_call     mean forest_pair_accuracy_over_N      66.67 60.55 72.30                              NaN      NaN      NaN     NaN          900
+     tess|archived_call     mean forest_pair_accuracy_over_N      60.78 54.71 66.64                            -5.89   -12.46     0.54    0.07          900
+    tess|language_aware     mean forest_pair_accuracy_over_N      60.44 54.43 66.37                            -6.22   -12.67     0.25    0.06          900
+forest seconds per snippet (median, mean over repeats); a pair needs two snippets:
+          features_median_s  predict_median_s
+route                                        
+easy                 0.0012            0.1623
+easy_pre             0.0013            0.1529
+rapid                0.0012            0.1664
+self                 0.0011            0.1533
+source               0.0012            0.1690
+tess                 0.0014            0.1670
+independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix_original: 0
+SUPPLEMENT_OK
+SUPPLEMENT_JOB_END rc=0
+FINAL_CHAIN_END rc=0
+ok   analysis/cer_vs_verdict.csv: 275 values, max |dev| 0, byte-identical
+ok   analysis/contrasts.csv: 168 values, max |dev| 0, byte-identical
+ok   analysis/exclusions.csv: 56472 values, max |dev| 0, byte-identical
+ok   analysis/figure_data.csv: 825 values, max |dev| 0, byte-identical
+text analysis/figure_data_README.txt: byte-identical
+ok   analysis/pair_level.csv: 502231 values, max |dev| 0, byte-identical
+ok   analysis/per_repeat.csv: 880 values, max |dev| 0, byte-identical
+ok   analysis/route_events.csv: 518 values, max |dev| 0, byte-identical
+ok   analysis/setup_times.csv: 60 values, max |dev| 0, byte-identical
+ok   analysis/summary.csv: 450 values, max |dev| 0, byte-identical
+ok   analysis/tables.tex: 62 values, max |dev| 0, byte-identical
+ok   analysis/timing.csv: 589 values, max |dev| 0, byte-identical
+ok   analysis/timing_by_route.csv: 77 values, max |dev| 0, byte-identical
+ok   analysis/transcript_quality.csv: 102833 values, max |dev| 0, byte-identical
+ok   analysis/transcript_summary.csv: 735 values, max |dev| 0, byte-identical
+text analysis/validation.log: byte-identical
+ok   analysis_recheck/cer_vs_verdict.csv: 275 values, max |dev| 0, byte-identical
+ok   analysis_recheck/contrasts.csv: 168 values, max |dev| 0, byte-identical
+ok   analysis_recheck/exclusions.csv: 56472 values, max |dev| 0, byte-identical
+ok   analysis_recheck/figure_data.csv: 825 values, max |dev| 0, byte-identical
+text analysis_recheck/figure_data_README.txt: byte-identical
+ok   analysis_recheck/pair_level.csv: 502231 values, max |dev| 0, byte-identical
+ok   analysis_recheck/per_repeat.csv: 880 values, max |dev| 0, byte-identical
+ok   analysis_recheck/route_events.csv: 518 values, max |dev| 0, byte-identical
+ok   analysis_recheck/setup_times.csv: 60 values, max |dev| 0, byte-identical
+ok   analysis_recheck/summary.csv: 450 values, max |dev| 0, byte-identical
+ok   analysis_recheck/tables.tex: 62 values, max |dev| 0, byte-identical
+ok   analysis_recheck/timing.csv: 589 values, max |dev| 0, byte-identical
+ok   analysis_recheck/timing_by_route.csv: 77 values, max |dev| 0, byte-identical
+ok   analysis_recheck/transcript_quality.csv: 102833 values, max |dev| 0, byte-identical
+ok   analysis_recheck/transcript_summary.csv: 735 values, max |dev| 0, byte-identical
+text analysis_recheck/validation.log: byte-identical
+ok   analysis_plus/cer_vs_verdict.csv: 350 values, max |dev| 0, byte-identical
+ok   analysis_plus/contrasts.csv: 232 values, max |dev| 0, byte-identical
+ok   analysis_plus/exclusions.csv: 68400 values, max |dev| 0, byte-identical
+ok   analysis_plus/figure_data.csv: 1089 values, max |dev| 0, byte-identical
+text analysis_plus/figure_data_README.txt: byte-identical
+ok   analysis_plus/pair_level.csv: 669631 values, max |dev| 0, byte-identical
+ok   analysis_plus/per_repeat.csv: 1168 values, max |dev| 0, byte-identical
+ok   analysis_plus/route_events.csv: 630 values, max |dev| 0, byte-identical
+ok   analysis_plus/setup_times.csv: 70 values, max |dev| 0, byte-identical
+ok   analysis_plus/summary.csv: 594 values, max |dev| 0, byte-identical
+ok   analysis_plus/tables.tex: 80 values, max |dev| 0, byte-identical
+ok   analysis_plus/timing.csv: 775 values, max |dev| 0, byte-identical
+ok   analysis_plus/timing_by_route.csv: 99 values, max |dev| 0, byte-identical
+ok   analysis_plus/transcript_quality.csv: 128537 values, max |dev| 0, byte-identical
+ok   analysis_plus/transcript_summary.csv: 915 values, max |dev| 0, byte-identical
+text analysis_plus/validation.log: byte-identical
+ok   analysis_supplement/forest_contrasts.csv: 495 values, max |dev| 0, byte-identical
+ok   analysis_supplement/forest_pairs.csv: 21624 values, max |dev| 0, byte-identical
+ok   analysis_supplement/independent_recount.csv: 657 values, max |dev| 0, byte-identical
+ok   analysis_supplement/logit_accuracy_contrasts.csv: 330 values, max |dev| 0, byte-identical
+text analysis_supplement/validation.log: differs in 2 lines: independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus: 0 | independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix_original: 0
+IDENTITY PASS: 2228026 values compared, max |dev| 0, files failing 0
+ok   pair set of pair_level == label file (900 pairs)
+ok   human_preference and difficulty in pair_level equal the label file
+ok   self: 900 pairs x 3 repeats in raw
+ok   source: 900 pairs x 3 repeats in raw
+ok   image: 900 pairs x 3 repeats in raw
+ok   easy_pre: 900 pairs x 3 repeats in raw
+ok   easy: 900 pairs x 3 repeats in raw
+ok   rapid: 900 pairs x 3 repeats in raw
+ok   self_strip: 900 pairs x 3 repeats in raw
+ok   tess: 900 pairs x 3 repeats in raw
+ok   K/N, V/N, K/V, N_pairs of 32 route x language cells recomputed from raw verdicts and the label file; max |dev| 2.84e-14
+ok   route - image K/N point estimates (28 cells); max |dev| 2.11e-14
+ok   Holm over the five frozen routes recomputed; post hoc routes outside the family; max |dev| 0.00e+00
+ok   analysis_dornfix_original/summary.csv == six frozen routes of analysis_plus_dornfix_original/summary.csv (24 rows)
+ok   analysis_dornfix_original/contrasts.csv == six frozen routes of analysis_plus_dornfix_original/contrasts.csv (20 rows)
+ok   Python and CUDA: outcome, K and logit_correct identical to the existing analysis_plus/pair_level.csv
+ok   Java: K / logit_correct change only in the 0 pairs whose preference changed; outcomes (acceptance) unchanged
+ok   Java pairs with changed preference (0 route x repeat rows): K = accepted - old K, logit_correct = 1 - old (0 for tie/missing)
+pairs: label file 900 (dropped vs original 0, preference changed 0); per language [300, 300, 300]
+DORNFIX_CHECK_OK
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-21T04:35:04Z LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected
+pair rows 16200; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 84
+dornfix: 17 pairs (306 pair rows) absent from the label file dropped; 883 pairs scored; labels <REPRO_ROOT>/labels_dorn_corrected/E3_scoring_ONLY.csv
+route image: pairs with outcome differing between repeats 70/883
+route source: pairs with outcome differing between repeats 10/883
+route rapid: pairs with outcome differing between repeats 0/883
+route easy: pairs with outcome differing between repeats 0/883
+route easy_pre: pairs with outcome differing between repeats 0/883
+route self: pairs with outcome differing between repeats 35/883
+transcript rows 6048; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 74/504
+
+== equal-weight language mean ==
+   route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+   image      883     71.43     66.34     47.41        41.28        53.61              61.69           61.57
+  source      883     77.47     64.57     50.05        43.77        56.32              61.31           63.80
+   rapid      883     52.82     61.23     32.47        26.45        38.78              56.06           56.50
+    easy      883     32.52     68.46     22.17        16.94        27.76              55.91           60.81
+easy_pre      883     30.05     61.53     18.47        13.73        23.86              53.45           59.67
+    self      883     73.58     64.50     47.39        41.24        53.62              60.59           61.58
+   route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+  source     mean route_minus_image_K_over_N_pp    2.6438  -3.7464   9.2159  0.4104          0.8207
+   rapid     mean route_minus_image_K_over_N_pp  -14.9384 -22.1927  -7.4777  0.0002          0.0010
+    easy     mean route_minus_image_K_over_N_pp  -25.2383 -32.6419 -17.6697  0.0002          0.0010
+easy_pre     mean route_minus_image_K_over_N_pp  -28.9340 -36.1036 -21.4698  0.0002          0.0010
+    self     mean route_minus_image_K_over_N_pp   -0.0200  -6.3587   6.4562  0.9967          0.9967
+   route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+    easy        3          0.791         0.788         0.795       7.072         2215.580        2205.772        2223.363       12985.744                           6052.192
+easy_pre        3          0.849         0.838         0.871      18.472         4906.165        4668.623        5380.840       31470.380                          15512.187
+   image        3          1.853         1.212         2.231       2.786         1871.035        1244.077        2243.073        4959.508                           1871.035
+   rapid        3          0.769         0.761         0.779       5.281         1859.412        1836.495        1876.886       11206.698                           4875.698
+    self        3          1.139         0.741         1.373      24.179         6195.956        4157.888        7248.465        6997.269                          19465.350
+  source        3          0.979         0.661         1.164       1.288         1008.028         673.309        1201.481        1009.129                           1008.028
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1216      0.1117          0.0115            0.0029          178    0.1957      0.1837
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-21T04:35:20Z
+POST_MAIN_END
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-21T04:35:20Z LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected
+pair rows 16200; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 84
+dornfix: 17 pairs (306 pair rows) absent from the label file dropped; 883 pairs scored; labels <REPRO_ROOT>/labels_dorn_corrected/E3_scoring_ONLY.csv
+route image: pairs with outcome differing between repeats 70/883
+route source: pairs with outcome differing between repeats 10/883
+route rapid: pairs with outcome differing between repeats 0/883
+route easy: pairs with outcome differing between repeats 0/883
+route easy_pre: pairs with outcome differing between repeats 0/883
+route self: pairs with outcome differing between repeats 35/883
+transcript rows 6048; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 74/504
+
+== equal-weight language mean ==
+   route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+   image      883     71.43     66.34     47.41        41.28        53.61              61.69           61.57
+  source      883     77.47     64.57     50.05        43.77        56.32              61.31           63.80
+   rapid      883     52.82     61.23     32.47        26.45        38.78              56.06           56.50
+    easy      883     32.52     68.46     22.17        16.94        27.76              55.91           60.81
+easy_pre      883     30.05     61.53     18.47        13.73        23.86              53.45           59.67
+    self      883     73.58     64.50     47.39        41.24        53.62              60.59           61.58
+   route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+  source     mean route_minus_image_K_over_N_pp    2.6438  -3.7464   9.2159  0.4104          0.8207
+   rapid     mean route_minus_image_K_over_N_pp  -14.9384 -22.1927  -7.4777  0.0002          0.0010
+    easy     mean route_minus_image_K_over_N_pp  -25.2383 -32.6419 -17.6697  0.0002          0.0010
+easy_pre     mean route_minus_image_K_over_N_pp  -28.9340 -36.1036 -21.4698  0.0002          0.0010
+    self     mean route_minus_image_K_over_N_pp   -0.0200  -6.3587   6.4562  0.9967          0.9967
+   route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+    easy        3          0.791         0.788         0.795       7.072         2215.580        2205.772        2223.363       12985.744                           6052.192
+easy_pre        3          0.849         0.838         0.871      18.472         4906.165        4668.623        5380.840       31470.380                          15512.187
+   image        3          1.853         1.212         2.231       2.786         1871.035        1244.077        2243.073        4959.508                           1871.035
+   rapid        3          0.769         0.761         0.779       5.281         1859.412        1836.495        1876.886       11206.698                           4875.698
+    self        3          1.139         0.741         1.373      24.179         6195.956        4157.888        7248.465        6997.269                          19465.350
+  source        3          0.979         0.661         1.164       1.288         1008.028         673.309        1201.481        1009.129                           1008.028
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1216      0.1117          0.0115            0.0029          178    0.1957      0.1837
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-21T04:35:35Z
+SAME summary.csv
+SAME contrasts.csv
+SAME per_repeat.csv
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+JOB_START e3-analyze 2026-12-21T04:35:35Z LABEL_DIR=<REPRO_ROOT>/labels_dorn_corrected
+pair rows 21600; duplicate keys 0; repeats [1, 2, 3]
+infrastructure error records: 0
+mapping / token-id mismatches: 0
+image/source pairs whose input or output differs between repeats: 84
+dornfix: 17 pairs (408 pair rows) absent from the label file dropped; 883 pairs scored; labels <REPRO_ROOT>/labels_dorn_corrected/E3_scoring_ONLY.csv
+route image: pairs with outcome differing between repeats 70/883
+route source: pairs with outcome differing between repeats 10/883
+route rapid: pairs with outcome differing between repeats 0/883
+route easy: pairs with outcome differing between repeats 0/883
+route easy_pre: pairs with outcome differing between repeats 0/883
+route self: pairs with outcome differing between repeats 35/883
+route self_strip: pairs with outcome differing between repeats 20/883
+route tess: pairs with outcome differing between repeats 0/883
+transcript rows 7560; duplicate (repeat, route, snippet) 0
+route rapid: images whose transcript differs between repeats 0/504
+route easy: images whose transcript differs between repeats 0/504
+route easy_pre: images whose transcript differs between repeats 0/504
+route self: images whose transcript differs between repeats 74/504
+route tess: images whose transcript differs between repeats 0/504
+
+== equal-weight language mean ==
+     route  N_pairs  V_over_N  K_over_V  K_over_N  K_over_N_lo  K_over_N_hi  random_completion  logit_accuracy
+     image      883     71.43     66.34     47.41        41.28        53.61              61.69           61.57
+    source      883     77.47     64.57     50.05        43.77        56.32              61.31           63.80
+     rapid      883     52.82     61.23     32.47        26.45        38.78              56.06           56.50
+      easy      883     32.52     68.46     22.17        16.94        27.76              55.91           60.81
+  easy_pre      883     30.05     61.53     18.47        13.73        23.86              53.45           59.67
+      self      883     73.58     64.50     47.39        41.24        53.62              60.59           61.58
+self_strip      883     73.36     64.70     47.39        41.24        53.67              60.71           61.51
+      tess      883     71.33     62.25     44.34        38.02        50.76              58.68           61.34
+     route language                      contrast  estimate       lo       hi  p_boot  p_holm_family5
+    source     mean route_minus_image_K_over_N_pp    2.6438  -3.7464   9.2159  0.4104          0.8207
+     rapid     mean route_minus_image_K_over_N_pp  -14.9384 -22.1927  -7.4777  0.0002          0.0010
+      easy     mean route_minus_image_K_over_N_pp  -25.2383 -32.6419 -17.6697  0.0002          0.0010
+  easy_pre     mean route_minus_image_K_over_N_pp  -28.9340 -36.1036 -21.4698  0.0002          0.0010
+      self     mean route_minus_image_K_over_N_pp   -0.0200  -6.3587   6.4562  0.9967          0.9967
+self_strip     mean route_minus_image_K_over_N_pp   -0.0200  -6.3993   6.4611  0.9931             NaN
+      tess     mean route_minus_image_K_over_N_pp   -3.0624 -10.6746   4.7560  0.4390             NaN
+     route  repeats  median_s_mean  median_s_min  median_s_max  p95_s_mean  s_per_1000_mean  s_per_1000_min  s_per_1000_max  cpu_s_per_1000  s_per_1000_no_cache_estimate_mean
+      easy        3          0.791         0.788         0.795       7.072         2215.580        2205.772        2223.363       12985.744                           6052.192
+  easy_pre        3          0.849         0.838         0.871      18.472         4906.165        4668.623        5380.840       31470.380                          15512.187
+     image        3          1.853         1.212         2.231       2.786         1871.035        1244.077        2243.073        4959.508                           1871.035
+     rapid        3          0.769         0.761         0.779       5.281         1859.412        1836.495        1876.886       11206.698                           4875.698
+      self        3          1.139         0.741         1.373      24.179         6195.956        4157.888        7248.465        6997.269                          19465.350
+self_strip        3            NaN           NaN           NaN         NaN              NaN             NaN             NaN           0.000                                NaN
+    source        3          0.979         0.661         1.164       1.288         1008.028         673.309        1201.481        1009.129                           1008.028
+      tess        3          1.356         1.350         1.359       3.387         1709.063        1706.648        1713.436        1203.105                           3012.849
+ repeat    route language  images  ok  empty  truncated  failed  cer_mean  cer_median  cer_no_ws_mean  cer_no_ws_median  exact_no_ws  ter_mean  ter_median
+      1     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      1 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      1    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      1     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      1     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+      2     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      2 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      2    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      2     self      all     504 504      0          0       0    0.1224      0.1114          0.0111            0.0029          178    0.1956      0.1837
+      2     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+      3     easy      all     504 504      0          0       0    0.3467      0.3395          0.1979            0.1916            0    0.8719      0.8757
+      3 easy_pre      all     504 504      0          0       0    0.4034      0.4098          0.2549            0.2547            0    1.0361      1.0355
+      3    rapid      all     504 484     20          0       0    0.2724      0.2344          0.1459            0.0918            0    0.5705      0.5144
+      3     self      all     504 504      0          0       0    0.1216      0.1117          0.0115            0.0029          178    0.1957      0.1837
+      3     tess      all     504 504      0          0       0    0.2428      0.1693          0.0764            0.0663            0    0.5095      0.4923
+E3_ANALYZE_DONE
+JOB_EXIT e3-analyze rc=0 2026-12-21T04:35:53Z
+POST_EXTRA_END
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+pairs 883 per language [283, 300, 300]
+== order-averaged-logit accuracy (all 883 pairs; missing/tie = wrong), route - image, descriptive ==
+     route language               measure  value_pct    lo    hi  diff_vs_image_pp  diff_lo  diff_hi  p_boot
+      easy     mean logit_accuracy_over_N      60.81 54.72 66.81             -0.76    -7.44     6.00    0.81
+  easy_pre     mean logit_accuracy_over_N      59.67 53.41 65.80             -1.90    -9.18     5.29    0.60
+     image     mean logit_accuracy_over_N      61.57 55.62 67.57               NaN      NaN      NaN     NaN
+     rapid     mean logit_accuracy_over_N      56.50 50.34 62.69             -5.07   -12.02     1.70    0.14
+      self     mean logit_accuracy_over_N      61.58 55.61 67.36              0.01    -6.07     5.93    0.99
+self_strip     mean logit_accuracy_over_N      61.51 55.39 67.37             -0.06    -6.15     5.91    0.97
+    source     mean logit_accuracy_over_N      63.80 57.62 69.72              2.24    -3.99     8.28    0.49
+      tess     mean logit_accuracy_over_N      61.34 54.99 67.63             -0.23    -7.63     7.07    0.93
+forest: largest difference of a snippet's score between repeats 1.24e+00
+== source-feature forest, pair accuracy over all 883 pairs (invalid = wrong), route - source ==
+                  route language                     measure  value_pct    lo    hi  diff_vs_source|archived_call_pp  diff_lo  diff_hi  p_boot  valid_pairs
+     easy|archived_call     mean forest_pair_accuracy_over_N      53.87 47.37 60.20                           -15.31   -22.78    -7.70    0.00          883
+    easy|language_aware     mean forest_pair_accuracy_over_N      54.09 47.63 60.37                           -15.08   -22.67    -7.45    0.00          883
+ easy_pre|archived_call     mean forest_pair_accuracy_over_N      59.13 52.96 65.24                           -10.04   -17.01    -3.10    0.01          883
+easy_pre|language_aware     mean forest_pair_accuracy_over_N      58.80 52.57 64.92                           -10.38   -17.30    -3.34    0.01          883
+    rapid|archived_call     mean forest_pair_accuracy_over_N      52.57 46.27 58.95                           -16.60   -24.19    -8.93    0.00          846
+   rapid|language_aware     mean forest_pair_accuracy_over_N      52.13 45.79 58.51                           -17.05   -24.58    -9.37    0.00          846
+     self|archived_call     mean forest_pair_accuracy_over_N      64.59 58.45 70.56                            -4.59    -9.59     0.24    0.06          883
+    self|language_aware     mean forest_pair_accuracy_over_N      65.14 59.05 70.97                            -4.03    -8.98     0.66    0.09          883
+   source|archived_call     mean forest_pair_accuracy_over_N      69.18 63.19 74.96                              NaN      NaN      NaN     NaN          883
+     tess|archived_call     mean forest_pair_accuracy_over_N      61.21 55.09 67.01                            -7.97   -14.65    -1.33    0.02          883
+    tess|language_aware     mean forest_pair_accuracy_over_N      60.87 54.85 66.75                            -8.30   -14.91    -1.63    0.02          883
+forest seconds per snippet (median, mean over repeats); a pair needs two snippets:
+          features_median_s  predict_median_s
+route                                        
+easy                 0.0012            0.1623
+easy_pre             0.0013            0.1529
+rapid                0.0012            0.1664
+self                 0.0011            0.1533
+source               0.0012            0.1690
+tess                 0.0014            0.1670
+independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix: 0
+SUPPLEMENT_OK
+SUPPLEMENT_JOB_END rc=0
+FINAL_CHAIN_END rc=0
+ok   pair set of pair_level == label file (883 pairs)
+ok   human_preference and difficulty in pair_level equal the label file
+ok   self: 883 pairs x 3 repeats in raw
+ok   source: 883 pairs x 3 repeats in raw
+ok   image: 883 pairs x 3 repeats in raw
+ok   easy_pre: 883 pairs x 3 repeats in raw
+ok   easy: 883 pairs x 3 repeats in raw
+ok   rapid: 883 pairs x 3 repeats in raw
+ok   self_strip: 883 pairs x 3 repeats in raw
+ok   tess: 883 pairs x 3 repeats in raw
+ok   K/N, V/N, K/V, N_pairs of 32 route x language cells recomputed from raw verdicts and the label file; max |dev| 2.13e-14
+ok   route - image K/N point estimates (28 cells); max |dev| 1.78e-14
+ok   Holm over the five frozen routes recomputed; post hoc routes outside the family; max |dev| 0.00e+00
+ok   analysis_dornfix/summary.csv == six frozen routes of analysis_plus_dornfix/summary.csv (24 rows)
+ok   analysis_dornfix/contrasts.csv == six frozen routes of analysis_plus_dornfix/contrasts.csv (20 rows)
+ok   Python and CUDA: outcome, K and logit_correct identical to the existing analysis_plus/pair_level.csv
+ok   Java: K / logit_correct change only in the 50 pairs whose preference changed; outcomes (acceptance) unchanged
+ok   Java pairs with changed preference (1200 route x repeat rows): K = accepted - old K, logit_correct = 1 - old (0 for tie/missing)
+pairs: label file 883 (dropped vs original 17, preference changed 50); per language [283, 300, 300]
+DORNFIX_CHECK_OK
+SUPPLEMENT_OK
+SUPPLEMENT_OK
+DORNFIX_CHECK_OK
+DORNFIX_CHECK_OK
+DORNFIX_JOB_END rc=0 2026-12-21T04:35:56Z

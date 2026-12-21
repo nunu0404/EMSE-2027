@@ -1,0 +1,6 @@
+labels,grid_in_main,label_in_grid,label_in_main
+original,3000/3000,900/900,900/900
+corrected,2938/2938,883/883,883/883
+corrected main within original main,8809/8809,,
+corrected grid within original grid,2938/2938,,
+corrected label_transcription within original label_transcription,883/883,,

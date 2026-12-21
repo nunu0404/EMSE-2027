@@ -1,0 +1,15 @@
+% E3: quality and cost per route (Qwen3-VL-8B). Percentages; intervals are 95% cluster-bootstrap.
+\begin{tabular}{lrrrrrr}
+\hline
+Route & $V/N$ (\%) & $K/V$ (\%) & $K/N$ (\%) & $\Delta$ vs.\ image (pp) & Median s/pair & s per 1,000 pairs \\
+\hline
+Direct image & 71.43 & 66.34 & 47.41 [41.28, 53.61] & -- & 1.85 & 1,871 \\
+Source text & 77.47 & 64.57 & 50.05 [43.77, 56.32] & +2.64 [-3.75, +9.22] & 0.98 & 1,008 \\
+RapidOCR & 52.82 & 61.23 & 32.47 [26.45, 38.78] & -14.94 [-22.19, -7.48] & 0.77 & 1,859 \\
+EasyOCR & 32.52 & 68.46 & 22.17 [16.94, 27.76] & -25.24 [-32.64, -17.67] & 0.79 & 2,216 \\
+EasyOCR + preprocessing & 30.05 & 61.53 & 18.47 [13.73, 23.86] & -28.93 [-36.10, -21.47] & 0.85 & 4,906 \\
+Self-transcription & 73.58 & 64.50 & 47.39 [41.24, 53.62] & -0.02 [-6.36, +6.46] & 1.14 & 6,196 \\
+Self-transcription, fence removed (post hoc) & 73.36 & 64.70 & 47.39 [41.24, 53.67] & -0.02 [-6.40, +6.46] & nan & nan \\
+Tesseract (post hoc) & 71.33 & 62.25 & 44.34 [38.02, 50.76] & -3.06 [-10.67, +4.76] & 1.36 & 1,709 \\
+\hline
+\end{tabular}

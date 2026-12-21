@@ -1,0 +1,20 @@
+ok   pair set of pair_level == label file (883 pairs)
+ok   human_preference and difficulty in pair_level equal the label file
+ok   self: 883 pairs x 3 repeats in raw
+ok   source: 883 pairs x 3 repeats in raw
+ok   image: 883 pairs x 3 repeats in raw
+ok   easy_pre: 883 pairs x 3 repeats in raw
+ok   easy: 883 pairs x 3 repeats in raw
+ok   rapid: 883 pairs x 3 repeats in raw
+ok   self_strip: 883 pairs x 3 repeats in raw
+ok   tess: 883 pairs x 3 repeats in raw
+ok   K/N, V/N, K/V, N_pairs of 32 route x language cells recomputed from raw verdicts and the label file; max |dev| 2.13e-14
+ok   route - image K/N point estimates (28 cells); max |dev| 1.78e-14
+ok   Holm over the five frozen routes recomputed; post hoc routes outside the family; max |dev| 0.00e+00
+ok   analysis_dornfix/summary.csv == six frozen routes of analysis_plus_dornfix/summary.csv (24 rows)
+ok   analysis_dornfix/contrasts.csv == six frozen routes of analysis_plus_dornfix/contrasts.csv (20 rows)
+ok   Python and CUDA: outcome, K and logit_correct identical to the existing analysis_plus/pair_level.csv
+ok   Java: K / logit_correct change only in the 50 pairs whose preference changed; outcomes (acceptance) unchanged
+ok   Java pairs with changed preference (1200 route x repeat rows): K = accepted - old K, logit_correct = 1 - old (0 for tie/missing)
+pairs: label file 883 (dropped vs original 17, preference changed 50); per language [283, 300, 300]
+DORNFIX_CHECK_OK

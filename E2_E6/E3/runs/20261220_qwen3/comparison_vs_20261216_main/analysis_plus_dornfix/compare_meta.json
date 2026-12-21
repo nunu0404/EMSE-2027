@@ -1,0 +1,31 @@
+{
+ "run": "<REPRO_ROOT>/E2_E6/E3/runs/20261220_qwen3",
+ "folder": "analysis_plus_dornfix",
+ "ref": "<REPRO_ROOT>/E2_E6/E3/runs/20261216_main",
+ "ref_folder": "analysis_plus_dornfix",
+ "seed": 20261216,
+ "reps": 10000,
+ "pairs": 883,
+ "routes": [
+  "image",
+  "source",
+  "rapid",
+  "easy",
+  "easy_pre",
+  "self",
+  "self_strip",
+  "tess"
+ ],
+ "inputs_sha256": {
+  "<REPRO_ROOT>/E2_E6/E3/runs/20261220_qwen3/analysis_plus_dornfix/pair_level.csv": "833e0032ad7c1ea102c33cde5c225b6d451755bf008e78da95c9d70a044c63c7",
+  "<REPRO_ROOT>/E2_E6/E3/runs/20261216_main/analysis_plus_dornfix/pair_level.csv": "3d2a636b6ed13062da6d375d89ecdad9c275c0dcc861e4553c09bb0fb74d9a10",
+  "<REPRO_ROOT>/E2_E6/E3/runs/20261220_qwen3/analysis_plus_dornfix/summary.csv": "b0845ad3379316834e24c2d1682c58c5d15d44a717c9694a7641d0ca067376e0",
+  "<REPRO_ROOT>/E2_E6/E3/runs/20261216_main/analysis_plus_dornfix/summary.csv": "eb56a712c9f49ec82cfe29a6a445c0256ac8a5e2967615b6d191176b0ec85969"
+ },
+ "code_sha256": "a19d0fd66b5acb2372504ec29df8be6dcd64d2ac3a36cffb76d635ef1312f99d",
+ "self_check_max_dev_pp": {
+  "run": 7.105427357601002e-15,
+  "ref": 7.105427357601002e-15
+ },
+ "fails": []
+}

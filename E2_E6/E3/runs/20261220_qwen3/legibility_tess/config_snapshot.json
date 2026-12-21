@@ -1,0 +1,175 @@
+{
+ "sessions": [
+  {
+   "session_id": "local_1797781261",
+   "status": "complete",
+   "started_at_utc": "2026-12-20T15:41:01.689117+00:00",
+   "finished_at_utc": "2026-12-20T17:47:56.335276+00:00",
+   "routes": [
+    "tess",
+    "source"
+   ],
+   "repeats": 3,
+   "n_pairs": 900,
+   "transcribe_prompt": "Transcribe only the visible code. Preserve indentation and line breaks. Omit gutter line numbers. Do not repair, explain, or add Markdown fences.",
+   "self_max_new_tokens": 1472,
+   "max_source_tokens": 1149,
+   "generation": {
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "do_sample": false,
+    "judge_max_new_tokens": 24,
+    "seed": 42
+   },
+   "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+   "text_template_sha256": "323a1f0ceed16a990fbb97ccd17f5a24c03dc87bc7e65023c1b737a47e968dbd",
+   "packages": {
+    "rapidocr-onnxruntime": "1.2.3",
+    "onnxruntime": "1.27.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "opencv-python-headless": "4.13.0.92"
+   },
+   "easyocr_model_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+   },
+   "ocr_impl_sha256": "1d73422c75baacac28a10e5efe1b60d2335e1f0a590f7e4f5024c9380511dae9",
+   "code_sha256": {
+    "e3_run_tess.py": "c394c86e215ceb89ac34357aae5b035261c892dd6f9d68cbcde36955142fe152",
+    "core.py": "8b33a60f45f37aa12281aade97df2843b9b8b9e9e98c03185f5a850403b1b389",
+    "e1_run.py": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b"
+   },
+   "tesseract": {
+    "bin": "<REPRO_ROOT>/E2_E6/E3/env/tesseract/bin/tesseract",
+    "args": [
+     "-l",
+     "eng",
+     "--psm",
+     "6",
+     "-c",
+     "preserve_interword_spaces=1"
+    ]
+   },
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "<mig-uuid>",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "cuda_total_memory_mib": 24192,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], 580.95.05"
+    ],
+    "slurm_job_id": null,
+    "slurm_job_name": null,
+    "model_snapshot": "<hf-cache>/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "Qwen3VLForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 151643,
+     "do_sample": true,
+     "eos_token_id": [
+      151645,
+      151643
+     ],
+     "pad_token_id": 151643,
+     "repetition_penalty": 1.0,
+     "temperature": 0.7,
+     "top_k": 20,
+     "top_p": 0.8,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "token_audit": {
+    "' A'": {
+     "ids": [
+      362
+     ],
+     "tokens": [
+      "\u0120A"
+     ]
+    },
+    "' B'": {
+     "ids": [
+      425
+     ],
+     "tokens": [
+      "\u0120B"
+     ]
+    },
+    "'A'": {
+     "ids": [
+      32
+     ],
+     "tokens": [
+      "A"
+     ]
+    },
+    "'B'": {
+     "ids": [
+      33
+     ],
+     "tokens": [
+      "B"
+     ]
+    },
+    "FINAL_VERDICT: A": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      362
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120A"
+     ]
+    },
+    "FINAL_VERDICT: B": {
+     "ids": [
+      98848,
+      14815,
+      35,
+      14805,
+      25,
+      425
+     ],
+     "tokens": [
+      "FINAL",
+      "_VER",
+      "D",
+      "ICT",
+      ":",
+      "\u0120B"
+     ]
+    }
+   }
+  }
+ ],
+ "model": {
+  "id": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+ },
+ "decoding_note": "generate() is called with do_sample=False (greedy), batch 1, seed 42; judge max_new_tokens 24; transcription max_new_tokens = self_max_new_tokens; the model's own generation_config is in environment",
+ "inputs": {
+  "images_csv_sha256": "ea47770723c87c0cbaf944886dc81d013c57f37099d58327151cf55c7bc66c3f",
+  "jobs_csv_sha256": "a84f387004ccb85d7dfe643c50b4592ff5aaad5e909aa304d63ed4b7c6fd21a3",
+  "transcripts_jsonl_sha256": "3bc86183773000c459c929077b92da9637310645bd498eadc2e8e6ce47371548"
+ },
+ "legibility_code_sha256": "f2e91eef4b692770f3c1a5225ba63ccdf393e45057fd53dfa0a604a364a55315",
+ "rows": 1512
+}

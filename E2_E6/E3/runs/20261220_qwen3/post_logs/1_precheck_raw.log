@@ -1,0 +1,10 @@
+ok   required raw files present and non-empty 
+ok   split_merge.json: merged_sha256 of ['manifest.json', 'pair_calls.jsonl', 'transcripts.jsonl'] equal the files in raw/
+ok   split_merge.json: folders ['raw_rep1', 'raw_rep2', 'raw_rep3']
+ok   raw/pair_calls.jsonl: 16200 rows, 16200 unique keys, cells 18 (want 16200 / 18 x 900)
+ok   raw/transcripts.jsonl: 6048 rows, unique 6048, cells {(1, 'easy'): 504, (1, 'easy_pre'): 504, (1, 'rapid'): 504, (1, 'self'): 504, (2, 'easy'): 504, (2, 'easy_pre'): 504, (2, 'rapid'): 504, (2, 'self'): 504, (3, 'easy'): 504, (3, 'easy_pre'): 504, (3, 'rapid'): 504, (3, 'self'): 504}
+ok   raw/manifest.json: last session of every repeat complete (5 sessions, split layout)
+ok   self_strip: manifest rows_written 2700, finished True; 2700 rows, 2700 unique
+ok   raw_tess: last session complete; pair_calls 5400 rows, 5400 unique, cells 6
+ok   raw_tess/transcripts.jsonl: 1512 tess transcripts, per repeat {1: 504, 2: 504, 3: 504}
+PRECHECK_OK
