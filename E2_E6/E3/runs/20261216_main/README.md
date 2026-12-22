@@ -18,6 +18,8 @@ The run compares judging readability from the code image with judging a transcri
 
 Folders ending in `_dornfix` hold the analysis with the corrected human labels (`labels_dorn_corrected/`), which is the analysis reported in the paper; `_dornfix_original` repeats it with the original labels, and its job checks that every value equals the plain folder. `forest*_dornfix*/` and `analysis_supplement_dornfix_rf*/` repeat this for a forest refit on corrected Dorn-Java ratings.
 
+The `forest*/` folders hold the forest with the folds of the preliminary study. The final values of the forest on transcripts are in `E22_transcript_forest/`, which uses the forest of RQ3a.
+
 ## Rerun
 CPU, from the package root; `e3_analyze.py` needs the Qwen2.5-VL tokenizer in the Hugging Face cache.
 

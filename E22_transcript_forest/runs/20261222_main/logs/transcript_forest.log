@@ -1,0 +1,33 @@
+source: all 883 pairs as in RQ3a_source_forest | scikit-learn 1.9.0
+features extracted again from the source: equal to the archived ones (largest deviation below 1e-9)
+self Qwen2.5-VL-7B archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+self Qwen2.5-VL-7B language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+self Gemma4-12B archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+self Gemma4-12B language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+self Qwen3-VL-8B archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 20
+self Qwen3-VL-8B language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 16
+tess  archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+tess  language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+easy_pre  archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+easy_pre  language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+easy  archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+easy  language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+rapid  archived_call | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+rapid  language_aware | pairs with another result than repeat 1: repeat 2: 0, repeat 3: 0
+   route         judge       features  scorable_pairs  correct_pairs  accuracy  ci_low  ci_high minus_source minus_source_ci_low minus_source_ci_high
+  source                     archived             883            613      69.5    63.5     75.1                                                      
+    self Qwen2.5-VL-7B  archived_call             883            590      66.8    60.8     72.5         -2.6                -7.5                  2.2
+    self Qwen2.5-VL-7B language_aware             883            584      66.2    60.1     72.0         -3.3                -8.0                  1.4
+    self    Gemma4-12B  archived_call             883            579      65.7    59.6     71.6         -3.8                -9.5                  1.8
+    self    Gemma4-12B language_aware             883            582      66.0    59.8     71.9         -3.5                -9.2                  2.1
+    self   Qwen3-VL-8B  archived_call             883            587      66.6    60.7     72.2         -2.9                -7.7                  1.8
+    self   Qwen3-VL-8B language_aware             883            592      67.1    61.3     72.9         -2.4                -7.2                  2.4
+    tess                archived_call             883            550      62.3    56.3     68.2         -7.2               -13.8                 -0.6
+    tess               language_aware             883            550      62.3    56.3     68.1         -7.2               -13.8                 -0.5
+easy_pre                archived_call             883            507      57.5    51.4     63.5        -12.0               -19.3                 -4.5
+easy_pre               language_aware             883            507      57.5    51.4     63.4        -12.0               -19.3                 -4.5
+    easy                archived_call             883            497      56.3    49.9     62.6        -13.1               -20.6                 -5.6
+    easy               language_aware             883            489      55.5    48.9     61.7        -14.0               -21.7                 -6.6
+   rapid                archived_call             846            504      57.1    50.6     63.3        -12.4               -19.8                 -5.0
+   rapid               language_aware             846            502      56.9    50.4     63.1        -12.6               -20.1                 -5.3
+TRANSCRIPT_FOREST_OK

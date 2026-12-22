@@ -1,0 +1,8 @@
+self Qwen2.5-VL-7B | earlier forest 66.95, stored scores reproduced: True | final forest 66.83, pairs that differ from transcript_forest.py: 0
+self Gemma4-12B | earlier forest 65.40, stored scores reproduced: True | final forest 65.66, pairs that differ from transcript_forest.py: 0
+self Qwen3-VL-8B | earlier forest 64.94, stored scores reproduced: True | final forest 66.57, pairs that differ from transcript_forest.py: 0
+tess  | earlier forest 62.15, stored scores reproduced: True | final forest 62.29, pairs that differ from transcript_forest.py: 0
+easy_pre  | earlier forest 59.13, stored scores reproduced: True | final forest 57.53, pairs that differ from transcript_forest.py: 0
+easy  | earlier forest 55.05, stored scores reproduced: True | final forest 56.34, pairs that differ from transcript_forest.py: 0
+rapid  | earlier forest 54.34, stored scores reproduced: True | final forest 57.09, pairs that differ from transcript_forest.py: 0
+TRANSCRIPT_FOREST_CHECK_OK

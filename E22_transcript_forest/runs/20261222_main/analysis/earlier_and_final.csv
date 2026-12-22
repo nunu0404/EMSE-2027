@@ -1,0 +1,8 @@
+route,judge,earlier_e3_forest,final_forest
+self,Qwen2.5-VL-7B,66.9482,66.8304
+self,Gemma4-12B,65.3993,65.6616
+self,Qwen3-VL-8B,64.9415,66.5705
+tess,,62.1480,62.2858
+easy_pre,,59.1347,57.5281
+easy,,55.0479,56.3435
+rapid,,54.3412,57.0946

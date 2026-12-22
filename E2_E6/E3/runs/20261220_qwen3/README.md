@@ -32,6 +32,8 @@ After the rerun, all 6,048 external OCR transcripts equal those of the Qwen2.5 a
 
 Folders ending in `_dornfix` hold the analysis with the corrected human labels (`labels_dorn_corrected/`); `_dornfix_original` repeats it with the original labels and must equal the plain folders.
 
+The `forest*/` folders hold the forest with the folds of the preliminary study. The final values of the forest on transcripts are in `E22_transcript_forest/`, which uses the forest of RQ3a.
+
 ## Rerun
 CPU, from the package root; needs the Qwen2.5-VL tokenizer in the Hugging Face cache (token error rate yardstick) and the shipped `../20261216_main` and `../20261219_gemma4` outputs. The job refuses to write into existing output folders, so move the shipped ones aside first.
 
