@@ -1,0 +1,51 @@
+model,change,c_zero_baseline,missing_baseline,c_zero_changed,missing_changed,no_choice_either
+Qwen2.5-VL-7B,Friendly theme,81,0,84,0,152
+Qwen2.5-VL-7B,monochrome theme,81,0,56,0,129
+Qwen2.5-VL-7B,24 px,81,0,86,0,156
+Qwen2.5-VL-7B,60 columns,81,0,76,0,147
+Qwen2.5-VL-7B,indentation hidden,81,0,81,0,158
+Qwen2.5-VL-7B,blank lines hidden,81,0,66,0,141
+Qwen2.5-VL-7B,blur sigma 1,81,0,80,0,156
+Qwen2.5-VL-7B,blur sigma 2,81,0,77,0,151
+Qwen2.5-VL-7B,blur sigma 4,81,0,129,0,207
+Gemma4-12B,Friendly theme,8,3,6,4,19
+Gemma4-12B,monochrome theme,8,3,6,3,18
+Gemma4-12B,24 px,8,3,8,3,21
+Gemma4-12B,60 columns,8,3,6,2,19
+Gemma4-12B,indentation hidden,8,3,4,2,17
+Gemma4-12B,blank lines hidden,8,3,7,4,21
+Gemma4-12B,blur sigma 1,8,3,8,3,21
+Gemma4-12B,blur sigma 2,8,3,3,0,14
+Gemma4-12B,blur sigma 4,8,3,8,1,20
+InternVL3.5-8B,Friendly theme,18,0,32,0,50
+InternVL3.5-8B,monochrome theme,18,0,19,0,34
+InternVL3.5-8B,24 px,18,0,18,1,36
+InternVL3.5-8B,60 columns,18,0,29,0,47
+InternVL3.5-8B,indentation hidden,18,0,39,0,55
+InternVL3.5-8B,blank lines hidden,18,0,20,0,38
+InternVL3.5-8B,blur sigma 1,18,0,21,0,37
+InternVL3.5-8B,blur sigma 2,18,0,27,2,45
+InternVL3.5-8B,blur sigma 4,18,0,33,3,54
+Gemma-3-12B,Friendly theme,16,0,17,0,33
+Gemma-3-12B,monochrome theme,16,0,12,0,28
+Gemma-3-12B,24 px,16,0,8,0,24
+Gemma-3-12B,60 columns,16,0,10,0,26
+Gemma-3-12B,indentation hidden,16,0,14,0,30
+Gemma-3-12B,blank lines hidden,16,0,17,0,33
+Gemma-3-12B,blur sigma 1,16,0,12,0,28
+Gemma-3-12B,blur sigma 2,16,0,13,0,29
+Gemma-3-12B,blur sigma 4,16,0,26,0,42
+Qwen3-VL-8B,Friendly theme,19,0,11,0,30
+Qwen3-VL-8B,monochrome theme,19,0,4,0,23
+Qwen3-VL-8B,24 px,19,0,12,0,31
+Qwen3-VL-8B,60 columns,19,0,10,0,28
+Qwen3-VL-8B,indentation hidden,19,0,15,0,34
+Qwen3-VL-8B,blank lines hidden,19,0,13,0,32
+Qwen3-VL-8B,blur sigma 1,19,0,10,0,28
+Qwen3-VL-8B,blur sigma 2,19,0,19,0,38
+Qwen3-VL-8B,blur sigma 4,19,0,9,0,28
+Qwen2.5-VL-7B,source text -> image,237,0,235,0,464
+Gemma4-12B,source text -> image,21,104,19,9,153
+InternVL3.5-8B,source text -> image,83,4,53,0,137
+Gemma-3-12B,source text -> image,63,0,44,0,106
+Qwen3-VL-8B,source text -> image,39,0,41,0,80

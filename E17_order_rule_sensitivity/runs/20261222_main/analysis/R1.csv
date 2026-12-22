@@ -1,0 +1,51 @@
+item,model,parser,change,bin,n_pairs,n_changed,n_tie,estimate,ci_low,ci_high,unit,note
+R1_tercile,Qwen2.5-VL-7B,single_line,60 columns,low,98,17,0,17.346938775510203,6.0,31.7649807586586,%,n_pairs = accepted at both widths; pairs of the bin: 1066
+R1_tercile,Qwen2.5-VL-7B,single_line,60 columns,mid,371,6,0,1.6172506738544474,0.0,4.491102065531856,%,n_pairs = accepted at both widths; pairs of the bin: 893
+R1_tercile,Qwen2.5-VL-7B,single_line,60 columns,high,805,0,0,0.0,0.0,0.0,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Qwen2.5-VL-7B,single_line,60 columns,|c| >= median,23,21,0,91.30434782608695,64.0,100.0,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen2.5-VL-7B,single_line,60 columns,|c| >= median,1274,214,0,16.797488226059656,12.713094640566617,21.41757410942207,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Qwen2.5-VL-7B,last_verdict,60 columns,low,98,17,0,17.346938775510203,6.0,31.7649807586586,%,n_pairs = accepted at both widths; pairs of the bin: 1066
+R1_tercile,Qwen2.5-VL-7B,last_verdict,60 columns,mid,371,6,0,1.6172506738544474,0.0,4.491102065531856,%,n_pairs = accepted at both widths; pairs of the bin: 893
+R1_tercile,Qwen2.5-VL-7B,last_verdict,60 columns,high,805,0,0,0.0,0.0,0.0,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Qwen2.5-VL-7B,last_verdict,60 columns,|c| >= median,23,21,0,91.30434782608695,64.0,100.0,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen2.5-VL-7B,last_verdict,60 columns,|c| >= median,1274,214,0,16.797488226059656,12.713094640566617,21.41757410942207,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Gemma4-12B,single_line,60 columns,low,407,120,0,29.484029484029485,21.56387234227575,37.857246077621795,%,n_pairs = accepted at both widths; pairs of the bin: 991
+R1_tercile,Gemma4-12B,single_line,60 columns,mid,812,83,0,10.22167487684729,6.758448060075094,14.199777276134514,%,n_pairs = accepted at both widths; pairs of the bin: 968
+R1_tercile,Gemma4-12B,single_line,60 columns,high,908,23,0,2.5330396475770924,0.8793659571181925,4.797483009061834,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Gemma4-12B,single_line,60 columns,|c| >= median,226,179,0,79.20353982300885,69.1119691119691,88.20969000614342,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma4-12B,single_line,60 columns,|c| >= median,2127,798,0,37.517630465444284,33.10496643023445,42.138428695607715,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Gemma4-12B,last_verdict,60 columns,low,418,126,0,30.14354066985646,22.279642475024943,38.44089398605932,%,n_pairs = accepted at both widths; pairs of the bin: 991
+R1_tercile,Gemma4-12B,last_verdict,60 columns,mid,827,84,0,10.157194679564691,6.725853915015911,14.089357791089286,%,n_pairs = accepted at both widths; pairs of the bin: 968
+R1_tercile,Gemma4-12B,last_verdict,60 columns,high,924,23,0,2.4891774891774894,0.8620457666753275,4.721030042918455,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Gemma4-12B,last_verdict,60 columns,|c| >= median,233,185,0,79.39914163090128,69.50634643155735,88.12804736475505,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma4-12B,last_verdict,60 columns,|c| >= median,2169,813,0,37.48271092669433,33.036885467697836,42.06807236395996,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,InternVL3.5-8B,single_line,60 columns,low,146,45,0,30.82191780821918,18.04480463453716,44.8537767379679,%,n_pairs = accepted at both widths; pairs of the bin: 998
+R1_tercile,InternVL3.5-8B,single_line,60 columns,mid,502,43,0,8.565737051792828,4.622845488560388,13.4503804692454,%,n_pairs = accepted at both widths; pairs of the bin: 988
+R1_tercile,InternVL3.5-8B,single_line,60 columns,high,804,10,0,1.243781094527363,0.22598232390863526,2.9326687783124306,%,n_pairs = accepted at both widths; pairs of the bin: 952
+R1_top_half_reversals_removed,InternVL3.5-8B,single_line,60 columns,|c| >= median,98,67,0,68.36734693877551,50.51546391752577,84.78260869565217,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,InternVL3.5-8B,single_line,60 columns,|c| >= median,1452,312,0,21.487603305785125,17.332316178698576,26.043053380450015,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,InternVL3.5-8B,last_verdict,60 columns,low,146,45,0,30.82191780821918,18.04480463453716,44.8537767379679,%,n_pairs = accepted at both widths; pairs of the bin: 998
+R1_tercile,InternVL3.5-8B,last_verdict,60 columns,mid,502,43,0,8.565737051792828,4.622845488560388,13.4503804692454,%,n_pairs = accepted at both widths; pairs of the bin: 988
+R1_tercile,InternVL3.5-8B,last_verdict,60 columns,high,804,10,0,1.243781094527363,0.22598232390863526,2.9326687783124306,%,n_pairs = accepted at both widths; pairs of the bin: 952
+R1_top_half_reversals_removed,InternVL3.5-8B,last_verdict,60 columns,|c| >= median,98,67,0,68.36734693877551,50.51546391752577,84.78260869565217,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,InternVL3.5-8B,last_verdict,60 columns,|c| >= median,1452,312,0,21.487603305785125,17.332316178698576,26.043053380450015,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Gemma-3-12B,single_line,60 columns,low,281,81,0,28.82562277580071,19.924659208998104,38.46153846153847,%,n_pairs = accepted at both widths; pairs of the bin: 1011
+R1_tercile,Gemma-3-12B,single_line,60 columns,mid,709,89,0,12.552891396332862,8.044132322967497,17.89625569890387,%,n_pairs = accepted at both widths; pairs of the bin: 955
+R1_tercile,Gemma-3-12B,single_line,60 columns,high,882,26,0,2.947845804988662,1.1221665567024144,5.408518992874215,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Gemma-3-12B,single_line,60 columns,|c| >= median,196,133,0,67.85714285714286,56.139795691761044,79.90207531610776,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma-3-12B,single_line,60 columns,|c| >= median,1872,569,0,30.395299145299145,25.99090488358241,34.895689055497826,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Gemma-3-12B,last_verdict,60 columns,low,281,81,0,28.82562277580071,19.924659208998104,38.46153846153847,%,n_pairs = accepted at both widths; pairs of the bin: 1011
+R1_tercile,Gemma-3-12B,last_verdict,60 columns,mid,709,89,0,12.552891396332862,8.044132322967497,17.89625569890387,%,n_pairs = accepted at both widths; pairs of the bin: 955
+R1_tercile,Gemma-3-12B,last_verdict,60 columns,high,882,26,0,2.947845804988662,1.1221665567024144,5.408518992874215,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Gemma-3-12B,last_verdict,60 columns,|c| >= median,196,133,0,67.85714285714286,56.139795691761044,79.90207531610776,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma-3-12B,last_verdict,60 columns,|c| >= median,1872,569,0,30.395299145299145,25.99090488358241,34.895689055497826,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Qwen3-VL-8B,single_line,60 columns,low,231,67,0,29.004329004329005,19.110975609756096,40.107227927373685,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,single_line,60 columns,mid,587,74,0,12.606473594548552,7.615067090703146,18.465016795099782,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,single_line,60 columns,high,818,20,0,2.444987775061125,0.7600296870490248,4.895984491917878,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Qwen3-VL-8B,single_line,60 columns,|c| >= median,161,111,0,68.94409937888199,55.55555555555556,81.37280976220275,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen3-VL-8B,single_line,60 columns,|c| >= median,1636,477,0,29.156479217603913,24.42157681713705,34.14649515115189,%,n_pairs = accepted at both widths; n_changed = dropped
+R1_tercile,Qwen3-VL-8B,last_verdict,60 columns,low,231,67,0,29.004329004329005,19.110975609756096,40.107227927373685,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,last_verdict,60 columns,mid,587,74,0,12.606473594548552,7.615067090703146,18.465016795099782,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,last_verdict,60 columns,high,818,20,0,2.444987775061125,0.7600296870490248,4.895984491917878,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Qwen3-VL-8B,last_verdict,60 columns,|c| >= median,161,111,0,68.94409937888199,55.55555555555556,81.37280976220275,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen3-VL-8B,last_verdict,60 columns,|c| >= median,1636,477,0,29.156479217603913,24.42157681713705,34.14649515115189,%,n_pairs = accepted at both widths; n_changed = dropped

@@ -1,0 +1,66 @@
+item,model,parser,change,bin,n_pairs,n_changed,n_tie,estimate,ci_low,ci_high,unit,note
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),Friendly theme,,2938,186,152,6.3308373042886315,4.78760741693856,8.052815680727736,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),monochrome theme,,2938,200,129,6.807351940095303,5.161278919942075,8.675965954985827,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),24 px,,2938,224,156,7.624234172906739,5.7995628847581155,9.645344231388561,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),60 columns,,2938,312,147,10.619469026548673,8.52227474040716,12.942034330277501,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),indentation hidden,,2938,211,158,7.181756296800544,5.5379365081107945,9.046213186258607,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blank lines hidden,,2938,192,141,6.535057862491491,4.882193312391403,8.341988658913843,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blur sigma 1,,2938,191,156,6.5010211027910145,4.897567365998931,8.319162393411826,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blur sigma 2,,2938,250,151,8.509189925119129,6.689976041322387,10.662720032105911,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blur sigma 4,,2938,790,207,26.889040163376446,23.306311479647057,30.624058712138854,%,
+R2_difference,Qwen2.5-VL-7B,any (score only),60 columns - Friendly theme,,2938,126,,4.288631722260041,2.1320117232836173,6.535832616179,pp,n_changed = difference of the counts
+R2_difference,Qwen2.5-VL-7B,any (score only),60 columns - monochrome theme,,2938,112,,3.8121170864533696,1.669995643460835,6.054701332330028,pp,n_changed = difference of the counts
+R2_choice_changed,Gemma4-12B,any (score only),Friendly theme,,2938,241,19,8.20285908781484,6.440520195069775,10.128739006784059,%,
+R2_choice_changed,Gemma4-12B,any (score only),monochrome theme,,2938,282,18,9.598366235534376,7.703020793151569,11.69917792445161,%,
+R2_choice_changed,Gemma4-12B,any (score only),24 px,,2938,227,21,7.726344452008169,6.012734432188203,9.604923573477187,%,
+R2_choice_changed,Gemma4-12B,any (score only),60 columns,,2938,555,19,18.890401633764466,16.03700105042017,21.870014415828607,%,
+R2_choice_changed,Gemma4-12B,any (score only),indentation hidden,,2938,379,17,12.8999319264806,10.483835977651129,15.498673537760451,%,
+R2_choice_changed,Gemma4-12B,any (score only),blank lines hidden,,2938,285,21,9.700476514635806,7.695053416781628,11.969150592024883,%,
+R2_choice_changed,Gemma4-12B,any (score only),blur sigma 1,,2938,216,21,7.351940095302927,5.790323095525185,9.058647838312659,%,
+R2_choice_changed,Gemma4-12B,any (score only),blur sigma 2,,2938,292,14,9.938733832539143,7.90273556231003,12.090256221009613,%,
+R2_choice_changed,Gemma4-12B,any (score only),blur sigma 4,,2938,624,20,21.238938053097346,18.121218461080446,24.406536631955102,%,
+R2_difference,Gemma4-12B,any (score only),60 columns - Friendly theme,,2938,314,,10.687542545949626,7.756283538292498,13.657800862008024,pp,n_changed = difference of the counts
+R2_difference,Gemma4-12B,any (score only),60 columns - monochrome theme,,2938,273,,9.29203539823009,6.30901205275788,12.39641597415643,pp,n_changed = difference of the counts
+R2_choice_changed,InternVL3.5-8B,any (score only),Friendly theme,,2938,221,50,7.522123893805309,5.882303526249209,9.372751144358194,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),monochrome theme,,2938,217,34,7.3859768550034035,5.773237789692504,9.215389704807551,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),24 px,,2938,203,36,6.909462219196732,5.2305939337757925,8.734573863213145,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),60 columns,,2938,511,47,17.3927842069435,14.667017229095267,20.33346248295151,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),indentation hidden,,2938,286,55,9.734513274336283,7.766585382571447,11.879059249728106,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blank lines hidden,,2938,322,38,10.959836623553437,8.876964225438508,13.294851884771456,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blur sigma 1,,2938,181,37,6.160653505786249,4.6408821193274585,7.920217215387831,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blur sigma 2,,2938,318,45,10.823689584751532,8.83740481310886,13.05430659020141,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blur sigma 4,,2938,1009,54,34.3430905377808,30.30197869274195,38.697064824428516,%,
+R2_difference,InternVL3.5-8B,any (score only),60 columns - Friendly theme,,2938,290,,9.87066031313819,7.128567114426598,12.772207061360005,pp,n_changed = difference of the counts
+R2_difference,InternVL3.5-8B,any (score only),60 columns - monochrome theme,,2938,294,,10.006807351940095,7.135112506015089,12.965484230096271,pp,n_changed = difference of the counts
+R2_choice_changed,Gemma-3-12B,any (score only),Friendly theme,,2938,344,33,11.70864533696392,9.187857770089595,14.47279980088902,%,
+R2_choice_changed,Gemma-3-12B,any (score only),monochrome theme,,2938,366,28,12.457454050374404,9.910873440285204,15.275708734762885,%,
+R2_choice_changed,Gemma-3-12B,any (score only),24 px,,2938,377,24,12.831858407079647,10.277968639250119,15.555630554618066,%,
+R2_choice_changed,Gemma-3-12B,any (score only),60 columns,,2938,602,26,20.490129339686863,17.114839398727195,24.089440575230917,%,
+R2_choice_changed,Gemma-3-12B,any (score only),indentation hidden,,2938,448,30,15.248468345813478,12.66379693290397,18.06656985136003,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blank lines hidden,,2938,406,33,13.818924438393465,11.115087306626252,16.725083036122825,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blur sigma 1,,2938,357,28,12.151123213070116,9.831610002053187,14.62070766183488,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blur sigma 2,,2938,579,29,19.707283866575903,16.59080942197092,22.919710352144648,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blur sigma 4,,2938,1004,42,34.17290673927842,30.306794086387868,38.156567241353834,%,
+R2_difference,Gemma-3-12B,any (score only),60 columns - Friendly theme,,2938,258,,8.78148400272294,5.644124301249732,12.045245743889451,pp,n_changed = difference of the counts
+R2_difference,Gemma-3-12B,any (score only),60 columns - monochrome theme,,2938,236,,8.032675289312458,4.899417892897784,11.271067415730338,pp,n_changed = difference of the counts
+R2_choice_changed,Qwen3-VL-8B,any (score only),Friendly theme,,2938,262,30,8.917631041524848,6.966136420367422,11.028103425502646,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),monochrome theme,,2938,301,23,10.245064669843432,8.237279521407737,12.422639695075524,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),24 px,,2938,331,31,11.266167460857726,8.997251548803115,13.765169819754286,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),60 columns,,2938,628,28,21.37508509189925,18.226672697994392,24.74700712859891,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),indentation hidden,,2938,400,34,13.614703880190605,11.1532127474579,16.31742351617852,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blank lines hidden,,2938,341,32,11.60653505786249,9.33797332533401,14.126637342104747,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blur sigma 1,,2938,275,28,9.360108917631042,7.369489092020402,11.510613727845252,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blur sigma 2,,2938,471,38,16.03131381892444,13.42962935293752,18.84556305500872,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blur sigma 4,,2938,821,28,27.94417971409122,24.269655650722655,31.73913043478261,%,
+R2_difference,Qwen3-VL-8B,any (score only),60 columns - Friendly theme,,2938,366,,12.457454050374404,9.142738466102951,15.951971880227738,pp,n_changed = difference of the counts
+R2_difference,Qwen3-VL-8B,any (score only),60 columns - monochrome theme,,2938,327,,11.13002042205582,7.925232616622658,14.473730217151271,pp,n_changed = difference of the counts
+R2_rq1_choice_changed,Qwen2.5-VL-7B,last_verdict,source text -> image (matched environment),,8809,2501,464,28.39141786808945,25.67968476253716,31.19493519043845,%,
+R2_rq1_reversal_order_check,Qwen2.5-VL-7B,last_verdict,source text -> image (matched environment),,8809,679,,7.708025882620048,6.200327943739125,9.370342651065185,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,Gemma4-12B,last_verdict,source text -> image (matched environment),,8809,2430,153,27.58542399818368,24.628281796117392,30.711468615173384,%,
+R2_rq1_reversal_order_check,Gemma4-12B,last_verdict,source text -> image (matched environment),,8809,1341,,15.223067317516175,13.068060771362479,17.492870883797615,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,InternVL3.5-8B,last_verdict,source text -> image (matched environment),,8809,2096,137,23.79384720172551,21.19366606795721,26.531598046805904,%,
+R2_rq1_reversal_order_check,InternVL3.5-8B,last_verdict,source text -> image (matched environment),,8809,510,,5.789533431717562,4.604558299481394,7.143723130773718,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,Gemma-3-12B,last_verdict,source text -> image (matched environment),,8809,2475,106,28.096265183335223,25.273577705513873,31.060597416825505,%,
+R2_rq1_reversal_order_check,Gemma-3-12B,last_verdict,source text -> image (matched environment),,8809,825,,9.365421727778408,7.615240111101955,11.318368303397074,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,Qwen3-VL-8B,last_verdict,source text -> image (matched environment),,8809,2172,80,24.656601203314793,22.220896780411053,27.273800393551383,%,
+R2_rq1_reversal_order_check,Qwen3-VL-8B,last_verdict,source text -> image (matched environment),,8809,701,,7.957770462027472,6.538063804339523,9.539398187524268,%,"for comparison: accepted in both, different snippet"

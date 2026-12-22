@@ -1,0 +1,101 @@
+item,model,parser,change,bin,n_pairs,n_changed,n_tie,estimate,ci_low,ci_high,unit,note
+R3_automatic,Qwen2.5-VL-7B,single_line,60 columns,order check at 80 columns,2938,1567.0,0,53.3356024506467,48.47041134532153,57.968473465708655,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,single_line,60 columns,order check at 80 columns,1567.0,381.0,,24.31397574984046,19.484803265063473,29.639750706935608,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,single_line,60 columns,order check at 80 columns,1567.0,23.0,,1.467772814294831,0.5309667420343918,2.7641489939877033,%,
+R3_automatic,Qwen2.5-VL-7B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1251.0,0,42.57998638529612,37.833437652540084,47.134455757514424,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,single_line,60 columns,same verdict at 80 and 60 columns,1251.0,265.0,,21.183053557154278,16.07667001401703,26.80145096848606,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,single_line,60 columns,same verdict at 80 and 60 columns,1251.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen2.5-VL-7B,single_line,60 columns,"order check + |c| cut, same volume",2938,1251.0,0,42.57998638529612,38.005616750804315,46.96357901941035,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_with_human,Qwen2.5-VL-7B,single_line,60 columns,"order check + |c| cut, same volume",1251.0,253.05,,20.227627421872025,15.185878789122093,25.868066596576178,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_reversals_left_at_60,Qwen2.5-VL-7B,single_line,60 columns,"order check + |c| cut, same volume",1251.0,2.0,,0.15987210231814547,0.0,0.6711463035754132,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_difference,Qwen2.5-VL-7B,single_line,60 columns,|c| cut - same verdict,2938,-11.95,,-0.4068203183247431,-1.9127069610220864,1.1264679979315462,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Qwen2.5-VL-7B,last_verdict,60 columns,order check at 80 columns,2938,1567.0,0,53.3356024506467,48.47041134532153,57.968473465708655,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,last_verdict,60 columns,order check at 80 columns,1567.0,381.0,,24.31397574984046,19.484803265063473,29.639750706935608,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,last_verdict,60 columns,order check at 80 columns,1567.0,23.0,,1.467772814294831,0.5309667420343918,2.7641489939877033,%,
+R3_automatic,Qwen2.5-VL-7B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1251.0,0,42.57998638529612,37.833437652540084,47.134455757514424,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,last_verdict,60 columns,same verdict at 80 and 60 columns,1251.0,265.0,,21.183053557154278,16.07667001401703,26.80145096848606,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,last_verdict,60 columns,same verdict at 80 and 60 columns,1251.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen2.5-VL-7B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1251.0,0,42.57998638529612,38.005616750804315,46.96357901941035,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_with_human,Qwen2.5-VL-7B,last_verdict,60 columns,"order check + |c| cut, same volume",1251.0,253.05,,20.227627421872025,15.185878789122093,25.868066596576178,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_reversals_left_at_60,Qwen2.5-VL-7B,last_verdict,60 columns,"order check + |c| cut, same volume",1251.0,2.0,,0.15987210231814547,0.0,0.6711463035754132,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_difference,Qwen2.5-VL-7B,last_verdict,60 columns,|c| cut - same verdict,2938,-11.95,,-0.4068203183247431,-1.9127069610220864,1.1264679979315462,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Gemma4-12B,single_line,60 columns,order check at 80 columns,2938,2472.0,0,84.13886997957795,81.54789198375032,86.59277537756972,%,
+R3_disagree_with_human,Gemma4-12B,single_line,60 columns,order check at 80 columns,2472.0,736.0,,29.77346278317152,25.37471145343818,34.34110759558477,%,
+R3_reversals_left_at_60,Gemma4-12B,single_line,60 columns,order check at 80 columns,2472.0,226.0,,9.142394822006473,7.077260896385156,11.439444326951318,%,
+R3_automatic,Gemma4-12B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1901.0,0,64.70388019060586,60.913320747182354,68.43743806208657,%,
+R3_disagree_with_human,Gemma4-12B,single_line,60 columns,same verdict at 80 and 60 columns,1901.0,467.0,,24.566017885323514,20.078650343827796,29.40566681707218,%,
+R3_reversals_left_at_60,Gemma4-12B,single_line,60 columns,same verdict at 80 and 60 columns,1901.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma4-12B,single_line,60 columns,"order check + |c| cut, same volume",2938,1901.0,0,64.70388019060586,60.760271074866644,68.37922221446168,%,"cut |c| 5.3125; 20 accepted pairs at the cut, 19 places"
+R3_disagree_with_human,Gemma4-12B,single_line,60 columns,"order check + |c| cut, same volume",1901.0,477.5,,25.118358758548133,20.662516945247447,29.83638471048044,%,"cut |c| 5.3125; 20 accepted pairs at the cut, 19 places"
+R3_reversals_left_at_60,Gemma4-12B,single_line,60 columns,"order check + |c| cut, same volume",1901.0,100.85,,5.305102577590742,3.524279309669927,7.317154192117719,%,"cut |c| 5.3125; 20 accepted pairs at the cut, 19 places"
+R3_disagree_difference,Gemma4-12B,single_line,60 columns,|c| cut - same verdict,2938,10.5,,0.35738597685500356,-1.8022173662417564,2.4370589510811067,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Gemma4-12B,last_verdict,60 columns,order check at 80 columns,2938,2488.0,0,84.68345813478557,82.2058773780148,87.05240292086494,%,
+R3_disagree_with_human,Gemma4-12B,last_verdict,60 columns,order check at 80 columns,2488.0,744.0,,29.90353697749196,25.513091119813158,34.49756393908869,%,
+R3_reversals_left_at_60,Gemma4-12B,last_verdict,60 columns,order check at 80 columns,2488.0,233.0,,9.364951768488746,7.254088027318166,11.614267643023858,%,
+R3_automatic,Gemma4-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1936.0,0,65.89516678012254,62.14092266147045,69.60666278028313,%,
+R3_disagree_with_human,Gemma4-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1936.0,480.0,,24.793388429752067,20.336137999188104,29.641374760448773,%,
+R3_reversals_left_at_60,Gemma4-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1936.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma4-12B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1936.0,0,65.89516678012254,62.02888953525712,69.54706745649558,%,"cut |c| 5.1875; 10 accepted pairs at the cut, 9 places"
+R3_disagree_with_human,Gemma4-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1936.0,495.3,,25.58367768595041,21.14855689900359,30.302151509139218,%,"cut |c| 5.1875; 10 accepted pairs at the cut, 9 places"
+R3_reversals_left_at_60,Gemma4-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1936.0,104.9,,5.418388429752066,3.660816275371888,7.445512742651152,%,"cut |c| 5.1875; 10 accepted pairs at the cut, 9 places"
+R3_disagree_difference,Gemma4-12B,last_verdict,60 columns,|c| cut - same verdict,2938,15.3,,0.5207624234172906,-1.611256289106782,2.5931279623560797,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,InternVL3.5-8B,single_line,60 columns,order check at 80 columns,2938,2018.0,0,68.6861810755616,64.49507472702142,72.72727272727273,%,
+R3_disagree_with_human,InternVL3.5-8B,single_line,60 columns,order check at 80 columns,2018.0,611.0,,30.277502477700693,25.501015744032504,35.27152399802078,%,
+R3_reversals_left_at_60,InternVL3.5-8B,single_line,60 columns,order check at 80 columns,2018.0,98.0,,4.856293359762141,3.1663362058344156,6.9454050139557,%,
+R3_automatic,InternVL3.5-8B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1354.0,0,46.0857726344452,41.58041919046722,50.522338907610504,%,
+R3_disagree_with_human,InternVL3.5-8B,single_line,60 columns,same verdict at 80 and 60 columns,1354.0,361.0,,26.661742983751846,21.09484696257087,32.60005846709896,%,
+R3_reversals_left_at_60,InternVL3.5-8B,single_line,60 columns,same verdict at 80 and 60 columns,1354.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,InternVL3.5-8B,single_line,60 columns,"order check + |c| cut, same volume",2938,1354.0,0,46.0857726344452,41.824346990562475,50.409529753586774,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_with_human,InternVL3.5-8B,single_line,60 columns,"order check + |c| cut, same volume",1354.0,353.93,,26.1398325947809,20.668593291292737,31.894798653422352,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_reversals_left_at_60,InternVL3.5-8B,single_line,60 columns,"order check + |c| cut, same volume",1354.0,27.53,,2.0334810438207778,0.8148651703517007,3.724575692160972,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_difference,InternVL3.5-8B,single_line,60 columns,|c| cut - same verdict,2938,-7.07,,-0.2405264352167008,-2.067877179940854,1.5869855995312532,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,InternVL3.5-8B,last_verdict,60 columns,order check at 80 columns,2938,2018.0,0,68.6861810755616,64.49507472702142,72.72727272727273,%,
+R3_disagree_with_human,InternVL3.5-8B,last_verdict,60 columns,order check at 80 columns,2018.0,611.0,,30.277502477700693,25.501015744032504,35.27152399802078,%,
+R3_reversals_left_at_60,InternVL3.5-8B,last_verdict,60 columns,order check at 80 columns,2018.0,98.0,,4.856293359762141,3.1663362058344156,6.9454050139557,%,
+R3_automatic,InternVL3.5-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1354.0,0,46.0857726344452,41.58041919046722,50.522338907610504,%,
+R3_disagree_with_human,InternVL3.5-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1354.0,361.0,,26.661742983751846,21.09484696257087,32.60005846709896,%,
+R3_reversals_left_at_60,InternVL3.5-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1354.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,InternVL3.5-8B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1354.0,0,46.0857726344452,41.824346990562475,50.409529753586774,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_with_human,InternVL3.5-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1354.0,353.93,,26.1398325947809,20.668593291292737,31.894798653422352,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_reversals_left_at_60,InternVL3.5-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1354.0,27.53,,2.0334810438207778,0.8148651703517007,3.724575692160972,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_difference,InternVL3.5-8B,last_verdict,60 columns,|c| cut - same verdict,2938,-7.07,,-0.2405264352167008,-2.067877179940854,1.5869855995312532,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Gemma-3-12B,single_line,60 columns,order check at 80 columns,2938,2325.0,0,79.1354663036079,75.74338914735627,82.31582156611039,%,
+R3_disagree_with_human,Gemma-3-12B,single_line,60 columns,order check at 80 columns,2325.0,802.0,,34.494623655913976,30.008634655101876,39.285714285714285,%,
+R3_reversals_left_at_60,Gemma-3-12B,single_line,60 columns,order check at 80 columns,2325.0,196.0,,8.43010752688172,6.107819089317083,11.140010193906306,%,
+R3_automatic,Gemma-3-12B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1676.0,0,57.04560925799864,52.2765203386138,61.586009946055654,%,
+R3_disagree_with_human,Gemma-3-12B,single_line,60 columns,same verdict at 80 and 60 columns,1676.0,490.0,,29.236276849642003,24.336269826001452,34.38532482010743,%,
+R3_reversals_left_at_60,Gemma-3-12B,single_line,60 columns,same verdict at 80 and 60 columns,1676.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma-3-12B,single_line,60 columns,"order check + |c| cut, same volume",2938,1676.0,0,57.04560925799864,52.76013234036581,61.24443447158271,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_with_human,Gemma-3-12B,single_line,60 columns,"order check + |c| cut, same volume",1676.0,511.03,,30.490964882373,25.394190334452684,35.92310501045077,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_reversals_left_at_60,Gemma-3-12B,single_line,60 columns,"order check + |c| cut, same volume",1676.0,81.26,,4.848278213433344,2.9127952269543718,7.22409259466561,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_difference,Gemma-3-12B,single_line,60 columns,|c| cut - same verdict,2938,21.03,,0.7157444325585918,-1.5740984635456563,3.045171756998798,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Gemma-3-12B,last_verdict,60 columns,order check at 80 columns,2938,2325.0,0,79.1354663036079,75.74338914735627,82.31582156611039,%,
+R3_disagree_with_human,Gemma-3-12B,last_verdict,60 columns,order check at 80 columns,2325.0,802.0,,34.494623655913976,30.008634655101876,39.285714285714285,%,
+R3_reversals_left_at_60,Gemma-3-12B,last_verdict,60 columns,order check at 80 columns,2325.0,196.0,,8.43010752688172,6.107819089317083,11.140010193906306,%,
+R3_automatic,Gemma-3-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1676.0,0,57.04560925799864,52.2765203386138,61.586009946055654,%,
+R3_disagree_with_human,Gemma-3-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1676.0,490.0,,29.236276849642003,24.336269826001452,34.38532482010743,%,
+R3_reversals_left_at_60,Gemma-3-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1676.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma-3-12B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1676.0,0,57.04560925799864,52.76013234036581,61.24443447158271,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_with_human,Gemma-3-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1676.0,511.03,,30.490964882373,25.394190334452684,35.92310501045077,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_reversals_left_at_60,Gemma-3-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1676.0,81.26,,4.848278213433344,2.9127952269543718,7.22409259466561,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_difference,Gemma-3-12B,last_verdict,60 columns,|c| cut - same verdict,2938,21.03,,0.7157444325585918,-1.5740984635456563,3.045171756998798,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Qwen3-VL-8B,single_line,60 columns,order check at 80 columns,2938,2114.0,0,71.95371000680736,68.18774904412595,75.56458146744983,%,
+R3_disagree_with_human,Qwen3-VL-8B,single_line,60 columns,order check at 80 columns,2114.0,765.0,,36.18732261116367,31.207584308807135,41.15960738443182,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,single_line,60 columns,order check at 80 columns,2114.0,161.0,,7.6158940397351,5.401285358311925,10.207049939900438,%,
+R3_automatic,Qwen3-VL-8B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1475.0,0,50.204220558202856,45.61398756913953,54.73807187542671,%,
+R3_disagree_with_human,Qwen3-VL-8B,single_line,60 columns,same verdict at 80 and 60 columns,1475.0,477.0,,32.33898305084746,26.493242520000184,38.34232752354705,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,single_line,60 columns,same verdict at 80 and 60 columns,1475.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen3-VL-8B,single_line,60 columns,"order check + |c| cut, same volume",2938,1475.0,0,50.204220558202856,45.83479835316744,54.58102377766019,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_with_human,Qwen3-VL-8B,single_line,60 columns,"order check + |c| cut, same volume",1475.0,468.0,,31.728813559322035,25.864329618120813,37.660698588071675,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_reversals_left_at_60,Qwen3-VL-8B,single_line,60 columns,"order check + |c| cut, same volume",1475.0,52.0,,3.5254237288135593,1.845484116480757,5.678507414315383,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_difference,Qwen3-VL-8B,single_line,60 columns,|c| cut - same verdict,2938,-9.0,,-0.3063308373042886,-2.378611674343639,1.7903689822635134,pp,"difference in disagreements / 2,938; selections fixed"
+R3_automatic,Qwen3-VL-8B,last_verdict,60 columns,order check at 80 columns,2938,2114.0,0,71.95371000680736,68.18774904412595,75.56458146744983,%,
+R3_disagree_with_human,Qwen3-VL-8B,last_verdict,60 columns,order check at 80 columns,2114.0,765.0,,36.18732261116367,31.207584308807135,41.15960738443182,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,last_verdict,60 columns,order check at 80 columns,2114.0,161.0,,7.6158940397351,5.401285358311925,10.207049939900438,%,
+R3_automatic,Qwen3-VL-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1475.0,0,50.204220558202856,45.61398756913953,54.73807187542671,%,
+R3_disagree_with_human,Qwen3-VL-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1475.0,477.0,,32.33898305084746,26.493242520000184,38.34232752354705,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1475.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen3-VL-8B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1475.0,0,50.204220558202856,45.83479835316744,54.58102377766019,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_with_human,Qwen3-VL-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1475.0,468.0,,31.728813559322035,25.864329618120813,37.660698588071675,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_reversals_left_at_60,Qwen3-VL-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1475.0,52.0,,3.5254237288135593,1.845484116480757,5.678507414315383,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_difference,Qwen3-VL-8B,last_verdict,60 columns,|c| cut - same verdict,2938,-9.0,,-0.3063308373042886,-2.378611674343639,1.7903689822635134,pp,"difference in disagreements / 2,938; selections fixed"

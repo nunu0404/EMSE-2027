@@ -1,0 +1,486 @@
+item,model,parser,change,bin,n_pairs,n_changed,n_tie,estimate,ci_low,ci_high,unit,note
+R1_tercile,Qwen2.5-VL-7B,single_line,60 columns,low,98,17,0,17.346938775510203,6.0,31.7649807586586,%,n_pairs = accepted at both widths; pairs of the bin: 1066
+R1_tercile,Qwen2.5-VL-7B,single_line,60 columns,mid,371,6,0,1.6172506738544474,0.0,4.491102065531856,%,n_pairs = accepted at both widths; pairs of the bin: 893
+R1_tercile,Qwen2.5-VL-7B,single_line,60 columns,high,805,0,0,0.0,0.0,0.0,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Qwen2.5-VL-7B,single_line,60 columns,|c| >= median,23,21,0,91.30434782608695,64.0,100.0,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen2.5-VL-7B,single_line,60 columns,|c| >= median,1274,214,0,16.797488226059656,12.713094640566617,21.41757410942207,%,n_pairs = accepted at both widths; n_changed = dropped
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),Friendly theme,,2938,186,152,6.3308373042886315,4.78760741693856,8.052815680727736,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),monochrome theme,,2938,200,129,6.807351940095303,5.161278919942075,8.675965954985827,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),24 px,,2938,224,156,7.624234172906739,5.7995628847581155,9.645344231388561,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),60 columns,,2938,312,147,10.619469026548673,8.52227474040716,12.942034330277501,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),indentation hidden,,2938,211,158,7.181756296800544,5.5379365081107945,9.046213186258607,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blank lines hidden,,2938,192,141,6.535057862491491,4.882193312391403,8.341988658913843,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blur sigma 1,,2938,191,156,6.5010211027910145,4.897567365998931,8.319162393411826,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blur sigma 2,,2938,250,151,8.509189925119129,6.689976041322387,10.662720032105911,%,
+R2_choice_changed,Qwen2.5-VL-7B,any (score only),blur sigma 4,,2938,790,207,26.889040163376446,23.306311479647057,30.624058712138854,%,
+R2_difference,Qwen2.5-VL-7B,any (score only),60 columns - Friendly theme,,2938,126,,4.288631722260041,2.1320117232836173,6.535832616179,pp,n_changed = difference of the counts
+R2_difference,Qwen2.5-VL-7B,any (score only),60 columns - monochrome theme,,2938,112,,3.8121170864533696,1.669995643460835,6.054701332330028,pp,n_changed = difference of the counts
+R5_reversal,Qwen2.5-VL-7B,single_line,60 columns,,2938,23,81,0.7828454731109599,0.2778550118610297,1.4834820942057119,%,
+R5_reversal,Qwen2.5-VL-7B,single_line,Friendly theme,,2938,4,81,0.13614703880190607,0.0,0.4329004329004329,%,
+R5_reversal,Qwen2.5-VL-7B,single_line,monochrome theme,,2938,4,81,0.13614703880190607,0.0,0.4250805712303889,%,
+R5_reversal_difference,Qwen2.5-VL-7B,single_line,60 columns - Friendly theme,,2938,19,,0.6466984343090538,0.10463717185122272,1.357635499049103,pp,n_changed = difference of the counts
+R5_reversal_difference,Qwen2.5-VL-7B,single_line,60 columns - monochrome theme,,2938,19,,0.6466984343090538,0.10787486515641855,1.3567705162690458,pp,n_changed = difference of the counts
+R5_review_change,Qwen2.5-VL-7B,single_line,60 columns,,2938,636,81,21.647379169503065,18.825144851328165,24.809102814462435,%,
+R5_review_change,Qwen2.5-VL-7B,single_line,Friendly theme,,2938,502,81,17.08645336963921,14.592131263454236,19.75102942875316,%,
+R5_review_change,Qwen2.5-VL-7B,single_line,monochrome theme,,2938,535,81,18.209666439754937,15.63802128652413,21.026491531383694,%,
+R5_review_change_difference,Qwen2.5-VL-7B,single_line,60 columns - Friendly theme,,2938,134,,4.560925799863853,1.0181740907846926,8.189708997898652,pp,n_changed = difference of the counts
+R5_review_change_difference,Qwen2.5-VL-7B,single_line,60 columns - monochrome theme,,2938,101,,3.437712729748128,-0.23889224498759495,7.203496123298592,pp,n_changed = difference of the counts
+R5_review_entry,Qwen2.5-VL-7B,single_line,60 columns,,2938,293,81,9.972770592239618,7.829533891705117,12.334766029631297,%,
+R5_review_entry,Qwen2.5-VL-7B,single_line,Friendly theme,,2938,288,81,9.802586793737236,7.7823559765505825,12.058720727018525,%,
+R5_review_entry,Qwen2.5-VL-7B,single_line,monochrome theme,,2938,325,81,11.061946902654867,8.895809045098078,13.499516851060783,%,
+R5_review_entry_difference,Qwen2.5-VL-7B,single_line,60 columns - Friendly theme,,2938,5,,0.17018379850238258,-2.621821185633487,2.9472954230235784,pp,n_changed = difference of the counts
+R5_review_entry_difference,Qwen2.5-VL-7B,single_line,60 columns - monochrome theme,,2938,-32,,-1.0891763104152485,-3.9533124686784515,1.7790398774012433,pp,n_changed = difference of the counts
+R5_review_exit,Qwen2.5-VL-7B,single_line,60 columns,,2938,343,81,11.674608577263445,9.435094214163124,14.182146115665214,%,
+R5_review_exit,Qwen2.5-VL-7B,single_line,Friendly theme,,2938,214,81,7.283866575901974,5.557462711587408,9.247791815939907,%,
+R5_review_exit,Qwen2.5-VL-7B,single_line,monochrome theme,,2938,210,81,7.147719537100068,5.535049085635168,9.005444610425348,%,
+R5_review_exit_difference,Qwen2.5-VL-7B,single_line,60 columns - Friendly theme,,2938,129,,4.39074200136147,1.956181857221246,6.965193382930549,pp,n_changed = difference of the counts
+R5_review_exit_difference,Qwen2.5-VL-7B,single_line,60 columns - monochrome theme,,2938,133,,4.526889040163376,2.1210219154374035,7.075032419408188,pp,n_changed = difference of the counts
+R3_automatic,Qwen2.5-VL-7B,single_line,60 columns,order check at 80 columns,2938,1567.0,0,53.3356024506467,48.47041134532153,57.968473465708655,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,single_line,60 columns,order check at 80 columns,1567.0,381.0,,24.31397574984046,19.484803265063473,29.639750706935608,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,single_line,60 columns,order check at 80 columns,1567.0,23.0,,1.467772814294831,0.5309667420343918,2.7641489939877033,%,
+R3_automatic,Qwen2.5-VL-7B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1251.0,0,42.57998638529612,37.833437652540084,47.134455757514424,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,single_line,60 columns,same verdict at 80 and 60 columns,1251.0,265.0,,21.183053557154278,16.07667001401703,26.80145096848606,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,single_line,60 columns,same verdict at 80 and 60 columns,1251.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen2.5-VL-7B,single_line,60 columns,"order check + |c| cut, same volume",2938,1251.0,0,42.57998638529612,38.005616750804315,46.96357901941035,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_with_human,Qwen2.5-VL-7B,single_line,60 columns,"order check + |c| cut, same volume",1251.0,253.05,,20.227627421872025,15.185878789122093,25.868066596576178,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_reversals_left_at_60,Qwen2.5-VL-7B,single_line,60 columns,"order check + |c| cut, same volume",1251.0,2.0,,0.15987210231814547,0.0,0.6711463035754132,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_difference,Qwen2.5-VL-7B,single_line,60 columns,|c| cut - same verdict,2938,-11.95,,-0.4068203183247431,-1.9127069610220864,1.1264679979315462,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Qwen2.5-VL-7B,single_line,,low,980,518,33,52.857142857142854,46.117618503712166,59.892597187758476,%,rating difference 0.200-0.530
+R4_deferral,Qwen2.5-VL-7B,single_line,,mid,979,496,26,50.66394279877426,43.813610398262846,57.582418032786876,%,rating difference 0.530-1.093
+R4_deferral,Qwen2.5-VL-7B,single_line,,high,979,357,22,36.46578140960163,30.206100298165893,43.06122448979592,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen2.5-VL-7B,single_line,,low - high,,,,16.39136144754122,7.886697231770982,25.04207090496923,pp,
+R4_deferral_label_groups,Qwen2.5-VL-7B,single_line,,near,912,476,30,52.19298245614035,45.22134387351779,59.30377829365185,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,single_line,,middle,946,483,25,51.05708245243129,44.21482217185602,57.90174912405995,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,single_line,,far,1080,412,26,38.148148148148145,31.91894261335993,44.66797485160887,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Qwen2.5-VL-7B,last_verdict,60 columns,low,98,17,0,17.346938775510203,6.0,31.7649807586586,%,n_pairs = accepted at both widths; pairs of the bin: 1066
+R1_tercile,Qwen2.5-VL-7B,last_verdict,60 columns,mid,371,6,0,1.6172506738544474,0.0,4.491102065531856,%,n_pairs = accepted at both widths; pairs of the bin: 893
+R1_tercile,Qwen2.5-VL-7B,last_verdict,60 columns,high,805,0,0,0.0,0.0,0.0,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Qwen2.5-VL-7B,last_verdict,60 columns,|c| >= median,23,21,0,91.30434782608695,64.0,100.0,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen2.5-VL-7B,last_verdict,60 columns,|c| >= median,1274,214,0,16.797488226059656,12.713094640566617,21.41757410942207,%,n_pairs = accepted at both widths; n_changed = dropped
+R5_reversal,Qwen2.5-VL-7B,last_verdict,60 columns,,2938,23,81,0.7828454731109599,0.2778550118610297,1.4834820942057119,%,
+R5_reversal,Qwen2.5-VL-7B,last_verdict,Friendly theme,,2938,4,81,0.13614703880190607,0.0,0.4329004329004329,%,
+R5_reversal,Qwen2.5-VL-7B,last_verdict,monochrome theme,,2938,4,81,0.13614703880190607,0.0,0.4250805712303889,%,
+R5_reversal_difference,Qwen2.5-VL-7B,last_verdict,60 columns - Friendly theme,,2938,19,,0.6466984343090538,0.10463717185122272,1.357635499049103,pp,n_changed = difference of the counts
+R5_reversal_difference,Qwen2.5-VL-7B,last_verdict,60 columns - monochrome theme,,2938,19,,0.6466984343090538,0.10787486515641855,1.3567705162690458,pp,n_changed = difference of the counts
+R5_review_change,Qwen2.5-VL-7B,last_verdict,60 columns,,2938,636,81,21.647379169503065,18.825144851328165,24.809102814462435,%,
+R5_review_change,Qwen2.5-VL-7B,last_verdict,Friendly theme,,2938,502,81,17.08645336963921,14.592131263454236,19.75102942875316,%,
+R5_review_change,Qwen2.5-VL-7B,last_verdict,monochrome theme,,2938,535,81,18.209666439754937,15.63802128652413,21.026491531383694,%,
+R5_review_change_difference,Qwen2.5-VL-7B,last_verdict,60 columns - Friendly theme,,2938,134,,4.560925799863853,1.0181740907846926,8.189708997898652,pp,n_changed = difference of the counts
+R5_review_change_difference,Qwen2.5-VL-7B,last_verdict,60 columns - monochrome theme,,2938,101,,3.437712729748128,-0.23889224498759495,7.203496123298592,pp,n_changed = difference of the counts
+R5_review_entry,Qwen2.5-VL-7B,last_verdict,60 columns,,2938,293,81,9.972770592239618,7.829533891705117,12.334766029631297,%,
+R5_review_entry,Qwen2.5-VL-7B,last_verdict,Friendly theme,,2938,288,81,9.802586793737236,7.7823559765505825,12.058720727018525,%,
+R5_review_entry,Qwen2.5-VL-7B,last_verdict,monochrome theme,,2938,325,81,11.061946902654867,8.895809045098078,13.499516851060783,%,
+R5_review_entry_difference,Qwen2.5-VL-7B,last_verdict,60 columns - Friendly theme,,2938,5,,0.17018379850238258,-2.621821185633487,2.9472954230235784,pp,n_changed = difference of the counts
+R5_review_entry_difference,Qwen2.5-VL-7B,last_verdict,60 columns - monochrome theme,,2938,-32,,-1.0891763104152485,-3.9533124686784515,1.7790398774012433,pp,n_changed = difference of the counts
+R5_review_exit,Qwen2.5-VL-7B,last_verdict,60 columns,,2938,343,81,11.674608577263445,9.435094214163124,14.182146115665214,%,
+R5_review_exit,Qwen2.5-VL-7B,last_verdict,Friendly theme,,2938,214,81,7.283866575901974,5.557462711587408,9.247791815939907,%,
+R5_review_exit,Qwen2.5-VL-7B,last_verdict,monochrome theme,,2938,210,81,7.147719537100068,5.535049085635168,9.005444610425348,%,
+R5_review_exit_difference,Qwen2.5-VL-7B,last_verdict,60 columns - Friendly theme,,2938,129,,4.39074200136147,1.956181857221246,6.965193382930549,pp,n_changed = difference of the counts
+R5_review_exit_difference,Qwen2.5-VL-7B,last_verdict,60 columns - monochrome theme,,2938,133,,4.526889040163376,2.1210219154374035,7.075032419408188,pp,n_changed = difference of the counts
+R3_automatic,Qwen2.5-VL-7B,last_verdict,60 columns,order check at 80 columns,2938,1567.0,0,53.3356024506467,48.47041134532153,57.968473465708655,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,last_verdict,60 columns,order check at 80 columns,1567.0,381.0,,24.31397574984046,19.484803265063473,29.639750706935608,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,last_verdict,60 columns,order check at 80 columns,1567.0,23.0,,1.467772814294831,0.5309667420343918,2.7641489939877033,%,
+R3_automatic,Qwen2.5-VL-7B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1251.0,0,42.57998638529612,37.833437652540084,47.134455757514424,%,
+R3_disagree_with_human,Qwen2.5-VL-7B,last_verdict,60 columns,same verdict at 80 and 60 columns,1251.0,265.0,,21.183053557154278,16.07667001401703,26.80145096848606,%,
+R3_reversals_left_at_60,Qwen2.5-VL-7B,last_verdict,60 columns,same verdict at 80 and 60 columns,1251.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen2.5-VL-7B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1251.0,0,42.57998638529612,38.005616750804315,46.96357901941035,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_with_human,Qwen2.5-VL-7B,last_verdict,60 columns,"order check + |c| cut, same volume",1251.0,253.05,,20.227627421872025,15.185878789122093,25.868066596576178,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_reversals_left_at_60,Qwen2.5-VL-7B,last_verdict,60 columns,"order check + |c| cut, same volume",1251.0,2.0,,0.15987210231814547,0.0,0.6711463035754132,%,"cut |c| 0.6875; 63 accepted pairs at the cut, 60 places"
+R3_disagree_difference,Qwen2.5-VL-7B,last_verdict,60 columns,|c| cut - same verdict,2938,-11.95,,-0.4068203183247431,-1.9127069610220864,1.1264679979315462,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Qwen2.5-VL-7B,last_verdict,,low,980,518,33,52.857142857142854,46.117618503712166,59.892597187758476,%,rating difference 0.200-0.530
+R4_deferral,Qwen2.5-VL-7B,last_verdict,,mid,979,496,26,50.66394279877426,43.813610398262846,57.582418032786876,%,rating difference 0.530-1.093
+R4_deferral,Qwen2.5-VL-7B,last_verdict,,high,979,357,22,36.46578140960163,30.206100298165893,43.06122448979592,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen2.5-VL-7B,last_verdict,,low - high,,,,16.39136144754122,7.886697231770982,25.04207090496923,pp,
+R4_deferral_label_groups,Qwen2.5-VL-7B,last_verdict,,near,912,476,30,52.19298245614035,45.22134387351779,59.30377829365185,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,last_verdict,,middle,946,483,25,51.05708245243129,44.21482217185602,57.90174912405995,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,last_verdict,,far,1080,412,26,38.148148148148145,31.91894261335993,44.66797485160887,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Gemma4-12B,single_line,60 columns,low,407,120,0,29.484029484029485,21.56387234227575,37.857246077621795,%,n_pairs = accepted at both widths; pairs of the bin: 991
+R1_tercile,Gemma4-12B,single_line,60 columns,mid,812,83,0,10.22167487684729,6.758448060075094,14.199777276134514,%,n_pairs = accepted at both widths; pairs of the bin: 968
+R1_tercile,Gemma4-12B,single_line,60 columns,high,908,23,0,2.5330396475770924,0.8793659571181925,4.797483009061834,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Gemma4-12B,single_line,60 columns,|c| >= median,226,179,0,79.20353982300885,69.1119691119691,88.20969000614342,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma4-12B,single_line,60 columns,|c| >= median,2127,798,0,37.517630465444284,33.10496643023445,42.138428695607715,%,n_pairs = accepted at both widths; n_changed = dropped
+R2_choice_changed,Gemma4-12B,any (score only),Friendly theme,,2938,241,19,8.20285908781484,6.440520195069775,10.128739006784059,%,
+R2_choice_changed,Gemma4-12B,any (score only),monochrome theme,,2938,282,18,9.598366235534376,7.703020793151569,11.69917792445161,%,
+R2_choice_changed,Gemma4-12B,any (score only),24 px,,2938,227,21,7.726344452008169,6.012734432188203,9.604923573477187,%,
+R2_choice_changed,Gemma4-12B,any (score only),60 columns,,2938,555,19,18.890401633764466,16.03700105042017,21.870014415828607,%,
+R2_choice_changed,Gemma4-12B,any (score only),indentation hidden,,2938,379,17,12.8999319264806,10.483835977651129,15.498673537760451,%,
+R2_choice_changed,Gemma4-12B,any (score only),blank lines hidden,,2938,285,21,9.700476514635806,7.695053416781628,11.969150592024883,%,
+R2_choice_changed,Gemma4-12B,any (score only),blur sigma 1,,2938,216,21,7.351940095302927,5.790323095525185,9.058647838312659,%,
+R2_choice_changed,Gemma4-12B,any (score only),blur sigma 2,,2938,292,14,9.938733832539143,7.90273556231003,12.090256221009613,%,
+R2_choice_changed,Gemma4-12B,any (score only),blur sigma 4,,2938,624,20,21.238938053097346,18.121218461080446,24.406536631955102,%,
+R2_difference,Gemma4-12B,any (score only),60 columns - Friendly theme,,2938,314,,10.687542545949626,7.756283538292498,13.657800862008024,pp,n_changed = difference of the counts
+R2_difference,Gemma4-12B,any (score only),60 columns - monochrome theme,,2938,273,,9.29203539823009,6.30901205275788,12.39641597415643,pp,n_changed = difference of the counts
+R5_reversal,Gemma4-12B,single_line,60 columns,,2938,226,11,7.6923076923076925,5.942457269162857,9.6147218370177,%,
+R5_reversal,Gemma4-12B,single_line,Friendly theme,,2938,38,11,1.2933968686181077,0.6645448184841222,2.094443812856972,%,
+R5_reversal,Gemma4-12B,single_line,monochrome theme,,2938,61,11,2.0762423417290674,1.2220445354487086,3.1118881118881117,%,
+R5_reversal_difference,Gemma4-12B,single_line,60 columns - Friendly theme,,2938,188,,6.398910823689585,4.61481420356119,8.27937240698427,pp,n_changed = difference of the counts
+R5_reversal_difference,Gemma4-12B,single_line,60 columns - monochrome theme,,2938,165,,5.616065350578625,3.674612075438938,7.6563907927823,pp,n_changed = difference of the counts
+R5_review_change,Gemma4-12B,single_line,60 columns,,2938,688,11,23.41729067392784,20.409499147090862,26.55231560891938,%,
+R5_review_change,Gemma4-12B,single_line,Friendly theme,,2938,469,11,15.963240299523486,13.493237530088551,18.506070351985926,%,
+R5_review_change,Gemma4-12B,single_line,monochrome theme,,2938,498,11,16.950306330837304,14.46164201170576,19.64603524510148,%,
+R5_review_change_difference,Gemma4-12B,single_line,60 columns - Friendly theme,,2938,219,,7.454050374404357,4.541025207240738,10.548555831049631,pp,n_changed = difference of the counts
+R5_review_change_difference,Gemma4-12B,single_line,60 columns - monochrome theme,,2938,190,,6.466984343090537,3.3414759721667786,9.603785102573408,pp,n_changed = difference of the counts
+R5_review_entry,Gemma4-12B,single_line,60 columns,,2938,345,11,11.742682096664398,9.614695463357396,14.089139297766833,%,
+R5_review_entry,Gemma4-12B,single_line,Friendly theme,,2938,234,11,7.964601769911504,6.2499460648947185,9.833280711647182,%,
+R5_review_entry,Gemma4-12B,single_line,monochrome theme,,2938,242,11,8.236895847515317,6.5012997017001375,10.173856223751226,%,
+R5_review_entry_difference,Gemma4-12B,single_line,60 columns - Friendly theme,,2938,111,,3.7780803267528933,1.2017579061287933,6.3902512364616575,pp,n_changed = difference of the counts
+R5_review_entry_difference,Gemma4-12B,single_line,60 columns - monochrome theme,,2938,103,,3.505786249149081,0.9275601431892341,6.157086619584414,pp,n_changed = difference of the counts
+R5_review_exit,Gemma4-12B,single_line,60 columns,,2938,343,11,11.674608577263445,9.586579096536669,13.934226597913732,%,
+R5_review_exit,Gemma4-12B,single_line,Friendly theme,,2938,235,11,7.998638529611981,6.284300205684367,9.822764422075227,%,
+R5_review_exit,Gemma4-12B,single_line,monochrome theme,,2938,256,11,8.713410483321988,6.966357237825442,10.616220709491762,%,
+R5_review_exit_difference,Gemma4-12B,single_line,60 columns - Friendly theme,,2938,108,,3.6759700476514636,1.969384063013165,5.545911413588978,pp,n_changed = difference of the counts
+R5_review_exit_difference,Gemma4-12B,single_line,60 columns - monochrome theme,,2938,87,,2.961198093941457,1.2794595330902385,4.738506172329702,pp,n_changed = difference of the counts
+R3_automatic,Gemma4-12B,single_line,60 columns,order check at 80 columns,2938,2472.0,0,84.13886997957795,81.54789198375032,86.59277537756972,%,
+R3_disagree_with_human,Gemma4-12B,single_line,60 columns,order check at 80 columns,2472.0,736.0,,29.77346278317152,25.37471145343818,34.34110759558477,%,
+R3_reversals_left_at_60,Gemma4-12B,single_line,60 columns,order check at 80 columns,2472.0,226.0,,9.142394822006473,7.077260896385156,11.439444326951318,%,
+R3_automatic,Gemma4-12B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1901.0,0,64.70388019060586,60.913320747182354,68.43743806208657,%,
+R3_disagree_with_human,Gemma4-12B,single_line,60 columns,same verdict at 80 and 60 columns,1901.0,467.0,,24.566017885323514,20.078650343827796,29.40566681707218,%,
+R3_reversals_left_at_60,Gemma4-12B,single_line,60 columns,same verdict at 80 and 60 columns,1901.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma4-12B,single_line,60 columns,"order check + |c| cut, same volume",2938,1901.0,0,64.70388019060586,60.760271074866644,68.37922221446168,%,"cut |c| 5.3125; 20 accepted pairs at the cut, 19 places"
+R3_disagree_with_human,Gemma4-12B,single_line,60 columns,"order check + |c| cut, same volume",1901.0,477.5,,25.118358758548133,20.662516945247447,29.83638471048044,%,"cut |c| 5.3125; 20 accepted pairs at the cut, 19 places"
+R3_reversals_left_at_60,Gemma4-12B,single_line,60 columns,"order check + |c| cut, same volume",1901.0,100.85,,5.305102577590742,3.524279309669927,7.317154192117719,%,"cut |c| 5.3125; 20 accepted pairs at the cut, 19 places"
+R3_disagree_difference,Gemma4-12B,single_line,60 columns,|c| cut - same verdict,2938,10.5,,0.35738597685500356,-1.8022173662417564,2.4370589510811067,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Gemma4-12B,single_line,,low,980,172,6,17.551020408163264,13.37801670672644,21.971421802017282,%,rating difference 0.200-0.530
+R4_deferral,Gemma4-12B,single_line,,mid,979,169,3,17.262512768130744,13.333333333333334,21.64265806657111,%,rating difference 0.530-1.093
+R4_deferral,Gemma4-12B,single_line,,high,979,125,2,12.768130745658835,9.062813787332646,16.82647064308002,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma4-12B,single_line,,low - high,,,,4.782889662504429,-0.8923717666382387,10.353282208510796,pp,
+R4_deferral_label_groups,Gemma4-12B,single_line,,near,912,154,5,16.885964912280702,12.596019975786925,21.4850243549873,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,single_line,,middle,946,167,4,17.653276955602536,13.555987019877861,22.165597143276006,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,single_line,,far,1080,145,2,13.425925925925926,9.848386716910033,17.41633055809856,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Gemma4-12B,last_verdict,60 columns,low,418,126,0,30.14354066985646,22.279642475024943,38.44089398605932,%,n_pairs = accepted at both widths; pairs of the bin: 991
+R1_tercile,Gemma4-12B,last_verdict,60 columns,mid,827,84,0,10.157194679564691,6.725853915015911,14.089357791089286,%,n_pairs = accepted at both widths; pairs of the bin: 968
+R1_tercile,Gemma4-12B,last_verdict,60 columns,high,924,23,0,2.4891774891774894,0.8620457666753275,4.721030042918455,%,n_pairs = accepted at both widths; pairs of the bin: 979
+R1_top_half_reversals_removed,Gemma4-12B,last_verdict,60 columns,|c| >= median,233,185,0,79.39914163090128,69.50634643155735,88.12804736475505,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma4-12B,last_verdict,60 columns,|c| >= median,2169,813,0,37.48271092669433,33.036885467697836,42.06807236395996,%,n_pairs = accepted at both widths; n_changed = dropped
+R5_reversal,Gemma4-12B,last_verdict,60 columns,,2938,233,11,7.930565010211028,6.141276418580383,9.875809451698133,%,
+R5_reversal,Gemma4-12B,last_verdict,Friendly theme,,2938,39,11,1.3274336283185841,0.6811500257709443,2.1614785885275953,%,
+R5_reversal,Gemma4-12B,last_verdict,monochrome theme,,2938,65,11,2.2123893805309733,1.3126720969370582,3.274930251826735,%,
+R5_reversal_difference,Gemma4-12B,last_verdict,60 columns - Friendly theme,,2938,194,,6.603131381892444,4.785559452975834,8.505625152961331,pp,n_changed = difference of the counts
+R5_reversal_difference,Gemma4-12B,last_verdict,60 columns - monochrome theme,,2938,168,,5.718175629680054,3.7491375613030753,7.781188532827957,pp,n_changed = difference of the counts
+R5_review_change,Gemma4-12B,last_verdict,60 columns,,2938,652,11,22.19196732471069,19.26220011480475,25.23630714333956,%,
+R5_review_change,Gemma4-12B,last_verdict,Friendly theme,,2938,470,11,15.997277059223961,13.532533283158525,18.539799227365414,%,
+R5_review_change,Gemma4-12B,last_verdict,monochrome theme,,2938,493,11,16.78012253233492,14.27619409684582,19.46098070896811,%,
+R5_review_change_difference,Gemma4-12B,last_verdict,60 columns - Friendly theme,,2938,182,,6.1946902654867255,3.317231886521829,9.175239057098393,pp,n_changed = difference of the counts
+R5_review_change_difference,Gemma4-12B,last_verdict,60 columns - monochrome theme,,2938,159,,5.411844792375766,2.3766756517230783,8.47403222228507,pp,n_changed = difference of the counts
+R5_review_entry,Gemma4-12B,last_verdict,60 columns,,2938,319,11,10.857726344452008,8.743461579821702,13.161292456050521,%,
+R5_review_entry,Gemma4-12B,last_verdict,Friendly theme,,2938,230,11,7.828454731109598,6.142459783969218,9.662318702158183,%,
+R5_review_entry,Gemma4-12B,last_verdict,monochrome theme,,2938,239,11,8.134785568413887,6.39658670097984,10.051156782261993,%,
+R5_review_entry_difference,Gemma4-12B,last_verdict,60 columns - Friendly theme,,2938,89,,3.02927161334241,0.5319890688007463,5.628614901229001,pp,n_changed = difference of the counts
+R5_review_entry_difference,Gemma4-12B,last_verdict,60 columns - monochrome theme,,2938,80,,2.7229407760381212,0.1669978809421246,5.323362284390472,pp,n_changed = difference of the counts
+R5_review_exit,Gemma4-12B,last_verdict,60 columns,,2938,333,11,11.334240980258679,9.280296775549418,13.552415757089916,%,
+R5_review_exit,Gemma4-12B,last_verdict,Friendly theme,,2938,240,11,8.168822328114363,6.455916108458454,10.017405533019879,%,
+R5_review_exit,Gemma4-12B,last_verdict,monochrome theme,,2938,254,11,8.645336963921034,6.913949768252631,10.53158942022491,%,
+R5_review_exit_difference,Gemma4-12B,last_verdict,60 columns - Friendly theme,,2938,93,,3.1654186521443157,1.5299125339673911,4.960117192485703,pp,n_changed = difference of the counts
+R5_review_exit_difference,Gemma4-12B,last_verdict,60 columns - monochrome theme,,2938,79,,2.6889040163376445,0.9908250387944187,4.450292608938776,pp,n_changed = difference of the counts
+R3_automatic,Gemma4-12B,last_verdict,60 columns,order check at 80 columns,2938,2488.0,0,84.68345813478557,82.2058773780148,87.05240292086494,%,
+R3_disagree_with_human,Gemma4-12B,last_verdict,60 columns,order check at 80 columns,2488.0,744.0,,29.90353697749196,25.513091119813158,34.49756393908869,%,
+R3_reversals_left_at_60,Gemma4-12B,last_verdict,60 columns,order check at 80 columns,2488.0,233.0,,9.364951768488746,7.254088027318166,11.614267643023858,%,
+R3_automatic,Gemma4-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1936.0,0,65.89516678012254,62.14092266147045,69.60666278028313,%,
+R3_disagree_with_human,Gemma4-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1936.0,480.0,,24.793388429752067,20.336137999188104,29.641374760448773,%,
+R3_reversals_left_at_60,Gemma4-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1936.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma4-12B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1936.0,0,65.89516678012254,62.02888953525712,69.54706745649558,%,"cut |c| 5.1875; 10 accepted pairs at the cut, 9 places"
+R3_disagree_with_human,Gemma4-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1936.0,495.3,,25.58367768595041,21.14855689900359,30.302151509139218,%,"cut |c| 5.1875; 10 accepted pairs at the cut, 9 places"
+R3_reversals_left_at_60,Gemma4-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1936.0,104.9,,5.418388429752066,3.660816275371888,7.445512742651152,%,"cut |c| 5.1875; 10 accepted pairs at the cut, 9 places"
+R3_disagree_difference,Gemma4-12B,last_verdict,60 columns,|c| cut - same verdict,2938,15.3,,0.5207624234172906,-1.611256289106782,2.5931279623560797,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Gemma4-12B,last_verdict,,low,980,168,6,17.142857142857142,13.026330265225495,21.503156056119657,%,rating difference 0.200-0.530
+R4_deferral,Gemma4-12B,last_verdict,,mid,979,165,3,16.853932584269664,12.94460658148727,21.16267265376263,%,rating difference 0.530-1.093
+R4_deferral,Gemma4-12B,last_verdict,,high,979,117,2,11.95097037793667,8.415828058215657,15.899695536047982,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma4-12B,last_verdict,,low - high,,,,5.191886764920472,-0.41281423632751474,10.705844229404152,pp,
+R4_deferral_label_groups,Gemma4-12B,last_verdict,,near,912,150,5,16.44736842105263,12.231030577576444,20.916833332036322,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,last_verdict,,middle,946,163,4,17.23044397463002,13.131286605551313,21.68576401980745,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,last_verdict,,far,1080,137,2,12.685185185185185,9.213047531408911,16.55530251799992,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,InternVL3.5-8B,single_line,60 columns,low,146,45,0,30.82191780821918,18.04480463453716,44.8537767379679,%,n_pairs = accepted at both widths; pairs of the bin: 998
+R1_tercile,InternVL3.5-8B,single_line,60 columns,mid,502,43,0,8.565737051792828,4.622845488560388,13.4503804692454,%,n_pairs = accepted at both widths; pairs of the bin: 988
+R1_tercile,InternVL3.5-8B,single_line,60 columns,high,804,10,0,1.243781094527363,0.22598232390863526,2.9326687783124306,%,n_pairs = accepted at both widths; pairs of the bin: 952
+R1_top_half_reversals_removed,InternVL3.5-8B,single_line,60 columns,|c| >= median,98,67,0,68.36734693877551,50.51546391752577,84.78260869565217,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,InternVL3.5-8B,single_line,60 columns,|c| >= median,1452,312,0,21.487603305785125,17.332316178698576,26.043053380450015,%,n_pairs = accepted at both widths; n_changed = dropped
+R2_choice_changed,InternVL3.5-8B,any (score only),Friendly theme,,2938,221,50,7.522123893805309,5.882303526249209,9.372751144358194,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),monochrome theme,,2938,217,34,7.3859768550034035,5.773237789692504,9.215389704807551,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),24 px,,2938,203,36,6.909462219196732,5.2305939337757925,8.734573863213145,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),60 columns,,2938,511,47,17.3927842069435,14.667017229095267,20.33346248295151,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),indentation hidden,,2938,286,55,9.734513274336283,7.766585382571447,11.879059249728106,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blank lines hidden,,2938,322,38,10.959836623553437,8.876964225438508,13.294851884771456,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blur sigma 1,,2938,181,37,6.160653505786249,4.6408821193274585,7.920217215387831,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blur sigma 2,,2938,318,45,10.823689584751532,8.83740481310886,13.05430659020141,%,
+R2_choice_changed,InternVL3.5-8B,any (score only),blur sigma 4,,2938,1009,54,34.3430905377808,30.30197869274195,38.697064824428516,%,
+R2_difference,InternVL3.5-8B,any (score only),60 columns - Friendly theme,,2938,290,,9.87066031313819,7.128567114426598,12.772207061360005,pp,n_changed = difference of the counts
+R2_difference,InternVL3.5-8B,any (score only),60 columns - monochrome theme,,2938,294,,10.006807351940095,7.135112506015089,12.965484230096271,pp,n_changed = difference of the counts
+R5_reversal,InternVL3.5-8B,single_line,60 columns,,2938,98,18,3.3356024506466984,2.1587555882401417,4.805495916567681,%,
+R5_reversal,InternVL3.5-8B,single_line,Friendly theme,,2938,12,18,0.4084411164057182,0.09556955685125164,0.9140536376353315,%,
+R5_reversal,InternVL3.5-8B,single_line,monochrome theme,,2938,17,18,0.5786249149081008,0.17888927704029012,1.154902205307808,%,
+R5_reversal_difference,InternVL3.5-8B,single_line,60 columns - Friendly theme,,2938,86,,2.92716133424098,1.7235164389763058,4.366699243275162,pp,n_changed = difference of the counts
+R5_reversal_difference,InternVL3.5-8B,single_line,60 columns - monochrome theme,,2938,81,,2.7569775357385975,1.4999956400418557,4.214805361593155,pp,n_changed = difference of the counts
+R5_review_change,InternVL3.5-8B,single_line,60 columns,,2938,851,18,28.965282505105513,25.72712167101528,32.234227668402895,%,
+R5_review_change,InternVL3.5-8B,single_line,Friendly theme,,2938,465,18,15.827093260721579,13.456867357071523,18.35054139002482,%,
+R5_review_change,InternVL3.5-8B,single_line,monochrome theme,,2938,510,18,17.358747447243022,14.862614286203474,20.078525279281482,%,
+R5_review_change_difference,InternVL3.5-8B,single_line,60 columns - Friendly theme,,2938,386,,13.138189244383934,9.378303037084034,16.775753349221823,pp,n_changed = difference of the counts
+R5_review_change_difference,InternVL3.5-8B,single_line,60 columns - monochrome theme,,2938,341,,11.60653505786249,7.786729210141404,15.290199674390474,pp,n_changed = difference of the counts
+R5_review_entry,InternVL3.5-8B,single_line,60 columns,,2938,566,18,19.264805990469707,16.2606994794059,22.404398085576634,%,
+R5_review_entry,InternVL3.5-8B,single_line,Friendly theme,,2938,238,18,8.10074880871341,6.2929912032025355,10.1632105381272,%,
+R5_review_entry,InternVL3.5-8B,single_line,monochrome theme,,2938,285,18,9.700476514635806,7.713955571132114,11.979714048130266,%,
+R5_review_entry_difference,InternVL3.5-8B,single_line,60 columns - Friendly theme,,2938,328,,11.164057181756297,7.921709558303428,14.382491762400926,pp,n_changed = difference of the counts
+R5_review_entry_difference,InternVL3.5-8B,single_line,60 columns - monochrome theme,,2938,281,,9.564329475833901,6.3728342252369945,12.739127080827899,pp,n_changed = difference of the counts
+R5_review_exit,InternVL3.5-8B,single_line,60 columns,,2938,285,18,9.700476514635806,7.704873344366088,11.94742950970358,%,
+R5_review_exit,InternVL3.5-8B,single_line,Friendly theme,,2938,227,18,7.726344452008169,6.065602434370473,9.61882894675162,%,
+R5_review_exit,InternVL3.5-8B,single_line,monochrome theme,,2938,225,18,7.658270932607215,5.896454662006072,9.70257343677222,%,
+R5_review_exit_difference,InternVL3.5-8B,single_line,60 columns - Friendly theme,,2938,58,,1.9741320626276377,-0.13605557908770857,4.059930233019482,pp,n_changed = difference of the counts
+R5_review_exit_difference,InternVL3.5-8B,single_line,60 columns - monochrome theme,,2938,60,,2.0422055820285907,-0.2235483918525865,4.270165583240415,pp,n_changed = difference of the counts
+R3_automatic,InternVL3.5-8B,single_line,60 columns,order check at 80 columns,2938,2018.0,0,68.6861810755616,64.49507472702142,72.72727272727273,%,
+R3_disagree_with_human,InternVL3.5-8B,single_line,60 columns,order check at 80 columns,2018.0,611.0,,30.277502477700693,25.501015744032504,35.27152399802078,%,
+R3_reversals_left_at_60,InternVL3.5-8B,single_line,60 columns,order check at 80 columns,2018.0,98.0,,4.856293359762141,3.1663362058344156,6.9454050139557,%,
+R3_automatic,InternVL3.5-8B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1354.0,0,46.0857726344452,41.58041919046722,50.522338907610504,%,
+R3_disagree_with_human,InternVL3.5-8B,single_line,60 columns,same verdict at 80 and 60 columns,1354.0,361.0,,26.661742983751846,21.09484696257087,32.60005846709896,%,
+R3_reversals_left_at_60,InternVL3.5-8B,single_line,60 columns,same verdict at 80 and 60 columns,1354.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,InternVL3.5-8B,single_line,60 columns,"order check + |c| cut, same volume",2938,1354.0,0,46.0857726344452,41.824346990562475,50.409529753586774,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_with_human,InternVL3.5-8B,single_line,60 columns,"order check + |c| cut, same volume",1354.0,353.93,,26.1398325947809,20.668593291292737,31.894798653422352,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_reversals_left_at_60,InternVL3.5-8B,single_line,60 columns,"order check + |c| cut, same volume",1354.0,27.53,,2.0334810438207778,0.8148651703517007,3.724575692160972,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_difference,InternVL3.5-8B,single_line,60 columns,|c| cut - same verdict,2938,-7.07,,-0.2405264352167008,-2.067877179940854,1.5869855995312532,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,InternVL3.5-8B,single_line,,low,980,337,8,34.38775510204081,28.435950204882342,40.77669902912621,%,rating difference 0.200-0.530
+R4_deferral,InternVL3.5-8B,single_line,,mid,979,321,5,32.78855975485189,26.609410686946262,38.954931273992194,%,rating difference 0.530-1.093
+R4_deferral,InternVL3.5-8B,single_line,,high,979,262,5,26.76200204290092,21.16924718133417,32.650917047853625,%,rating difference 1.093-4.911
+R4_deferral_difference,InternVL3.5-8B,single_line,,low - high,,,,7.6257530591398925,-0.13964318874469928,15.60421875272578,pp,
+R4_deferral_label_groups,InternVL3.5-8B,single_line,,near,912,313,7,34.32017543859649,28.08078565903205,40.97697252998864,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,single_line,,middle,946,312,6,32.98097251585624,26.99294030444372,39.239719545063046,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,single_line,,far,1080,295,5,27.314814814814813,21.788607738033555,33.11839002085672,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,InternVL3.5-8B,last_verdict,60 columns,low,146,45,0,30.82191780821918,18.04480463453716,44.8537767379679,%,n_pairs = accepted at both widths; pairs of the bin: 998
+R1_tercile,InternVL3.5-8B,last_verdict,60 columns,mid,502,43,0,8.565737051792828,4.622845488560388,13.4503804692454,%,n_pairs = accepted at both widths; pairs of the bin: 988
+R1_tercile,InternVL3.5-8B,last_verdict,60 columns,high,804,10,0,1.243781094527363,0.22598232390863526,2.9326687783124306,%,n_pairs = accepted at both widths; pairs of the bin: 952
+R1_top_half_reversals_removed,InternVL3.5-8B,last_verdict,60 columns,|c| >= median,98,67,0,68.36734693877551,50.51546391752577,84.78260869565217,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,InternVL3.5-8B,last_verdict,60 columns,|c| >= median,1452,312,0,21.487603305785125,17.332316178698576,26.043053380450015,%,n_pairs = accepted at both widths; n_changed = dropped
+R5_reversal,InternVL3.5-8B,last_verdict,60 columns,,2938,98,18,3.3356024506466984,2.1587555882401417,4.805495916567681,%,
+R5_reversal,InternVL3.5-8B,last_verdict,Friendly theme,,2938,12,18,0.4084411164057182,0.09556955685125164,0.9140536376353315,%,
+R5_reversal,InternVL3.5-8B,last_verdict,monochrome theme,,2938,17,18,0.5786249149081008,0.17888927704029012,1.154902205307808,%,
+R5_reversal_difference,InternVL3.5-8B,last_verdict,60 columns - Friendly theme,,2938,86,,2.92716133424098,1.7235164389763058,4.366699243275162,pp,n_changed = difference of the counts
+R5_reversal_difference,InternVL3.5-8B,last_verdict,60 columns - monochrome theme,,2938,81,,2.7569775357385975,1.4999956400418557,4.214805361593155,pp,n_changed = difference of the counts
+R5_review_change,InternVL3.5-8B,last_verdict,60 columns,,2938,851,18,28.965282505105513,25.72712167101528,32.234227668402895,%,
+R5_review_change,InternVL3.5-8B,last_verdict,Friendly theme,,2938,465,18,15.827093260721579,13.456867357071523,18.35054139002482,%,
+R5_review_change,InternVL3.5-8B,last_verdict,monochrome theme,,2938,510,18,17.358747447243022,14.862614286203474,20.078525279281482,%,
+R5_review_change_difference,InternVL3.5-8B,last_verdict,60 columns - Friendly theme,,2938,386,,13.138189244383934,9.378303037084034,16.775753349221823,pp,n_changed = difference of the counts
+R5_review_change_difference,InternVL3.5-8B,last_verdict,60 columns - monochrome theme,,2938,341,,11.60653505786249,7.786729210141404,15.290199674390474,pp,n_changed = difference of the counts
+R5_review_entry,InternVL3.5-8B,last_verdict,60 columns,,2938,566,18,19.264805990469707,16.2606994794059,22.404398085576634,%,
+R5_review_entry,InternVL3.5-8B,last_verdict,Friendly theme,,2938,238,18,8.10074880871341,6.2929912032025355,10.1632105381272,%,
+R5_review_entry,InternVL3.5-8B,last_verdict,monochrome theme,,2938,285,18,9.700476514635806,7.713955571132114,11.979714048130266,%,
+R5_review_entry_difference,InternVL3.5-8B,last_verdict,60 columns - Friendly theme,,2938,328,,11.164057181756297,7.921709558303428,14.382491762400926,pp,n_changed = difference of the counts
+R5_review_entry_difference,InternVL3.5-8B,last_verdict,60 columns - monochrome theme,,2938,281,,9.564329475833901,6.3728342252369945,12.739127080827899,pp,n_changed = difference of the counts
+R5_review_exit,InternVL3.5-8B,last_verdict,60 columns,,2938,285,18,9.700476514635806,7.704873344366088,11.94742950970358,%,
+R5_review_exit,InternVL3.5-8B,last_verdict,Friendly theme,,2938,227,18,7.726344452008169,6.065602434370473,9.61882894675162,%,
+R5_review_exit,InternVL3.5-8B,last_verdict,monochrome theme,,2938,225,18,7.658270932607215,5.896454662006072,9.70257343677222,%,
+R5_review_exit_difference,InternVL3.5-8B,last_verdict,60 columns - Friendly theme,,2938,58,,1.9741320626276377,-0.13605557908770857,4.059930233019482,pp,n_changed = difference of the counts
+R5_review_exit_difference,InternVL3.5-8B,last_verdict,60 columns - monochrome theme,,2938,60,,2.0422055820285907,-0.2235483918525865,4.270165583240415,pp,n_changed = difference of the counts
+R3_automatic,InternVL3.5-8B,last_verdict,60 columns,order check at 80 columns,2938,2018.0,0,68.6861810755616,64.49507472702142,72.72727272727273,%,
+R3_disagree_with_human,InternVL3.5-8B,last_verdict,60 columns,order check at 80 columns,2018.0,611.0,,30.277502477700693,25.501015744032504,35.27152399802078,%,
+R3_reversals_left_at_60,InternVL3.5-8B,last_verdict,60 columns,order check at 80 columns,2018.0,98.0,,4.856293359762141,3.1663362058344156,6.9454050139557,%,
+R3_automatic,InternVL3.5-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1354.0,0,46.0857726344452,41.58041919046722,50.522338907610504,%,
+R3_disagree_with_human,InternVL3.5-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1354.0,361.0,,26.661742983751846,21.09484696257087,32.60005846709896,%,
+R3_reversals_left_at_60,InternVL3.5-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1354.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,InternVL3.5-8B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1354.0,0,46.0857726344452,41.824346990562475,50.409529753586774,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_with_human,InternVL3.5-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1354.0,353.93,,26.1398325947809,20.668593291292737,31.894798653422352,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_reversals_left_at_60,InternVL3.5-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1354.0,27.53,,2.0334810438207778,0.8148651703517007,3.724575692160972,%,"cut |c| 2.375; 30 accepted pairs at the cut, 8 places"
+R3_disagree_difference,InternVL3.5-8B,last_verdict,60 columns,|c| cut - same verdict,2938,-7.07,,-0.2405264352167008,-2.067877179940854,1.5869855995312532,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,InternVL3.5-8B,last_verdict,,low,980,337,8,34.38775510204081,28.435950204882342,40.77669902912621,%,rating difference 0.200-0.530
+R4_deferral,InternVL3.5-8B,last_verdict,,mid,979,321,5,32.78855975485189,26.609410686946262,38.954931273992194,%,rating difference 0.530-1.093
+R4_deferral,InternVL3.5-8B,last_verdict,,high,979,262,5,26.76200204290092,21.16924718133417,32.650917047853625,%,rating difference 1.093-4.911
+R4_deferral_difference,InternVL3.5-8B,last_verdict,,low - high,,,,7.6257530591398925,-0.13964318874469928,15.60421875272578,pp,
+R4_deferral_label_groups,InternVL3.5-8B,last_verdict,,near,912,313,7,34.32017543859649,28.08078565903205,40.97697252998864,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,last_verdict,,middle,946,312,6,32.98097251585624,26.99294030444372,39.239719545063046,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,last_verdict,,far,1080,295,5,27.314814814814813,21.788607738033555,33.11839002085672,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Gemma-3-12B,single_line,60 columns,low,281,81,0,28.82562277580071,19.924659208998104,38.46153846153847,%,n_pairs = accepted at both widths; pairs of the bin: 1011
+R1_tercile,Gemma-3-12B,single_line,60 columns,mid,709,89,0,12.552891396332862,8.044132322967497,17.89625569890387,%,n_pairs = accepted at both widths; pairs of the bin: 955
+R1_tercile,Gemma-3-12B,single_line,60 columns,high,882,26,0,2.947845804988662,1.1221665567024144,5.408518992874215,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Gemma-3-12B,single_line,60 columns,|c| >= median,196,133,0,67.85714285714286,56.139795691761044,79.90207531610776,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma-3-12B,single_line,60 columns,|c| >= median,1872,569,0,30.395299145299145,25.99090488358241,34.895689055497826,%,n_pairs = accepted at both widths; n_changed = dropped
+R2_choice_changed,Gemma-3-12B,any (score only),Friendly theme,,2938,344,33,11.70864533696392,9.187857770089595,14.47279980088902,%,
+R2_choice_changed,Gemma-3-12B,any (score only),monochrome theme,,2938,366,28,12.457454050374404,9.910873440285204,15.275708734762885,%,
+R2_choice_changed,Gemma-3-12B,any (score only),24 px,,2938,377,24,12.831858407079647,10.277968639250119,15.555630554618066,%,
+R2_choice_changed,Gemma-3-12B,any (score only),60 columns,,2938,602,26,20.490129339686863,17.114839398727195,24.089440575230917,%,
+R2_choice_changed,Gemma-3-12B,any (score only),indentation hidden,,2938,448,30,15.248468345813478,12.66379693290397,18.06656985136003,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blank lines hidden,,2938,406,33,13.818924438393465,11.115087306626252,16.725083036122825,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blur sigma 1,,2938,357,28,12.151123213070116,9.831610002053187,14.62070766183488,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blur sigma 2,,2938,579,29,19.707283866575903,16.59080942197092,22.919710352144648,%,
+R2_choice_changed,Gemma-3-12B,any (score only),blur sigma 4,,2938,1004,42,34.17290673927842,30.306794086387868,38.156567241353834,%,
+R2_difference,Gemma-3-12B,any (score only),60 columns - Friendly theme,,2938,258,,8.78148400272294,5.644124301249732,12.045245743889451,pp,n_changed = difference of the counts
+R2_difference,Gemma-3-12B,any (score only),60 columns - monochrome theme,,2938,236,,8.032675289312458,4.899417892897784,11.271067415730338,pp,n_changed = difference of the counts
+R5_reversal,Gemma-3-12B,single_line,60 columns,,2938,196,16,6.671204901293397,4.840307086979538,8.779563704657365,%,
+R5_reversal,Gemma-3-12B,single_line,Friendly theme,,2938,69,16,2.3485364193328797,1.4198194830722903,3.4720278552229207,%,
+R5_reversal,Gemma-3-12B,single_line,monochrome theme,,2938,85,16,2.893124574540504,1.8114526797630226,4.169547766038994,%,
+R5_reversal_difference,Gemma-3-12B,single_line,60 columns - Friendly theme,,2938,127,,4.322668481960517,2.524394453591627,6.3143912335159476,pp,n_changed = difference of the counts
+R5_reversal_difference,Gemma-3-12B,single_line,60 columns - monochrome theme,,2938,111,,3.7780803267528933,1.8591181759891315,5.832251712285425,pp,n_changed = difference of the counts
+R5_review_change,Gemma-3-12B,single_line,60 columns,,2938,824,16,28.046289993192648,24.77379635016789,31.502908749300786,%,
+R5_review_change,Gemma-3-12B,single_line,Friendly theme,,2938,645,16,21.953710006807352,18.75409242982314,25.368783375094047,%,
+R5_review_change,Gemma-3-12B,single_line,monochrome theme,,2938,644,16,21.919673247106875,18.86850868784036,25.109262182030168,%,
+R5_review_change_difference,Gemma-3-12B,single_line,60 columns - Friendly theme,,2938,179,,6.092579986385296,2.6177531331068518,9.630513580197626,pp,n_changed = difference of the counts
+R5_review_change_difference,Gemma-3-12B,single_line,60 columns - monochrome theme,,2938,180,,6.126616746085773,2.5902379177326433,9.740983652632435,pp,n_changed = difference of the counts
+R5_review_entry,Gemma-3-12B,single_line,60 columns,,2938,453,16,15.41865214431586,12.757290141418808,18.27503016784291,%,
+R5_review_entry,Gemma-3-12B,single_line,Friendly theme,,2938,327,16,11.13002042205582,8.850782087811785,13.572466855604462,%,
+R5_review_entry,Gemma-3-12B,single_line,monochrome theme,,2938,327,16,11.13002042205582,8.889604905632666,13.566319907474258,%,
+R5_review_entry_difference,Gemma-3-12B,single_line,60 columns - Friendly theme,,2938,126,,4.288631722260041,1.2867088236654998,7.345496764219811,pp,n_changed = difference of the counts
+R5_review_entry_difference,Gemma-3-12B,single_line,60 columns - monochrome theme,,2938,126,,4.288631722260041,1.222650768167553,7.4424042666248535,pp,n_changed = difference of the counts
+R5_review_exit,Gemma-3-12B,single_line,60 columns,,2938,371,16,12.627637848876788,10.409011953884828,15.028146298071714,%,
+R5_review_exit,Gemma-3-12B,single_line,Friendly theme,,2938,318,16,10.823689584751532,8.669585271147772,13.257646958304852,%,
+R5_review_exit,Gemma-3-12B,single_line,monochrome theme,,2938,317,16,10.789652825051055,8.686654295129092,13.037708977197344,%,
+R5_review_exit_difference,Gemma-3-12B,single_line,60 columns - Friendly theme,,2938,53,,1.8039482641252553,-0.18037680772253128,3.8189150059615034,pp,n_changed = difference of the counts
+R5_review_exit_difference,Gemma-3-12B,single_line,60 columns - monochrome theme,,2938,54,,1.8379850238257318,-0.1683091392469548,3.848924110369948,pp,n_changed = difference of the counts
+R3_automatic,Gemma-3-12B,single_line,60 columns,order check at 80 columns,2938,2325.0,0,79.1354663036079,75.74338914735627,82.31582156611039,%,
+R3_disagree_with_human,Gemma-3-12B,single_line,60 columns,order check at 80 columns,2325.0,802.0,,34.494623655913976,30.008634655101876,39.285714285714285,%,
+R3_reversals_left_at_60,Gemma-3-12B,single_line,60 columns,order check at 80 columns,2325.0,196.0,,8.43010752688172,6.107819089317083,11.140010193906306,%,
+R3_automatic,Gemma-3-12B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1676.0,0,57.04560925799864,52.2765203386138,61.586009946055654,%,
+R3_disagree_with_human,Gemma-3-12B,single_line,60 columns,same verdict at 80 and 60 columns,1676.0,490.0,,29.236276849642003,24.336269826001452,34.38532482010743,%,
+R3_reversals_left_at_60,Gemma-3-12B,single_line,60 columns,same verdict at 80 and 60 columns,1676.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma-3-12B,single_line,60 columns,"order check + |c| cut, same volume",2938,1676.0,0,57.04560925799864,52.76013234036581,61.24443447158271,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_with_human,Gemma-3-12B,single_line,60 columns,"order check + |c| cut, same volume",1676.0,511.03,,30.490964882373,25.394190334452684,35.92310501045077,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_reversals_left_at_60,Gemma-3-12B,single_line,60 columns,"order check + |c| cut, same volume",1676.0,81.26,,4.848278213433344,2.9127952269543718,7.22409259466561,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_difference,Gemma-3-12B,single_line,60 columns,|c| cut - same verdict,2938,21.03,,0.7157444325585918,-1.5740984635456563,3.045171756998798,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Gemma-3-12B,single_line,,low,980,238,9,24.285714285714285,19.058278355598336,29.831292533902932,%,rating difference 0.200-0.530
+R4_deferral,Gemma-3-12B,single_line,,mid,979,205,2,20.93973442288049,16.24434192609288,25.89728003949633,%,rating difference 0.530-1.093
+R4_deferral,Gemma-3-12B,single_line,,high,979,170,5,17.364657814096017,12.899783841855458,22.349715350529678,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma-3-12B,single_line,,low - high,,,,6.921056471618268,0.06905744226906584,13.714949648081994,pp,
+R4_deferral_label_groups,Gemma-3-12B,single_line,,near,912,220,8,24.12280701754386,18.915768792476847,29.746265669632294,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,single_line,,middle,946,197,3,20.824524312896404,15.97681528178642,25.895023005274375,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,single_line,,far,1080,196,5,18.14814814814815,13.787208536144707,23.009708737864077,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Gemma-3-12B,last_verdict,60 columns,low,281,81,0,28.82562277580071,19.924659208998104,38.46153846153847,%,n_pairs = accepted at both widths; pairs of the bin: 1011
+R1_tercile,Gemma-3-12B,last_verdict,60 columns,mid,709,89,0,12.552891396332862,8.044132322967497,17.89625569890387,%,n_pairs = accepted at both widths; pairs of the bin: 955
+R1_tercile,Gemma-3-12B,last_verdict,60 columns,high,882,26,0,2.947845804988662,1.1221665567024144,5.408518992874215,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Gemma-3-12B,last_verdict,60 columns,|c| >= median,196,133,0,67.85714285714286,56.139795691761044,79.90207531610776,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Gemma-3-12B,last_verdict,60 columns,|c| >= median,1872,569,0,30.395299145299145,25.99090488358241,34.895689055497826,%,n_pairs = accepted at both widths; n_changed = dropped
+R5_reversal,Gemma-3-12B,last_verdict,60 columns,,2938,196,16,6.671204901293397,4.840307086979538,8.779563704657365,%,
+R5_reversal,Gemma-3-12B,last_verdict,Friendly theme,,2938,69,16,2.3485364193328797,1.4198194830722903,3.4720278552229207,%,
+R5_reversal,Gemma-3-12B,last_verdict,monochrome theme,,2938,85,16,2.893124574540504,1.8114526797630226,4.169547766038994,%,
+R5_reversal_difference,Gemma-3-12B,last_verdict,60 columns - Friendly theme,,2938,127,,4.322668481960517,2.524394453591627,6.3143912335159476,pp,n_changed = difference of the counts
+R5_reversal_difference,Gemma-3-12B,last_verdict,60 columns - monochrome theme,,2938,111,,3.7780803267528933,1.8591181759891315,5.832251712285425,pp,n_changed = difference of the counts
+R5_review_change,Gemma-3-12B,last_verdict,60 columns,,2938,824,16,28.046289993192648,24.77379635016789,31.502908749300786,%,
+R5_review_change,Gemma-3-12B,last_verdict,Friendly theme,,2938,645,16,21.953710006807352,18.75409242982314,25.368783375094047,%,
+R5_review_change,Gemma-3-12B,last_verdict,monochrome theme,,2938,644,16,21.919673247106875,18.86850868784036,25.109262182030168,%,
+R5_review_change_difference,Gemma-3-12B,last_verdict,60 columns - Friendly theme,,2938,179,,6.092579986385296,2.6177531331068518,9.630513580197626,pp,n_changed = difference of the counts
+R5_review_change_difference,Gemma-3-12B,last_verdict,60 columns - monochrome theme,,2938,180,,6.126616746085773,2.5902379177326433,9.740983652632435,pp,n_changed = difference of the counts
+R5_review_entry,Gemma-3-12B,last_verdict,60 columns,,2938,453,16,15.41865214431586,12.757290141418808,18.27503016784291,%,
+R5_review_entry,Gemma-3-12B,last_verdict,Friendly theme,,2938,327,16,11.13002042205582,8.850782087811785,13.572466855604462,%,
+R5_review_entry,Gemma-3-12B,last_verdict,monochrome theme,,2938,327,16,11.13002042205582,8.889604905632666,13.566319907474258,%,
+R5_review_entry_difference,Gemma-3-12B,last_verdict,60 columns - Friendly theme,,2938,126,,4.288631722260041,1.2867088236654998,7.345496764219811,pp,n_changed = difference of the counts
+R5_review_entry_difference,Gemma-3-12B,last_verdict,60 columns - monochrome theme,,2938,126,,4.288631722260041,1.222650768167553,7.4424042666248535,pp,n_changed = difference of the counts
+R5_review_exit,Gemma-3-12B,last_verdict,60 columns,,2938,371,16,12.627637848876788,10.409011953884828,15.028146298071714,%,
+R5_review_exit,Gemma-3-12B,last_verdict,Friendly theme,,2938,318,16,10.823689584751532,8.669585271147772,13.257646958304852,%,
+R5_review_exit,Gemma-3-12B,last_verdict,monochrome theme,,2938,317,16,10.789652825051055,8.686654295129092,13.037708977197344,%,
+R5_review_exit_difference,Gemma-3-12B,last_verdict,60 columns - Friendly theme,,2938,53,,1.8039482641252553,-0.18037680772253128,3.8189150059615034,pp,n_changed = difference of the counts
+R5_review_exit_difference,Gemma-3-12B,last_verdict,60 columns - monochrome theme,,2938,54,,1.8379850238257318,-0.1683091392469548,3.848924110369948,pp,n_changed = difference of the counts
+R3_automatic,Gemma-3-12B,last_verdict,60 columns,order check at 80 columns,2938,2325.0,0,79.1354663036079,75.74338914735627,82.31582156611039,%,
+R3_disagree_with_human,Gemma-3-12B,last_verdict,60 columns,order check at 80 columns,2325.0,802.0,,34.494623655913976,30.008634655101876,39.285714285714285,%,
+R3_reversals_left_at_60,Gemma-3-12B,last_verdict,60 columns,order check at 80 columns,2325.0,196.0,,8.43010752688172,6.107819089317083,11.140010193906306,%,
+R3_automatic,Gemma-3-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1676.0,0,57.04560925799864,52.2765203386138,61.586009946055654,%,
+R3_disagree_with_human,Gemma-3-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1676.0,490.0,,29.236276849642003,24.336269826001452,34.38532482010743,%,
+R3_reversals_left_at_60,Gemma-3-12B,last_verdict,60 columns,same verdict at 80 and 60 columns,1676.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Gemma-3-12B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1676.0,0,57.04560925799864,52.76013234036581,61.24443447158271,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_with_human,Gemma-3-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1676.0,511.03,,30.490964882373,25.394190334452684,35.92310501045077,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_reversals_left_at_60,Gemma-3-12B,last_verdict,60 columns,"order check + |c| cut, same volume",1676.0,81.26,,4.848278213433344,2.9127952269543718,7.22409259466561,%,"cut |c| 5.625; 35 accepted pairs at the cut, 11 places"
+R3_disagree_difference,Gemma-3-12B,last_verdict,60 columns,|c| cut - same verdict,2938,21.03,,0.7157444325585918,-1.5740984635456563,3.045171756998798,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Gemma-3-12B,last_verdict,,low,980,238,9,24.285714285714285,19.058278355598336,29.831292533902932,%,rating difference 0.200-0.530
+R4_deferral,Gemma-3-12B,last_verdict,,mid,979,205,2,20.93973442288049,16.24434192609288,25.89728003949633,%,rating difference 0.530-1.093
+R4_deferral,Gemma-3-12B,last_verdict,,high,979,170,5,17.364657814096017,12.899783841855458,22.349715350529678,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma-3-12B,last_verdict,,low - high,,,,6.921056471618268,0.06905744226906584,13.714949648081994,pp,
+R4_deferral_label_groups,Gemma-3-12B,last_verdict,,near,912,220,8,24.12280701754386,18.915768792476847,29.746265669632294,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,last_verdict,,middle,946,197,3,20.824524312896404,15.97681528178642,25.895023005274375,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,last_verdict,,far,1080,196,5,18.14814814814815,13.787208536144707,23.009708737864077,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Qwen3-VL-8B,single_line,60 columns,low,231,67,0,29.004329004329005,19.110975609756096,40.107227927373685,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,single_line,60 columns,mid,587,74,0,12.606473594548552,7.615067090703146,18.465016795099782,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,single_line,60 columns,high,818,20,0,2.444987775061125,0.7600296870490248,4.895984491917878,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Qwen3-VL-8B,single_line,60 columns,|c| >= median,161,111,0,68.94409937888199,55.55555555555556,81.37280976220275,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen3-VL-8B,single_line,60 columns,|c| >= median,1636,477,0,29.156479217603913,24.42157681713705,34.14649515115189,%,n_pairs = accepted at both widths; n_changed = dropped
+R2_choice_changed,Qwen3-VL-8B,any (score only),Friendly theme,,2938,262,30,8.917631041524848,6.966136420367422,11.028103425502646,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),monochrome theme,,2938,301,23,10.245064669843432,8.237279521407737,12.422639695075524,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),24 px,,2938,331,31,11.266167460857726,8.997251548803115,13.765169819754286,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),60 columns,,2938,628,28,21.37508509189925,18.226672697994392,24.74700712859891,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),indentation hidden,,2938,400,34,13.614703880190605,11.1532127474579,16.31742351617852,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blank lines hidden,,2938,341,32,11.60653505786249,9.33797332533401,14.126637342104747,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blur sigma 1,,2938,275,28,9.360108917631042,7.369489092020402,11.510613727845252,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blur sigma 2,,2938,471,38,16.03131381892444,13.42962935293752,18.84556305500872,%,
+R2_choice_changed,Qwen3-VL-8B,any (score only),blur sigma 4,,2938,821,28,27.94417971409122,24.269655650722655,31.73913043478261,%,
+R2_difference,Qwen3-VL-8B,any (score only),60 columns - Friendly theme,,2938,366,,12.457454050374404,9.142738466102951,15.951971880227738,pp,n_changed = difference of the counts
+R2_difference,Qwen3-VL-8B,any (score only),60 columns - monochrome theme,,2938,327,,11.13002042205582,7.925232616622658,14.473730217151271,pp,n_changed = difference of the counts
+R5_reversal,Qwen3-VL-8B,single_line,60 columns,,2938,161,19,5.479918311776719,3.873729051048735,7.342067338166385,%,
+R5_reversal,Qwen3-VL-8B,single_line,Friendly theme,,2938,39,19,1.3274336283185841,0.6622516556291391,2.130799447052889,%,
+R5_reversal,Qwen3-VL-8B,single_line,monochrome theme,,2938,35,19,1.191286589516678,0.551904940773477,2.0115087074169153,%,
+R5_reversal_difference,Qwen3-VL-8B,single_line,60 columns - Friendly theme,,2938,122,,4.152484683458135,2.423115372482461,6.107799788142447,pp,n_changed = difference of the counts
+R5_reversal_difference,Qwen3-VL-8B,single_line,60 columns - monochrome theme,,2938,126,,4.288631722260041,2.5987439793917044,6.180475041519127,pp,n_changed = difference of the counts
+R5_review_change,Qwen3-VL-8B,single_line,60 columns,,2938,827,19,28.14840027229408,24.94651788806122,31.415933230458972,%,
+R5_review_change,Qwen3-VL-8B,single_line,Friendly theme,,2938,629,19,21.40912185159973,18.41319943323097,24.52112499608506,%,
+R5_review_change,Qwen3-VL-8B,single_line,monochrome theme,,2938,671,19,22.83866575901974,19.813660432275746,26.017128837156225,%,
+R5_review_change_difference,Qwen3-VL-8B,single_line,60 columns - Friendly theme,,2938,198,,6.73927842069435,3.1049233651820733,10.52649012395181,pp,n_changed = difference of the counts
+R5_review_change_difference,Qwen3-VL-8B,single_line,60 columns - monochrome theme,,2938,156,,5.3097345132743365,1.4714349647614535,9.145983520110672,pp,n_changed = difference of the counts
+R5_review_entry,Qwen3-VL-8B,single_line,60 columns,,2938,478,19,16.269571136827775,13.652267073351252,19.076729002341395,%,
+R5_review_entry,Qwen3-VL-8B,single_line,Friendly theme,,2938,342,19,11.640571817562968,9.382693602693603,14.062514158209495,%,
+R5_review_entry,Qwen3-VL-8B,single_line,monochrome theme,,2938,360,19,12.253233492171546,9.945280423895172,14.829190953526059,%,
+R5_review_entry_difference,Qwen3-VL-8B,single_line,60 columns - Friendly theme,,2938,136,,4.628999319264806,1.5789383376079182,7.7918307407810286,pp,n_changed = difference of the counts
+R5_review_entry_difference,Qwen3-VL-8B,single_line,60 columns - monochrome theme,,2938,118,,4.016337644656229,0.6629420802941465,7.421769525765179,pp,n_changed = difference of the counts
+R5_review_exit,Qwen3-VL-8B,single_line,60 columns,,2938,349,19,11.878829135466304,9.699411583755737,14.155810133216796,%,
+R5_review_exit,Qwen3-VL-8B,single_line,Friendly theme,,2938,287,19,9.76855003403676,7.6923076923076925,12.00135328647187,%,
+R5_review_exit,Qwen3-VL-8B,single_line,monochrome theme,,2938,311,19,10.585432266848196,8.537762605042017,12.838823516870308,%,
+R5_review_exit_difference,Qwen3-VL-8B,single_line,60 columns - Friendly theme,,2938,62,,2.110279101429544,-0.16480710903899354,4.393867961845509,pp,n_changed = difference of the counts
+R5_review_exit_difference,Qwen3-VL-8B,single_line,60 columns - monochrome theme,,2938,38,,1.2933968686181077,-0.7913938564774098,3.3756909970332005,pp,n_changed = difference of the counts
+R3_automatic,Qwen3-VL-8B,single_line,60 columns,order check at 80 columns,2938,2114.0,0,71.95371000680736,68.18774904412595,75.56458146744983,%,
+R3_disagree_with_human,Qwen3-VL-8B,single_line,60 columns,order check at 80 columns,2114.0,765.0,,36.18732261116367,31.207584308807135,41.15960738443182,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,single_line,60 columns,order check at 80 columns,2114.0,161.0,,7.6158940397351,5.401285358311925,10.207049939900438,%,
+R3_automatic,Qwen3-VL-8B,single_line,60 columns,same verdict at 80 and 60 columns,2938,1475.0,0,50.204220558202856,45.61398756913953,54.73807187542671,%,
+R3_disagree_with_human,Qwen3-VL-8B,single_line,60 columns,same verdict at 80 and 60 columns,1475.0,477.0,,32.33898305084746,26.493242520000184,38.34232752354705,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,single_line,60 columns,same verdict at 80 and 60 columns,1475.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen3-VL-8B,single_line,60 columns,"order check + |c| cut, same volume",2938,1475.0,0,50.204220558202856,45.83479835316744,54.58102377766019,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_with_human,Qwen3-VL-8B,single_line,60 columns,"order check + |c| cut, same volume",1475.0,468.0,,31.728813559322035,25.864329618120813,37.660698588071675,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_reversals_left_at_60,Qwen3-VL-8B,single_line,60 columns,"order check + |c| cut, same volume",1475.0,52.0,,3.5254237288135593,1.845484116480757,5.678507414315383,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_difference,Qwen3-VL-8B,single_line,60 columns,|c| cut - same verdict,2938,-9.0,,-0.3063308373042886,-2.378611674343639,1.7903689822635134,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Qwen3-VL-8B,single_line,,low,980,305,5,31.122448979591837,25.22888185069397,37.255157804249045,%,rating difference 0.200-0.530
+R4_deferral,Qwen3-VL-8B,single_line,,mid,979,269,5,27.477017364657815,22.326064382139148,33.08255184063373,%,rating difference 0.530-1.093
+R4_deferral,Qwen3-VL-8B,single_line,,high,979,250,9,25.53626149131767,20.41048195642104,31.011839797813074,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen3-VL-8B,single_line,,low - high,,,,5.586187488274167,-1.8793314115821171,13.00505624881449,pp,
+R4_deferral_label_groups,Qwen3-VL-8B,single_line,,near,912,283,4,31.030701754385966,25.06263343544045,37.21993640813852,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,single_line,,middle,946,268,6,28.32980972515856,22.971293217596,33.991347964842525,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,single_line,,far,1080,273,9,25.27777777777778,20.473139504058807,30.327307045578554,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R1_tercile,Qwen3-VL-8B,last_verdict,60 columns,low,231,67,0,29.004329004329005,19.110975609756096,40.107227927373685,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,last_verdict,60 columns,mid,587,74,0,12.606473594548552,7.615067090703146,18.465016795099782,%,n_pairs = accepted at both widths; pairs of the bin: 983
+R1_tercile,Qwen3-VL-8B,last_verdict,60 columns,high,818,20,0,2.444987775061125,0.7600296870490248,4.895984491917878,%,n_pairs = accepted at both widths; pairs of the bin: 972
+R1_top_half_reversals_removed,Qwen3-VL-8B,last_verdict,60 columns,|c| >= median,161,111,0,68.94409937888199,55.55555555555556,81.37280976220275,%,n_pairs = reversals; n_changed = reversals removed
+R1_top_half_verdicts_dropped,Qwen3-VL-8B,last_verdict,60 columns,|c| >= median,1636,477,0,29.156479217603913,24.42157681713705,34.14649515115189,%,n_pairs = accepted at both widths; n_changed = dropped
+R5_reversal,Qwen3-VL-8B,last_verdict,60 columns,,2938,161,19,5.479918311776719,3.873729051048735,7.342067338166385,%,
+R5_reversal,Qwen3-VL-8B,last_verdict,Friendly theme,,2938,39,19,1.3274336283185841,0.6622516556291391,2.130799447052889,%,
+R5_reversal,Qwen3-VL-8B,last_verdict,monochrome theme,,2938,35,19,1.191286589516678,0.551904940773477,2.0115087074169153,%,
+R5_reversal_difference,Qwen3-VL-8B,last_verdict,60 columns - Friendly theme,,2938,122,,4.152484683458135,2.423115372482461,6.107799788142447,pp,n_changed = difference of the counts
+R5_reversal_difference,Qwen3-VL-8B,last_verdict,60 columns - monochrome theme,,2938,126,,4.288631722260041,2.5987439793917044,6.180475041519127,pp,n_changed = difference of the counts
+R5_review_change,Qwen3-VL-8B,last_verdict,60 columns,,2938,827,19,28.14840027229408,24.94651788806122,31.415933230458972,%,
+R5_review_change,Qwen3-VL-8B,last_verdict,Friendly theme,,2938,629,19,21.40912185159973,18.41319943323097,24.52112499608506,%,
+R5_review_change,Qwen3-VL-8B,last_verdict,monochrome theme,,2938,671,19,22.83866575901974,19.813660432275746,26.017128837156225,%,
+R5_review_change_difference,Qwen3-VL-8B,last_verdict,60 columns - Friendly theme,,2938,198,,6.73927842069435,3.1049233651820733,10.52649012395181,pp,n_changed = difference of the counts
+R5_review_change_difference,Qwen3-VL-8B,last_verdict,60 columns - monochrome theme,,2938,156,,5.3097345132743365,1.4714349647614535,9.145983520110672,pp,n_changed = difference of the counts
+R5_review_entry,Qwen3-VL-8B,last_verdict,60 columns,,2938,478,19,16.269571136827775,13.652267073351252,19.076729002341395,%,
+R5_review_entry,Qwen3-VL-8B,last_verdict,Friendly theme,,2938,342,19,11.640571817562968,9.382693602693603,14.062514158209495,%,
+R5_review_entry,Qwen3-VL-8B,last_verdict,monochrome theme,,2938,360,19,12.253233492171546,9.945280423895172,14.829190953526059,%,
+R5_review_entry_difference,Qwen3-VL-8B,last_verdict,60 columns - Friendly theme,,2938,136,,4.628999319264806,1.5789383376079182,7.7918307407810286,pp,n_changed = difference of the counts
+R5_review_entry_difference,Qwen3-VL-8B,last_verdict,60 columns - monochrome theme,,2938,118,,4.016337644656229,0.6629420802941465,7.421769525765179,pp,n_changed = difference of the counts
+R5_review_exit,Qwen3-VL-8B,last_verdict,60 columns,,2938,349,19,11.878829135466304,9.699411583755737,14.155810133216796,%,
+R5_review_exit,Qwen3-VL-8B,last_verdict,Friendly theme,,2938,287,19,9.76855003403676,7.6923076923076925,12.00135328647187,%,
+R5_review_exit,Qwen3-VL-8B,last_verdict,monochrome theme,,2938,311,19,10.585432266848196,8.537762605042017,12.838823516870308,%,
+R5_review_exit_difference,Qwen3-VL-8B,last_verdict,60 columns - Friendly theme,,2938,62,,2.110279101429544,-0.16480710903899354,4.393867961845509,pp,n_changed = difference of the counts
+R5_review_exit_difference,Qwen3-VL-8B,last_verdict,60 columns - monochrome theme,,2938,38,,1.2933968686181077,-0.7913938564774098,3.3756909970332005,pp,n_changed = difference of the counts
+R3_automatic,Qwen3-VL-8B,last_verdict,60 columns,order check at 80 columns,2938,2114.0,0,71.95371000680736,68.18774904412595,75.56458146744983,%,
+R3_disagree_with_human,Qwen3-VL-8B,last_verdict,60 columns,order check at 80 columns,2114.0,765.0,,36.18732261116367,31.207584308807135,41.15960738443182,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,last_verdict,60 columns,order check at 80 columns,2114.0,161.0,,7.6158940397351,5.401285358311925,10.207049939900438,%,
+R3_automatic,Qwen3-VL-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,2938,1475.0,0,50.204220558202856,45.61398756913953,54.73807187542671,%,
+R3_disagree_with_human,Qwen3-VL-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1475.0,477.0,,32.33898305084746,26.493242520000184,38.34232752354705,%,
+R3_reversals_left_at_60,Qwen3-VL-8B,last_verdict,60 columns,same verdict at 80 and 60 columns,1475.0,0.0,,0.0,0.0,0.0,%,
+R3_automatic,Qwen3-VL-8B,last_verdict,60 columns,"order check + |c| cut, same volume",2938,1475.0,0,50.204220558202856,45.83479835316744,54.58102377766019,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_with_human,Qwen3-VL-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1475.0,468.0,,31.728813559322035,25.864329618120813,37.660698588071675,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_reversals_left_at_60,Qwen3-VL-8B,last_verdict,60 columns,"order check + |c| cut, same volume",1475.0,52.0,,3.5254237288135593,1.845484116480757,5.678507414315383,%,"cut |c| 7.125; 22 accepted pairs at the cut, 22 places"
+R3_disagree_difference,Qwen3-VL-8B,last_verdict,60 columns,|c| cut - same verdict,2938,-9.0,,-0.3063308373042886,-2.378611674343639,1.7903689822635134,pp,"difference in disagreements / 2,938; selections fixed"
+R4_deferral,Qwen3-VL-8B,last_verdict,,low,980,305,5,31.122448979591837,25.22888185069397,37.255157804249045,%,rating difference 0.200-0.530
+R4_deferral,Qwen3-VL-8B,last_verdict,,mid,979,269,5,27.477017364657815,22.326064382139148,33.08255184063373,%,rating difference 0.530-1.093
+R4_deferral,Qwen3-VL-8B,last_verdict,,high,979,250,9,25.53626149131767,20.41048195642104,31.011839797813074,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen3-VL-8B,last_verdict,,low - high,,,,5.586187488274167,-1.8793314115821171,13.00505624881449,pp,
+R4_deferral_label_groups,Qwen3-VL-8B,last_verdict,,near,912,283,4,31.030701754385966,25.06263343544045,37.21993640813852,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,last_verdict,,middle,946,268,6,28.32980972515856,22.971293217596,33.991347964842525,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,last_verdict,,far,1080,273,9,25.27777777777778,20.473139504058807,30.327307045578554,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R2_rq1_choice_changed,Qwen2.5-VL-7B,last_verdict,source text -> image (matched environment),,8809,2501,464,28.39141786808945,25.67968476253716,31.19493519043845,%,
+R2_rq1_reversal_order_check,Qwen2.5-VL-7B,last_verdict,source text -> image (matched environment),,8809,679,,7.708025882620048,6.200327943739125,9.370342651065185,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,Gemma4-12B,last_verdict,source text -> image (matched environment),,8809,2430,153,27.58542399818368,24.628281796117392,30.711468615173384,%,
+R2_rq1_reversal_order_check,Gemma4-12B,last_verdict,source text -> image (matched environment),,8809,1341,,15.223067317516175,13.068060771362479,17.492870883797615,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,InternVL3.5-8B,last_verdict,source text -> image (matched environment),,8809,2096,137,23.79384720172551,21.19366606795721,26.531598046805904,%,
+R2_rq1_reversal_order_check,InternVL3.5-8B,last_verdict,source text -> image (matched environment),,8809,510,,5.789533431717562,4.604558299481394,7.143723130773718,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,Gemma-3-12B,last_verdict,source text -> image (matched environment),,8809,2475,106,28.096265183335223,25.273577705513873,31.060597416825505,%,
+R2_rq1_reversal_order_check,Gemma-3-12B,last_verdict,source text -> image (matched environment),,8809,825,,9.365421727778408,7.615240111101955,11.318368303397074,%,"for comparison: accepted in both, different snippet"
+R2_rq1_choice_changed,Qwen3-VL-8B,last_verdict,source text -> image (matched environment),,8809,2172,80,24.656601203314793,22.220896780411053,27.273800393551383,%,
+R2_rq1_reversal_order_check,Qwen3-VL-8B,last_verdict,source text -> image (matched environment),,8809,701,,7.957770462027472,6.538063804339523,9.539398187524268,%,"for comparison: accepted in both, different snippet"

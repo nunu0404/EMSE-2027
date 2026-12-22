@@ -1,0 +1,71 @@
+item,model,parser,change,bin,n_pairs,n_changed,n_tie,estimate,ci_low,ci_high,unit,note
+R4_deferral,Qwen2.5-VL-7B,single_line,,low,980,518,33,52.857142857142854,46.117618503712166,59.892597187758476,%,rating difference 0.200-0.530
+R4_deferral,Qwen2.5-VL-7B,single_line,,mid,979,496,26,50.66394279877426,43.813610398262846,57.582418032786876,%,rating difference 0.530-1.093
+R4_deferral,Qwen2.5-VL-7B,single_line,,high,979,357,22,36.46578140960163,30.206100298165893,43.06122448979592,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen2.5-VL-7B,single_line,,low - high,,,,16.39136144754122,7.886697231770982,25.04207090496923,pp,
+R4_deferral_label_groups,Qwen2.5-VL-7B,single_line,,near,912,476,30,52.19298245614035,45.22134387351779,59.30377829365185,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,single_line,,middle,946,483,25,51.05708245243129,44.21482217185602,57.90174912405995,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,single_line,,far,1080,412,26,38.148148148148145,31.91894261335993,44.66797485160887,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Qwen2.5-VL-7B,last_verdict,,low,980,518,33,52.857142857142854,46.117618503712166,59.892597187758476,%,rating difference 0.200-0.530
+R4_deferral,Qwen2.5-VL-7B,last_verdict,,mid,979,496,26,50.66394279877426,43.813610398262846,57.582418032786876,%,rating difference 0.530-1.093
+R4_deferral,Qwen2.5-VL-7B,last_verdict,,high,979,357,22,36.46578140960163,30.206100298165893,43.06122448979592,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen2.5-VL-7B,last_verdict,,low - high,,,,16.39136144754122,7.886697231770982,25.04207090496923,pp,
+R4_deferral_label_groups,Qwen2.5-VL-7B,last_verdict,,near,912,476,30,52.19298245614035,45.22134387351779,59.30377829365185,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,last_verdict,,middle,946,483,25,51.05708245243129,44.21482217185602,57.90174912405995,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen2.5-VL-7B,last_verdict,,far,1080,412,26,38.148148148148145,31.91894261335993,44.66797485160887,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Gemma4-12B,single_line,,low,980,172,6,17.551020408163264,13.37801670672644,21.971421802017282,%,rating difference 0.200-0.530
+R4_deferral,Gemma4-12B,single_line,,mid,979,169,3,17.262512768130744,13.333333333333334,21.64265806657111,%,rating difference 0.530-1.093
+R4_deferral,Gemma4-12B,single_line,,high,979,125,2,12.768130745658835,9.062813787332646,16.82647064308002,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma4-12B,single_line,,low - high,,,,4.782889662504429,-0.8923717666382387,10.353282208510796,pp,
+R4_deferral_label_groups,Gemma4-12B,single_line,,near,912,154,5,16.885964912280702,12.596019975786925,21.4850243549873,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,single_line,,middle,946,167,4,17.653276955602536,13.555987019877861,22.165597143276006,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,single_line,,far,1080,145,2,13.425925925925926,9.848386716910033,17.41633055809856,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Gemma4-12B,last_verdict,,low,980,168,6,17.142857142857142,13.026330265225495,21.503156056119657,%,rating difference 0.200-0.530
+R4_deferral,Gemma4-12B,last_verdict,,mid,979,165,3,16.853932584269664,12.94460658148727,21.16267265376263,%,rating difference 0.530-1.093
+R4_deferral,Gemma4-12B,last_verdict,,high,979,117,2,11.95097037793667,8.415828058215657,15.899695536047982,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma4-12B,last_verdict,,low - high,,,,5.191886764920472,-0.41281423632751474,10.705844229404152,pp,
+R4_deferral_label_groups,Gemma4-12B,last_verdict,,near,912,150,5,16.44736842105263,12.231030577576444,20.916833332036322,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,last_verdict,,middle,946,163,4,17.23044397463002,13.131286605551313,21.68576401980745,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma4-12B,last_verdict,,far,1080,137,2,12.685185185185185,9.213047531408911,16.55530251799992,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,InternVL3.5-8B,single_line,,low,980,337,8,34.38775510204081,28.435950204882342,40.77669902912621,%,rating difference 0.200-0.530
+R4_deferral,InternVL3.5-8B,single_line,,mid,979,321,5,32.78855975485189,26.609410686946262,38.954931273992194,%,rating difference 0.530-1.093
+R4_deferral,InternVL3.5-8B,single_line,,high,979,262,5,26.76200204290092,21.16924718133417,32.650917047853625,%,rating difference 1.093-4.911
+R4_deferral_difference,InternVL3.5-8B,single_line,,low - high,,,,7.6257530591398925,-0.13964318874469928,15.60421875272578,pp,
+R4_deferral_label_groups,InternVL3.5-8B,single_line,,near,912,313,7,34.32017543859649,28.08078565903205,40.97697252998864,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,single_line,,middle,946,312,6,32.98097251585624,26.99294030444372,39.239719545063046,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,single_line,,far,1080,295,5,27.314814814814813,21.788607738033555,33.11839002085672,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,InternVL3.5-8B,last_verdict,,low,980,337,8,34.38775510204081,28.435950204882342,40.77669902912621,%,rating difference 0.200-0.530
+R4_deferral,InternVL3.5-8B,last_verdict,,mid,979,321,5,32.78855975485189,26.609410686946262,38.954931273992194,%,rating difference 0.530-1.093
+R4_deferral,InternVL3.5-8B,last_verdict,,high,979,262,5,26.76200204290092,21.16924718133417,32.650917047853625,%,rating difference 1.093-4.911
+R4_deferral_difference,InternVL3.5-8B,last_verdict,,low - high,,,,7.6257530591398925,-0.13964318874469928,15.60421875272578,pp,
+R4_deferral_label_groups,InternVL3.5-8B,last_verdict,,near,912,313,7,34.32017543859649,28.08078565903205,40.97697252998864,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,last_verdict,,middle,946,312,6,32.98097251585624,26.99294030444372,39.239719545063046,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,InternVL3.5-8B,last_verdict,,far,1080,295,5,27.314814814814813,21.788607738033555,33.11839002085672,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Gemma-3-12B,single_line,,low,980,238,9,24.285714285714285,19.058278355598336,29.831292533902932,%,rating difference 0.200-0.530
+R4_deferral,Gemma-3-12B,single_line,,mid,979,205,2,20.93973442288049,16.24434192609288,25.89728003949633,%,rating difference 0.530-1.093
+R4_deferral,Gemma-3-12B,single_line,,high,979,170,5,17.364657814096017,12.899783841855458,22.349715350529678,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma-3-12B,single_line,,low - high,,,,6.921056471618268,0.06905744226906584,13.714949648081994,pp,
+R4_deferral_label_groups,Gemma-3-12B,single_line,,near,912,220,8,24.12280701754386,18.915768792476847,29.746265669632294,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,single_line,,middle,946,197,3,20.824524312896404,15.97681528178642,25.895023005274375,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,single_line,,far,1080,196,5,18.14814814814815,13.787208536144707,23.009708737864077,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Gemma-3-12B,last_verdict,,low,980,238,9,24.285714285714285,19.058278355598336,29.831292533902932,%,rating difference 0.200-0.530
+R4_deferral,Gemma-3-12B,last_verdict,,mid,979,205,2,20.93973442288049,16.24434192609288,25.89728003949633,%,rating difference 0.530-1.093
+R4_deferral,Gemma-3-12B,last_verdict,,high,979,170,5,17.364657814096017,12.899783841855458,22.349715350529678,%,rating difference 1.093-4.911
+R4_deferral_difference,Gemma-3-12B,last_verdict,,low - high,,,,6.921056471618268,0.06905744226906584,13.714949648081994,pp,
+R4_deferral_label_groups,Gemma-3-12B,last_verdict,,near,912,220,8,24.12280701754386,18.915768792476847,29.746265669632294,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,last_verdict,,middle,946,197,3,20.824524312896404,15.97681528178642,25.895023005274375,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Gemma-3-12B,last_verdict,,far,1080,196,5,18.14814814814815,13.787208536144707,23.009708737864077,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Qwen3-VL-8B,single_line,,low,980,305,5,31.122448979591837,25.22888185069397,37.255157804249045,%,rating difference 0.200-0.530
+R4_deferral,Qwen3-VL-8B,single_line,,mid,979,269,5,27.477017364657815,22.326064382139148,33.08255184063373,%,rating difference 0.530-1.093
+R4_deferral,Qwen3-VL-8B,single_line,,high,979,250,9,25.53626149131767,20.41048195642104,31.011839797813074,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen3-VL-8B,single_line,,low - high,,,,5.586187488274167,-1.8793314115821171,13.00505624881449,pp,
+R4_deferral_label_groups,Qwen3-VL-8B,single_line,,near,912,283,4,31.030701754385966,25.06263343544045,37.21993640813852,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,single_line,,middle,946,268,6,28.32980972515856,22.971293217596,33.991347964842525,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,single_line,,far,1080,273,9,25.27777777777778,20.473139504058807,30.327307045578554,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral,Qwen3-VL-8B,last_verdict,,low,980,305,5,31.122448979591837,25.22888185069397,37.255157804249045,%,rating difference 0.200-0.530
+R4_deferral,Qwen3-VL-8B,last_verdict,,mid,979,269,5,27.477017364657815,22.326064382139148,33.08255184063373,%,rating difference 0.530-1.093
+R4_deferral,Qwen3-VL-8B,last_verdict,,high,979,250,9,25.53626149131767,20.41048195642104,31.011839797813074,%,rating difference 1.093-4.911
+R4_deferral_difference,Qwen3-VL-8B,last_verdict,,low - high,,,,5.586187488274167,-1.8793314115821171,13.00505624881449,pp,
+R4_deferral_label_groups,Qwen3-VL-8B,last_verdict,,near,912,283,4,31.030701754385966,25.06263343544045,37.21993640813852,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,last_verdict,,middle,946,268,6,28.32980972515856,22.971293217596,33.991347964842525,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"
+R4_deferral_label_groups,Qwen3-VL-8B,last_verdict,,far,1080,273,9,25.27777777777778,20.473139504058807,30.327307045578554,%,"near 0.2-0.5, middle 0.5-1.0, far from 1.0"

@@ -1,0 +1,4 @@
+RQ1 bootstrap reproduces the five published deferral intervals (max |d| 7.105427357601002e-15 pp)
+accepted pairs whose sign of c differs from the accepted snippet: 0 of 203665 | accepted with c = 0: 0
+R1 equals E14 A03 (counts, rates and intervals) for five judges and both parsers
+E17_ANALYZE_OK 485
