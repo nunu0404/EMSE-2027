@@ -1,0 +1,11 @@
+model,arm,path,status,records,device,sessions
+qwen,text,E15_supplement/runs/20261221_main/raw/qwen__java_text.jsonl,complete,8736,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1
+qwen,image,E15_supplement/runs/20261221_main/raw/qwen__java_image.jsonl,complete,8736,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1
+gemma4,text,E15_supplement/runs/20261221_main/raw/gemma4__java_text.jsonl,complete,8736,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1
+gemma4,image,E15_supplement/runs/20261221_main/raw/gemma4__java_image.jsonl,complete,8736,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1
+qwen3,text,E15_supplement/runs/20261221_main/raw/qwen3__java_text.jsonl,missing,0,,
+qwen3,image,E15_supplement/runs/20261221_main/raw/qwen3__java_image.jsonl,missing,0,,
+gemma,text,E15_supplement/runs/20261221_main/raw/gemma__java_text.jsonl,missing,0,,
+gemma,image,E15_supplement/runs/20261221_main/raw/gemma__java_image.jsonl,missing,0,,
+internvl3_5,text,E15_supplement/runs/20261221_main/raw/internvl3_5__java_text.jsonl,missing,0,,
+internvl3_5,image,E15_supplement/runs/20261221_main/raw/internvl3_5__java_image.jsonl,missing,0,,

@@ -1,0 +1,76 @@
+{
+  "archives_sha256": {
+    "DatasetBW.zip": "27eb445ba407b2ae5582d63e6072ad00072bfb96365562769b0724fa14485ece",
+    "DatasetDorn.zip": "56df86ae823f2a8953b84e5dd143d0058a1239ce4cfac7764efd48ba8e439346",
+    "Dataset.zip": "8239ee0809cb9e95182bb019401b105ebd566b0dedfa707309753058d817d7ed"
+  },
+  "rating_matrix_shapes": {
+    "Buse": [
+      121,
+      100
+    ],
+    "Dorn": [
+      5468,
+      121
+    ],
+    "Scalabrino": [
+      9,
+      201
+    ]
+  },
+  "existing_313_raw_code_equal_to_archive_text_crlf_to_lf": 313,
+  "existing_313_mean_rating_max_abs_dev_from_corrected_table": 8.881784197001252e-16,
+  "dorn_kept_90_mean_equals_column_k_minus_100": 90,
+  "dorn_kept_90_previous_column_would_equal_corrected": 0,
+  "ws_duplicate_groups_all421": [
+    "Scalabrino:1;Scalabrino:73"
+  ],
+  "render_identity": {
+    "existing_java_rerendered": 313,
+    "byte_identical": 313,
+    "not_identical": [],
+    "pillow": "12.1.1",
+    "pygments": "2.19.2",
+    "python": "3.13.11"
+  },
+  "eligible_pool": {
+    "total": 421,
+    "new": 108,
+    "by_benchmark": [
+      {
+        "benchmark": "Buse",
+        "is_new": false,
+        "n": 99
+      },
+      {
+        "benchmark": "Buse",
+        "is_new": true,
+        "n": 1
+      },
+      {
+        "benchmark": "Dorn",
+        "is_new": false,
+        "n": 90
+      },
+      {
+        "benchmark": "Dorn",
+        "is_new": true,
+        "n": 31
+      },
+      {
+        "benchmark": "Scalabrino",
+        "is_new": false,
+        "n": 124
+      },
+      {
+        "benchmark": "Scalabrino",
+        "is_new": true,
+        "n": 76
+      }
+    ]
+  },
+  "counts_by_reason": {
+    "eligible": 108
+  },
+  "new_images_sha256_of_listing": "1e6b2d98df34b5d40e29613777ccce0661eb02987ac3812fdaf64f6623c3e271"
+}

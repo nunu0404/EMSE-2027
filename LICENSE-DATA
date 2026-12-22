@@ -11,4 +11,5 @@ Not covered by either licence (third-party material, under its original terms):
 - the benchmark snippets, which are not included and are restored from the publishers' archives
   (benchmarks/fetch_benchmarks.sh);
 - the data of OSF project cyudn (Brown et al.), which are not included and are downloaded by
-  E12_brown_comparisons/runs/20261218_main/code/comparisons.py.
+  E12_brown_comparisons/runs/20261218_main/code/comparisons.py;
+- the font original_archive/code/01_rendering/fonts/DejaVuSansMono.ttf (LICENSE_DEJAVU in the same folder).

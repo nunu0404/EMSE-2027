@@ -45,3 +45,4 @@ They need the rendered images (`original_archive/images/rq2_perturbation/`), whi
 - Both models ran on 24 GB GPU partitions, not the 48 GB stated in protocol section 10 (Amendment 1).
 - `code/e9_run_internvl3.py` loads the archived InternVL3 judge code (`run_logit_pilot.py`, `run_judge_pairs.py`), which is not part of this package.
 - With the corrected labels the archived-totals check covers Python and CUDA only; the Java cells are checked against `results/dorn_java_realign/tables/rq2_all_metrics_realigned.csv` (`code/dornfix/crosscheck_realigned_java.py`).
+- In seven InternVL3-8B transcripts of strongly blurred images (σ 4) the model wrote made-up e-mail addresses. They are masked in `raw/internvl3__main_internvl3.jsonl` and in the `transcript` column of `transcript_level.csv` with fillers of the same length, chosen so that every transcript measure stays the same.

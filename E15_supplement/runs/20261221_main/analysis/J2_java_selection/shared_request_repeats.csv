@@ -1,0 +1,7 @@
+model,earlier_source,arm,requests,earlier_file,located,raw_output_identical,last_verdict_identical,margin_identical,max_abs_margin_diff
+qwen,E15_G1_main_P0_w80_image,image,30,E15_supplement/runs/20261221_main/raw/qwen__g1_main.jsonl,30,30,30,30,0.0
+qwen,E2_p0_unchanged_first_label_A,text,30,E2_E6/E2/runs/20261217_p0_unchanged/raw/qwen__e2_calls.jsonl,30,29,29,17,0.125
+qwen,E2_p0_unchanged_first_label_A,image,30,E2_E6/E2/runs/20261217_p0_unchanged/raw/qwen__e2_calls.jsonl,30,30,30,15,0.25
+gemma4,E15_G1_main_P0_w80_image,image,30,E15_supplement/runs/20261221_main/raw/gemma4__g1_main.jsonl,30,30,30,30,0.0
+gemma4,E2_p0_unchanged_first_label_A,text,30,E2_E6/E2/runs/20261217_p0_unchanged/raw/gemma4__e2_calls.jsonl,30,30,30,5,1.6875
+gemma4,E2_p0_unchanged_first_label_A,image,30,E2_E6/E2/runs/20261217_p0_unchanged/raw/gemma4__e2_calls.jsonl,30,28,29,2,1.75

@@ -1,0 +1,78 @@
+reproduction: 29 corrected rows matched by key; max |deviation| per column: {'n_pairs': 0.0, 'half_vs_all_pct': 1.4210854715202004e-14, 'half_vs_all_lo': 1.4210854715202004e-14, 'half_vs_all_hi': 1.4210854715202004e-14, 'split_half_pct': 1.4210854715202004e-14, 'split_half_lo': 1.4210854715202004e-14, 'split_half_hi': 1.4210854715202004e-14}
+C3_REPRODUCTION EXACT (tolerance 1e-9)
+('python', 'Dorn'): my split arrays vs A08 arrays max |dev| = 0
+('cuda', 'Dorn'): my split arrays vs A08 arrays max |dev| = 0
+('java', 'Buse'): my split arrays vs A08 arrays max |dev| = 0
+('java', 'Scalabrino'): my split arrays vs A08 arrays max |dev| = 0
+('java', 'Dorn'): my split arrays vs A08 arrays max |dev| = 0
+decomposition table: existing-rule column vs ref split_half_pct, max |dev| = 1.42e-14 over 28 rows
+identity existing = untied-agree share + 0.5 x both-tied share: max |dev| = 1.42e-14
+
+== headline (percent of pair x split cells unless stated) ==
+                             benchmark_pool language difficulty  n_pairs  existing_rule_pct  existing_lo  existing_hi  untied_both_agreement_pct_pooled_over_splits  untied_pooled_boot_lo  untied_pooled_boot_hi  share_both_tied_pct  share_one_tied_pct  share_missing_pct  eff_denominator_untied_mean
+                                 Scalabrino     java       easy      159              93.59        88.05        98.11                                         97.90                  95.89                  99.19                 0.00                4.40               0.00                       152.01
+                                 Scalabrino     java     medium      190              52.14        40.79        61.84                                         71.44                  65.18                  77.85                 0.25               26.94               0.00                       138.34
+                                 Scalabrino     java       hard       81              22.90        12.35        34.57                                         35.14                  29.87                  42.29                 2.00               35.68               0.00                        50.48
+                                 Scalabrino     java     pooled      430              61.96        55.12        67.81                                         77.86                  72.29                  82.88                 0.49               20.25               0.00                       340.82
+                                       Dorn   python       easy     1000             100.00       100.00       100.00                                        100.00                 100.00                 100.00                 0.00                0.00               0.00                      1000.00
+                                       Dorn   python     medium     1000              99.94        99.70       100.00                                         99.94                  99.92                  99.96                 0.00                0.00               0.00                       999.99
+                                       Dorn   python       hard     1000              92.97        88.70        96.30                                         93.02                  91.89                  94.07                 0.00                0.06               0.00                       999.43
+                                       Dorn   python     pooled     3000              97.64        96.13        98.77                                         97.66                  97.08                  98.15                 0.00                0.02               0.00                      2999.42
+                                       Dorn     cuda       easy     1000             100.00       100.00       100.00                                        100.00                 100.00                 100.00                 0.00                0.00               0.00                      1000.00
+                                       Dorn     cuda     medium     1000              99.92        99.60       100.00                                         99.93                  99.90                  99.95                 0.00                0.00               0.00                      1000.00
+                                       Dorn     cuda       hard     1000              92.24        87.80        95.80                                         92.31                  91.31                  93.28                 0.00                0.07               0.00                       999.35
+                                       Dorn     cuda     pooled     3000              97.39        95.90        98.57                                         97.41                  96.93                  97.86                 0.00                0.02               0.00                      2999.34
+                                       Buse     java       easy      106             100.00       100.00       100.00                                        100.00                 100.00                 100.00                 0.00                0.00               0.00                       106.00
+                                       Buse     java     medium       94              99.85        98.94       100.00                                         99.90                  99.82                  99.95                 0.00                0.05               0.00                        93.95
+                                       Buse     java       hard       99              89.89        81.82        95.96                                         92.14                  89.34                  94.36                 0.00                2.44               0.00                        96.58
+                                       Buse     java     pooled      299              96.60        93.98        98.66                                         97.41                  96.28                  98.34                 0.00                0.82               0.00                       296.53
+                                       Dorn     java       easy      128             100.00       100.00       100.00                                        100.00                 100.00                 100.00                 0.00                0.00               0.00                       128.00
+                                       Dorn     java     medium       60              99.52        96.67       100.00                                         99.53                  99.18                  99.77                 0.00                0.01               0.00                        60.00
+                                       Dorn     java       hard       49              86.92        75.51        95.92                                         87.01                  81.40                  91.89                 0.00                0.10               0.00                        48.95
+                                       Dorn     java     pooled      237              97.18        94.51        99.16                                         97.20                  95.33                  98.61                 0.00                0.02               0.00                       236.95
+           within Buse+Dorn (pair-weighted)     java       easy      234             100.00       100.00       100.00                                        100.00                 100.00                 100.00                 0.00                0.00               0.00                       234.00
+           within Buse+Dorn (pair-weighted)     java     medium      154              99.72        98.70       100.00                                         99.75                  99.58                  99.87                 0.00                0.03               0.00                       153.95
+           within Buse+Dorn (pair-weighted)     java       hard      148              88.91        82.43        93.92                                         90.41                  87.53                  92.83                 0.00                1.67               0.00                       145.53
+           within Buse+Dorn (pair-weighted)     java     pooled      536              96.86        94.96        98.32                                         97.31                  96.28                  98.16                 0.00                0.47               0.00                       533.48
+within Buse+Dorn+Scalabrino (pair-weighted)     java       easy      393              97.41        95.17        99.24                                         99.17                  98.35                  99.71                 0.00                1.78               0.00                       386.01
+within Buse+Dorn+Scalabrino (pair-weighted)     java     medium      344              73.44        67.29        78.78                                         86.35                  80.94                  91.30                 0.14               14.90               0.00                       292.29
+within Buse+Dorn+Scalabrino (pair-weighted)     java       hard      229              65.56        59.83        71.18                                         76.18                  67.90                  82.86                 0.71               13.70               0.00                       196.02
+within Buse+Dorn+Scalabrino (pair-weighted)     java     pooled      966              81.32        78.11        84.21                                         89.73                  86.48                  92.57                 0.22                9.28               0.00                       874.31
+
+Scalabrino, all 315 splits:
+benchmark_pool language difficulty  n_pairs  existing_rule_pct  existing_lo  existing_hi  untied_both_agreement_pct_pooled_over_splits  untied_pooled_boot_lo  untied_pooled_boot_hi  share_both_tied_pct  share_one_tied_pct  share_missing_pct  eff_denominator_untied_mean  untied_both_agreement_pct_mean_of_splits  untied_lo  untied_hi  existing_boot_lo  existing_boot_hi  any_tie_half_credit_pct
+    Scalabrino     java       easy      159              93.60        88.05        97.58                                         97.85                  95.81                  99.16                 0.00                4.34               0.00                       152.10                                     97.84      94.67     100.00             89.70             96.46                    95.77
+    Scalabrino     java     medium      190              52.17        40.79        61.96                                         71.46                  65.15                  77.87                 0.25               26.91               0.00                       138.40                                     71.44      59.88      84.32             47.26             57.42                    65.63
+    Scalabrino     java       hard       81              22.87        12.35        33.95                                         35.02                  29.81                  42.26                 2.01               35.55               0.00                        50.58                                     35.16      19.13      52.15             20.39             25.99                    40.64
+    Scalabrino     java     pooled      430              61.97        55.22        67.91                                         77.82                  72.22                  82.85                 0.49               20.19               0.00                       341.08                                     77.83      70.40      85.01             56.15             67.56                    72.07
+
+Scalabrino by 9-rater mean gap:
+gap_bin  n_pairs  share_both_tied  share_one_tied  share_untied_agree  share_untied_disagree  existing_rule_score  untied_both_agreement_pooled
+      0        0              NaN             NaN                 NaN                    NaN                  NaN                           NaN
+1/9-2/9       81             0.02            0.36                0.22                   0.41                 0.23                          0.35
+3/9-4/9      129             0.00            0.30                0.45                   0.24                 0.45                          0.65
+  5/9-1      135             0.00            0.14                0.78                   0.08                 0.78                          0.90
+   >1-2       81             0.00            0.01                0.99                   0.00                 0.99                          1.00
+     >2        4             0.00            0.00                1.00                   0.00                 1.00                          1.00
+
+missing ratings:
+                                            0       1      2           3       4
+language                               python    cuda   java        java    java
+benchmark_pool                           Dorn    Dorn   Buse  Scalabrino    Dorn
+matrix_rows                              4965    4961    121           9    4959
+snippets                                  119     120    100         200     121
+rows_left_out_per_split                     1       1      1           1       1
+rows_per_half                            2482    2480     60           4    2479
+missing_cells                          565681  569665      0           0  574107
+missing_cell_share_pct                  95.74   95.69   0.00        0.00   95.68
+ratings_per_snippet_min                   161     164    121           9     162
+ratings_per_snippet_median             220.00  200.00 121.00        9.00  217.00
+ratings_per_snippet_max                   266     267    121           9     265
+ratings_per_row_median                   5.00    5.00 100.00      200.00    5.00
+distinct_rating_values                      5       5      5           5       5
+splits                                   1000    1000   1000        1000    1000
+splits_with_an_uncomputable_half_mean       0       0      0           0       0
+max_uncomputable_snippets_in_a_half         0       0      0           0       0
+pair_split_cells_missing_direct             0       0      0           0       0
+pair_split_cells_missing_after_z            0       0      0           0       0
+cross-study Java pairs: 1843 (no estimate)

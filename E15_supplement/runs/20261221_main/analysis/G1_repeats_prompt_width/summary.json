@@ -1,0 +1,48 @@
+{
+ "draws": 10000,
+ "seed": 20261221,
+ "languages": [
+  "cuda",
+  "java",
+  "python"
+ ],
+ "pairs_per_language": [
+  300,
+  283,
+  300
+ ],
+ "parser_recheck": {
+  "strict_agree_with_stored": 49448,
+  "last_agree_with_stored": 49448
+ },
+ "runs_complete": [
+  "gemma/earlier_P0w60",
+  "gemma/earlier_P0w80",
+  "gemma/rep20261222_P0w80",
+  "gemma/rep20261223_P0w80",
+  "gemma4/earlier_P0w60",
+  "gemma4/earlier_P0w80",
+  "gemma4/main_P0w60",
+  "gemma4/main_P0w80",
+  "gemma4/main_P1w60",
+  "gemma4/main_P1w80",
+  "gemma4/rep20261222_P0w80",
+  "gemma4/rep20261224_P1w80",
+  "internvl3_5/earlier_P0w60",
+  "internvl3_5/earlier_P0w80",
+  "internvl3_5/rep20261222_P0w80",
+  "internvl3_5/rep20261223_P0w80",
+  "qwen/earlier_P0w60",
+  "qwen/earlier_P0w80",
+  "qwen/main_P0w60",
+  "qwen/main_P0w80",
+  "qwen/main_P1w60",
+  "qwen/main_P1w80",
+  "qwen/rep20261222_P0w80",
+  "qwen/rep20261224_P1w80",
+  "qwen3/earlier_P0w60",
+  "qwen3/earlier_P0w80",
+  "qwen3/rep20261222_P0w80",
+  "qwen3/rep20261223_P0w80"
+ ]
+}

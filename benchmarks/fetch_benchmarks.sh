@@ -1,11 +1,13 @@
 #!/usr/bin/env bash
-# Download the three benchmark archives from their publishers' site, check their SHA-256, rebuild the 552 snippets
+# Download the three benchmark archives from their publishers' site, check their SHA-256, rebuild the snippets
 # (benchmarks/snippets_raw_code.csv) and restore the benchmark-derived text in the package
-# (benchmark_text/RESTORE_MANIFEST.csv). The package itself contains no benchmark code.
+# (benchmark_text/RESTORE_MANIFEST.csv). The package itself contains no benchmark code. The large files, which are
+# shipped compressed (LARGE_FILES.csv), are unpacked first.
 #   bash benchmarks/fetch_benchmarks.sh            # from anywhere; needs curl and python3
 set -euo pipefail
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 PY=${PYTHON:-python3}
+"$PY" "$ROOT/unpack_large_files.py"
 DL="$ROOT/benchmarks/downloads"
 mkdir -p "$DL"
 BASE=https://dibt.unimol.it/report/readability/files

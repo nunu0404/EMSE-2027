@@ -1,0 +1,8 @@
+# hashed 2026-12-21T07:44:31Z before the jobs of C1 and C2
+482d3c2d4a368972ab08a3b6789ceb73e835c06cee6b5d38acbf3f194d53aedc  code/c1_recount.py
+7af6224bcf6601b34966bbf2ab802c76443a96470299b23b0a74ca6a69065cb0  code/c2_bias.py
+b0d4b58e37c6a39b38282b5807319ddee33d4f899eb1e2d879a4ed553ee162fd  code/c1c2_recount_plain.py
+2a80571dd5bf782f4f8a6ded20c8f5fff4e11feecf0a77bbcc648a99efe03213  code/c1_job.sh
+15ed5dbe567651d31764cacdc4f887535cd55a05c3d6daebb37048157b2f4a93  code/c2_job.sh
+62750da5a1212ecd8e65e689052d345b173c45ad2f11a71ff72e7736140a03df  inputs/check.py
+0b6a7588e6e218fca082e391b72d7e4c04d5ce046e60265799e2f42ee30af320  ../../../E1_text_vs_image/results_dornfix/paired.csv

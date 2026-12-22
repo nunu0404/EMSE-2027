@@ -1,0 +1,17 @@
+max |c after subtraction - c before| over all judges, arms, pairs: 8.882e-16 (invariant up to rounding)
+qwen text: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+qwen image_rerun: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+qwen image_archive: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+qwen3 text: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+qwen3 image_rerun: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+qwen3 image_archive: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+gemma text: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+gemma image_rerun: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+gemma image_archive: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+gemma4 text: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+gemma4 image_rerun: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+gemma4 image_archive: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+internvl3_5 text: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+internvl3_5 image_rerun: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+internvl3_5 image_archive: pairs with a stored parse failure but both margins finite: 0; pairs without stored parse failure but a missing margin: 0
+bootstrap: 10000 snippet-cluster draws per language, seed 20261221; b-hat recomputed inside every draw (15 fold-pair values per language); folds fixed across draws

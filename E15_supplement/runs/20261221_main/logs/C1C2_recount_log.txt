@@ -1,0 +1,271 @@
+OK   C1 agreement gemma java: n=2809 both=1549 text-only=331 image-only=767 neither=162 expected discordance=1095.91 kappa=-0.0019
+OK   C1 agreement gemma python: n=3000 both=1172 text-only=340 image-only=980 neither=508 expected discordance=1494.78 kappa=0.1169
+OK   C1 agreement gemma cuda: n=3000 both=1619 text-only=270 image-only=842 neither=269 expected discordance=1250.78 kappa=0.1110
+OK   C1 agreement gemma pooled: n=8809 both=4340 text-only=941 image-only=2589 neither=939 expected discordance=3902.12 kappa=0.0954
+OK   C1 score-average accuracy at 100% gemma text: 60.9720%
+OK   C1 score-average accuracy at 100% gemma image_rerun: 63.1825%
+OK   C1 agreement gemma4 java: n=2809 both=2066 text-only=293 image-only=386 neither=64 expected discordance=692.62 kappa=0.0197
+OK   C1 agreement gemma4 python: n=3000 both=2082 text-only=380 image-only=429 neither=109 expected discordance=851.61 kappa=0.0500
+OK   C1 agreement gemma4 cuda: n=3000 both=2136 text-only=370 image-only=369 neither=125 expected discordance=825.98 kappa=0.1053
+OK   C1 agreement gemma4 pooled: n=8809 both=6284 text-only=1043 image-only=1184 neither=298 expected discordance=2371.79 kappa=0.0610
+OK   C1 score-average accuracy at 100% gemma4 text: 64.1464%
+OK   C1 score-average accuracy at 100% gemma4 image_rerun: 67.2150%
+OK   C1 agreement internvl3_5 java: n=2809 both=1447 text-only=633 image-only=482 neither=247 expected discordance=1152.24 kappa=0.0323
+OK   C1 agreement internvl3_5 python: n=3000 both=1248 text-only=694 image-only=660 neither=398 expected discordance=1379.78 kappa=0.0187
+OK   C1 agreement internvl3_5 cuda: n=3000 both=1649 text-only=664 image-only=441 neither=246 expected discordance=1180.22 kappa=0.0637
+OK   C1 agreement internvl3_5 pooled: n=8809 both=4344 text-only=1991 image-only=1583 neither=891 expected discordance=3737.19 kappa=0.0437
+OK   C1 score-average accuracy at 100% internvl3_5 text: 59.4411%
+OK   C1 score-average accuracy at 100% internvl3_5 image_rerun: 64.9585%
+OK   C1 agreement qwen java: n=2809 both=1129 text-only=1044 image-only=324 neither=312 expected discordance=1377.96 kappa=0.0072
+OK   C1 agreement qwen python: n=3000 both=1072 text-only=1074 image-only=368 neither=486 expected discordance=1525.84 kappa=0.0549
+OK   C1 agreement qwen cuda: n=3000 both=1501 text-only=854 image-only=341 neither=304 expected discordance=1305.06 kappa=0.0843
+OK   C1 agreement qwen pooled: n=8809 both=3702 text-only=2972 image-only=1033 neither=1102 expected discordance=4234.20 kappa=0.0541
+OK   C1 score-average accuracy at 100% qwen text: 57.1905%
+OK   C1 score-average accuracy at 100% qwen image_rerun: 65.9867%
+OK   C1 agreement qwen3 java: n=2809 both=1599 text-only=567 image-only=441 neither=202 expected discordance=1059.94 kappa=0.0490
+OK   C1 agreement qwen3 python: n=3000 both=1712 text-only=402 image-only=594 neither=292 expected discordance=1170.08 kappa=0.1488
+OK   C1 agreement qwen3 cuda: n=3000 both=1602 text-only=707 image-only=383 neither=308 expected discordance=1238.42 kappa=0.1198
+OK   C1 agreement qwen3 pooled: n=8809 both=4913 text-only=1676 image-only=1418 neither=802 expected discordance=3449.01 kappa=0.1029
+OK   C1 score-average accuracy at 100% qwen3 text: 58.8841%
+OK   C1 score-average accuracy at 100% qwen3 image_rerun: 60.8691%
+OK   C2 gemma text java rule a: accepted 1880, correct 1291 of 2809
+OK   C2 gemma text java rule b: accepted 1877, correct 1289 of 2809
+OK   C2 gemma text java rule c: accepted 1959, correct 1341 of 2809
+OK   C2 gemma text java rule d: accepted 2794, correct 1816 of 2809
+OK   C2 gemma text python rule a: accepted 1512, correct 964 of 3000
+OK   C2 gemma text python rule b: accepted 1512, correct 964 of 3000
+OK   C2 gemma text python rule c: accepted 1827, correct 1141 of 3000
+OK   C2 gemma text python rule d: accepted 2975, correct 1771 of 3000
+OK   C2 gemma text cuda rule a: accepted 1889, correct 1179 of 3000
+OK   C2 gemma text cuda rule b: accepted 1887, correct 1178 of 3000
+OK   C2 gemma text cuda rule c: accepted 2002, correct 1250 of 3000
+OK   C2 gemma text cuda rule d: accepted 2977, correct 1777 of 3000
+OK   C2 gemma text language mean rule a: coverage 60.10%, conditional accuracy 64.95%, overall correct 39.13%
+OK   C2 gemma text language mean rule b: coverage 60.04%, conditional accuracy 64.95%, overall correct 39.10%
+OK   C2 gemma text language mean rule c: coverage 65.79%, conditional accuracy 64.45%, overall correct 42.48%
+OK   C2 gemma text language mean rule d: coverage 99.29%, conditional accuracy 61.41%, overall correct 60.97%
+OK   C2 gemma image_rerun java rule a: accepted 2316, correct 1616 of 2809
+OK   C2 gemma image_rerun java rule b: accepted 2304, correct 1609 of 2809
+OK   C2 gemma image_rerun java rule c: accepted 2323, correct 1621 of 2809
+OK   C2 gemma image_rerun java rule d: accepted 2795, correct 1874 of 2809
+OK   C2 gemma image_rerun python rule a: accepted 2152, correct 1366 of 3000
+OK   C2 gemma image_rerun python rule b: accepted 2140, correct 1361 of 3000
+OK   C2 gemma image_rerun python rule c: accepted 2252, correct 1422 of 3000
+OK   C2 gemma image_rerun python rule d: accepted 2982, correct 1825 of 3000
+OK   C2 gemma image_rerun cuda rule a: accepted 2461, correct 1578 of 3000
+OK   C2 gemma image_rerun cuda rule b: accepted 2444, correct 1566 of 3000
+OK   C2 gemma image_rerun cuda rule c: accepted 2465, correct 1579 of 3000
+OK   C2 gemma image_rerun cuda rule d: accepted 2988, correct 1860 of 3000
+OK   C2 gemma image_rerun language mean rule a: coverage 78.74%, conditional accuracy 65.79%, overall correct 51.89%
+OK   C2 gemma image_rerun language mean rule b: coverage 78.27%, conditional accuracy 65.84%, overall correct 51.62%
+OK   C2 gemma image_rerun language mean rule c: coverage 79.98%, conditional accuracy 65.66%, overall correct 52.58%
+OK   C2 gemma image_rerun language mean rule d: coverage 99.50%, conditional accuracy 63.50%, overall correct 63.18%
+OK   C2 gemma image_archive java rule a: accepted 2302, correct 1607 of 2809
+OK   C2 gemma image_archive java rule b: accepted 2290, correct 1599 of 2809
+OK   C2 gemma image_archive java rule c: accepted 2313, correct 1613 of 2809
+OK   C2 gemma image_archive java rule d: accepted 2792, correct 1881 of 2809
+OK   C2 gemma image_archive python rule a: accepted 2135, correct 1398 of 3000
+OK   C2 gemma image_archive python rule b: accepted 2127, correct 1395 of 3000
+OK   C2 gemma image_archive python rule c: accepted 2232, correct 1459 of 3000
+OK   C2 gemma image_archive python rule d: accepted 2976, correct 1870 of 3000
+OK   C2 gemma image_archive cuda rule a: accepted 2467, correct 1610 of 3000
+OK   C2 gemma image_archive cuda rule b: accepted 2451, correct 1604 of 3000
+OK   C2 gemma image_archive cuda rule c: accepted 2466, correct 1612 of 3000
+OK   C2 gemma image_archive cuda rule d: accepted 2991, correct 1888 of 3000
+OK   C2 gemma image_archive language mean rule a: coverage 78.45%, conditional accuracy 66.85%, overall correct 52.49%
+OK   C2 gemma image_archive language mean rule b: coverage 78.04%, conditional accuracy 66.95%, overall correct 52.30%
+OK   C2 gemma image_archive language mean rule c: coverage 79.65%, conditional accuracy 66.82%, overall correct 53.26%
+OK   C2 gemma image_archive language mean rule d: coverage 99.43%, conditional accuracy 64.44%, overall correct 64.08%
+OK   C2 gemma4 text java rule a: accepted 2359, correct 1626 of 2809
+OK   C2 gemma4 text java rule b: accepted 2356, correct 1623 of 2809
+OK   C2 gemma4 text java rule c: accepted 2372, correct 1629 of 2809
+OK   C2 gemma4 text java rule d: accepted 2803, correct 1841 of 2809
+OK   C2 gemma4 text python rule a: accepted 2462, correct 1697 of 3000
+OK   C2 gemma4 text python rule b: accepted 2451, correct 1690 of 3000
+OK   C2 gemma4 text python rule c: accepted 2460, correct 1696 of 3000
+OK   C2 gemma4 text python rule d: accepted 2953, correct 1973 of 3000
+OK   C2 gemma4 text cuda rule a: accepted 2506, correct 1634 of 3000
+OK   C2 gemma4 text cuda rule b: accepted 2505, correct 1634 of 3000
+OK   C2 gemma4 text cuda rule c: accepted 2529, correct 1644 of 3000
+OK   C2 gemma4 text cuda rule d: accepted 2928, correct 1834 of 3000
+OK   C2 gemma4 text language mean rule a: coverage 83.19%, conditional accuracy 67.69%, overall correct 56.31%
+OK   C2 gemma4 text language mean rule b: coverage 83.02%, conditional accuracy 67.69%, overall correct 56.19%
+OK   C2 gemma4 text language mean rule c: coverage 83.58%, conditional accuracy 67.54%, overall correct 56.44%
+OK   C2 gemma4 text language mean rule d: coverage 98.61%, conditional accuracy 65.04%, overall correct 64.15%
+OK   C2 gemma4 image_rerun java rule a: accepted 2452, correct 1724 of 2809
+OK   C2 gemma4 image_rerun java rule b: accepted 2443, correct 1718 of 2809
+OK   C2 gemma4 image_rerun java rule c: accepted 2444, correct 1720 of 2809
+OK   C2 gemma4 image_rerun java rule d: accepted 2797, correct 1917 of 2809
+OK   C2 gemma4 image_rerun python rule a: accepted 2511, correct 1723 of 3000
+OK   C2 gemma4 image_rerun python rule b: accepted 2502, correct 1718 of 3000
+OK   C2 gemma4 image_rerun python rule c: accepted 2509, correct 1722 of 3000
+OK   C2 gemma4 image_rerun python rule d: accepted 2993, correct 1987 of 3000
+OK   C2 gemma4 image_rerun cuda rule a: accepted 2505, correct 1758 of 3000
+OK   C2 gemma4 image_rerun cuda rule b: accepted 2491, correct 1754 of 3000
+OK   C2 gemma4 image_rerun cuda rule c: accepted 2526, correct 1768 of 3000
+OK   C2 gemma4 image_rerun cuda rule d: accepted 2991, correct 2015 of 3000
+OK   C2 gemma4 image_rerun language mean rule a: coverage 84.83%, conditional accuracy 69.70%, overall correct 59.14%
+OK   C2 gemma4 image_rerun language mean rule b: coverage 84.47%, conditional accuracy 69.80%, overall correct 58.96%
+OK   C2 gemma4 image_rerun language mean rule c: coverage 84.95%, conditional accuracy 69.67%, overall correct 59.19%
+OK   C2 gemma4 image_rerun language mean rule d: coverage 99.68%, conditional accuracy 67.43%, overall correct 67.21%
+OK   C2 gemma4 image_archive java rule a: accepted 2469, correct 1732 of 2809
+OK   C2 gemma4 image_archive java rule b: accepted 2465, correct 1731 of 2809
+OK   C2 gemma4 image_archive java rule c: accepted 2462, correct 1732 of 2809
+OK   C2 gemma4 image_archive java rule d: accepted 2804, correct 1922 of 2809
+OK   C2 gemma4 image_archive python rule a: accepted 2542, correct 1748 of 3000
+OK   C2 gemma4 image_archive python rule b: accepted 2529, correct 1743 of 3000
+OK   C2 gemma4 image_archive python rule c: accepted 2532, correct 1742 of 3000
+OK   C2 gemma4 image_archive python rule d: accepted 2989, correct 1974 of 3000
+OK   C2 gemma4 image_archive cuda rule a: accepted 2484, correct 1742 of 3000
+OK   C2 gemma4 image_archive cuda rule b: accepted 2474, correct 1737 of 3000
+OK   C2 gemma4 image_archive cuda rule c: accepted 2527, correct 1770 of 3000
+OK   C2 gemma4 image_archive cuda rule d: accepted 2980, correct 2018 of 3000
+OK   C2 gemma4 image_archive language mean rule a: coverage 85.14%, conditional accuracy 69.68%, overall correct 59.33%
+OK   C2 gemma4 image_archive language mean rule b: coverage 84.84%, conditional accuracy 69.78%, overall correct 59.21%
+OK   C2 gemma4 image_archive language mean rule c: coverage 85.43%, conditional accuracy 69.73%, overall correct 59.58%
+OK   C2 gemma4 image_archive language mean rule d: coverage 99.60%, conditional accuracy 67.44%, overall correct 67.16%
+OK   C2 internvl3_5 text java rule a: accepted 2080, correct 1359 of 2809
+OK   C2 internvl3_5 text java rule b: accepted 2061, correct 1348 of 2809
+OK   C2 internvl3_5 text java rule c: accepted 2137, correct 1388 of 2809
+OK   C2 internvl3_5 text java rule d: accepted 2783, correct 1731 of 2809
+OK   C2 internvl3_5 text python rule a: accepted 1942, correct 1186 of 3000
+OK   C2 internvl3_5 text python rule b: accepted 1924, correct 1174 of 3000
+OK   C2 internvl3_5 text python rule c: accepted 2144, correct 1296 of 3000
+OK   C2 internvl3_5 text python rule d: accepted 2963, correct 1739 of 3000
+OK   C2 internvl3_5 text cuda rule a: accepted 2313, correct 1415 of 3000
+OK   C2 internvl3_5 text cuda rule b: accepted 2297, correct 1407 of 3000
+OK   C2 internvl3_5 text cuda rule c: accepted 2429, correct 1470 of 3000
+OK   C2 internvl3_5 text cuda rule d: accepted 2976, correct 1762 of 3000
+OK   C2 internvl3_5 text language mean rule a: coverage 71.96%, conditional accuracy 62.53%, overall correct 45.03%
+OK   C2 internvl3_5 text language mean rule b: coverage 71.36%, conditional accuracy 62.56%, overall correct 44.67%
+OK   C2 internvl3_5 text language mean rule c: coverage 76.17%, conditional accuracy 61.97%, overall correct 47.20%
+OK   C2 internvl3_5 text language mean rule d: coverage 99.01%, conditional accuracy 60.03%, overall correct 59.44%
+OK   C2 internvl3_5 image_rerun java rule a: accepted 1929, correct 1354 of 2809
+OK   C2 internvl3_5 image_rerun java rule b: accepted 1895, correct 1331 of 2809
+OK   C2 internvl3_5 image_rerun java rule c: accepted 2033, correct 1431 of 2809
+OK   C2 internvl3_5 image_rerun java rule d: accepted 2798, correct 1857 of 2809
+OK   C2 internvl3_5 image_rerun python rule a: accepted 1908, correct 1359 of 3000
+OK   C2 internvl3_5 image_rerun python rule b: accepted 1839, correct 1321 of 3000
+OK   C2 internvl3_5 image_rerun python rule c: accepted 2274, correct 1587 of 3000
+OK   C2 internvl3_5 image_rerun python rule d: accepted 2976, correct 1977 of 3000
+OK   C2 internvl3_5 image_rerun cuda rule a: accepted 2090, correct 1375 of 3000
+OK   C2 internvl3_5 image_rerun cuda rule b: accepted 2025, correct 1337 of 3000
+OK   C2 internvl3_5 image_rerun cuda rule c: accepted 2279, correct 1494 of 3000
+OK   C2 internvl3_5 image_rerun cuda rule d: accepted 2982, correct 1886 of 3000
+OK   C2 internvl3_5 image_rerun language mean rule a: coverage 67.31%, conditional accuracy 69.07%, overall correct 46.45%
+OK   C2 internvl3_5 image_rerun language mean rule b: coverage 65.42%, conditional accuracy 69.36%, overall correct 45.33%
+OK   C2 internvl3_5 image_rerun language mean rule c: coverage 74.71%, conditional accuracy 68.58%, overall correct 51.21%
+OK   C2 internvl3_5 image_rerun language mean rule d: coverage 99.40%, conditional accuracy 65.35%, overall correct 64.96%
+OK   C2 internvl3_5 image_archive java rule a: accepted 1931, correct 1362 of 2809
+OK   C2 internvl3_5 image_archive java rule b: accepted 1892, correct 1338 of 2809
+OK   C2 internvl3_5 image_archive java rule c: accepted 2028, correct 1437 of 2809
+OK   C2 internvl3_5 image_archive java rule d: accepted 2786, correct 1855 of 2809
+OK   C2 internvl3_5 image_archive python rule a: accepted 1881, correct 1342 of 3000
+OK   C2 internvl3_5 image_archive python rule b: accepted 1816, correct 1301 of 3000
+OK   C2 internvl3_5 image_archive python rule c: accepted 2274, correct 1581 of 3000
+OK   C2 internvl3_5 image_archive python rule d: accepted 2976, correct 1976 of 3000
+OK   C2 internvl3_5 image_archive cuda rule a: accepted 2081, correct 1372 of 3000
+OK   C2 internvl3_5 image_archive cuda rule b: accepted 2027, correct 1339 of 3000
+OK   C2 internvl3_5 image_archive cuda rule c: accepted 2285, correct 1491 of 3000
+OK   C2 internvl3_5 image_archive cuda rule d: accepted 2966, correct 1884 of 3000
+OK   C2 internvl3_5 image_archive language mean rule a: coverage 66.94%, conditional accuracy 69.27%, overall correct 46.32%
+OK   C2 internvl3_5 image_archive language mean rule b: coverage 65.15%, conditional accuracy 69.47%, overall correct 45.21%
+OK   C2 internvl3_5 image_archive language mean rule c: coverage 74.72%, conditional accuracy 68.54%, overall correct 51.19%
+OK   C2 internvl3_5 image_archive language mean rule d: coverage 99.08%, conditional accuracy 65.50%, overall correct 64.90%
+OK   C2 qwen text java rule a: accepted 2173, correct 1346 of 2809
+OK   C2 qwen text java rule b: accepted 2084, correct 1299 of 2809
+OK   C2 qwen text java rule c: accepted 2255, correct 1402 of 2809
+OK   C2 qwen text java rule d: accepted 2752, correct 1664 of 2809
+OK   C2 qwen text python rule a: accepted 2146, correct 1247 of 3000
+OK   C2 qwen text python rule b: accepted 1966, correct 1150 of 3000
+OK   C2 qwen text python rule c: accepted 2136, correct 1241 of 3000
+OK   C2 qwen text python rule d: accepted 2904, correct 1650 of 3000
+OK   C2 qwen text cuda rule a: accepted 2355, correct 1405 of 3000
+OK   C2 qwen text cuda rule b: accepted 2217, correct 1325 of 3000
+OK   C2 qwen text cuda rule c: accepted 2355, correct 1405 of 3000
+OK   C2 qwen text cuda rule d: accepted 2916, correct 1720 of 3000
+OK   C2 qwen text language mean rule a: coverage 75.80%, conditional accuracy 59.90%, overall correct 45.44%
+OK   C2 qwen text language mean rule b: coverage 71.21%, conditional accuracy 60.20%, overall correct 42.91%
+OK   C2 qwen text language mean rule c: coverage 76.66%, conditional accuracy 59.98%, overall correct 46.04%
+OK   C2 qwen text language mean rule d: coverage 97.32%, conditional accuracy 58.76%, overall correct 57.19%
+OK   C2 qwen image_rerun java rule a: accepted 1453, correct 1084 of 2809
+OK   C2 qwen image_rerun java rule b: accepted 1260, correct 962 of 2809
+OK   C2 qwen image_rerun java rule c: accepted 2027, correct 1428 of 2809
+OK   C2 qwen image_rerun java rule d: accepted 2724, correct 1806 of 2809
+OK   C2 qwen image_rerun python rule a: accepted 1440, correct 1088 of 3000
+OK   C2 qwen image_rerun python rule b: accepted 1254, correct 960 of 3000
+OK   C2 qwen image_rerun python rule c: accepted 2271, correct 1654 of 3000
+OK   C2 qwen image_rerun python rule d: accepted 2923, correct 1995 of 3000
+OK   C2 qwen image_rerun cuda rule a: accepted 1842, correct 1380 of 3000
+OK   C2 qwen image_rerun cuda rule b: accepted 1638, correct 1256 of 3000
+OK   C2 qwen image_rerun cuda rule c: accepted 2295, correct 1672 of 3000
+OK   C2 qwen image_rerun cuda rule d: accepted 2927, correct 2015 of 3000
+OK   C2 qwen image_rerun language mean rule a: coverage 53.71%, conditional accuracy 75.03%, overall correct 40.29%
+OK   C2 qwen image_rerun language mean rule b: coverage 47.09%, conditional accuracy 76.53%, overall correct 36.04%
+OK   C2 qwen image_rerun language mean rule c: coverage 74.79%, conditional accuracy 72.04%, overall correct 53.90%
+OK   C2 qwen image_rerun language mean rule d: coverage 97.32%, conditional accuracy 67.80%, overall correct 65.99%
+OK   C2 qwen image_archive java rule a: accepted 1466, correct 1076 of 2809
+OK   C2 qwen image_archive java rule b: accepted 1259, correct 957 of 2809
+OK   C2 qwen image_archive java rule c: accepted 2025, correct 1416 of 2809
+OK   C2 qwen image_archive java rule d: accepted 2726, correct 1818 of 2809
+OK   C2 qwen image_archive python rule a: accepted 1445, correct 1097 of 3000
+OK   C2 qwen image_archive python rule b: accepted 1256, correct 964 of 3000
+OK   C2 qwen image_archive python rule c: accepted 2260, correct 1654 of 3000
+OK   C2 qwen image_archive python rule d: accepted 2923, correct 2003 of 3000
+OK   C2 qwen image_archive cuda rule a: accepted 1860, correct 1394 of 3000
+OK   C2 qwen image_archive cuda rule b: accepted 1654, correct 1272 of 3000
+OK   C2 qwen image_archive cuda rule c: accepted 2314, correct 1694 of 3000
+OK   C2 qwen image_archive cuda rule d: accepted 2924, correct 2015 of 3000
+OK   C2 qwen image_archive language mean rule a: coverage 54.12%, conditional accuracy 74.75%, overall correct 40.45%
+OK   C2 qwen image_archive language mean rule b: coverage 47.27%, conditional accuracy 76.56%, overall correct 36.20%
+OK   C2 qwen image_archive language mean rule c: coverage 74.85%, conditional accuracy 72.11%, overall correct 54.00%
+OK   C2 qwen image_archive language mean rule d: coverage 97.32%, conditional accuracy 68.04%, overall correct 66.22%
+OK   C2 qwen3 text java rule a: accepted 2166, correct 1345 of 2809
+OK   C2 qwen3 text java rule b: accepted 2148, correct 1335 of 2809
+OK   C2 qwen3 text java rule c: accepted 2165, correct 1352 of 2809
+OK   C2 qwen3 text java rule d: accepted 2797, correct 1685 of 2809
+OK   C2 qwen3 text python rule a: accepted 2114, correct 1221 of 3000
+OK   C2 qwen3 text python rule b: accepted 2096, correct 1214 of 3000
+OK   C2 qwen3 text python rule c: accepted 2248, correct 1304 of 3000
+OK   C2 qwen3 text python rule d: accepted 2986, correct 1711 of 3000
+OK   C2 qwen3 text cuda rule a: accepted 2309, correct 1409 of 3000
+OK   C2 qwen3 text cuda rule b: accepted 2297, correct 1402 of 3000
+OK   C2 qwen3 text cuda rule c: accepted 2356, correct 1443 of 3000
+OK   C2 qwen3 text cuda rule d: accepted 2987, correct 1789 of 3000
+OK   C2 qwen3 text language mean rule a: coverage 74.85%, conditional accuracy 60.29%, overall correct 45.18%
+OK   C2 qwen3 text language mean rule b: coverage 74.30%, conditional accuracy 60.37%, overall correct 44.91%
+OK   C2 qwen3 text language mean rule c: coverage 76.85%, conditional accuracy 60.57%, overall correct 46.57%
+OK   C2 qwen3 text language mean rule d: coverage 99.56%, conditional accuracy 59.15%, overall correct 58.88%
+OK   C2 qwen3 image_rerun java rule a: accepted 2040, correct 1363 of 2809
+OK   C2 qwen3 image_rerun java rule b: accepted 1996, correct 1343 of 2809
+OK   C2 qwen3 image_rerun java rule c: accepted 2104, correct 1403 of 2809
+OK   C2 qwen3 image_rerun java rule d: accepted 2794, correct 1768 of 2809
+OK   C2 qwen3 image_rerun python rule a: accepted 2306, correct 1427 of 3000
+OK   C2 qwen3 image_rerun python rule b: accepted 2257, correct 1400 of 3000
+OK   C2 qwen3 image_rerun python rule c: accepted 2370, correct 1480 of 3000
+OK   C2 qwen3 image_rerun python rule d: accepted 2989, correct 1793 of 3000
+OK   C2 qwen3 image_rerun cuda rule a: accepted 1985, correct 1261 of 3000
+OK   C2 qwen3 image_rerun cuda rule b: accepted 1957, correct 1248 of 3000
+OK   C2 qwen3 image_rerun cuda rule c: accepted 2301, correct 1447 of 3000
+OK   C2 qwen3 image_rerun cuda rule d: accepted 2985, correct 1797 of 3000
+OK   C2 qwen3 image_rerun language mean rule a: coverage 71.89%, conditional accuracy 64.07%, overall correct 46.04%
+OK   C2 qwen3 image_rerun language mean rule b: coverage 70.51%, conditional accuracy 64.36%, overall correct 45.36%
+OK   C2 qwen3 image_rerun language mean rule c: coverage 76.87%, conditional accuracy 64.01%, overall correct 49.17%
+OK   C2 qwen3 image_rerun language mean rule d: coverage 99.53%, conditional accuracy 61.16%, overall correct 60.87%
+OK   C2 qwen3 image_archive java rule a: accepted 2000, correct 1343 of 2809
+OK   C2 qwen3 image_archive java rule b: accepted 1976, correct 1326 of 2809
+OK   C2 qwen3 image_archive java rule c: accepted 2078, correct 1390 of 2809
+OK   C2 qwen3 image_archive java rule d: accepted 2790, correct 1779 of 2809
+OK   C2 qwen3 image_archive python rule a: accepted 2306, correct 1420 of 3000
+OK   C2 qwen3 image_archive python rule b: accepted 2275, correct 1399 of 3000
+OK   C2 qwen3 image_archive python rule c: accepted 2373, correct 1473 of 3000
+OK   C2 qwen3 image_archive python rule d: accepted 2992, correct 1792 of 3000
+OK   C2 qwen3 image_archive cuda rule a: accepted 2000, correct 1255 of 3000
+OK   C2 qwen3 image_archive cuda rule b: accepted 1967, correct 1238 of 3000
+OK   C2 qwen3 image_archive cuda rule c: accepted 2309, correct 1445 of 3000
+OK   C2 qwen3 image_archive cuda rule d: accepted 2987, correct 1816 of 3000
+OK   C2 qwen3 image_archive language mean rule a: coverage 71.58%, conditional accuracy 63.83%, overall correct 45.66%
+OK   C2 qwen3 image_archive language mean rule b: coverage 70.58%, conditional accuracy 63.85%, overall correct 45.04%
+OK   C2 qwen3 image_archive language mean rule c: coverage 76.68%, conditional accuracy 63.85%, overall correct 48.92%
+OK   C2 qwen3 image_archive language mean rule d: coverage 99.54%, conditional accuracy 61.48%, overall correct 61.20%
+lines checked: 270; mismatches: 0

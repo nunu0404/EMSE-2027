@@ -3,16 +3,23 @@
 Code, model outputs and analysis outputs of the experiments on vision-language models (VLMs) that judge the
 readability of code shown as an image. Every analysis runs on a CPU from the files in this package.
 
-## 1. Restore the benchmark code (required first, about 1 minute)
+## 1. Unpack the large files and restore the benchmark code (required first, about 2 minutes)
 
 The benchmark snippets (Buse and Weimer; Dorn; Scalabrino et al.) are not redistributed. Files that contain benchmark
 code (prompts of the source-code conditions, transcriptions of code images, the `raw_code` column of the snippet
 tables) store it as references into the snippets. One command downloads the three archives from the publishers'
-site, checks their SHA-256, rebuilds the 552 snippets and writes every such file back, byte for byte:
+site, checks their SHA-256, rebuilds 660 snippets (552 of the main experiments and 108 further Java snippets of E15) and
+writes every such file back, byte for byte:
 
 ```bash
 bash benchmarks/fetch_benchmarks.sh        # needs curl and Python 3; ends with RESTORE_OK
 ```
+
+The command first unpacks the 228 files above 8 MB (mostly raw model outputs), which are shipped gzip-compressed as
+`large_files/<path>.gz`, and writes each one to `<path>`. `LARGE_FILES.csv` gives the size and SHA-256 of each file before
+and after compression; the unpacked package takes about 5 GB. To unpack without a download, run
+`python3 unpack_large_files.py`; with `check` it reports the state of these files. Everywhere else in the package, paths
+name the unpacked files, so a raw file that is missing from its folder is in `large_files/`.
 
 `benchmark_text/RESTORE_MANIFEST.csv` lists the restored files with the SHA-256 of the shipped and of the restored
 version; `python3 benchmark_text/bench_text.py check .` reports their state.
@@ -28,15 +35,19 @@ version; `python3 benchmark_text/bench_text.py check .` reports their state.
 | `E7_rq2_fullgrid_gemma4/` | E7: the full rendering grid (17 display conditions) for five judges, and decision flips by kind of display change |
 | `E8_reanalysis_existing_data/` | E8: judges vs. source-feature baselines at equal coverage; baseline chosen on held-out pairs |
 | `E9_self_legibility/` | E9: whether a judge can transcribe the image it judged |
+| `E10_glyph_vs_layout/` | E10: glyph cues vs. layout cues; the same screens with every character masked or shuffled within its line, two judges |
 | `E12_brown_comparisons/` | E12: agreement with the individual comparative judgements of Brown et al. (`20261218_main`: Qwen2.5-VL-7B, InternVL3.5-8B; `20261219_three_models`: Gemma4-12B, Gemma-3-12B, Qwen3-VL-8B, and the five-judge table) |
 | `E13_frontier_api/` | E13: three API models on 883 pairs under six conditions |
 | `E14_cpu_reanalyses/` | E14: reanalyses of existing outputs (noise floors, margin strata, cue references, tie rule, and others; CPU only) |
+| `E15_supplement/` | E15: repeated identical requests, prompt wording × width, Java results with all supplied snippets, and recounts of agreement, coverage, rater split-half and width reversals |
+| `E16_scoring_rules/` | E16: four rules for tied and missing scores applied to E10, E1 and E3, and a second count of four main results from the raw outputs |
 | `input_pipeline_audit/` | what each model's image processor passes to the model (CPU only, no model call) |
 | `E2_E6/common/` | shared runner (`run_calls.py`) and statistics (`stats.py`: bootstrap over snippet source groups) |
 | `labels_dorn_corrected/` | the human reference labels used by every analysis (see its README) |
-| `original_archive/` | files of the original runs of RQ1–RQ3 that the experiments read (model outputs, pair files, baselines, prompts, scripts) |
+| `original_archive/` | files of the original runs of RQ1–RQ3 that the experiments read (model outputs, pair files, baselines, prompts, scripts, and the renderer of the code images) |
 | `results/dorn_java_realign/tables/` | tables of the Dorn-Java label realignment, read by E3, E8 and E9 |
 | `results/*/code/`, `experiments/rq0_viability/scripts/` | original inference scripts whose prompt and model-loading functions the E1 runner reuses |
+| `large_files/` | the files above 8 MB, compressed (section 1) |
 | `benchmarks/`, `benchmark_text/` | download and restore scripts (section 1) |
 
 A run folder (`runs/<date>_<name>/`) holds `protocol.md`, written and hashed before the model calls (later changes are
@@ -45,9 +56,14 @@ revision, package versions and GPU) and the analysis folders. Folders ending in 
 corrected human labels, which is the one reported in the paper; `_dornfix_original` repeats it with the uncorrected
 labels, and its job checks that every value equals the plain analysis folder.
 
-`MANIFEST.csv` gives the SHA-256 of every file. Absolute paths of the machine the study ran on were replaced by paths
+`MANIFEST.csv` gives the SHA-256 of every file as shipped (compressed files: of the `.gz` file). Absolute paths of the machine the study ran on were replaced by paths
 relative to the package. Where this changed a file that a frozen hash list or a SHA-256 check in the code names, the
 list or check holds the hash of the package copy; `HASH_LIST_CHANGES.csv` gives the original hash and the reason.
+Records of the original runs (for example `*.manifest.json`, `frozen.json`, `FROZEN*.json`, `config_snapshot.json`,
+`E1_text_vs_image/results/manifests/`) keep the SHA-256 of the code and call files as they were run, so some of these
+values differ from the package copies. In E12 two scripts compare such a value with a calls file whose image paths were
+made relative, and stop with an assertion in the package: `e12_freeze.py` and `e12_prepare_bfirst.py`. The files they
+wrote are shipped (`raw/FROZEN*.json`, `calls/`).
 
 ## 3. Recompute the analyses (CPU)
 
@@ -64,6 +80,8 @@ Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the 
 | `bash E2_E6/E2/runs/20261217_p0_unchanged/code/dornfix/analyze_job.sh` | E2, unmodified prompt | 1 min |
 | `bash E2_E6/E3/runs/20261216_main/code/dornfix/dornfix_job.sh` | E3 | < 1 min |
 | `bash E2_E6/E3/runs/20261216_main/code/dornfix/dornfix_rf_job.sh` | E3, forest baseline refit | 90 min |
+| `bash E2_E6/E3/runs/20261219_gemma4/code/post/run_all_job.sh` (refuses to overwrite; see the run's README) | E3, Gemma4-12B, with the forest refit | 1 h or more |
+| `bash E2_E6/E3/runs/20261220_qwen3/code/post/run_all_job.sh` (same) | E3, Qwen3-VL-8B, with the forest refit | 1 h or more |
 | `bash E2_E6/E5/runs/20261216_main/code/analyze_job.sh` | E5 | < 1 min |
 | `bash E2_E6/E5/runs/20261216_main/code/analyze_ext_job.sh` | E5, two further judges | < 1 min |
 | `bash E2_E6/E5/runs/20261217_blur12/code/analyze_job.sh` | E5, blur sigma 1 and 2 | < 1 min |
@@ -75,16 +93,27 @@ Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the 
 | `bash E8_reanalysis_existing_data/runs/20261217_main/code/dornfix/dornfix_job.sh` | E8 | 1 min |
 | `bash E9_self_legibility/runs/20261218_main/code/dornfix/dornfix_job.sh` | E9 | 1 min |
 | `bash E9_self_legibility/runs/20261219_internvl3_5/code/analysis_csvlimit_job.sh` | E9, InternVL3.5-8B | 1 min |
+| `bash E10_glyph_vs_layout/runs/20261219_main/code/dornfix/dornfix_all_job.sh` | E10 `analysis_dornfix/`, `analysis_dornfix_original/` | 1 min |
 | `bash E13_frontier_api/runs/20261219_api3/code/analyze_job.sh all` | E13 | < 1 min |
-| `bash E14_cpu_reanalyses/runs/20261220_main/code/run_all.sh` | E14, all 14 reanalyses and their checks | 15 min |
+| `bash E14_cpu_reanalyses/runs/20261220_main/code/run_all.sh` | E14, all 14 reanalyses and their checks; A12, A13 and their two checks need the E12 data (last rows) | 15 min |
+| `bash E14_cpu_reanalyses/runs/20261221_reduction/code/job.sh`, then `job_extra.sh` in the same folder | E14, five-judge tables | 1 min |
+| `bash E15_supplement/runs/20261221_main/code/run_all.sh` | E15, all supplementary analyses and their recounts | 15 min |
+| `bash E16_scoring_rules/runs/20261222_main/code/run_all.sh` | E16 | 1 min |
 | see `E12_brown_comparisons/runs/20261218_main/README.md` (downloads the OSF data first) | E12 | 1 min |
 | see `E12_brown_comparisons/runs/20261219_three_models/README.md` (after the main run's data step) | E12, three more judges and five-judge table | 1 min |
 
-Each script writes into the shipped folders, so `git status` in a clone, or `MANIFEST.csv`, shows any difference.
-Running every command above in a fresh copy of the package reproduced all shipped files byte for byte, except for
-values that record the run itself: wall-clock columns and the last floating-point digits (at most 2e-15) of the E3
-forest refit, the run timestamp in the E7 `validation.log` files, and the E9 `identity_comparison.*` files, which list
-the files of their output folder. Figures are regenerated by the analysis scripts and are not shipped.
+Each script writes into the shipped folders, so `git status` in a clone, or `MANIFEST.csv`, shows any difference
+(for the unpacked large files: `python3 unpack_large_files.py check`).
+We ran these commands in fresh copies of the package and compared the output with the shipped files. The result tables
+were the same. The differences were limited to
+
+- records of the run itself: time stamps, durations, paths and the file lists in the E9 `identity_comparison.*` files;
+- the last floating-point digits (at most 3e-15) of the E3 forest refit and of the columns computed from it.
+
+Two parts need files that are not shipped. In E14, the steps A12 and A13 and their two checks read
+`analysis/pair_outcomes.csv` of the E12 runs. Without it `run_all.sh` reports these four steps as failed, ends with
+`E14_RUN_ALL_FAIL` and leaves their shipped tables as they are. In the E14 five-judge tables, one file list of four
+rendered images is kept as shipped. Figures are regenerated by the analysis scripts and are not shipped.
 
 E12 needs the data of OSF project cyudn, which carries no licence and is therefore not included; its README gives the
 download command.
@@ -94,7 +123,10 @@ download command.
 Each run folder's `README.md` gives the inference commands and `protocol.md` the frozen settings. Open models ran in
 bf16 with greedy decoding on one slice (48 GB, or 24 GB where the protocol says so) of an NVIDIA RTX PRO 6000
 Blackwell GPU per job; interrupted runs resume where they stopped. The calls read rendered code images, which are not
-included because they show the benchmark code; `original_archive/` holds the pair files and the original scripts, and
+included because they show the benchmark code. The renderer and its font are in `original_archive/code/01_rendering/`;
+`original_archive/data/render_metadata/` lists the settings and the SHA-256 of every image, and the E15 script
+`j_candidates.py` shows how the renderer is called. The prompt P0 and the three other wordings (P1–P3) are in
+`original_archive/config/prompts/`. `original_archive/` also holds the pair files and the original scripts, and
 `E1_text_vs_image/inputs/verify_inputs.py` checks the archive files against the input hash lists. E13 calls the
 Anthropic and OpenAI APIs (`setup/set_keys.sh` stores the keys); its main run cost USD 118.
 
@@ -106,3 +138,6 @@ CC BY 4.0 (`LICENSE-DATA`). Third-party material keeps its original terms:
 - Buse and Weimer; Dorn; Scalabrino et al.: the snippet code is not redistributed (section 1). The human ratings of
   these benchmarks are included, as published, in the label files.
 - Brown et al. (OSF project cyudn): not redistributed (no licence); E12 downloads it.
+- `original_archive/data/features_and_baseline_predictions/python_cuda/`: the rows of one further Java study in
+  `source_features_27.csv` and `oof_predictions.csv` are left out; no analysis in this package reads them.
+- `original_archive/code/01_rendering/fonts/DejaVuSansMono.ttf`: DejaVu font licence (`LICENSE_DEJAVU` next to it).

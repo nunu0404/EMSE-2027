@@ -1,0 +1,265 @@
+quantity,recount,analysis,abs_difference,tolerance,result
+G1 strict qwen width_P0 changed pairs,207.000000,207.000000,0.00e+00,0,OK
+G1 strict qwen width_P0 rate,0.235073,0.235073,0.00e+00,1e-09,OK
+G1 strict qwen width_P0 accepted twice,398.000000,398.000000,0.00e+00,0,OK
+G1 strict qwen width_P0 reversals,9.000000,9.000000,0.00e+00,0,OK
+G1 strict qwen width_P0 ci_lo,0.187427,0.186995,4.32e-04,0.006,OK
+G1 strict qwen width_P0 ci_hi,0.285933,0.285130,8.03e-04,0.006,OK
+G1 strict qwen width_P1 changed pairs,213.000000,213.000000,0.00e+00,0,OK
+G1 strict qwen width_P1 rate,0.241539,0.241539,0.00e+00,1e-09,OK
+G1 strict qwen width_P1 accepted twice,529.000000,529.000000,0.00e+00,0,OK
+G1 strict qwen width_P1 reversals,19.000000,19.000000,0.00e+00,0,OK
+G1 strict qwen width_P1 ci_lo,0.192105,0.191910,1.95e-04,0.006,OK
+G1 strict qwen width_P1 ci_hi,0.296571,0.295145,1.43e-03,0.006,OK
+G1 strict qwen prompt_w80 changed pairs,361.000000,361.000000,0.00e+00,0,OK
+G1 strict qwen prompt_w80 rate,0.409454,0.409454,0.00e+00,1e-09,OK
+G1 strict qwen prompt_w80 accepted twice,383.000000,383.000000,0.00e+00,0,OK
+G1 strict qwen prompt_w80 reversals,2.000000,2.000000,0.00e+00,0,OK
+G1 strict qwen prompt_w80 ci_lo,0.350000,0.350321,3.21e-04,0.006,OK
+G1 strict qwen prompt_w80 ci_hi,0.470580,0.470422,1.58e-04,0.006,OK
+G1 strict qwen prompt_w60 changed pairs,325.000000,325.000000,0.00e+00,0,OK
+G1 strict qwen prompt_w60 rate,0.367986,0.367986,0.00e+00,1e-09,OK
+G1 strict qwen prompt_w60 accepted twice,399.000000,399.000000,0.00e+00,0,OK
+G1 strict qwen prompt_w60 reversals,2.000000,2.000000,0.00e+00,0,OK
+G1 strict qwen prompt_w60 ci_lo,0.309514,0.310950,1.44e-03,0.006,OK
+G1 strict qwen prompt_w60 ci_hi,0.427355,0.427926,5.70e-04,0.006,OK
+G1 strict qwen repeat_P0w80_main_vs_rep22 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 strict qwen repeat_P0w80_main_vs_rep22 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 strict qwen repeat_P0w80_main_vs_rep22 accepted twice,495.000000,495.000000,0.00e+00,0,OK
+G1 strict qwen repeat_P0w80_main_vs_rep22 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 strict qwen repeat_P0w80_main_vs_rep22 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 strict qwen repeat_P0w80_main_vs_rep22 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+G1 strict qwen repeat_P1w80_main_vs_rep24 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 strict qwen repeat_P1w80_main_vs_rep24 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 strict qwen repeat_P1w80_main_vs_rep24 accepted twice,630.000000,630.000000,0.00e+00,0,OK
+G1 strict qwen repeat_P1w80_main_vs_rep24 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 strict qwen repeat_P1w80_main_vs_rep24 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 strict qwen repeat_P1w80_main_vs_rep24 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+W strict qwen P0 width-change - P0 repeat-change,0.235073,0.235073,0.00e+00,1e-09,OK
+W strict qwen P0 width-change - P0 repeat-change ci_lo,0.187427,0.186995,4.32e-04,0.006,OK
+W strict qwen P0 width-change - P0 repeat-change ci_hi,0.285933,0.285130,8.03e-04,0.006,OK
+W strict qwen P0 width-change - P0 repeat-change p,0.000200,0.000200,0.00e+00,0.03,OK
+W strict qwen P1 width-change - P0 width-change,0.006466,0.006466,1.65e-17,1e-09,OK
+W strict qwen P1 width-change - P0 width-change ci_lo,-0.062346,-0.061810,5.36e-04,0.006,OK
+W strict qwen P1 width-change - P0 width-change ci_hi,0.076187,0.074045,2.14e-03,0.006,OK
+W strict qwen P1 width-change - P0 width-change p,0.846515,0.840316,6.20e-03,0.03,OK
+G1 last qwen width_P0 changed pairs,207.000000,207.000000,0.00e+00,0,OK
+G1 last qwen width_P0 rate,0.235073,0.235073,0.00e+00,1e-09,OK
+G1 last qwen width_P0 accepted twice,398.000000,398.000000,0.00e+00,0,OK
+G1 last qwen width_P0 reversals,9.000000,9.000000,0.00e+00,0,OK
+G1 last qwen width_P0 ci_lo,0.187427,0.186995,4.32e-04,0.006,OK
+G1 last qwen width_P0 ci_hi,0.285933,0.285130,8.03e-04,0.006,OK
+G1 last qwen width_P1 changed pairs,213.000000,213.000000,0.00e+00,0,OK
+G1 last qwen width_P1 rate,0.241539,0.241539,0.00e+00,1e-09,OK
+G1 last qwen width_P1 accepted twice,529.000000,529.000000,0.00e+00,0,OK
+G1 last qwen width_P1 reversals,19.000000,19.000000,0.00e+00,0,OK
+G1 last qwen width_P1 ci_lo,0.192105,0.191910,1.95e-04,0.006,OK
+G1 last qwen width_P1 ci_hi,0.296571,0.295145,1.43e-03,0.006,OK
+G1 last qwen prompt_w80 changed pairs,361.000000,361.000000,0.00e+00,0,OK
+G1 last qwen prompt_w80 rate,0.409454,0.409454,0.00e+00,1e-09,OK
+G1 last qwen prompt_w80 accepted twice,383.000000,383.000000,0.00e+00,0,OK
+G1 last qwen prompt_w80 reversals,2.000000,2.000000,0.00e+00,0,OK
+G1 last qwen prompt_w80 ci_lo,0.350000,0.350321,3.21e-04,0.006,OK
+G1 last qwen prompt_w80 ci_hi,0.470580,0.470422,1.58e-04,0.006,OK
+G1 last qwen prompt_w60 changed pairs,325.000000,325.000000,0.00e+00,0,OK
+G1 last qwen prompt_w60 rate,0.367986,0.367986,0.00e+00,1e-09,OK
+G1 last qwen prompt_w60 accepted twice,399.000000,399.000000,0.00e+00,0,OK
+G1 last qwen prompt_w60 reversals,2.000000,2.000000,0.00e+00,0,OK
+G1 last qwen prompt_w60 ci_lo,0.309514,0.310950,1.44e-03,0.006,OK
+G1 last qwen prompt_w60 ci_hi,0.427355,0.427926,5.70e-04,0.006,OK
+G1 last qwen repeat_P0w80_main_vs_rep22 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 last qwen repeat_P0w80_main_vs_rep22 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 last qwen repeat_P0w80_main_vs_rep22 accepted twice,495.000000,495.000000,0.00e+00,0,OK
+G1 last qwen repeat_P0w80_main_vs_rep22 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 last qwen repeat_P0w80_main_vs_rep22 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 last qwen repeat_P0w80_main_vs_rep22 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+G1 last qwen repeat_P1w80_main_vs_rep24 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 last qwen repeat_P1w80_main_vs_rep24 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 last qwen repeat_P1w80_main_vs_rep24 accepted twice,630.000000,630.000000,0.00e+00,0,OK
+G1 last qwen repeat_P1w80_main_vs_rep24 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 last qwen repeat_P1w80_main_vs_rep24 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 last qwen repeat_P1w80_main_vs_rep24 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+W last qwen P0 width-change - P0 repeat-change,0.235073,0.235073,0.00e+00,1e-09,OK
+W last qwen P0 width-change - P0 repeat-change ci_lo,0.187427,0.186995,4.32e-04,0.006,OK
+W last qwen P0 width-change - P0 repeat-change ci_hi,0.285933,0.285130,8.03e-04,0.006,OK
+W last qwen P0 width-change - P0 repeat-change p,0.000200,0.000200,0.00e+00,0.03,OK
+W last qwen P1 width-change - P0 width-change,0.006466,0.006466,1.65e-17,1e-09,OK
+W last qwen P1 width-change - P0 width-change ci_lo,-0.062346,-0.061810,5.36e-04,0.006,OK
+W last qwen P1 width-change - P0 width-change ci_hi,0.076187,0.074045,2.14e-03,0.006,OK
+W last qwen P1 width-change - P0 width-change p,0.846515,0.840316,6.20e-03,0.03,OK
+G1 strict gemma4 width_P0 changed pairs,266.000000,266.000000,0.00e+00,0,OK
+G1 strict gemma4 width_P0 rate,0.301162,0.301162,0.00e+00,1e-09,OK
+G1 strict gemma4 width_P0 accepted twice,643.000000,643.000000,0.00e+00,0,OK
+G1 strict gemma4 width_P0 reversals,63.000000,63.000000,0.00e+00,0,OK
+G1 strict gemma4 width_P0 ci_lo,0.245336,0.245237,9.87e-05,0.006,OK
+G1 strict gemma4 width_P0 ci_hi,0.360897,0.361761,8.64e-04,0.006,OK
+G1 strict gemma4 width_P1 changed pairs,243.000000,243.000000,0.00e+00,0,OK
+G1 strict gemma4 width_P1 rate,0.275673,0.275673,0.00e+00,1e-09,OK
+G1 strict gemma4 width_P1 accepted twice,602.000000,602.000000,0.00e+00,0,OK
+G1 strict gemma4 width_P1 reversals,38.000000,38.000000,0.00e+00,0,OK
+G1 strict gemma4 width_P1 ci_lo,0.223691,0.223257,4.34e-04,0.006,OK
+G1 strict gemma4 width_P1 ci_hi,0.329696,0.330943,1.25e-03,0.006,OK
+G1 strict gemma4 prompt_w80 changed pairs,195.000000,195.000000,0.00e+00,0,OK
+G1 strict gemma4 prompt_w80 rate,0.220404,0.220404,0.00e+00,1e-09,OK
+G1 strict gemma4 prompt_w80 accepted twice,644.000000,644.000000,0.00e+00,0,OK
+G1 strict gemma4 prompt_w80 reversals,19.000000,19.000000,0.00e+00,0,OK
+G1 strict gemma4 prompt_w80 ci_lo,0.173336,0.172658,6.79e-04,0.006,OK
+G1 strict gemma4 prompt_w80 ci_hi,0.270724,0.270408,3.16e-04,0.006,OK
+G1 strict gemma4 prompt_w60 changed pairs,224.000000,224.000000,0.00e+00,0,OK
+G1 strict gemma4 prompt_w60 rate,0.253628,0.253628,0.00e+00,1e-09,OK
+G1 strict gemma4 prompt_w60 accepted twice,618.000000,618.000000,0.00e+00,0,OK
+G1 strict gemma4 prompt_w60 reversals,26.000000,26.000000,0.00e+00,0,OK
+G1 strict gemma4 prompt_w60 ci_lo,0.203587,0.202817,7.70e-04,0.006,OK
+G1 strict gemma4 prompt_w60 ci_hi,0.306883,0.307637,7.54e-04,0.006,OK
+G1 strict gemma4 repeat_P0w80_main_vs_rep22 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 strict gemma4 repeat_P0w80_main_vs_rep22 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 strict gemma4 repeat_P0w80_main_vs_rep22 accepted twice,751.000000,751.000000,0.00e+00,0,OK
+G1 strict gemma4 repeat_P0w80_main_vs_rep22 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 strict gemma4 repeat_P0w80_main_vs_rep22 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 strict gemma4 repeat_P0w80_main_vs_rep22 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+G1 strict gemma4 repeat_P1w80_main_vs_rep24 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 strict gemma4 repeat_P1w80_main_vs_rep24 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 strict gemma4 repeat_P1w80_main_vs_rep24 accepted twice,713.000000,713.000000,0.00e+00,0,OK
+G1 strict gemma4 repeat_P1w80_main_vs_rep24 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 strict gemma4 repeat_P1w80_main_vs_rep24 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 strict gemma4 repeat_P1w80_main_vs_rep24 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+W strict gemma4 P0 width-change - P0 repeat-change,0.301162,0.301162,0.00e+00,1e-09,OK
+W strict gemma4 P0 width-change - P0 repeat-change ci_lo,0.245336,0.245237,9.87e-05,0.006,OK
+W strict gemma4 P0 width-change - P0 repeat-change ci_hi,0.360897,0.361761,8.64e-04,0.006,OK
+W strict gemma4 P0 width-change - P0 repeat-change p,0.000200,0.000200,0.00e+00,0.03,OK
+W strict gemma4 P1 width-change - P0 width-change,-0.025489,-0.025489,5.20e-17,1e-09,OK
+W strict gemma4 P1 width-change - P0 width-change ci_lo,-0.083963,-0.086248,2.28e-03,0.006,OK
+W strict gemma4 P1 width-change - P0 width-change ci_hi,0.033299,0.034010,7.11e-04,0.006,OK
+W strict gemma4 P1 width-change - P0 width-change p,0.390961,0.397960,7.00e-03,0.03,OK
+G1 last gemma4 width_P0 changed pairs,260.000000,260.000000,0.00e+00,0,OK
+G1 last gemma4 width_P0 rate,0.294229,0.294229,0.00e+00,1e-09,OK
+G1 last gemma4 width_P0 accepted twice,654.000000,654.000000,0.00e+00,0,OK
+G1 last gemma4 width_P0 reversals,66.000000,66.000000,0.00e+00,0,OK
+G1 last gemma4 width_P0 ci_lo,0.238343,0.238256,8.68e-05,0.006,OK
+G1 last gemma4 width_P0 ci_hi,0.353138,0.354702,1.56e-03,0.006,OK
+G1 last gemma4 width_P1 changed pairs,234.000000,234.000000,0.00e+00,0,OK
+G1 last gemma4 width_P1 rate,0.265473,0.265473,0.00e+00,1e-09,OK
+G1 last gemma4 width_P1 accepted twice,613.000000,613.000000,0.00e+00,0,OK
+G1 last gemma4 width_P1 reversals,38.000000,38.000000,0.00e+00,0,OK
+G1 last gemma4 width_P1 ci_lo,0.213727,0.213225,5.01e-04,0.006,OK
+G1 last gemma4 width_P1 ci_hi,0.319937,0.320743,8.07e-04,0.006,OK
+G1 last gemma4 prompt_w80 changed pairs,183.000000,183.000000,0.00e+00,0,OK
+G1 last gemma4 prompt_w80 rate,0.206604,0.206604,0.00e+00,1e-09,OK
+G1 last gemma4 prompt_w80 accepted twice,656.000000,656.000000,0.00e+00,0,OK
+G1 last gemma4 prompt_w80 reversals,19.000000,19.000000,0.00e+00,0,OK
+G1 last gemma4 prompt_w80 ci_lo,0.161096,0.160734,3.63e-04,0.006,OK
+G1 last gemma4 prompt_w80 ci_hi,0.254359,0.255579,1.22e-03,0.006,OK
+G1 last gemma4 prompt_w60 changed pairs,212.000000,212.000000,0.00e+00,0,OK
+G1 last gemma4 prompt_w60 rate,0.239961,0.239961,0.00e+00,1e-09,OK
+G1 last gemma4 prompt_w60 accepted twice,631.000000,631.000000,0.00e+00,0,OK
+G1 last gemma4 prompt_w60 reversals,26.000000,26.000000,0.00e+00,0,OK
+G1 last gemma4 prompt_w60 ci_lo,0.191282,0.190033,1.25e-03,0.006,OK
+G1 last gemma4 prompt_w60 ci_hi,0.292436,0.293293,8.58e-04,0.006,OK
+G1 last gemma4 repeat_P0w80_main_vs_rep22 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 last gemma4 repeat_P0w80_main_vs_rep22 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 last gemma4 repeat_P0w80_main_vs_rep22 accepted twice,754.000000,754.000000,0.00e+00,0,OK
+G1 last gemma4 repeat_P0w80_main_vs_rep22 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 last gemma4 repeat_P0w80_main_vs_rep22 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 last gemma4 repeat_P0w80_main_vs_rep22 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+G1 last gemma4 repeat_P1w80_main_vs_rep24 changed pairs,0.000000,0.000000,0.00e+00,0,OK
+G1 last gemma4 repeat_P1w80_main_vs_rep24 rate,0.000000,0.000000,0.00e+00,1e-09,OK
+G1 last gemma4 repeat_P1w80_main_vs_rep24 accepted twice,722.000000,722.000000,0.00e+00,0,OK
+G1 last gemma4 repeat_P1w80_main_vs_rep24 reversals,0.000000,0.000000,0.00e+00,0,OK
+G1 last gemma4 repeat_P1w80_main_vs_rep24 ci_lo,0.000000,0.000000,0.00e+00,0.006,OK
+G1 last gemma4 repeat_P1w80_main_vs_rep24 ci_hi,0.000000,0.000000,0.00e+00,0.006,OK
+W last gemma4 P0 width-change - P0 repeat-change,0.294229,0.294229,0.00e+00,1e-09,OK
+W last gemma4 P0 width-change - P0 repeat-change ci_lo,0.238343,0.238256,8.68e-05,0.006,OK
+W last gemma4 P0 width-change - P0 repeat-change ci_hi,0.353138,0.354702,1.56e-03,0.006,OK
+W last gemma4 P0 width-change - P0 repeat-change p,0.000200,0.000200,0.00e+00,0.03,OK
+W last gemma4 P1 width-change - P0 width-change,-0.028755,-0.028755,1.39e-17,1e-09,OK
+W last gemma4 P1 width-change - P0 width-change ci_lo,-0.084807,-0.087627,2.82e-03,0.006,OK
+W last gemma4 P1 width-change - P0 width-change ci_hi,0.027875,0.029218,1.34e-03,0.006,OK
+W last gemma4 P1 width-change - P0 width-change p,0.322768,0.328167,5.40e-03,0.03,OK
+J strict qwen full_eligible text accepted,2268.000000,2268.000000,0.00e+00,0,OK
+J strict qwen full_eligible text E,0.451667,0.451667,0.00e+00,1e-09,OK
+J strict qwen full_eligible text D,0.567333,0.567333,0.00e+00,1e-09,OK
+J strict qwen control text accepted,2257.000000,2257.000000,0.00e+00,0,OK
+J strict qwen control text E,0.450333,0.450333,0.00e+00,1e-09,OK
+J strict qwen control text D,0.577000,0.577000,0.00e+00,1e-09,OK
+J strict qwen full_eligible image accepted,1470.000000,1470.000000,0.00e+00,0,OK
+J strict qwen full_eligible image E,0.358000,0.358000,0.00e+00,1e-09,OK
+J strict qwen full_eligible image D,0.638333,0.638333,0.00e+00,1e-09,OK
+J strict qwen control image accepted,1584.000000,1584.000000,0.00e+00,0,OK
+J strict qwen control image E,0.380000,0.380000,0.00e+00,1e-09,OK
+J strict qwen control image D,0.634000,0.634000,0.00e+00,1e-09,OK
+J strict qwen full_eligible image-text E,-0.093667,-0.093667,1.39e-17,1e-09,OK
+J strict qwen full_eligible image-text E ci_lo,-0.142857,-0.142618,2.39e-04,0.006,OK
+J strict qwen full_eligible image-text E ci_hi,-0.043988,-0.043906,8.19e-05,0.006,OK
+J strict qwen control image-text E,-0.070333,-0.070333,2.78e-17,1e-09,OK
+J strict qwen control image-text E ci_lo,-0.127032,-0.126485,5.47e-04,0.006,OK
+J strict qwen control image-text E ci_hi,-0.014862,-0.015866,1.00e-03,0.006,OK
+J strict qwen difference of differences,-0.023333,-0.023333,4.16e-17,1e-09,OK
+J strict qwen difference of differences ci_lo,-0.061349,-0.062072,7.22e-04,0.006,OK
+J strict qwen difference of differences ci_hi,0.015227,0.014632,5.94e-04,0.006,OK
+J strict qwen difference of differences p,0.232177,0.236776,4.60e-03,0.03,OK
+J last qwen full_eligible text accepted,2268.000000,2268.000000,0.00e+00,0,OK
+J last qwen full_eligible text E,0.451667,0.451667,0.00e+00,1e-09,OK
+J last qwen full_eligible text D,0.567333,0.567333,0.00e+00,1e-09,OK
+J last qwen control text accepted,2257.000000,2257.000000,0.00e+00,0,OK
+J last qwen control text E,0.450333,0.450333,0.00e+00,1e-09,OK
+J last qwen control text D,0.577000,0.577000,0.00e+00,1e-09,OK
+J last qwen full_eligible image accepted,1470.000000,1470.000000,0.00e+00,0,OK
+J last qwen full_eligible image E,0.358000,0.358000,0.00e+00,1e-09,OK
+J last qwen full_eligible image D,0.638333,0.638333,0.00e+00,1e-09,OK
+J last qwen control image accepted,1584.000000,1584.000000,0.00e+00,0,OK
+J last qwen control image E,0.380000,0.380000,0.00e+00,1e-09,OK
+J last qwen control image D,0.634000,0.634000,0.00e+00,1e-09,OK
+J last qwen full_eligible image-text E,-0.093667,-0.093667,1.39e-17,1e-09,OK
+J last qwen full_eligible image-text E ci_lo,-0.142857,-0.142618,2.39e-04,0.006,OK
+J last qwen full_eligible image-text E ci_hi,-0.043988,-0.043906,8.19e-05,0.006,OK
+J last qwen control image-text E,-0.070333,-0.070333,2.78e-17,1e-09,OK
+J last qwen control image-text E ci_lo,-0.127032,-0.126485,5.47e-04,0.006,OK
+J last qwen control image-text E ci_hi,-0.014862,-0.015866,1.00e-03,0.006,OK
+J last qwen difference of differences,-0.023333,-0.023333,4.16e-17,1e-09,OK
+J last qwen difference of differences ci_lo,-0.061349,-0.062072,7.22e-04,0.006,OK
+J last qwen difference of differences ci_hi,0.015227,0.014632,5.94e-04,0.006,OK
+J last qwen difference of differences p,0.232177,0.236776,4.60e-03,0.03,OK
+J strict gemma4 full_eligible text accepted,2470.000000,2470.000000,0.00e+00,0,OK
+J strict gemma4 full_eligible text E,0.559333,0.559333,0.00e+00,1e-09,OK
+J strict gemma4 full_eligible text D,0.657667,0.657667,0.00e+00,1e-09,OK
+J strict gemma4 control text accepted,2431.000000,2431.000000,0.00e+00,0,OK
+J strict gemma4 control text E,0.532000,0.532000,0.00e+00,1e-09,OK
+J strict gemma4 control text D,0.635000,0.635000,0.00e+00,1e-09,OK
+J strict gemma4 full_eligible image accepted,2630.000000,2630.000000,0.00e+00,0,OK
+J strict gemma4 full_eligible image E,0.617333,0.617333,0.00e+00,1e-09,OK
+J strict gemma4 full_eligible image D,0.685333,0.685333,0.00e+00,1e-09,OK
+J strict gemma4 control image accepted,2602.000000,2602.000000,0.00e+00,0,OK
+J strict gemma4 control image E,0.587000,0.587000,0.00e+00,1e-09,OK
+J strict gemma4 control image D,0.649000,0.649000,0.00e+00,1e-09,OK
+J strict gemma4 full_eligible image-text E,0.058000,0.058000,6.25e-17,1e-09,OK
+J strict gemma4 full_eligible image-text E ci_lo,0.014065,0.015150,1.08e-03,0.006,OK
+J strict gemma4 full_eligible image-text E ci_hi,0.100697,0.100222,4.75e-04,0.006,OK
+J strict gemma4 control image-text E,0.055000,0.055000,6.25e-17,1e-09,OK
+J strict gemma4 control image-text E ci_lo,0.005757,0.006299,5.43e-04,0.006,OK
+J strict gemma4 control image-text E ci_hi,0.103212,0.103524,3.11e-04,0.006,OK
+J strict gemma4 difference of differences,0.003000,0.003000,0.00e+00,1e-09,OK
+J strict gemma4 difference of differences ci_lo,-0.035438,-0.036089,6.51e-04,0.006,OK
+J strict gemma4 difference of differences ci_hi,0.042318,0.040783,1.54e-03,0.006,OK
+J strict gemma4 difference of differences p,0.884712,0.879112,5.60e-03,0.03,OK
+J last gemma4 full_eligible text accepted,2550.000000,2550.000000,0.00e+00,0,OK
+J last gemma4 full_eligible text E,0.578333,0.578333,0.00e+00,1e-09,OK
+J last gemma4 full_eligible text D,0.657667,0.657667,0.00e+00,1e-09,OK
+J last gemma4 control text accepted,2508.000000,2508.000000,0.00e+00,0,OK
+J last gemma4 control text E,0.547333,0.547333,0.00e+00,1e-09,OK
+J last gemma4 control text D,0.635000,0.635000,0.00e+00,1e-09,OK
+J last gemma4 full_eligible image accepted,2654.000000,2654.000000,0.00e+00,0,OK
+J last gemma4 full_eligible image E,0.623333,0.623333,0.00e+00,1e-09,OK
+J last gemma4 full_eligible image D,0.685333,0.685333,0.00e+00,1e-09,OK
+J last gemma4 control image accepted,2636.000000,2636.000000,0.00e+00,0,OK
+J last gemma4 control image E,0.595000,0.595000,0.00e+00,1e-09,OK
+J last gemma4 control image D,0.649000,0.649000,0.00e+00,1e-09,OK
+J last gemma4 full_eligible image-text E,0.045000,0.045000,6.94e-17,1e-09,OK
+J last gemma4 full_eligible image-text E ci_lo,0.000675,0.002590,1.91e-03,0.006,OK
+J last gemma4 full_eligible image-text E ci_hi,0.088906,0.087524,1.38e-03,0.006,OK
+J last gemma4 control image-text E,0.047667,0.047667,3.47e-17,1e-09,OK
+J last gemma4 control image-text E ci_lo,-0.002067,-0.000974,1.09e-03,0.006,OK
+J last gemma4 control image-text E ci_hi,0.096631,0.096488,1.43e-04,0.006,OK
+J last gemma4 difference of differences,-0.002667,-0.002667,3.47e-17,1e-09,OK
+J last gemma4 difference of differences ci_lo,-0.040610,-0.041173,5.63e-04,0.006,OK
+J last gemma4 difference of differences ci_hi,0.036456,0.034574,1.88e-03,0.006,OK
+J last gemma4 difference of differences p,0.877712,0.886711,9.00e-03,0.03,OK

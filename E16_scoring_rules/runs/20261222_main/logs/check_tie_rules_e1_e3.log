@@ -1,0 +1,6 @@
+Qwen2.5-VL-7B routes ['easy', 'easy_pre', 'image', 'rapid', 'self', 'self_strip', 'source', 'tess'] repeats {'easy': [3], 'self': [3], 'source': [3], 'rapid': [3], 'easy_pre': [3], 'image': [3], 'self_strip': [3], 'tess': [3]}
+Gemma4-12B routes ['easy', 'easy_pre', 'image', 'rapid', 'self', 'self_strip', 'source', 'tess'] repeats {'easy': [3], 'self': [3], 'source': [3], 'rapid': [3], 'easy_pre': [3], 'image': [3], 'self_strip': [3], 'tess': [3]}
+Qwen3-VL-8B routes ['easy', 'easy_pre', 'image', 'rapid', 'self', 'self_strip', 'source', 'tess'] repeats {'self': [3], 'source': [3], 'image': [3], 'easy_pre': [3], 'easy': [3], 'rapid': [3], 'self_strip': [3], 'tess': [3]}
+244 point values compared, 0 differ; largest interval gap to A13 0.05 pp
+
+E16_E1_E3_CHECK_OK

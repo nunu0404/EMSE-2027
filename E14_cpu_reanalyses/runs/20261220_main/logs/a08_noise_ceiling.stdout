@@ -11,9 +11,9 @@ mapping corrected cuda  /Dorn      : 120 snippets mapped; column mean = correcte
 mapping original  cuda  /Dorn      : 120 snippets mapped; column mean = corrected table mean (|dev|<1e-5) for 120/120; max |dev| 0.0000
 identity run vs original ceiling_by_language_bin.csv (4 dp): max |dev| = 0
 array version vs imported run_split_half_analysis on corrected inputs: max |dev| = 0
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a08_noise_ceiling.py:327: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a08_noise_ceiling.py:327: RuntimeWarning: invalid value encountered in divide
   bt = 100 * (Wm @ num_m) / (Wm @ den_m)
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a08_noise_ceiling.py:327: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a08_noise_ceiling.py:327: RuntimeWarning: invalid value encountered in divide
   bt = 100 * (Wm @ num_m) / (Wm @ den_m)
 reproduction of E1 Java (all pairs) rejection / K/V / D point + CI from paired.csv: max |dev| = 6.5e-06 pp
 

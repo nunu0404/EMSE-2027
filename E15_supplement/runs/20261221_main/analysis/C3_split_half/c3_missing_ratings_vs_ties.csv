@@ -1,0 +1,6 @@
+language,benchmark_pool,matrix_rows,snippets,rows_left_out_per_split,rows_per_half,missing_cells,missing_cell_share_pct,ratings_per_snippet_min,ratings_per_snippet_median,ratings_per_snippet_max,ratings_per_row_median,distinct_rating_values,splits,splits_with_an_uncomputable_half_mean,max_uncomputable_snippets_in_a_half,pair_split_cells_missing_direct,pair_split_cells_missing_after_z
+python,Dorn,4965,119,1,2482,565681,95.74263542274916,161,220.0,266,5.0,5,1000,0,0,0,0
+cuda,Dorn,4961,120,1,2480,569665,95.69055297990997,164,200.0,267,5.0,5,1000,0,0,0,0
+java,Buse,121,100,1,60,0,0.0,121,121.0,121,100.0,5,1000,0,0,0,0
+java,Scalabrino,9,200,1,4,0,0.0,9,9.0,9,200.0,5,1000,0,0,0,0
+java,Dorn,4959,121,1,2479,574107,95.67828091174073,162,217.0,265,5.0,5,1000,0,0,0,0

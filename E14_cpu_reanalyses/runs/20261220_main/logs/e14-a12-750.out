@@ -1,292 +1,291 @@
-[job] 2026-12-20 05:11:50 started on gpusystem, 4 CPUs
-E14_JOB_START a12_analyze.py job=750 host=gpusystem 2026-12-20T05:11:50Z
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+E14_JOB_START a12_analyze.py job=750 2026-12-20T05:11:50Z
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
-/home/seongminju/experiment_26_v1/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
+<REPRO_ROOT>/E14_cpu_reanalyses/runs/20261220_main/code/a12_analyze.py:76: RuntimeWarning: invalid value encountered in divide
   return pt, bn / bd
 == 1a. Jaccard of accepted pair sets, baseline vs sigma=1 (pooled; [95% CI]) ==
 model                                            Gemma-3-12B                        Gemma4-12B                    InternVL3.5-8B                     Qwen2.5-VL-7B                       Qwen3-VL-8B
@@ -403,4 +402,3 @@ anchors (ties as errors): Qwen2.5 +0.62 (reported +0.6), InternVL3.5 +2.69 (repo
 Not computed: the optional leave-one-out Bradley-Terry reference on the 800 votes.
 E14_A12_OK
 E14_JOB_END a12_analyze.py exit=0 2026-12-20T05:12:44Z
-[job] 2026-12-20 05:12:44 finished (exit code 0)

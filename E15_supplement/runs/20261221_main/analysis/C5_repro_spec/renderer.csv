@@ -1,0 +1,39 @@
+kind,item,path,sha256,value
+script,token_preserving_renderer.py,original_archive/code/01_rendering/token_preserving_renderer.py,a10adafec4f7ffe23cd674f25ccd7ec5b42cd411055e71c56fc0b96ae5fc0027,"renderer of rq2_rendering_grid (12 conditions), rq2_perturbation and rq3_variants; lex first, then soft wrap; tab width 4, padding 10 px, line gap 6 px, line numbers on"
+script,prepare_grounded_rendering.py,original_archive/code/00_data_preparation/prepare_grounded_rendering.py,65319848ec24fe0561c5236b0f1c68dfa6fa585bd435ca34f7ec6ceb5f7cce0d,driver that calls render_code for the 12 grid conditions and the perturbations and writes the render metadata
+script,render_code_images.py,original_archive/code/01_rendering/render_code_images.py,136161464f8a8b3594e61e14eb568560bdcd96911b1b627dad61d396898908ac,"per-snippet default renders of the preliminary study (images/snippet_default_renders/java); Pygments ImageFormatter, source wrapped at 60 before tokenisation, Monokai, font 20"
+script,render_code_images_python_cuda.py,original_archive/code/01_rendering/render_code_images_python_cuda.py,136161464f8a8b3594e61e14eb568560bdcd96911b1b627dad61d396898908ac,same file content as render_code_images.py (identical SHA-256); used for images/snippet_default_renders/python_cuda
+script,render_combined_pair_images.py,original_archive/code/01_rendering/render_combined_pair_images.py,3a3bd12213aebaf2672b50f3d2e45eb6225a38550624865b504c6c4da4a36592,combined pair composites (not shipped; not used by the five-judge experiments)
+font,DejaVuSansMono.ttf,original_archive/code/01_rendering/fonts/DejaVuSansMono.ttf,39c29931201f08dd89fdba4129c76288e6baeecf7c94fe4f6a757f2b50718b1b,only font file; same digest as stated in original_archive/REQUIREMENTS.md
+render_run,generated_at_utc,original_archive/data/render_metadata/RENDER_MANIFEST.json,fc33636b485da5f84bc7b8d2714c23a81fbb7d1bff2166c31bfabf8eca706d22,"2026-07-21T04:34:59Z; protocol grounded-3lang-20260721-v2; 552 snippets; 6,624 grid images; 3,312 perturbation images"
+version_at_render_time,Pillow,,,not recorded (RENDER_MANIFEST.json and the three render metadata CSVs hold no library version)
+version_at_render_time,Pygments,,,not recorded
+version_at_render_time,FreeType,,,not recorded
+version_installed_now,Pillow,<HOME>/miniconda3/bin/python (3.13.11),,12.1.1 (checked 2026-12-21)
+version_installed_now,Pygments,same interpreter,,2.19.2
+version_installed_now,FreeType,same interpreter,,2.14.1
+byte_reproduction_check,re-render with the installed versions,token_preserving_renderer.render_code,,"2,208 of 2,208 re-rendered PNGs have the SHA-256 recorded in grid_render_metadata.csv (552 each: monokai fs20 wrap80, monokai fs20 wrap60, friendly fs24 wrap80, mono fs20 wrap80); the shipped files of these four conditions also match the metadata 2,208/2,208. Other 8 grid conditions, perturbations, rq3 variants and snippet_default_renders: not re-rendered (unverified)"
+png_size_measured,"RQ1 / baseline images (monokai, 20 px, 80 columns)",original_archive/images/rq2_rendering_grid/monokai_dark__fs20__wrap80__lnon,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,"monokai, 20 px, 60 columns",original_archive/images/rq2_rendering_grid/monokai_dark__fs20__wrap60__lnon,,width 788-788 px; height 104-1868 px (median 671.0); n=552
+png_size_measured,"monokai, 24 px, 80 columns",original_archive/images/rq2_rendering_grid/monokai_dark__fs24__wrap80__lnon,,width 1196-1196 px; height 116-1796 px (median 692.0); n=552
+png_size_measured,"monokai, 24 px, 60 columns",original_archive/images/rq2_rendering_grid/monokai_dark__fs24__wrap60__lnon,,width 916-916 px; height 116-2132 px (median 764.0); n=552
+png_size_measured,"friendly, 20 px, 80 columns",original_archive/images/rq2_rendering_grid/friendly_light__fs20__wrap80__lnon,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,"friendly, 20 px, 60 columns",original_archive/images/rq2_rendering_grid/friendly_light__fs20__wrap60__lnon,,width 788-788 px; height 104-1868 px (median 671.0); n=552
+png_size_measured,"friendly, 24 px, 80 columns",original_archive/images/rq2_rendering_grid/friendly_light__fs24__wrap80__lnon,,width 1196-1196 px; height 116-1796 px (median 692.0); n=552
+png_size_measured,"friendly, 24 px, 60 columns",original_archive/images/rq2_rendering_grid/friendly_light__fs24__wrap60__lnon,,width 916-916 px; height 116-2132 px (median 764.0); n=552
+png_size_measured,"monochrome, 20 px, 80 columns",original_archive/images/rq2_rendering_grid/mono_light__fs20__wrap80__lnon,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,"monochrome, 20 px, 60 columns",original_archive/images/rq2_rendering_grid/mono_light__fs20__wrap60__lnon,,width 788-788 px; height 104-1868 px (median 671.0); n=552
+png_size_measured,"monochrome, 24 px, 80 columns",original_archive/images/rq2_rendering_grid/mono_light__fs24__wrap80__lnon,,width 1196-1196 px; height 116-1796 px (median 692.0); n=552
+png_size_measured,"monochrome, 24 px, 60 columns",original_archive/images/rq2_rendering_grid/mono_light__fs24__wrap60__lnon,,width 916-916 px; height 116-2132 px (median 764.0); n=552
+png_size_measured,perturbation baseline (byte-identical to the RQ1 baseline per images/README.md),original_archive/images/rq2_perturbation/baseline,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,no indentation,original_archive/images/rq2_perturbation/no_indent,,width 1028-1028 px; height 104-1490 px (median 587.0); n=552
+png_size_measured,no blank lines,original_archive/images/rq2_perturbation/no_blank_lines,,width 1028-1028 px; height 83-1406 px (median 503.0); n=552
+png_size_measured,Gaussian blur radius 1,original_archive/images/rq2_perturbation/gaussian_sigma_1,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,Gaussian blur radius 2,original_archive/images/rq2_perturbation/gaussian_sigma_2,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,Gaussian blur radius 4,original_archive/images/rq2_perturbation/gaussian_sigma_4,,width 1028-1028 px; height 104-1574 px (median 608.0); n=552
+png_size_measured,RQ3 golden,original_archive/images/rq3_variants/golden,,width 1028-1028 px; height 104-1574 px (median 650.0); n=300
+png_size_measured,RQ3 beautiful_trash,original_archive/images/rq3_variants/beautiful_trash,,width 1028-1028 px; height 104-2267 px (median 765.5); n=300
+png_size_measured,RQ3 ugly_gold,original_archive/images/rq3_variants/ugly_gold,,width 676-676 px; height 61-1156 px (median 436.0); n=300
+png_size_measured,RQ3 ugly_trash,original_archive/images/rq3_variants/ugly_trash,,width 676-676 px; height 76-1846 px (median 496.0); n=300
+png_size_measured,"preliminary-study default renders, Java (ImageFormatter; width varies)",original_archive/images/snippet_default_renders/java,,width 405-1346 px; height 120-1920 px (median 470); n=313
+png_size_measured,"preliminary-study default renders, Python and CUDA",original_archive/images/snippet_default_renders/python_cuda,,width 332-995 px; height 195-2420 px (median 895); n=239

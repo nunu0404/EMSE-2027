@@ -1,0 +1,17 @@
+check
+no earlier number    480
+equal                250
+Empty DataFrame
+Columns: [item, model, parser, group, quantity, numerator, denominator, value, ci_low, ci_high, bootstrap_p, language_aggregation, note, holm_p, holm_family, reference_value, reference_ci_low, reference_ci_high, reference_source, compared_field, check, largest_interval_gap_pp, evidence]
+Index: []
+interval ends compared 145 largest gap 0.3910096464788779
+                                               item        model     group                                          quantity        parser     ci_low    ci_high  reference_ci_low  reference_ci_high
+258  3 Row gain of the snippet chosen at 80 columns  Qwen3-VL-8B  1-2 more  reversed among pairs accepted at both widths (%)  last-verdict   9.229151  24.771978          9.296702          24.485603
+255  3 Row gain of the snippet chosen at 80 columns  Qwen3-VL-8B     Equal  reversed among pairs accepted at both widths (%)  last-verdict   0.930125  11.764706          0.904875          11.453859
+194  3 Row gain of the snippet chosen at 80 columns  Qwen3-VL-8B     Equal  reversed among pairs accepted at both widths (%)   single-line   0.930125  11.764706          0.904875          11.453859
+552  3 Row gain of the snippet chosen at 80 columns   Gemma4-12B   3+ more  reversed among pairs accepted at both widths (%)  last-verdict  20.195376  37.346931         20.209997          36.955921
+differences whose interval status changes with the seed:
+Empty DataFrame
+Columns: [model, group, parser, language_aggregation, value, ci_low, ci_high, reference_ci_low, reference_ci_high]
+Index: []
+E16_COMPARE_OK

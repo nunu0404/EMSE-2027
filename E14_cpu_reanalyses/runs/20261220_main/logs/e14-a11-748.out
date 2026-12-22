@@ -1,10 +1,9 @@
-[job] 2026-12-20 05:10:44 started on gpusystem, 4 CPUs
-E14_JOB_START a11_analyze.py job=748 host=gpusystem 2026-12-20T05:10:44Z
-/home/seongminju/miniconda3/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+E14_JOB_START a11_analyze.py job=748 2026-12-20T05:10:44Z
+<HOME>/miniconda3/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
   return _nanquantile_unchecked(
-/home/seongminju/miniconda3/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+<HOME>/miniconda3/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
   return _nanquantile_unchecked(
-/home/seongminju/miniconda3/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+<HOME>/miniconda3/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
   return _nanquantile_unchecked(
 design pairs 883; bootstrap reps 10000, seed 20261216
 == reversals among jointly accepted pairs: count/denominator (equal-weight language mean % [95% CI]) ==
@@ -77,4 +76,3 @@ E13 design presentations, base/wrap60/blur4   5298                  5104    3.66
 check: fixed-order flip rates vs E13 analysis/estimates.csv: 48 values, max abs deviation 5.33e-15
 E14_A11_OK
 E14_JOB_END a11_analyze.py exit=0 2026-12-20T05:10:59Z
-[job] 2026-12-20 05:10:59 finished (exit code 0)

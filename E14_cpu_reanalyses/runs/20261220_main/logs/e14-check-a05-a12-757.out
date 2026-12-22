@@ -1,6 +1,4 @@
-[job] 2026-12-20 05:15:17 started on gpusystem, 4 CPUs
-E14_JOB_START check_a05_a12.py job=757 host=gpusystem 2026-12-20T05:15:17Z
+E14_JOB_START check_a05_a12.py job=757 2026-12-20T05:15:17Z
 compared 242 numbers; mismatches 0
 E14_CHECK_A05_A12_OK
 E14_JOB_END check_a05_a12.py exit=0 2026-12-20T05:15:25Z
-[job] 2026-12-20 05:15:25 finished (exit code 0)

@@ -1,0 +1,28 @@
+model,comparison,type,calls,raw_output_identical,margin_identical,margin_pairs,max_abs_margin_diff,median_abs_margin_diff,input_ids_identical,pixel_values_identical
+qwen,width_P0,width change,1766,1542,185,1766,2.375,0.375,0,0
+qwen,width_P1,width change,1766,1528,110,1766,3.5,0.5,0,0
+qwen,prompt_w80,prompt change,1766,1217,58,1766,4.375,1.125,0,1766
+qwen,prompt_w60,prompt change,1766,1273,54,1766,4.875,1.0,0,1766
+qwen,repeat_P0w80_main_vs_rep22,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+qwen,repeat_P1w80_main_vs_rep24,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+qwen,earlier_P0w80_vs_main,earlier run vs new run,1766,1736,1008,1766,0.375,0.0,1766,1766
+qwen,earlier_P0w80_vs_rep22,earlier run vs new run,1766,1736,1008,1766,0.375,0.0,1766,1766
+qwen,earlier_width_P0,"width change (earlier run, reference)",1766,1545,194,1766,2.375,0.375,0,0
+gemma4,width_P0,width change,1766,1403,34,1764,37.3125,2.0,0,0
+gemma4,width_P1,width change,1766,1462,33,1766,36.4375,1.4375,0,0
+gemma4,prompt_w80,prompt change,1766,1523,41,1766,35.9375,1.3125,0,1766
+gemma4,prompt_w60,prompt change,1766,1479,27,1764,36.375,1.375,0,1766
+gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+gemma4,earlier_P0w80_vs_main,earlier run vs new run,1766,1704,137,1765,24.25,0.375,1766,1766
+gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,1766,1704,137,1765,24.25,0.375,1766,1766
+gemma4,earlier_width_P0,"width change (earlier run, reference)",1766,1409,26,1764,37.875,2.125,0,0
+qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,1766,1766,1766,1766,0.0,0.0,1766,1766
+qwen3,earlier_width_P0,"width change (earlier run, reference)",1766,1425,26,1766,26.75,3.75,0,0
+gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+gemma,earlier_P0w80_vs_rep22,earlier run vs new run,1766,1766,1766,1766,0.0,0.0,1766,1766
+gemma,earlier_width_P0,"width change (earlier run, reference)",1766,1391,68,1766,19.25,2.0625,1766,0
+internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,1766,1766,1766,1766,0.0,0.0,1766,1766
+internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,1766,1735,460,1766,1.25,0.125,1766,1766
+internvl3_5,earlier_width_P0,"width change (earlier run, reference)",1766,1438,47,1766,9.25,1.25,4,0

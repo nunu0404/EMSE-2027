@@ -1,0 +1,166 @@
+{
+  "check0_original_algorithm_reproduces_archived_3000": {
+    "mine": 3000,
+    "archive": 3000,
+    "identical": 3000
+  },
+  "pool": {
+    "eligible_snippets": 421,
+    "new": 108,
+    "candidate_pairs": 77819,
+    "pairs_dropped_identical_normalised_source": 1
+  },
+  "union_pairs": 4368,
+  "in_both_samples": 1632,
+  "composition": [
+    {
+      "sample": "full_eligible",
+      "stratum": "easy",
+      "pairs": 1000,
+      "new_snippets_0": 543,
+      "new_snippets_1": 409,
+      "new_snippets_2": 48,
+      "same_source": 326,
+      "cross_source": 674,
+      "in_existing_2809": 38,
+      "in_excluded_191": 0,
+      "in_g1_883_java": 3,
+      "also_in_other_sample": 543,
+      "unique_snippets": 416,
+      "unique_new_snippets": 107
+    },
+    {
+      "sample": "full_eligible",
+      "stratum": "medium",
+      "pairs": 1000,
+      "new_snippets_0": 526,
+      "new_snippets_1": 385,
+      "new_snippets_2": 89,
+      "same_source": 377,
+      "cross_source": 623,
+      "in_existing_2809": 28,
+      "in_excluded_191": 0,
+      "in_g1_883_java": 1,
+      "also_in_other_sample": 526,
+      "unique_snippets": 409,
+      "unique_new_snippets": 107
+    },
+    {
+      "sample": "full_eligible",
+      "stratum": "hard",
+      "pairs": 1000,
+      "new_snippets_0": 563,
+      "new_snippets_1": 364,
+      "new_snippets_2": 73,
+      "same_source": 349,
+      "cross_source": 651,
+      "in_existing_2809": 37,
+      "in_excluded_191": 2,
+      "in_g1_883_java": 2,
+      "also_in_other_sample": 563,
+      "unique_snippets": 405,
+      "unique_new_snippets": 107
+    },
+    {
+      "sample": "full_eligible",
+      "stratum": "ALL",
+      "pairs": 3000,
+      "new_snippets_0": 1632,
+      "new_snippets_1": 1158,
+      "new_snippets_2": 210,
+      "same_source": 1052,
+      "cross_source": 1948,
+      "in_existing_2809": 103,
+      "in_excluded_191": 2,
+      "in_g1_883_java": 6,
+      "also_in_other_sample": 1632,
+      "unique_snippets": 421,
+      "unique_new_snippets": 108
+    },
+    {
+      "sample": "control_313",
+      "stratum": "easy",
+      "pairs": 1000,
+      "new_snippets_0": 1000,
+      "new_snippets_1": 0,
+      "new_snippets_2": 0,
+      "same_source": 311,
+      "cross_source": 689,
+      "in_existing_2809": 65,
+      "in_excluded_191": 0,
+      "in_g1_883_java": 5,
+      "also_in_other_sample": 543,
+      "unique_snippets": 313,
+      "unique_new_snippets": 0
+    },
+    {
+      "sample": "control_313",
+      "stratum": "medium",
+      "pairs": 1000,
+      "new_snippets_0": 1000,
+      "new_snippets_1": 0,
+      "new_snippets_2": 0,
+      "same_source": 334,
+      "cross_source": 666,
+      "in_existing_2809": 60,
+      "in_excluded_191": 0,
+      "in_g1_883_java": 4,
+      "also_in_other_sample": 526,
+      "unique_snippets": 308,
+      "unique_new_snippets": 0
+    },
+    {
+      "sample": "control_313",
+      "stratum": "hard",
+      "pairs": 1000,
+      "new_snippets_0": 1000,
+      "new_snippets_1": 0,
+      "new_snippets_2": 0,
+      "same_source": 333,
+      "cross_source": 667,
+      "in_existing_2809": 72,
+      "in_excluded_191": 3,
+      "in_g1_883_java": 6,
+      "also_in_other_sample": 563,
+      "unique_snippets": 308,
+      "unique_new_snippets": 0
+    },
+    {
+      "sample": "control_313",
+      "stratum": "ALL",
+      "pairs": 3000,
+      "new_snippets_0": 3000,
+      "new_snippets_1": 0,
+      "new_snippets_2": 0,
+      "same_source": 978,
+      "cross_source": 2022,
+      "in_existing_2809": 197,
+      "in_excluded_191": 3,
+      "in_g1_883_java": 15,
+      "also_in_other_sample": 1632,
+      "unique_snippets": 313,
+      "unique_new_snippets": 0
+    }
+  ],
+  "candidate_counts": [
+    {
+      "stratum": "easy",
+      "candidates_full_eligible": 43042,
+      "candidates_within_313": 24000
+    },
+    {
+      "stratum": "medium",
+      "candidates_full_eligible": 22264,
+      "candidates_within_313": 12084
+    },
+    {
+      "stratum": "hard",
+      "candidates_full_eligible": 12513,
+      "candidates_within_313": 7047
+    }
+  ],
+  "sha256": {
+    "pairs_union.csv": "6ee3893ed2b6a95e450cc8b4143bb7442de6ac5827171dc87a54e7dc2d4a9262",
+    "scoring_ONLY/java_pairs_scoring.csv": "5dc0ba4094d47fed9ec1c64695f966765998773bc8d01df4dfd69dc79fe77929"
+  }
+}

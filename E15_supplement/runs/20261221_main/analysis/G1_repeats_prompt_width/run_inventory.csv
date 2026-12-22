@@ -1,0 +1,46 @@
+model,run,kind,status,device,sessions,path
+qwen,main_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen__g1_main.jsonl
+qwen,main_P0w60,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen__g1_main.jsonl
+qwen,main_P1w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen__g1_main.jsonl
+qwen,main_P1w60,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen__g1_main.jsonl
+qwen,rep20261222_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen__g1_rep_p0w80_s20261222.jsonl
+qwen,rep20261223_P0w80,new,missing,,,E15_supplement/runs/20261221_main/raw/qwen__g1_rep_p0w80_s20261223.jsonl
+qwen,rep20261224_P1w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen__g1_rep_p1w80_s20261224.jsonl
+qwen,earlier_P0w80,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_qwen/qwen__c07__monokai_dark__fs20__wrap80__lnon.jsonl
+qwen,earlier_P0w60,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_qwen/qwen__c08__monokai_dark__fs20__wrap60__lnon.jsonl
+gemma4,main_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/gemma4__g1_main.jsonl
+gemma4,main_P0w60,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/gemma4__g1_main.jsonl
+gemma4,main_P1w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/gemma4__g1_main.jsonl
+gemma4,main_P1w60,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/gemma4__g1_main.jsonl
+gemma4,rep20261222_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/gemma4__g1_rep_p0w80_s20261222.jsonl
+gemma4,rep20261223_P0w80,new,missing,,,E15_supplement/runs/20261221_main/raw/gemma4__g1_rep_p0w80_s20261223.jsonl
+gemma4,rep20261224_P1w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/gemma4__g1_rep_p1w80_s20261224.jsonl
+gemma4,earlier_P0w80,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_gemma4/gemma4__c07__monokai_dark__fs20__wrap80__lnon.jsonl
+gemma4,earlier_P0w60,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_gemma4/gemma4__c08__monokai_dark__fs20__wrap60__lnon.jsonl
+qwen3,main_P0w80,new,missing,,,E15_supplement/runs/20261221_main/raw/qwen3__g1_main.jsonl
+qwen3,main_P0w60,new,missing,,,E15_supplement/runs/20261221_main/raw/qwen3__g1_main.jsonl
+qwen3,main_P1w80,new,missing,,,E15_supplement/runs/20261221_main/raw/qwen3__g1_main.jsonl
+qwen3,main_P1w60,new,missing,,,E15_supplement/runs/20261221_main/raw/qwen3__g1_main.jsonl
+qwen3,rep20261222_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen3__g1_rep_p0w80_s20261222.jsonl
+qwen3,rep20261223_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/qwen3__g1_rep_p0w80_s20261223.jsonl
+qwen3,rep20261224_P1w80,new,missing,,,E15_supplement/runs/20261221_main/raw/qwen3__g1_rep_p1w80_s20261224.jsonl
+qwen3,earlier_P0w80,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261219_qwen3_24gb/raw/qwen3__c07__monokai_dark__fs20__wrap80__lnon.jsonl
+qwen3,earlier_P0w60,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261219_qwen3_24gb/raw/qwen3__c08__monokai_dark__fs20__wrap60__lnon.jsonl
+gemma,main_P0w80,new,missing,,,E15_supplement/runs/20261221_main/raw/gemma__g1_main.jsonl
+gemma,main_P0w60,new,missing,,,E15_supplement/runs/20261221_main/raw/gemma__g1_main.jsonl
+gemma,main_P1w80,new,missing,,,E15_supplement/runs/20261221_main/raw/gemma__g1_main.jsonl
+gemma,main_P1w60,new,missing,,,E15_supplement/runs/20261221_main/raw/gemma__g1_main.jsonl
+gemma,rep20261222_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E15_supplement/runs/20261221_main/raw/gemma__g1_rep_p0w80_s20261222.jsonl
+gemma,rep20261223_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E15_supplement/runs/20261221_main/raw/gemma__g1_rep_p0w80_s20261223.jsonl
+gemma,rep20261224_P1w80,new,missing,,,E15_supplement/runs/20261221_main/raw/gemma__g1_rep_p1w80_s20261224.jsonl
+gemma,earlier_P0w80,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_gemma/gemma__c07__monokai_dark__fs20__wrap80__lnon.jsonl
+gemma,earlier_P0w60,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_gemma/gemma__c08__monokai_dark__fs20__wrap60__lnon.jsonl
+internvl3_5,main_P0w80,new,missing,,,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_main.jsonl
+internvl3_5,main_P0w60,new,missing,,,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_main.jsonl
+internvl3_5,main_P1w80,new,missing,,,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_main.jsonl
+internvl3_5,main_P1w60,new,missing,,,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_main.jsonl
+internvl3_5,rep20261222_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_rep_p0w80_s20261222.jsonl
+internvl3_5,rep20261223_P0w80,new,complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb 24192 MiB,1,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_rep_p0w80_s20261223.jsonl
+internvl3_5,rep20261224_P1w80,new,missing,,,E15_supplement/runs/20261221_main/raw/internvl3_5__g1_rep_p1w80_s20261224.jsonl
+internvl3_5,earlier_P0w80,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_internvl3_5/internvl3_5__c07__monokai_dark__fs20__wrap80__lnon.jsonl
+internvl3_5,earlier_P0w60,earlier run (not a new repeat),complete,NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb 48512 MiB,1,E7_rq2_fullgrid_gemma4/runs/20261217_other_models/raw_internvl3_5/internvl3_5__c08__monokai_dark__fs20__wrap60__lnon.jsonl

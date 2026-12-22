@@ -249,7 +249,7 @@ def check_a14():
     comp = pd.read_csv(AN / "A14/pool_composition.csv")
     loc = pd.read_csv(ROOT / "benchmarks/snippet_locator.csv")
     dl = ROOT / "benchmarks/downloads"
-    kept_entries = set(loc.entry)
+    kept_entries = set(loc.entry[~loc.rq0_id.str.startswith("jnew_")])  # without the 108 further Java snippets of E15
     zb, zd, zs = (zipfile.ZipFile(dl / n) for n in ("DatasetBW.zip", "DatasetDorn.zip", "Dataset.zip"))
 
     def rows_of(z, name, skip_header):

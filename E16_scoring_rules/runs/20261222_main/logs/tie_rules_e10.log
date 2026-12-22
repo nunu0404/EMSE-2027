@@ -1,0 +1,138 @@
+rule A equals analysis_dornfix: 264 numbers, max |difference| 7.1e-15
+        model   screen language  n_pairs  both_margins_present  exact_tie_c0  missing_margin_pairs  valid_nonzero  correct  wrong  parse_failure_calls_single_line  parse_failure_calls_last_verdict  parse_failure_pairs_single_line  parse_failure_pairs_last_verdict  max_new_tokens_calls  calls_no_verdict_but_margin  calls_verdict_but_no_margin
+Qwen2.5-VL-7B original     java      938                   938            29                     0            909      607    302                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B original   python     1000                  1000            27                     0            973      665    308                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B original     cuda     1000                  1000            21                     0            979      680    299                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B original      all     2938                  2938            77                     0           2861     1952    909                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B     mask     java      938                   938            43                     0            895      572    323                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B     mask   python     1000                  1000            66                     0            934      502    432                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B     mask     cuda     1000                  1000            67                     0            933      564    369                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B     mask      all     2938                  2938           176                     0           2762     1638   1124                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B  shuffle     java      938                   938            68                     0            870      536    334                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B  shuffle   python     1000                  1000            76                     0            924      578    346                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B  shuffle     cuda     1000                  1000            80                     0            920      537    383                                0                                 0                                0                                 0                     0                            0                            0
+Qwen2.5-VL-7B  shuffle      all     2938                  2938           224                     0           2714     1651   1063                                0                                 0                                0                                 0                     0                            0                            0
+   Gemma4-12B original     java      938                   937             5                     1            932      649    283                               11                                 1                               10                                 1                     1                            0                            0
+   Gemma4-12B original   python     1000                   999             4                     1            995      659    336                               18                                 1                               16                                 1                     1                            0                            0
+   Gemma4-12B original     cuda     1000                  1000             2                     0            998      679    319                                5                                 0                                4                                 0                     0                            0                            0
+   Gemma4-12B original      all     2938                  2936            11                     2           2925     1987    938                               34                                 2                               30                                 2                     2                            0                            0
+   Gemma4-12B     mask     java      938                   938             2                     0            936      555    381                               35                                 0                               18                                 0                     0                            0                            0
+   Gemma4-12B     mask   python     1000                  1000             3                     0            997      521    476                               55                                 0                               28                                 0                     0                            0                            0
+   Gemma4-12B     mask     cuda     1000                   998             2                     2            996      590    406                               20                                 2                               11                                 2                     2                            0                            0
+   Gemma4-12B     mask      all     2938                  2936             7                     2           2929     1666   1263                              110                                 2                               57                                 2                     2                            0                            0
+   Gemma4-12B  shuffle     java      938                   932             5                     6            927      520    407                               15                                 6                               13                                 6                     6                            0                            0
+   Gemma4-12B  shuffle   python     1000                   933             6                    67            927      506    421                               78                                68                               73                                67                    68                            0                            0
+   Gemma4-12B  shuffle     cuda     1000                   914             5                    86            909      556    353                               96                                95                               87                                86                    95                            0                            0
+   Gemma4-12B  shuffle      all     2938                  2779            16                   159           2763     1582   1181                              189                               169                              173                               159                   169                            0                            0
+        model rule   screen  denominator  accuracy_pct  lo_pct  hi_pct  random_direction_pct  above_random_pp  above_random_lo_pp  above_random_hi_pp
+Qwen2.5-VL-7B    A original         2938         67.72   63.58   71.52                 50.00            17.72               13.58               21.52
+Qwen2.5-VL-7B    A     mask         2938         58.84   54.82   62.92                 50.00             8.84                4.82               12.92
+Qwen2.5-VL-7B    A  shuffle         2938         60.02   56.26   63.68                 50.00            10.02                6.26               13.68
+Qwen2.5-VL-7B    B original         2938         66.40   62.24   70.28                 48.68            17.72               13.58               21.52
+Qwen2.5-VL-7B    B     mask         2938         55.86   51.66   60.08                 47.02             8.84                4.82               12.92
+Qwen2.5-VL-7B    B  shuffle         2938         56.21   52.38   59.95                 46.19            10.02                6.26               13.68
+Qwen2.5-VL-7B    C original         2938         67.72   63.58   71.52                 50.00            17.72               13.58               21.52
+Qwen2.5-VL-7B    C     mask         2938         58.84   54.82   62.92                 50.00             8.84                4.82               12.92
+Qwen2.5-VL-7B    C  shuffle         2938         60.02   56.26   63.68                 50.00            10.02                6.26               13.68
+Qwen2.5-VL-7B    D original         2861         68.19   63.97   72.09                 50.00            18.19               13.97               22.09
+Qwen2.5-VL-7B    D     mask         2762         59.37   55.09   63.68                 50.00             9.37                5.09               13.68
+Qwen2.5-VL-7B    D  shuffle         2714         60.84   56.79   64.80                 50.00            10.84                6.79               14.80
+   Gemma4-12B    A original         2938         67.89   63.66   71.95                 50.00            17.89               13.66               21.95
+   Gemma4-12B    A     mask         2938         56.91   52.82   61.15                 50.00             6.91                2.82               11.15
+   Gemma4-12B    A  shuffle         2938         56.81   52.99   60.45                 50.00             6.81                2.99               10.45
+   Gemma4-12B    B original         2938         67.66   63.42   71.74                 49.78            17.89               13.66               21.95
+   Gemma4-12B    B     mask         2938         56.76   52.67   61.01                 49.85             6.91                2.82               11.15
+   Gemma4-12B    B  shuffle         2938         53.88   49.74   57.77                 47.07             6.81                2.99               10.45
+   Gemma4-12B    C original         2938         67.85   63.63   71.93                 49.97            17.89               13.66               21.95
+   Gemma4-12B    C     mask         2938         56.88   52.78   61.11                 49.97             6.91                2.82               11.15
+   Gemma4-12B    C  shuffle         2938         54.15   50.06   58.03                 47.34             6.81                2.99               10.45
+   Gemma4-12B    D original         2925         67.97   63.74   72.03                 50.00            17.97               13.74               22.03
+   Gemma4-12B    D     mask         2929         56.93   52.83   61.19                 50.00             6.93                2.83               11.19
+   Gemma4-12B    D  shuffle         2763         57.28   53.22   61.12                 50.00             7.28                3.22               11.12
+        model     rule                   family  holm_tests                   comparison  value_a_pct  value_b_pct  difference_pp    lo_pp   hi_pp  bootstrap_p  holm_p denominator
+Qwen2.5-VL-7B        A          screen contrast           3              mask - original      58.8410      67.7193        -8.8784 -14.3010 -3.4542       0.0014  0.0042   2938/2938
+Qwen2.5-VL-7B        A          screen contrast           3           shuffle - original      60.0225      67.7193        -7.6968 -12.7182 -2.5556       0.0034  0.0068   2938/2938
+Qwen2.5-VL-7B        A          screen contrast           3               mask - shuffle      58.8410      60.0225        -1.1816  -6.0814  3.9081       0.6729  0.6729   2938/2938
+Qwen2.5-VL-7B        A              against 50%           6              original vs 50%      67.7193      50.0000        17.7193  13.5818 21.5198       0.0002  0.0012        2938
+Qwen2.5-VL-7B        A              against 50%           6                  mask vs 50%      58.8410      50.0000         8.8410   4.8197 12.9211       0.0004  0.0012        2938
+Qwen2.5-VL-7B        A              against 50%           6               shuffle vs 50%      60.0225      50.0000        10.0225   6.2649 13.6774       0.0002  0.0012        2938
+Qwen2.5-VL-7B        A against random direction           6 original vs random direction      67.7193      50.0000        17.7193  13.5818 21.5198       0.0002  0.0012        2938
+Qwen2.5-VL-7B        A against random direction           6     mask vs random direction      58.8410      50.0000         8.8410   4.8197 12.9211       0.0004  0.0012        2938
+Qwen2.5-VL-7B        A against random direction           6  shuffle vs random direction      60.0225      50.0000        10.0225   6.2649 13.6774       0.0002  0.0012        2938
+Qwen2.5-VL-7B        B          screen contrast           3              mask - original      55.8603      66.4041       -10.5438 -15.9933 -4.9811       0.0002  0.0006   2938/2938
+Qwen2.5-VL-7B        B          screen contrast           3           shuffle - original      56.2143      66.4041       -10.1898 -15.3428 -4.8422       0.0002  0.0006   2938/2938
+Qwen2.5-VL-7B        B          screen contrast           3               mask - shuffle      55.8603      56.2143        -0.3540  -5.4720  4.8587       0.9099  0.9099   2938/2938
+Qwen2.5-VL-7B        B              against 50%           6              original vs 50%      66.4041      50.0000        16.4041  12.2375 20.2812       0.0002  0.0012        2938
+Qwen2.5-VL-7B        B              against 50%           6                  mask vs 50%      55.8603      50.0000         5.8603   1.6576 10.0757       0.0062  0.0062        2938
+Qwen2.5-VL-7B        B              against 50%           6               shuffle vs 50%      56.2143      50.0000         6.2143   2.3773  9.9484       0.0028  0.0056        2938
+Qwen2.5-VL-7B        B against random direction           6 original vs random direction      66.4041      48.6847        17.7193  13.5818 21.5198       0.0002  0.0012        2938
+Qwen2.5-VL-7B        B against random direction           6     mask vs random direction      55.8603      47.0193         8.8410   4.8197 12.9211       0.0004  0.0012        2938
+Qwen2.5-VL-7B        B against random direction           6  shuffle vs random direction      56.2143      46.1918        10.0225   6.2649 13.6774       0.0002  0.0012        2938
+Qwen2.5-VL-7B        C          screen contrast           3              mask - original      58.8410      67.7193        -8.8784 -14.3010 -3.4542       0.0014  0.0042   2938/2938
+Qwen2.5-VL-7B        C          screen contrast           3           shuffle - original      60.0225      67.7193        -7.6968 -12.7182 -2.5556       0.0034  0.0068   2938/2938
+Qwen2.5-VL-7B        C          screen contrast           3               mask - shuffle      58.8410      60.0225        -1.1816  -6.0814  3.9081       0.6729  0.6729   2938/2938
+Qwen2.5-VL-7B        C              against 50%           6              original vs 50%      67.7193      50.0000        17.7193  13.5818 21.5198       0.0002  0.0012        2938
+Qwen2.5-VL-7B        C              against 50%           6                  mask vs 50%      58.8410      50.0000         8.8410   4.8197 12.9211       0.0004  0.0012        2938
+Qwen2.5-VL-7B        C              against 50%           6               shuffle vs 50%      60.0225      50.0000        10.0225   6.2649 13.6774       0.0002  0.0012        2938
+Qwen2.5-VL-7B        C against random direction           6 original vs random direction      67.7193      50.0000        17.7193  13.5818 21.5198       0.0002  0.0012        2938
+Qwen2.5-VL-7B        C against random direction           6     mask vs random direction      58.8410      50.0000         8.8410   4.8197 12.9211       0.0004  0.0012        2938
+Qwen2.5-VL-7B        C against random direction           6  shuffle vs random direction      60.0225      50.0000        10.0225   6.2649 13.6774       0.0002  0.0012        2938
+Qwen2.5-VL-7B        D          screen contrast           3              mask - original      59.3694      68.1935        -8.8242 -14.4540 -3.2033       0.0024  0.0072   2762/2861
+Qwen2.5-VL-7B        D          screen contrast           3           shuffle - original      60.8443      68.1935        -7.3493 -12.6872 -1.9538       0.0082  0.0164   2714/2861
+Qwen2.5-VL-7B        D          screen contrast           3               mask - shuffle      59.3694      60.8443        -1.4749  -6.7585  4.0164       0.6195  0.6195   2762/2714
+Qwen2.5-VL-7B        D              against 50%           6              original vs 50%      68.1935      50.0000        18.1935  13.9695 22.0892       0.0002  0.0012        2861
+Qwen2.5-VL-7B        D              against 50%           6                  mask vs 50%      59.3694      50.0000         9.3694   5.0888 13.6766       0.0004  0.0012        2762
+Qwen2.5-VL-7B        D              against 50%           6               shuffle vs 50%      60.8443      50.0000        10.8443   6.7875 14.8033       0.0002  0.0012        2714
+Qwen2.5-VL-7B        D against random direction           6 original vs random direction      68.1935      50.0000        18.1935  13.9695 22.0892       0.0002  0.0012        2861
+Qwen2.5-VL-7B        D against random direction           6     mask vs random direction      59.3694      50.0000         9.3694   5.0888 13.6766       0.0004  0.0012        2762
+Qwen2.5-VL-7B        D against random direction           6  shuffle vs random direction      60.8443      50.0000        10.8443   6.7875 14.8033       0.0002  0.0012        2714
+Qwen2.5-VL-7B D-common          screen contrast           3              mask - original      59.3267      68.0100        -8.6832 -14.3565 -2.9480       0.0028  0.0084        2690
+Qwen2.5-VL-7B D-common          screen contrast           3           shuffle - original      60.8599      68.0470        -7.1871 -12.5612 -1.7513       0.0110  0.0220        2646
+Qwen2.5-VL-7B D-common          screen contrast           3               mask - shuffle      59.7535      61.0293        -1.2758  -6.5482  4.0235       0.6499  0.6499        2558
+   Gemma4-12B        A          screen contrast           3              mask - original      56.9084      67.8865       -10.9782 -16.0966 -5.8250       0.0002  0.0006   2938/2938
+   Gemma4-12B        A          screen contrast           3           shuffle - original      56.8078      67.8865       -11.0787 -16.3514 -5.8725       0.0004  0.0008   2938/2938
+   Gemma4-12B        A          screen contrast           3               mask - shuffle      56.9084      56.8078         0.1005  -5.3979  5.8426       0.9539  0.9539   2938/2938
+   Gemma4-12B        A              against 50%           6              original vs 50%      67.8865      50.0000        17.8865  13.6648 21.9463       0.0002  0.0012        2938
+   Gemma4-12B        A              against 50%           6                  mask vs 50%      56.9084      50.0000         6.9084   2.8227 11.1518       0.0014  0.0028        2938
+   Gemma4-12B        A              against 50%           6               shuffle vs 50%      56.8078      50.0000         6.8078   2.9943 10.4496       0.0006  0.0018        2938
+   Gemma4-12B        A against random direction           6 original vs random direction      67.8865      50.0000        17.8865  13.6648 21.9463       0.0002  0.0012        2938
+   Gemma4-12B        A against random direction           6     mask vs random direction      56.9084      50.0000         6.9084   2.8227 11.1518       0.0014  0.0028        2938
+   Gemma4-12B        A against random direction           6  shuffle vs random direction      56.8078      50.0000         6.8078   2.9943 10.4496       0.0006  0.0018        2938
+   Gemma4-12B        B          screen contrast           3              mask - original      56.7561      67.6633       -10.9071 -16.0220 -5.7536       0.0002  0.0006   2938/2938
+   Gemma4-12B        B          screen contrast           3           shuffle - original      53.8790      67.6633       -13.7842 -19.2658 -8.3680       0.0004  0.0008   2938/2938
+   Gemma4-12B        B          screen contrast           3               mask - shuffle      56.7561      53.8790         2.8771  -2.8620  8.8366       0.3290  0.3290   2938/2938
+   Gemma4-12B        B              against 50%           6              original vs 50%      67.6633      50.0000        17.6633  13.4174 21.7404       0.0002  0.0012        2938
+   Gemma4-12B        B              against 50%           6                  mask vs 50%      56.7561      50.0000         6.7561   2.6707 11.0119       0.0024  0.0048        2938
+   Gemma4-12B        B              against 50%           6               shuffle vs 50%      53.8790      50.0000         3.8790  -0.2574  7.7697       0.0634  0.0634        2938
+   Gemma4-12B        B against random direction           6 original vs random direction      67.6633      49.7767        17.8865  13.6648 21.9463       0.0002  0.0012        2938
+   Gemma4-12B        B against random direction           6     mask vs random direction      56.7561      49.8478         6.9084   2.8227 11.1518       0.0014  0.0028        2938
+   Gemma4-12B        B against random direction           6  shuffle vs random direction      53.8790      47.0712         6.8078   2.9943 10.4496       0.0006  0.0018        2938
+   Gemma4-12B        C          screen contrast           3              mask - original      56.8750      67.8521       -10.9771 -16.0928 -5.8400       0.0002  0.0006   2938/2938
+   Gemma4-12B        C          screen contrast           3           shuffle - original      54.1512      67.8521       -13.7009 -19.1293 -8.3010       0.0004  0.0008   2938/2938
+   Gemma4-12B        C          screen contrast           3               mask - shuffle      56.8750      54.1512         2.7238  -3.0278  8.6982       0.3562  0.3562   2938/2938
+   Gemma4-12B        C              against 50%           6              original vs 50%      67.8521      50.0000        17.8521  13.6297 21.9310       0.0002  0.0012        2938
+   Gemma4-12B        C              against 50%           6                  mask vs 50%      56.8750      50.0000         6.8750   2.7785 11.1108       0.0016  0.0048        2938
+   Gemma4-12B        C              against 50%           6               shuffle vs 50%      54.1512      50.0000         4.1512   0.0621  8.0277       0.0480  0.0480        2938
+   Gemma4-12B        C against random direction           6 original vs random direction      67.8521      49.9656        17.8865  13.6648 21.9463       0.0002  0.0012        2938
+   Gemma4-12B        C against random direction           6     mask vs random direction      56.8750      49.9667         6.9084   2.8227 11.1518       0.0014  0.0028        2938
+   Gemma4-12B        C against random direction           6  shuffle vs random direction      54.1512      47.3434         6.8078   2.9943 10.4496       0.0006  0.0018        2938
+   Gemma4-12B        D          screen contrast           3              mask - original      56.9295      67.9675       -11.0379 -16.1495 -5.8890       0.0002  0.0006   2929/2925
+   Gemma4-12B        D          screen contrast           3           shuffle - original      57.2819      67.9675       -10.6856 -16.0899 -5.3240       0.0004  0.0008   2763/2925
+   Gemma4-12B        D          screen contrast           3               mask - shuffle      56.9295      57.2819        -0.3524  -5.9920  5.5976       0.9249  0.9249   2929/2763
+   Gemma4-12B        D              against 50%           6              original vs 50%      67.9675      50.0000        17.9675  13.7362 22.0308       0.0002  0.0012        2925
+   Gemma4-12B        D              against 50%           6                  mask vs 50%      56.9295      50.0000         6.9295   2.8311 11.1854       0.0014  0.0028        2929
+   Gemma4-12B        D              against 50%           6               shuffle vs 50%      57.2819      50.0000         7.2819   3.2189 11.1165       0.0006  0.0018        2763
+   Gemma4-12B        D against random direction           6 original vs random direction      67.9675      50.0000        17.9675  13.7362 22.0308       0.0002  0.0012        2925
+   Gemma4-12B        D against random direction           6     mask vs random direction      56.9295      50.0000         6.9295   2.8311 11.1854       0.0014  0.0028        2929
+   Gemma4-12B        D against random direction           6  shuffle vs random direction      57.2819      50.0000         7.2819   3.2189 11.1165       0.0006  0.0018        2763
+   Gemma4-12B D-common          screen contrast           3              mask - original      56.9763      67.9359       -10.9596 -16.0874 -5.8217       0.0002  0.0006        2916
+   Gemma4-12B D-common          screen contrast           3           shuffle - original      57.2377      67.7961       -10.5584 -15.9555 -5.1846       0.0004  0.0008        2751
+   Gemma4-12B D-common          screen contrast           3               mask - shuffle      56.6868      57.2815        -0.5946  -6.3567  5.4301       0.8611  0.8611        2756
+        model   screen          language  rule_A_pct  from_correct_pp  from_ties_pp  from_missing_pp
+Qwen2.5-VL-7B original equal_weight_mean       67.72            66.40          1.32             0.00
+Qwen2.5-VL-7B     mask equal_weight_mean       58.84            55.86          2.98             0.00
+Qwen2.5-VL-7B  shuffle equal_weight_mean       60.02            56.21          3.81             0.00
+   Gemma4-12B original equal_weight_mean       67.89            67.66          0.19             0.03
+   Gemma4-12B     mask equal_weight_mean       56.91            56.76          0.12             0.03
+   Gemma4-12B  shuffle equal_weight_mean       56.81            53.88          0.27             2.66
+E16_E10_RULES_OK 96 312

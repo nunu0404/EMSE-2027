@@ -1,0 +1,251 @@
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+DORNFIX_RF_JOB_START 2026-12-21T04:35:57Z host=<host> cpus=32 sklearn=1.9.0
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+dornfix java target: 0 of 90 Dorn-Java targets differ from the archived ones; source <REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv
+[package copy: 6569774 lines of a repeated scikit-learn UserWarning ('sklearn.utils.parallel.delayed should be used with sklearn.utils.parallel.Parallel') and its 'warnings.warn(' source line removed; the original log was gzipped]
+fitted 15 fold models in 13.4 s
+{
+  "java_max_abs_dev_vs_archived_ocr_predictions": 1.3322676295501878e-15,
+  "python_max_abs_dev_vs_archived_ocr_predictions": 1.5543122344752192e-15,
+  "cuda_max_abs_dev_vs_archived_ocr_predictions": 8.881784197001252e-16,
+  "source_feature_recomputation_max_abs_dev": {
+    "java": 2.2737367544323206e-13,
+    "python": 4.547473508864641e-13,
+    "cuda": 4.547473508864641e-13
+  },
+  "leakage": {
+    "test_ids_in_own_training_fold": 0,
+    "test_snippets_with_whitespace_identical_code_in_training_fold": 0
+  },
+  "sklearn": "1.9.0"
+}
+ repeat    route        variant   n  features_median_s  features_p95_s  predict_median_s  predict_p95_s  features_total_s  predict_total_s
+      1     easy  archived_call 504           0.001350        0.002822          0.218250       0.246536          0.754396       107.373591
+      1     easy language_aware 504           0.001361        0.002798          0.216741       0.244918          0.753067       107.357581
+      1 easy_pre  archived_call 504           0.001368        0.003197          0.193657       0.217057          0.776266        94.891423
+      1 easy_pre language_aware 504           0.001336        0.003191          0.190046       0.217495          0.775572        93.963857
+      1    rapid  archived_call 484           0.001294        0.002531          0.179044       0.236638          0.694493        88.552987
+      1    rapid language_aware 484           0.001270        0.002630          0.178592       0.231340          0.687241        88.037370
+      1     self  archived_call 504           0.001227        0.002355          0.192069       0.215382          0.658527        95.017003
+      1     self language_aware 504           0.001172        0.002340          0.190157       0.214325          0.648529        94.434819
+      1   source  archived_call 504           0.001255        0.002443          0.176457       0.189411          0.695429        87.895453
+      2     easy  archived_call 504           0.001326        0.002782          0.200958       0.236936          0.734726        98.386444
+      2     easy language_aware 504           0.001266        0.002741          0.201025       0.238675          0.724808        98.414872
+      2 easy_pre  archived_call 504           0.001453        0.003175          0.219790       0.245995          0.816882       109.984728
+      2 easy_pre language_aware 504           0.001457        0.003071          0.219452       0.246685          0.817964       109.816975
+      2    rapid  archived_call 484           0.001147        0.002486          0.195450       0.219549          0.632916        91.261398
+      2    rapid language_aware 484           0.001176        0.002492          0.196220       0.219686          0.639266        91.706704
+      2     self  archived_call 504           0.001253        0.002405          0.219252       0.243723          0.679458       108.375596
+      2     self language_aware 504           0.001223        0.002377          0.219551       0.241659          0.679765       108.673742
+      2   source  archived_call 504           0.001151        0.002390          0.200902       0.222204          0.653563        98.615852
+      3     easy  archived_call 504           0.001218        0.002803          0.183783       0.214475          0.712237        91.024123
+      3     easy language_aware 504           0.001276        0.002795          0.184619       0.214223          0.731158        91.394275
+      3 easy_pre  archived_call 504           0.001414        0.003088          0.204674       0.223514          0.794450       101.537170
+      3 easy_pre language_aware 504           0.001393        0.003014          0.205199       0.222973          0.787868       101.740659
+      3    rapid  archived_call 484           0.001227        0.002498          0.189071       0.242150          0.654365        90.583636
+      3    rapid language_aware 484           0.001222        0.002490          0.187177       0.242282          0.655119        90.400265
+      3     self  archived_call 504           0.001198        0.002340          0.200154       0.229289          0.661886        99.739611
+      3     self language_aware 504           0.001197        0.002372          0.199953       0.230824          0.663662        99.459392
+      3   source  archived_call 504           0.001264        0.002449          0.218508       0.248200          0.687368       109.375431
+FOREST_RUN_OK
+FOREST_JOB_END rc=0
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+dornfix java target: 0 of 90 Dorn-Java targets differ from the archived ones; source <REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv
+fitted 15 fold models in 13.0 s
+{
+  "java_max_abs_dev_vs_archived_ocr_predictions": 1.1102230246251565e-15,
+  "python_max_abs_dev_vs_archived_ocr_predictions": 1.5543122344752192e-15,
+  "cuda_max_abs_dev_vs_archived_ocr_predictions": 1.3322676295501878e-15,
+  "source_feature_recomputation_max_abs_dev": {
+    "java": 2.2737367544323206e-13,
+    "python": 4.547473508864641e-13,
+    "cuda": 4.547473508864641e-13
+  },
+  "leakage": {
+    "test_ids_in_own_training_fold": 0,
+    "test_snippets_with_whitespace_identical_code_in_training_fold": 0
+  },
+  "sklearn": "1.9.0"
+}
+ repeat  route        variant   n  features_median_s  features_p95_s  predict_median_s  predict_p95_s  features_total_s  predict_total_s
+      1 source  archived_call 504           0.001233        0.002434          0.177318       0.192281          0.680054        89.063864
+      1   tess  archived_call 504           0.001397        0.002748          0.165080       0.181111          0.759466        82.456980
+      1   tess language_aware 504           0.001409        0.002812          0.165140       0.183532          0.766153        82.581102
+      2 source  archived_call 504           0.001241        0.002338          0.163743       0.174588          0.660379        82.711308
+      2   tess  archived_call 504           0.001408        0.002760          0.164546       0.175256          0.758676        81.948812
+      2   tess language_aware 504           0.001451        0.002728          0.165130       0.175015          0.761617        82.196726
+      3 source  archived_call 504           0.001276        0.002426          0.167271       0.176722          0.688060        83.983332
+      3   tess  archived_call 504           0.001357        0.002756          0.164348       0.174336          0.752867        81.600122
+      3   tess language_aware 504           0.001349        0.002787          0.164428       0.174968          0.744988        81.919465
+FOREST_RUN_OK
+FOREST_JOB_END rc=0
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+dornfix java target: 90 of 90 Dorn-Java targets differ from the archived ones; source <REPRO_ROOT>/labels_dorn_corrected/snippets_552_with_human_ratings.csv
+fitted 15 fold models in 12.1 s
+{
+  "java_max_abs_dev_vs_archived_ocr_predictions": 1.2614200574362484,
+  "python_max_abs_dev_vs_archived_ocr_predictions": 1.5543122344752192e-15,
+  "cuda_max_abs_dev_vs_archived_ocr_predictions": 1.1102230246251565e-15,
+  "source_feature_recomputation_max_abs_dev": {
+    "java": 2.2737367544323206e-13,
+    "python": 4.547473508864641e-13,
+    "cuda": 4.547473508864641e-13
+  },
+  "leakage": {
+    "test_ids_in_own_training_fold": 0,
+    "test_snippets_with_whitespace_identical_code_in_training_fold": 0
+  },
+  "sklearn": "1.9.0"
+}
+ repeat    route        variant   n  features_median_s  features_p95_s  predict_median_s  predict_p95_s  features_total_s  predict_total_s
+      1     easy  archived_call 504           0.001265        0.002724          0.161907       0.173506          0.712771        81.102614
+      1     easy language_aware 504           0.001307        0.002710          0.162817       0.174112          0.722944        81.370040
+      1 easy_pre  archived_call 504           0.001385        0.003156          0.166648       0.187400          0.795374        84.206766
+      1 easy_pre language_aware 504           0.001362        0.003153          0.165643       0.187283          0.791354        83.401906
+      1    rapid  archived_call 484           0.001243        0.002462          0.165079       0.174715          0.664018        79.326169
+      1    rapid language_aware 484           0.001238        0.002506          0.164223       0.174211          0.667858        79.102054
+      1     self  archived_call 504           0.001222        0.002371          0.158990       0.171609          0.666133        79.694999
+      1     self language_aware 504           0.001208        0.002393          0.159424       0.171574          0.657662        79.590648
+      1   source  archived_call 504           0.001249        0.002406          0.164749       0.174878          0.672702        82.298131
+      2     easy  archived_call 504           0.001326        0.002759          0.165032       0.176439          0.742525        83.511031
+      2     easy language_aware 504           0.001330        0.002755          0.164033       0.175346          0.744189        82.701007
+      2 easy_pre  archived_call 504           0.001421        0.003157          0.165246       0.177231          0.803794        83.256508
+      2 easy_pre language_aware 504           0.001416        0.003185          0.164587       0.175631          0.799541        82.826870
+      2    rapid  archived_call 484           0.001245        0.002511          0.163946       0.176312          0.668154        79.278136
+      2    rapid language_aware 484           0.001232        0.002489          0.164177       0.176322          0.668676        79.497005
+      2     self  archived_call 504           0.001247        0.002402          0.162977       0.175005          0.672719        81.406010
+      2     self language_aware 504           0.001267        0.002361          0.161770       0.175507          0.678110        81.374245
+      2   source  archived_call 504           0.001258        0.002396          0.166744       0.177993          0.682801        83.955743
+      3     easy  archived_call 504           0.001320        0.002776          0.159578       0.173841          0.743019        80.040678
+      3     easy language_aware 504           0.001312        0.002821          0.159612       0.171729          0.734021        79.805027
+      3 easy_pre  archived_call 504           0.001344        0.003005          0.141244       0.155114          0.765285        70.697185
+      3 easy_pre language_aware 504           0.001260        0.002937          0.141642       0.155302          0.748260        70.755977
+      3    rapid  archived_call 484           0.001240        0.002536          0.161437       0.174013          0.667063        77.860340
+      3    rapid language_aware 484           0.001259        0.002498          0.160935       0.171817          0.670957        77.550449
+      3     self  archived_call 504           0.001114        0.002310          0.143831       0.154630          0.630723        71.278704
+      3     self language_aware 504           0.001119        0.002327          0.143812       0.154822          0.630425        71.138787
+      3   source  archived_call 504           0.001258        0.002441          0.159182       0.172553          0.680817        80.259566
+FOREST_RUN_OK
+FOREST_JOB_END rc=0
+bash: <HOME>/miniconda3/lib/libtinfo.so.6: no version information available (required by bash)
+dornfix java target: 90 of 90 Dorn-Java targets differ from the archived ones; source <REPRO_ROOT>/labels_dorn_corrected/snippets_552_with_human_ratings.csv
+fitted 15 fold models in 7.5 s
+{
+  "java_max_abs_dev_vs_archived_ocr_predictions": 1.2614200574362484,
+  "python_max_abs_dev_vs_archived_ocr_predictions": 1.887379141862766e-15,
+  "cuda_max_abs_dev_vs_archived_ocr_predictions": 1.5543122344752192e-15,
+  "source_feature_recomputation_max_abs_dev": {
+    "java": 2.2737367544323206e-13,
+    "python": 4.547473508864641e-13,
+    "cuda": 4.547473508864641e-13
+  },
+  "leakage": {
+    "test_ids_in_own_training_fold": 0,
+    "test_snippets_with_whitespace_identical_code_in_training_fold": 0
+  },
+  "sklearn": "1.9.0"
+}
+ repeat  route        variant   n  features_median_s  features_p95_s  predict_median_s  predict_p95_s  features_total_s  predict_total_s
+      1 source  archived_call 504           0.001208        0.002386          0.164521       0.176360          0.659764        82.787677
+      1   tess  archived_call 504           0.001151        0.002753          0.156971       0.172558          0.704858        78.804114
+      1   tess language_aware 504           0.001186        0.002766          0.156875       0.173750          0.719486        79.060128
+      2 source  archived_call 504           0.000923        0.002370          0.154604       0.172222          0.580583        68.501312
+      2   tess  archived_call 504           0.001457        0.002836          0.165448       0.191414          0.782790        84.952727
+      2   tess language_aware 504           0.001445        0.002891          0.166143       0.190932          0.785961        84.654324
+      3 source  archived_call 504           0.001277        0.002469          0.157233       0.171155          0.693548        79.290251
+      3   tess  archived_call 504           0.001476        0.002786          0.149622       0.168063          0.789641        75.809268
+      3   tess language_aware 504           0.001490        0.002763          0.150029       0.168476          0.783630        75.671442
+FOREST_RUN_OK
+FOREST_JOB_END rc=0
+pairs 900 per language [300, 300, 300]
+== order-averaged-logit accuracy (all 900 pairs; missing/tie = wrong), route - image, descriptive ==
+     route language               measure  value_pct    lo    hi  diff_vs_image_pp  diff_lo  diff_hi  p_boot
+      easy     mean logit_accuracy_over_N      57.67 51.51 63.77             -2.85    -9.51     3.68    0.38
+  easy_pre     mean logit_accuracy_over_N      58.33 52.25 64.46             -2.19    -9.17     4.74    0.53
+     image     mean logit_accuracy_over_N      60.52 54.40 66.53               NaN      NaN      NaN     NaN
+     rapid     mean logit_accuracy_over_N      55.78 49.70 61.93             -4.74   -11.28     1.95    0.16
+      self     mean logit_accuracy_over_N      58.67 52.69 64.56             -1.85    -7.82     4.10    0.53
+self_strip     mean logit_accuracy_over_N      58.89 52.89 64.88             -1.63    -7.70     4.46    0.58
+    source     mean logit_accuracy_over_N      60.70 54.62 66.76              0.19    -5.88     6.11    0.94
+      tess     mean logit_accuracy_over_N      60.44 54.14 66.66             -0.07    -7.35     7.16    0.99
+forest: largest difference of a snippet's score between repeats 1.24e+00
+== source-feature forest, pair accuracy over all 900 pairs (invalid = wrong), route - source ==
+                  route language                     measure  value_pct    lo    hi  diff_vs_source|archived_call_pp  diff_lo  diff_hi  p_boot  valid_pairs
+     easy|archived_call     mean forest_pair_accuracy_over_N      51.44 45.16 57.51                           -15.22   -22.66    -8.01    0.00          900
+    easy|language_aware     mean forest_pair_accuracy_over_N      51.67 45.39 57.71                           -15.00   -22.51    -7.67    0.00          900
+ easy_pre|archived_call     mean forest_pair_accuracy_over_N      58.44 52.37 64.46                            -8.22   -15.01    -1.31    0.02          900
+easy_pre|language_aware     mean forest_pair_accuracy_over_N      58.11 52.06 64.16                            -8.56   -15.34    -1.72    0.01          900
+    rapid|archived_call     mean forest_pair_accuracy_over_N      51.22 45.07 57.31                           -15.44   -22.84    -8.22    0.00          860
+   rapid|language_aware     mean forest_pair_accuracy_over_N      50.78 44.53 56.97                           -15.89   -23.38    -8.65    0.00          860
+     self|archived_call     mean forest_pair_accuracy_over_N      62.56 56.37 68.42                            -4.11    -9.03     0.57    0.08          900
+    self|language_aware     mean forest_pair_accuracy_over_N      63.11 57.05 68.93                            -3.56    -8.47     1.08    0.13          900
+   source|archived_call     mean forest_pair_accuracy_over_N      66.67 60.55 72.30                              NaN      NaN      NaN     NaN          900
+     tess|archived_call     mean forest_pair_accuracy_over_N      60.78 54.71 66.64                            -5.89   -12.46     0.54    0.07          900
+    tess|language_aware     mean forest_pair_accuracy_over_N      60.44 54.43 66.37                            -6.22   -12.67     0.25    0.06          900
+forest seconds per snippet (median, mean over repeats); a pair needs two snippets:
+          features_median_s  predict_median_s
+route                                        
+easy                 0.0013            0.2010
+easy_pre             0.0014            0.2060
+rapid                0.0012            0.1879
+self                 0.0012            0.2038
+source               0.0012            0.1840
+tess                 0.0014            0.1647
+independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix_original: 0
+SUPPLEMENT_OK
+pairs 883 per language [283, 300, 300]
+== order-averaged-logit accuracy (all 883 pairs; missing/tie = wrong), route - image, descriptive ==
+     route language               measure  value_pct    lo    hi  diff_vs_image_pp  diff_lo  diff_hi  p_boot
+      easy     mean logit_accuracy_over_N      60.81 54.72 66.81             -0.76    -7.44     6.00    0.81
+  easy_pre     mean logit_accuracy_over_N      59.67 53.41 65.80             -1.90    -9.18     5.29    0.60
+     image     mean logit_accuracy_over_N      61.57 55.62 67.57               NaN      NaN      NaN     NaN
+     rapid     mean logit_accuracy_over_N      56.50 50.34 62.69             -5.07   -12.02     1.70    0.14
+      self     mean logit_accuracy_over_N      61.58 55.61 67.36              0.01    -6.07     5.93    0.99
+self_strip     mean logit_accuracy_over_N      61.51 55.39 67.37             -0.06    -6.15     5.91    0.97
+    source     mean logit_accuracy_over_N      63.80 57.62 69.72              2.24    -3.99     8.28    0.49
+      tess     mean logit_accuracy_over_N      61.34 54.99 67.63             -0.23    -7.63     7.07    0.93
+forest: largest difference of a snippet's score between repeats 1.24e+00
+== source-feature forest, pair accuracy over all 883 pairs (invalid = wrong), route - source ==
+                  route language                     measure  value_pct    lo    hi  diff_vs_source|archived_call_pp  diff_lo  diff_hi  p_boot  valid_pairs
+     easy|archived_call     mean forest_pair_accuracy_over_N      55.05 48.58 61.36                           -16.01   -23.65    -8.34    0.00          883
+    easy|language_aware     mean forest_pair_accuracy_over_N      55.27 48.86 61.46                           -15.79   -23.47    -7.99    0.00          883
+ easy_pre|archived_call     mean forest_pair_accuracy_over_N      59.13 52.88 65.19                           -11.93   -19.08    -4.72    0.00          883
+easy_pre|language_aware     mean forest_pair_accuracy_over_N      58.80 52.52 64.85                           -12.26   -19.31    -5.17    0.00          883
+    rapid|archived_call     mean forest_pair_accuracy_over_N      54.34 47.97 60.61                           -16.72   -24.13    -9.42    0.00          846
+   rapid|language_aware     mean forest_pair_accuracy_over_N      53.90 47.50 60.16                           -17.16   -24.57    -9.83    0.00          846
+     self|archived_call     mean forest_pair_accuracy_over_N      64.94 58.90 70.73                            -6.12   -11.21    -1.23    0.02          883
+    self|language_aware     mean forest_pair_accuracy_over_N      65.50 59.53 71.24                            -5.56   -10.49    -0.79    0.02          883
+   source|archived_call     mean forest_pair_accuracy_over_N      71.06 65.12 76.62                              NaN      NaN      NaN     NaN          883
+     tess|archived_call     mean forest_pair_accuracy_over_N      62.15 56.08 68.03                            -8.91   -15.47    -2.48    0.01          883
+    tess|language_aware     mean forest_pair_accuracy_over_N      61.81 55.81 67.71                            -9.25   -15.76    -2.79    0.01          883
+forest seconds per snippet (median, mean over repeats); a pair needs two snippets:
+          features_median_s  predict_median_s
+route                                        
+easy                 0.0013            0.1622
+easy_pre             0.0014            0.1577
+rapid                0.0012            0.1635
+self                 0.0012            0.1553
+source               0.0012            0.1612
+tess                 0.0014            0.1573
+independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix: 0
+SUPPLEMENT_OK
+ok   gate forest_dornfix_original/snippet_predictions.csv: 108864 values, max |dev| 2.89e-15, 8621 numbers not bit-identical, wall-clock columns excluded ['t_features_s', 't_predict_s']
+ok   gate forest_dornfix_original/timing.csv: 108 values, max |dev| 0, 0 numbers not bit-identical, wall-clock columns excluded ['features_median_s', 'features_p95_s', 'predict_median_s', 'predict_p95_s', 'features_total_s', 'predict_total_s']
+ok   gate forest_dornfix_original/forest_reproduction_check.json: 9 values
+info forest_dornfix_original/forest_run_meta.json: fit times only (not compared); java target <REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv
+ok   gate forest_plus_dornfix_original/snippet_predictions.csv: 36288 values, max |dev| 2.22e-15, 2750 numbers not bit-identical, wall-clock columns excluded ['t_features_s', 't_predict_s']
+ok   gate forest_plus_dornfix_original/timing.csv: 36 values, max |dev| 0, 0 numbers not bit-identical, wall-clock columns excluded ['features_median_s', 'features_p95_s', 'predict_median_s', 'predict_p95_s', 'features_total_s', 'predict_total_s']
+ok   gate forest_plus_dornfix_original/forest_reproduction_check.json: 9 values
+info forest_plus_dornfix_original/forest_run_meta.json: fit times only (not compared); java target <REPRO_ROOT>/labels_dorn_corrected/original/snippets_552_with_human_ratings.csv
+ok   gate analysis_supplement_dornfix_rf_original/forest_contrasts.csv: 484 values, max |dev| 0, 0 numbers not bit-identical
+ok   gate analysis_supplement_dornfix_rf_original/forest_pairs.csv: 21600 values, max |dev| 0, 0 numbers not bit-identical
+ok   gate analysis_supplement_dornfix_rf_original/independent_recount.csv: 648 values, max |dev| 0, 0 numbers not bit-identical
+ok   gate analysis_supplement_dornfix_rf_original/logit_accuracy_contrasts.csv: 320 values, max |dev| 0, 0 numbers not bit-identical
+info validation.log lines differing from analysis_supplement: ['easy                 0.0012            0.1623', 'easy                 0.0013            0.2010', 'easy_pre             0.0013            0.1529', 'easy_pre             0.0014            0.2060', 'independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus: 0', 'independent recount: 72 route x repeat x language cells, largest count difference to analysis_plus_dornfix_original: 0', 'rapid                0.0012            0.1664', 'rapid                0.0012            0.1879', 'self                 0.0011            0.1533', 'self                 0.0012            0.2038', 'source               0.0012            0.1690', 'source               0.0012            0.1840', 'tess                 0.0014            0.1647', 'tess                 0.0014            0.1670']
+RF_GATE_PASS
+ok   forest_dornfix/snippet_predictions.csv: same rows True; Python/CUDA rows 6453, max |dev| vs forest/ 2.44e-15; Java rows 7035, changed 7035, max |change| 1.399
+ok   forest_plus_dornfix/snippet_predictions.csv: same rows True; Python/CUDA rows 2151, max |dev| vs forest_plus/ 2.66e-15; Java rows 2385, changed 2385, max |change| 1.319
+ok   analysis_supplement_dornfix_rf/logit_accuracy_contrasts.csv byte-identical to analysis_supplement_dornfix/logit_accuracy_contrasts.csv
+ok   analysis_supplement_dornfix_rf/independent_recount.csv byte-identical to analysis_supplement_dornfix/independent_recount.csv
+RF_CORRECTED_PASS
+DORNFIX_RF_JOB_END rc=0 2026-12-21T06:22:43Z

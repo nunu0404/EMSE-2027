@@ -28,4 +28,6 @@ bash E14_cpu_reanalyses/runs/20261221_reduction/code/job.sh         # R1-R6 and 
 bash E14_cpu_reanalyses/runs/20261221_reduction/code/job_extra.sh   # R7-R12
 ```
 
-R9 also hashes the rendered images of the original archive, which are not shipped; without them that step stops.
+R9 also checks and copies four rendered images of the original archive (pair u3_0775), which are not shipped. Without
+them it skips that part, says so in its output, keeps the shipped `analysis/R9_fig5/u3_0775_images.csv` and goes on; the
+R9 table and R10-R12 are regenerated.

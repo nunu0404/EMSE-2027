@@ -1,0 +1,15 @@
+qwen text: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+qwen image_rerun: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+qwen image_archive: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+qwen3 text: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+qwen3 image_rerun: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+qwen3 image_archive: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+gemma text: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+gemma image_rerun: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+gemma image_archive: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+gemma4 text: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+gemma4 image_rerun: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+gemma4 image_archive: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+internvl3_5 text: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+internvl3_5 image_rerun: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs
+internvl3_5 image_archive: calls 17618; stored parse != regex last-verdict on 0 calls; accepted flag differs from paired.csv on 0 pairs; accepted choice differs on 0 pairs

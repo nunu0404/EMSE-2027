@@ -1,0 +1,5 @@
+model,arm,source,n_pairs,S_deferred,E_overall_correct,D_score_average
+qwen,text,"E1 results_dornfix paired.csv (text), stored parser",2809,0.22641509433962265,0.4791740833036668,0.5923816304734781
+qwen,image,"E1 results_dornfix paired.csv (image_rerun), stored parser",2809,0.48273406906372374,0.38590245639017445,0.642933428266287
+gemma4,text,"E1 results_dornfix paired.csv (text), stored parser",2809,0.1601993592025632,0.5788536845852617,0.6553933784264863
+gemma4,image,"E1 results_dornfix paired.csv (image_rerun), stored parser",2809,0.12709149163403347,0.6137415450338198,0.6824492702029192

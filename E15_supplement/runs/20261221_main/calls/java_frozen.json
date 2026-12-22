@@ -1,0 +1,64 @@
+{
+  "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1",
+  "e1_runner_sha256": "03157881f94a5f02dd01e0a0938316b96a8f3488360b8d75e5abe995dd5f646c",
+  "pairs_union": 4368,
+  "pairs_union_sha256": "6ee3893ed2b6a95e450cc8b4143bb7442de6ac5827171dc87a54e7dc2d4a9262",
+  "images_verified": 421,
+  "new_images_used": 108,
+  "files": {
+    "java_text.jsonl": {
+      "n_calls": 8736,
+      "unique_request_hashes": 8736,
+      "sha256": "4cac00814d7d56f734b08aee288dbb09f33fbd7a1b9c1d8b1b6bd8b3c1777f48"
+    },
+    "java_image.jsonl": {
+      "n_calls": 8736,
+      "unique_request_hashes": 8736,
+      "sha256": "e9bcde720015f9fea058c61949680a48e326500c341a9eda871c8be539810be7"
+    }
+  },
+  "expected_calls": {
+    "text": {
+      "union_unique": 8736,
+      "full_eligible_sample": 6000,
+      "control_sample": 6000,
+      "shared_by_both_samples": 3264,
+      "only_full": 2736,
+      "only_control": 2736
+    },
+    "image": {
+      "union_unique": 8736,
+      "full_eligible_sample": 6000,
+      "control_sample": 6000,
+      "shared_by_both_samples": 3264,
+      "only_full": 2736,
+      "only_control": 2736
+    }
+  },
+  "overlap_existing": {
+    "E15_G1_main_P0_w80_image": {
+      "file": "E15_supplement/runs/20261221_main/calls/g1_main.jsonl",
+      "file_sha256": "186ee77f73d60842d3578ce4c91c25fd1eb3d3d602dcf718b780dc69ae923068",
+      "existing_unique_requests": 1764,
+      "identical_text_requests": 0,
+      "identical_text_requests_full_sample": 0,
+      "identical_text_requests_control_sample": 0,
+      "identical_image_requests": 30,
+      "identical_image_requests_full_sample": 12,
+      "identical_image_requests_control_sample": 30
+    },
+    "E2_p0_unchanged_first_label_A": {
+      "file": "E2_E6/E2/runs/20261217_p0_unchanged/calls/e2_calls.jsonl",
+      "file_sha256": "99ce85011f679d6f26ec44477e2b32f3db6d511a505be196a96de7c729155107",
+      "existing_unique_requests": 3596,
+      "identical_text_requests": 30,
+      "identical_text_requests_full_sample": 12,
+      "identical_text_requests_control_sample": 30,
+      "identical_image_requests": 30,
+      "identical_image_requests_full_sample": 12,
+      "identical_image_requests_control_sample": 30
+    }
+  },
+  "shared_requests_csv_sha256": "2b8723ff2ee97cce311a75e1ab7679993321da377b723941030b186b9b6b3a68",
+  "text_prompt_chars_max": 5189
+}

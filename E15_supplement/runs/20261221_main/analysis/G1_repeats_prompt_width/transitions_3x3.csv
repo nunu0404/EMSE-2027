@@ -1,0 +1,487 @@
+parser,model,comparison,type,from,to,n
+strict,qwen,width_P0,width change,X,X,218
+strict,qwen,width_P0,width change,X,Y,4
+strict,qwen,width_P0,width change,X,D,61
+strict,qwen,width_P0,width change,Y,X,5
+strict,qwen,width_P0,width change,Y,Y,171
+strict,qwen,width_P0,width change,Y,D,36
+strict,qwen,width_P0,width change,D,X,59
+strict,qwen,width_P0,width change,D,Y,42
+strict,qwen,width_P0,width change,D,D,287
+strict,qwen,width_P1,width change,X,X,300
+strict,qwen,width_P1,width change,X,Y,11
+strict,qwen,width_P1,width change,X,D,58
+strict,qwen,width_P1,width change,Y,X,8
+strict,qwen,width_P1,width change,Y,Y,210
+strict,qwen,width_P1,width change,Y,D,43
+strict,qwen,width_P1,width change,D,X,40
+strict,qwen,width_P1,width change,D,Y,53
+strict,qwen,width_P1,width change,D,D,160
+strict,qwen,prompt_w80,prompt change,X,X,225
+strict,qwen,prompt_w80,prompt change,X,Y,0
+strict,qwen,prompt_w80,prompt change,X,D,58
+strict,qwen,prompt_w80,prompt change,Y,X,2
+strict,qwen,prompt_w80,prompt change,Y,Y,156
+strict,qwen,prompt_w80,prompt change,Y,D,54
+strict,qwen,prompt_w80,prompt change,D,X,142
+strict,qwen,prompt_w80,prompt change,D,Y,105
+strict,qwen,prompt_w80,prompt change,D,D,141
+strict,qwen,prompt_w60,prompt change,X,X,229
+strict,qwen,prompt_w60,prompt change,X,Y,0
+strict,qwen,prompt_w60,prompt change,X,D,53
+strict,qwen,prompt_w60,prompt change,Y,X,2
+strict,qwen,prompt_w60,prompt change,Y,Y,168
+strict,qwen,prompt_w60,prompt change,Y,D,47
+strict,qwen,prompt_w60,prompt change,D,X,117
+strict,qwen,prompt_w60,prompt change,D,Y,106
+strict,qwen,prompt_w60,prompt change,D,D,161
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,X,X,283
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,X,Y,0
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,X,D,0
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,Y,X,0
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,Y,Y,212
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,Y,D,0
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,D,X,0
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,D,Y,0
+strict,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,D,D,388
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,X,X,369
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,X,Y,0
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,X,D,0
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,Y,X,0
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,Y,Y,261
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,Y,D,0
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,D,X,0
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,D,Y,0
+strict,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,D,D,253
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,X,X,272
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,X,Y,0
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,X,D,7
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,Y,X,0
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,Y,Y,205
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,Y,D,5
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,D,X,11
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,D,Y,7
+strict,qwen,earlier_P0w80_vs_main,earlier run vs new run,D,D,376
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,272
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,0
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,7
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,205
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,5
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,11
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,7
+strict,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,376
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",X,X,217
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",X,Y,4
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",X,D,58
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",Y,X,4
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",Y,Y,169
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",Y,D,37
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",D,X,61
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",D,Y,43
+strict,qwen,earlier_width_P0,"width change (earlier run, reference)",D,D,290
+strict,gemma4,width_P0,width change,X,X,333
+strict,gemma4,width_P0,width change,X,Y,35
+strict,gemma4,width_P0,width change,X,D,48
+strict,gemma4,width_P0,width change,Y,X,28
+strict,gemma4,width_P0,width change,Y,Y,247
+strict,gemma4,width_P0,width change,Y,D,60
+strict,gemma4,width_P0,width change,D,X,50
+strict,gemma4,width_P0,width change,D,Y,45
+strict,gemma4,width_P0,width change,D,D,37
+strict,gemma4,width_P1,width change,X,X,307
+strict,gemma4,width_P1,width change,X,Y,12
+strict,gemma4,width_P1,width change,X,D,69
+strict,gemma4,width_P1,width change,Y,X,26
+strict,gemma4,width_P1,width change,Y,Y,257
+strict,gemma4,width_P1,width change,Y,D,42
+strict,gemma4,width_P1,width change,D,X,57
+strict,gemma4,width_P1,width change,D,Y,37
+strict,gemma4,width_P1,width change,D,D,76
+strict,gemma4,prompt_w80,prompt change,X,X,346
+strict,gemma4,prompt_w80,prompt change,X,Y,8
+strict,gemma4,prompt_w80,prompt change,X,D,62
+strict,gemma4,prompt_w80,prompt change,Y,X,11
+strict,gemma4,prompt_w80,prompt change,Y,Y,279
+strict,gemma4,prompt_w80,prompt change,Y,D,45
+strict,gemma4,prompt_w80,prompt change,D,X,31
+strict,gemma4,prompt_w80,prompt change,D,Y,38
+strict,gemma4,prompt_w80,prompt change,D,D,63
+strict,gemma4,prompt_w60,prompt change,X,X,341
+strict,gemma4,prompt_w60,prompt change,X,Y,11
+strict,gemma4,prompt_w60,prompt change,X,D,59
+strict,gemma4,prompt_w60,prompt change,Y,X,15
+strict,gemma4,prompt_w60,prompt change,Y,Y,251
+strict,gemma4,prompt_w60,prompt change,Y,D,61
+strict,gemma4,prompt_w60,prompt change,D,X,34
+strict,gemma4,prompt_w60,prompt change,D,Y,44
+strict,gemma4,prompt_w60,prompt change,D,D,67
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,X,X,416
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,X,Y,0
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,X,D,0
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,Y,X,0
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,Y,Y,335
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,Y,D,0
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,D,X,0
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,D,Y,0
+strict,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,D,D,132
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,X,X,388
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,X,Y,0
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,X,D,0
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,Y,X,0
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,Y,Y,325
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,Y,D,0
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,D,X,0
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,D,Y,0
+strict,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,D,D,170
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,X,X,402
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,X,Y,1
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,X,D,17
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,Y,X,1
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,Y,Y,322
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,Y,D,11
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,D,X,13
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,D,Y,12
+strict,gemma4,earlier_P0w80_vs_main,earlier run vs new run,D,D,104
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,402
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,1
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,17
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,1
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,322
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,11
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,13
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,12
+strict,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,104
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",X,X,333
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",X,Y,37
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",X,D,50
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",Y,X,24
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",Y,Y,251
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",Y,D,59
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",D,X,51
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",D,Y,37
+strict,gemma4,earlier_width_P0,"width change (earlier run, reference)",D,D,41
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,X,324
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,Y,0
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,D,0
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,X,0
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,Y,304
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,D,0
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,X,0
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,Y,0
+strict,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,D,255
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,324
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,0
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,0
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,304
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,0
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,0
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,0
+strict,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,255
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",X,X,227
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",X,Y,23
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",X,D,74
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",Y,X,21
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",Y,Y,220
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",Y,D,63
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",D,X,64
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",D,Y,50
+strict,qwen3,earlier_width_P0,"width change (earlier run, reference)",D,D,141
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,X,383
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,Y,0
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,D,0
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,X,0
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,Y,324
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,D,0
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,X,0
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,Y,0
+strict,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,D,176
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,383
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,0
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,0
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,324
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,0
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,0
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,0
+strict,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,176
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",X,X,294
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",X,Y,18
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",X,D,71
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",Y,X,32
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",Y,Y,217
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",Y,D,75
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",D,X,61
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",D,Y,48
+strict,gemma,earlier_width_P0,"width change (earlier run, reference)",D,D,67
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,X,321
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,Y,0
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,D,0
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,X,0
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,Y,303
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,D,0
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,X,0
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,Y,0
+strict,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,D,259
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,311
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,1
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,8
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,295
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,4
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,10
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,7
+strict,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,247
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",X,X,215
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",X,Y,14
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",X,D,91
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",Y,X,18
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",Y,Y,200
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",Y,D,81
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",D,X,42
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",D,Y,36
+strict,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",D,D,186
+last,qwen,width_P0,width change,X,X,218
+last,qwen,width_P0,width change,X,Y,4
+last,qwen,width_P0,width change,X,D,61
+last,qwen,width_P0,width change,Y,X,5
+last,qwen,width_P0,width change,Y,Y,171
+last,qwen,width_P0,width change,Y,D,36
+last,qwen,width_P0,width change,D,X,59
+last,qwen,width_P0,width change,D,Y,42
+last,qwen,width_P0,width change,D,D,287
+last,qwen,width_P1,width change,X,X,300
+last,qwen,width_P1,width change,X,Y,11
+last,qwen,width_P1,width change,X,D,58
+last,qwen,width_P1,width change,Y,X,8
+last,qwen,width_P1,width change,Y,Y,210
+last,qwen,width_P1,width change,Y,D,43
+last,qwen,width_P1,width change,D,X,40
+last,qwen,width_P1,width change,D,Y,53
+last,qwen,width_P1,width change,D,D,160
+last,qwen,prompt_w80,prompt change,X,X,225
+last,qwen,prompt_w80,prompt change,X,Y,0
+last,qwen,prompt_w80,prompt change,X,D,58
+last,qwen,prompt_w80,prompt change,Y,X,2
+last,qwen,prompt_w80,prompt change,Y,Y,156
+last,qwen,prompt_w80,prompt change,Y,D,54
+last,qwen,prompt_w80,prompt change,D,X,142
+last,qwen,prompt_w80,prompt change,D,Y,105
+last,qwen,prompt_w80,prompt change,D,D,141
+last,qwen,prompt_w60,prompt change,X,X,229
+last,qwen,prompt_w60,prompt change,X,Y,0
+last,qwen,prompt_w60,prompt change,X,D,53
+last,qwen,prompt_w60,prompt change,Y,X,2
+last,qwen,prompt_w60,prompt change,Y,Y,168
+last,qwen,prompt_w60,prompt change,Y,D,47
+last,qwen,prompt_w60,prompt change,D,X,117
+last,qwen,prompt_w60,prompt change,D,Y,106
+last,qwen,prompt_w60,prompt change,D,D,161
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,X,X,283
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,X,Y,0
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,X,D,0
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,Y,X,0
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,Y,Y,212
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,Y,D,0
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,D,X,0
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,D,Y,0
+last,qwen,repeat_P0w80_main_vs_rep22,same-device repeat,D,D,388
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,X,X,369
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,X,Y,0
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,X,D,0
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,Y,X,0
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,Y,Y,261
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,Y,D,0
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,D,X,0
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,D,Y,0
+last,qwen,repeat_P1w80_main_vs_rep24,same-device repeat,D,D,253
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,X,X,272
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,X,Y,0
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,X,D,7
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,Y,X,0
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,Y,Y,205
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,Y,D,5
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,D,X,11
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,D,Y,7
+last,qwen,earlier_P0w80_vs_main,earlier run vs new run,D,D,376
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,272
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,0
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,7
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,205
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,5
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,11
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,7
+last,qwen,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,376
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",X,X,217
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",X,Y,4
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",X,D,58
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",Y,X,4
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",Y,Y,169
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",Y,D,37
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",D,X,61
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",D,Y,43
+last,qwen,earlier_width_P0,"width change (earlier run, reference)",D,D,290
+last,gemma4,width_P0,width change,X,X,337
+last,gemma4,width_P0,width change,X,Y,36
+last,gemma4,width_P0,width change,X,D,46
+last,gemma4,width_P0,width change,Y,X,30
+last,gemma4,width_P0,width change,Y,Y,251
+last,gemma4,width_P0,width change,Y,D,54
+last,gemma4,width_P0,width change,D,X,49
+last,gemma4,width_P0,width change,D,Y,45
+last,gemma4,width_P0,width change,D,D,35
+last,gemma4,width_P1,width change,X,X,314
+last,gemma4,width_P1,width change,X,Y,12
+last,gemma4,width_P1,width change,X,D,66
+last,gemma4,width_P1,width change,Y,X,26
+last,gemma4,width_P1,width change,Y,Y,261
+last,gemma4,width_P1,width change,Y,D,43
+last,gemma4,width_P1,width change,D,X,53
+last,gemma4,width_P1,width change,D,Y,34
+last,gemma4,width_P1,width change,D,D,74
+last,gemma4,prompt_w80,prompt change,X,X,353
+last,gemma4,prompt_w80,prompt change,X,Y,8
+last,gemma4,prompt_w80,prompt change,X,D,58
+last,gemma4,prompt_w80,prompt change,Y,X,11
+last,gemma4,prompt_w80,prompt change,Y,Y,284
+last,gemma4,prompt_w80,prompt change,Y,D,40
+last,gemma4,prompt_w80,prompt change,D,X,28
+last,gemma4,prompt_w80,prompt change,D,Y,38
+last,gemma4,prompt_w80,prompt change,D,D,63
+last,gemma4,prompt_w60,prompt change,X,X,349
+last,gemma4,prompt_w60,prompt change,X,Y,11
+last,gemma4,prompt_w60,prompt change,X,D,56
+last,gemma4,prompt_w60,prompt change,Y,X,15
+last,gemma4,prompt_w60,prompt change,Y,Y,256
+last,gemma4,prompt_w60,prompt change,Y,D,61
+last,gemma4,prompt_w60,prompt change,D,X,29
+last,gemma4,prompt_w60,prompt change,D,Y,40
+last,gemma4,prompt_w60,prompt change,D,D,66
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,X,X,419
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,X,Y,0
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,X,D,0
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,Y,X,0
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,Y,Y,335
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,Y,D,0
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,D,X,0
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,D,Y,0
+last,gemma4,repeat_P0w80_main_vs_rep22,same-device repeat,D,D,129
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,X,X,392
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,X,Y,0
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,X,D,0
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,Y,X,0
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,Y,Y,330
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,Y,D,0
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,D,X,0
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,D,Y,0
+last,gemma4,repeat_P1w80_main_vs_rep24,same-device repeat,D,D,161
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,X,X,406
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,X,Y,1
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,X,D,16
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,Y,X,1
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,Y,Y,322
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,Y,D,11
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,D,X,12
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,D,Y,12
+last,gemma4,earlier_P0w80_vs_main,earlier run vs new run,D,D,102
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,406
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,1
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,16
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,1
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,322
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,11
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,12
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,12
+last,gemma4,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,102
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",X,X,338
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",X,Y,37
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",X,D,48
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",Y,X,26
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",Y,Y,255
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",Y,D,53
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",D,X,50
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",D,Y,39
+last,gemma4,earlier_width_P0,"width change (earlier run, reference)",D,D,37
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,X,324
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,Y,0
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,D,0
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,X,0
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,Y,304
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,D,0
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,X,0
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,Y,0
+last,qwen3,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,D,255
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,324
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,0
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,0
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,304
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,0
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,0
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,0
+last,qwen3,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,255
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",X,X,227
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",X,Y,23
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",X,D,74
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",Y,X,21
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",Y,Y,220
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",Y,D,63
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",D,X,64
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",D,Y,50
+last,qwen3,earlier_width_P0,"width change (earlier run, reference)",D,D,141
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,X,383
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,Y,0
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,D,0
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,X,0
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,Y,324
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,D,0
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,X,0
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,Y,0
+last,gemma,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,D,176
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,383
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,0
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,0
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,324
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,0
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,0
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,0
+last,gemma,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,176
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",X,X,294
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",X,Y,18
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",X,D,71
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",Y,X,32
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",Y,Y,217
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",Y,D,75
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",D,X,61
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",D,Y,48
+last,gemma,earlier_width_P0,"width change (earlier run, reference)",D,D,67
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,X,321
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,Y,0
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,X,D,0
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,X,0
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,Y,303
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,Y,D,0
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,X,0
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,Y,0
+last,internvl3_5,repeat_P0w80_rep22_vs_rep23,same-device repeat,D,D,259
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,X,X,311
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,X,Y,1
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,X,D,8
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,Y,X,0
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,Y,Y,295
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,Y,D,4
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,D,X,10
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,D,Y,7
+last,internvl3_5,earlier_P0w80_vs_rep22,earlier run vs new run,D,D,247
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",X,X,215
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",X,Y,14
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",X,D,91
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",Y,X,18
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",Y,Y,200
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",Y,D,81
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",D,X,42
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",D,Y,36
+last,internvl3_5,earlier_width_P0,"width change (earlier run, reference)",D,D,186

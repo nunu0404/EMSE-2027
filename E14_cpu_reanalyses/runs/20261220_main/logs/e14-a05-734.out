@@ -1,5 +1,4 @@
-[job] 2026-12-20 05:06:25 started on gpusystem, 4 CPUs
-E14_JOB_START a05_analyze.py job=734 host=gpusystem 2026-12-20T05:06:25Z
+E14_JOB_START a05_analyze.py job=734 2026-12-20T05:06:25Z
 Part 1 check vs E7 analysis_dornfix/delta_vs_baseline.csv (dS=-dCov, dE, dD; point, lower bound, Holm p): 1920 rows, max abs deviation 2.02e-14
 Part 2 check: InternVL3.5 transitions vs E9X analysis_dornfix/transitions.csv: 189 of 189 rows matched, max abs deviation 3.33e-16
 
@@ -143,4 +142,3 @@ InternVL3.5-8B (grid 48 GB)            4       deferred      deferred      636  
 Not done: the E10 part of A05 (E10 still running; protocol: E10 frozen analysis only).
 E14_A05_OK
 E14_JOB_END a05_analyze.py exit=0 2026-12-20T05:07:20Z
-[job] 2026-12-20 05:07:20 finished (exit code 0)

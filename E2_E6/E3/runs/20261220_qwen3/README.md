@@ -28,7 +28,7 @@ After the rerun, all 6,048 external OCR transcripts equal those of the Qwen2.5 a
 | `ocr_identity/` | OCR transcripts compared with the Qwen2.5 run |
 | `forest_vs_20261216_main/`, `forest_vs_20261219_gemma4/` | forest predictions equal the earlier runs' where the input text is the same |
 | `comparison_vs_20261216_main/`, `comparison_vs_20261219_gemma4/` | judges side by side per route with the paired difference (same pairs, same bootstrap weights); descriptive |
-| `post_logs/` | step logs of `run_all_job.sh` (the forest step log is gzipped) |
+| `post_logs/` | step logs of `run_all_job.sh`; in `6_dornfix_rf.log` the 3,284,887 repeated scikit-learn warnings of the original job are replaced by one note line (the filter `run_all_job.sh` applies when it prints the log) |
 
 Folders ending in `_dornfix` hold the analysis with the corrected human labels (`labels_dorn_corrected/`); `_dornfix_original` repeats it with the original labels and must equal the plain folders.
 

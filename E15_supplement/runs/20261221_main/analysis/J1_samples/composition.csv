@@ -1,0 +1,9 @@
+sample,stratum,pairs,new_snippets_0,new_snippets_1,new_snippets_2,same_source,cross_source,in_existing_2809,in_excluded_191,in_g1_883_java,also_in_other_sample,unique_snippets,unique_new_snippets
+full_eligible,easy,1000,543,409,48,326,674,38,0,3,543,416,107
+full_eligible,medium,1000,526,385,89,377,623,28,0,1,526,409,107
+full_eligible,hard,1000,563,364,73,349,651,37,2,2,563,405,107
+full_eligible,ALL,3000,1632,1158,210,1052,1948,103,2,6,1632,421,108
+control_313,easy,1000,1000,0,0,311,689,65,0,5,543,313,0
+control_313,medium,1000,1000,0,0,334,666,60,0,4,526,308,0
+control_313,hard,1000,1000,0,0,333,667,72,3,6,563,308,0
+control_313,ALL,3000,3000,0,0,978,2022,197,3,15,1632,313,0

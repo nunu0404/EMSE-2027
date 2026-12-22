@@ -1,0 +1,9 @@
+model,arm,sample,pairs_also_in_existing_2809,same_outcome,accepted_in_both,reversed
+qwen,text,full_eligible,103,101,82,0
+qwen,text,control,197,193,160,0
+qwen,image,full_eligible,103,103,52,0
+qwen,image,control,197,193,97,0
+gemma4,text,full_eligible,103,100,82,0
+gemma4,text,control,197,191,163,0
+gemma4,image,full_eligible,103,98,86,0
+gemma4,image,control,197,185,166,0

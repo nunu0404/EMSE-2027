@@ -1,0 +1,2 @@
+You are comparing two {language} code snippets. Which one is more readable?
+Return exactly one line: FINAL_VERDICT: A or FINAL_VERDICT: B

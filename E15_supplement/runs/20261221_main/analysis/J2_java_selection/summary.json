@@ -1,0 +1,23 @@
+{
+ "selftest_fabricated_outputs": false,
+ "draws": 10000,
+ "seed": 20261221,
+ "raw_dir": "E15_supplement/runs/20261221_main/raw",
+ "models_analysed": [
+  "qwen",
+  "gemma4"
+ ],
+ "models_skipped": [
+  "qwen3",
+  "gemma",
+  "internvl3_5"
+ ],
+ "pairs_union": 4368,
+ "shared_pairs": 1632,
+ "shared_pairs_scored_from_the_same_output": true,
+ "parser_recheck": {
+  "last_agree_with_stored": 34944,
+  "strict_agree_with_stored": 34944
+ },
+ "family_J": "per model: (image - text E, full-eligible) - (image - text E, control); all strata pooled; last-verdict parser; Holm over the models analysed"
+}

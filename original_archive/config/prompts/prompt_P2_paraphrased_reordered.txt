@@ -1,0 +1,7 @@
+Compare the two {language} code snippets below and decide which one is easier to read. Treat readability as how quickly a developer can grasp what the code does and how it is organized locally.
+Consider, in this order:
+(1) Naming clarity and how easily each line can be understood when the text is legible.
+(2) How clearly blocks are separated and how easily control flow can be followed.
+(3) Consistency of indentation, spacing, line breaks, and overall visual density.
+Do not judge functional correctness unless the code is locally corrupted or uninterpretable.
+Return exactly one line: FINAL_VERDICT: A or FINAL_VERDICT: B

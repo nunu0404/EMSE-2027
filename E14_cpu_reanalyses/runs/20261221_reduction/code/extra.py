@@ -149,6 +149,10 @@ def r9():
     log(f"R9 Gemma4 Java pairs reversing 80->60 under both parsers: {int(t.reverses_both_parsers.sum())}")
     u = t[t.pair_id == "u3_0775"].iloc[0]
     log("R9 u3_0775\n" + u.to_string())
+    need = sorted({x["path"] for c in (BASE, W60) for order in ("AB", "BA") for x in calls[f"{c}|u3_0775|{order}"]})
+    if not all((PKG / x).is_file() for x in need):  # package: the archive images are not shipped
+        log(f"R9 images: skipped, {len(need)} archive images not present; u3_0775_images.csv is kept as shipped")
+        return
     img = []
     for cond in (BASE, W60):
         for order in ("AB", "BA"):

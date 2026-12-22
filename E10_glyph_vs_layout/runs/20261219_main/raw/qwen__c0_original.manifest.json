@@ -22,7 +22,7 @@
         "accelerate": "1.14.0",
         "tokenizers": "0.22.2",
         "pillow": "12.1.1",
-        "cuda_visible_devices": "<mig-uuid>",
+        "cuda_visible_devices": "<mig-uuid-1>",
         "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
         "cuda_total_memory_mib": 24192,
         "nvidia_smi": [

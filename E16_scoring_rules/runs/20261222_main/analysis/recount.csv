@@ -1,0 +1,731 @@
+item,model,parser,group,quantity,numerator,denominator,value,ci_low,ci_high,bootstrap_p,language_aggregation,note,holm_p,holm_family
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,selection reversed,679,8809,7.708025882620047,6.203713345888184,9.343696923484158,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,selection reversed,,,7.755231201297417,6.2493880283003,9.407916984976735,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,"entered deferral (text accepted, image deferred)",2972,8809,33.73822227267567,30.570488916272083,37.03286407746111,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,"entered deferral (text accepted, image deferred)",,,33.81097266722045,30.62206122227864,37.08982042379853,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,"left deferral (text deferred, image accepted)",1033,8809,11.726643205812238,9.95002145793746,13.616911165365588,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,"left deferral (text deferred, image accepted)",,,11.722562398639296,9.949203686279734,13.60202373835255,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,any change,4684,8809,53.17289136110796,50.01138219149966,56.24142786781446,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,any change,,,53.28876626715715,50.16197215438872,56.32068210629406,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,Cohen kappa of the two deferral sets,1102,8809,0.05413149233811276,0.01547250862395473,0.0932474549950738,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,pairs deferred: text,2135,8809,24.23657622885685,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,pairs deferred: image,4074,8809,46.24815529572028,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,archive verdict,,expected pairs deferred in one format only under independence,,8809,4234.203768872743,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,selection reversed,679,8809,7.708025882620047,6.203713345888184,9.343696923484158,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,selection reversed,,,7.755231201297417,6.2493880283003,9.407916984976735,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,"entered deferral (text accepted, image deferred)",2972,8809,33.73822227267567,30.570488916272083,37.03286407746111,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,"entered deferral (text accepted, image deferred)",,,33.81097266722045,30.62206122227864,37.08982042379853,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,"left deferral (text deferred, image accepted)",1033,8809,11.726643205812238,9.95002145793746,13.616911165365588,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,"left deferral (text deferred, image accepted)",,,11.722562398639296,9.949203686279734,13.60202373835255,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,any change,4684,8809,53.17289136110796,50.01138219149966,56.24142786781446,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,any change,,,53.28876626715715,50.16197215438872,56.32068210629406,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,Cohen kappa of the two deferral sets,1102,8809,0.05413149233811276,0.01547250862395473,0.0932474549950738,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,pairs deferred: text,2135,8809,24.23657622885685,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,pairs deferred: image,4074,8809,46.24815529572028,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen2.5-VL-7B,single-line,,expected pairs deferred in one format only under independence,,8809,4234.203768872743,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,matches rating -> matches rating,3x3 cell,986,2938,33.56024506466984,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,matches rating -> does not match,3x3 cell,8,2938,0.27229407760381213,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,matches rating -> deferred,3x3 cell,192,2938,6.535057862491491,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,does not match -> matches rating,3x3 cell,15,2938,0.5105513955071477,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,does not match -> does not match,3x3 cell,265,2938,9.019741320626276,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,does not match -> deferred,3x3 cell,101,2938,3.437712729748128,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,deferred -> matches rating,3x3 cell,229,2938,7.794417971409122,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,deferred -> does not match,3x3 cell,114,2938,3.8801906058543225,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,deferred -> deferred,3x3 cell,1028,2938,34.989788972089855,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,any change,659,2938,22.43022464261402,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,choice reversed,23,2938,0.7828454731109599,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,entered deferral,293,2938,9.972770592239618,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,left deferral,343,2938,11.674608577263445,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,rating matches gained,244,2938,8.30496936691627,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,rating matches lost,200,2938,6.807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,net change in rating matches,44,2938,1.4976174268209665,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,net change in deferred count,-50,2938,-1.7018379850238257,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,accepted at both widths,1274,2938,43.36283185840708,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,deferred at 80: conflicting choices,1371,2938,46.6643975493533,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,single-line,,deferred at 60: conflicting choices,1321,2938,44.962559564329474,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,Fewer,reversed among pairs accepted at both widths (%),6,723,0.8298755186721992,0.0,2.731556605340981,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,Fewer,reversed among pairs accepted at both widths (%),,,0.8411807226529623,0.0,2.757532756977354,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,Equal,reversed among pairs accepted at both widths (%),0,147,0.0,0.0,0.0,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,Equal,reversed among pairs accepted at both widths (%),,,0.0,0.0,0.0,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,1-2 more,reversed among pairs accepted at both widths (%),10,192,5.208333333333333,0.9707565311195536,11.363636363636363,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,1-2 more,reversed among pairs accepted at both widths (%),,,5.458466864089353,0.9389671361502346,11.762319069576984,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,3+ more,reversed among pairs accepted at both widths (%),7,212,3.30188679245283,0.0,9.142857142857142,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,3+ more,reversed among pairs accepted at both widths (%),,,3.6996752441866234,0.0,10.50439908169046,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,-0.8298755186721992,-2.7315566053409834,0.0,0.2685731426857314,pooled pairs,exploratory,0.8759124087591241,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,-0.8411807226529623,-2.7575327569773553,0.0,0.2685731426857314,equal-weight language mean,exploratory,1,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,4.378457814661134,-0.292403153867783,10.69399890051431,0.0735926407359264,pooled pairs,exploratory,0.1471852814718528,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,4.6172861414363915,-0.2958694482258588,10.96617491238105,0.07239276072392761,equal-weight language mean,exploratory,0.14478552144785523,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,2.472011273780631,-1.2842493503065768,8.546018279865008,0.25997400259974,pooled pairs,exploratory,0.51994800519948,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,2.858494521533661,-1.2767792866221874,9.791676130627902,0.24997500249975002,equal-weight language mean,exploratory,0.49475052494750527,5 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns,any change,659,2938,22.43022464261402,19.46137951874801,25.620440806154782,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns,choice reversed,23,1274,1.805337519623234,0.6445853399292897,3.394884392091642,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns,"choice reversed, pairs accepted in all four displays",4,994,0.4024144869215292,0.0,1.2974677386174718,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns,"choice reversed, share of all pairs",23,2938,0.7828454731109599,0.2782584507468102,1.4915277928774437,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns,entered or left deferral,636,2938,21.647379169503065,18.731096631170914,24.71801281944227,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,Friendly theme,any change,506,2938,17.222600408441117,14.731139425934723,19.83582539087599,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,Friendly theme,choice reversed,4,1279,0.3127443315089914,0.0,0.9797232398907777,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,Friendly theme,"choice reversed, pairs accepted in all four displays",1,994,0.1006036217303823,0.0,0.5905803009830867,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,Friendly theme,"choice reversed, share of all pairs",4,2938,0.13614703880190607,0.0,0.42523091268265345,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,Friendly theme,entered or left deferral,502,2938,17.08645336963921,14.598000384442942,19.694490393092178,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,monochrome theme,any change,539,2938,18.345813478556842,15.743304023445411,21.12041573396014,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,monochrome theme,choice reversed,4,1242,0.322061191626409,0.0,1.0144131905351204,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,monochrome theme,"choice reversed, pairs accepted in all four displays",0,994,0.0,0.0,0.0,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,monochrome theme,"choice reversed, share of all pairs",4,2938,0.13614703880190607,0.0,0.42661333151281317,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,monochrome theme,entered or left deferral,535,2938,18.209666439754937,15.63214467146592,20.95410279911721,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus Friendly theme,any change,,,5.207624234172904,1.7311462103405908,8.769040069177716,0.0031996800319968005,pooled pairs,,0.006399360063993601,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus Friendly theme,choice reversed,,,1.4925931881142427,0.2467939471937204,3.1203670272726485,0.014598540145985401,pooled pairs,,0.029197080291970802,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,0.3018108651911469,0.0,1.0799720437949372,0.4373562643735626,pooled pairs,,0.5223477652234777,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,0.6466984343090538,0.10438231886666996,1.3642914133818231,0.016998300169983,pooled pairs,,0.033996600339966,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus Friendly theme,entered or left deferral,,,4.560925799863856,1.0884916322187055,8.126770598980592,0.009799020097990201,pooled pairs,,0.0197980201979802,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus monochrome theme,any change,,,4.08441116405718,0.4579016687314561,7.845244862701055,0.027797220277972202,pooled pairs,,0.027797220277972202,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus monochrome theme,choice reversed,,,1.4832763279968249,0.24632085460944278,3.0738256348989546,0.018998100189981004,pooled pairs,,0.029197080291970802,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,0.4024144869215292,0.0,1.2974677386174718,0.26117388261173885,pooled pairs,,0.5223477652234777,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,0.6466984343090538,0.1050420168067227,1.3499585010346316,0.020397960203979604,pooled pairs,,0.033996600339966,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,single-line,60 columns minus monochrome theme,entered or left deferral,,,3.437712729748128,-0.14312168429481753,7.197322217024514,0.0643935606439356,pooled pairs,,0.0643935606439356,10 contrasts (chosen for this check)
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,matches rating -> matches rating,3x3 cell,986,2938,33.56024506466984,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,matches rating -> does not match,3x3 cell,8,2938,0.27229407760381213,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,matches rating -> deferred,3x3 cell,192,2938,6.535057862491491,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,does not match -> matches rating,3x3 cell,15,2938,0.5105513955071477,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,does not match -> does not match,3x3 cell,265,2938,9.019741320626276,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,does not match -> deferred,3x3 cell,101,2938,3.437712729748128,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,deferred -> matches rating,3x3 cell,229,2938,7.794417971409122,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,deferred -> does not match,3x3 cell,114,2938,3.8801906058543225,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,deferred -> deferred,3x3 cell,1028,2938,34.989788972089855,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,any change,659,2938,22.43022464261402,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,choice reversed,23,2938,0.7828454731109599,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,entered deferral,293,2938,9.972770592239618,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,left deferral,343,2938,11.674608577263445,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,rating matches gained,244,2938,8.30496936691627,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,rating matches lost,200,2938,6.807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,net change in rating matches,44,2938,1.4976174268209665,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,net change in deferred count,-50,2938,-1.7018379850238257,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,accepted at both widths,1274,2938,43.36283185840708,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,deferred at 80: conflicting choices,1371,2938,46.6643975493533,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen2.5-VL-7B,last-verdict,,deferred at 60: conflicting choices,1321,2938,44.962559564329474,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),6,723,0.8298755186721992,0.0,2.731556605340981,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),,,0.8411807226529623,0.0,2.757532756977354,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,Equal,reversed among pairs accepted at both widths (%),0,147,0.0,0.0,0.0,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,Equal,reversed among pairs accepted at both widths (%),,,0.0,0.0,0.0,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),10,192,5.208333333333333,0.9707565311195536,11.363636363636363,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),,,5.458466864089353,0.9389671361502346,11.762319069576984,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),7,212,3.30188679245283,0.0,9.142857142857142,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),,,3.6996752441866234,0.0,10.50439908169046,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,-0.8298755186721992,-2.7315566053409834,0.0,0.2685731426857314,pooled pairs,exploratory,0.8151184881511849,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,-0.8411807226529623,-2.7575327569773553,0.0,0.2685731426857314,equal-weight language mean,exploratory,0.9169083091690832,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,4.378457814661134,-0.292403153867783,10.69399890051431,0.0735926407359264,pooled pairs,exploratory,0.1471852814718528,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,4.6172861414363915,-0.2958694482258588,10.96617491238105,0.07239276072392761,equal-weight language mean,exploratory,0.14478552144785523,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,2.472011273780631,-1.2842493503065768,8.546018279865008,0.25997400259974,pooled pairs,exploratory,0.51994800519948,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen2.5-VL-7B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,2.858494521533661,-1.2767792866221874,9.791676130627902,0.24997500249975002,equal-weight language mean,exploratory,0.49475052494750527,5 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns,any change,659,2938,22.43022464261402,19.46137951874801,25.620440806154782,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns,choice reversed,23,1274,1.805337519623234,0.6445853399292897,3.394884392091642,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns,"choice reversed, pairs accepted in all four displays",4,994,0.4024144869215292,0.0,1.2974677386174718,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns,"choice reversed, share of all pairs",23,2938,0.7828454731109599,0.2782584507468102,1.4915277928774437,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns,entered or left deferral,636,2938,21.647379169503065,18.731096631170914,24.71801281944227,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,Friendly theme,any change,506,2938,17.222600408441117,14.731139425934723,19.83582539087599,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,Friendly theme,choice reversed,4,1279,0.3127443315089914,0.0,0.9797232398907777,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,Friendly theme,"choice reversed, pairs accepted in all four displays",1,994,0.1006036217303823,0.0,0.5905803009830867,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,Friendly theme,"choice reversed, share of all pairs",4,2938,0.13614703880190607,0.0,0.42523091268265345,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,Friendly theme,entered or left deferral,502,2938,17.08645336963921,14.598000384442942,19.694490393092178,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,monochrome theme,any change,539,2938,18.345813478556842,15.743304023445411,21.12041573396014,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,monochrome theme,choice reversed,4,1242,0.322061191626409,0.0,1.0144131905351204,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,monochrome theme,"choice reversed, pairs accepted in all four displays",0,994,0.0,0.0,0.0,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,monochrome theme,"choice reversed, share of all pairs",4,2938,0.13614703880190607,0.0,0.42661333151281317,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,monochrome theme,entered or left deferral,535,2938,18.209666439754937,15.63214467146592,20.95410279911721,,pooled pairs,,,
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus Friendly theme,any change,,,5.207624234172904,1.7311462103405908,8.769040069177716,0.0031996800319968005,pooled pairs,,0.006399360063993601,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus Friendly theme,choice reversed,,,1.4925931881142427,0.2467939471937204,3.1203670272726485,0.014598540145985401,pooled pairs,,0.029197080291970802,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,0.3018108651911469,0.0,1.0799720437949372,0.4373562643735626,pooled pairs,,0.5223477652234777,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,0.6466984343090538,0.10438231886666996,1.3642914133818231,0.016998300169983,pooled pairs,,0.033996600339966,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus Friendly theme,entered or left deferral,,,4.560925799863856,1.0884916322187055,8.126770598980592,0.009799020097990201,pooled pairs,,0.0197980201979802,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus monochrome theme,any change,,,4.08441116405718,0.4579016687314561,7.845244862701055,0.027797220277972202,pooled pairs,,0.027797220277972202,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus monochrome theme,choice reversed,,,1.4832763279968249,0.24632085460944278,3.0738256348989546,0.018998100189981004,pooled pairs,,0.029197080291970802,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,0.4024144869215292,0.0,1.2974677386174718,0.26117388261173885,pooled pairs,,0.5223477652234777,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,0.6466984343090538,0.1050420168067227,1.3499585010346316,0.020397960203979604,pooled pairs,,0.033996600339966,10 contrasts (chosen for this check)
+4 Theme and width,Qwen2.5-VL-7B,last-verdict,60 columns minus monochrome theme,entered or left deferral,,,3.437712729748128,-0.14312168429481753,7.197322217024514,0.0643935606439356,pooled pairs,,0.0643935606439356,10 contrasts (chosen for this check)
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,selection reversed,701,8809,7.957770462027472,6.556422833377326,9.505266808217149,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,selection reversed,,,8.057849768600926,6.6627705482936825,9.597108253718115,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,"entered deferral (text accepted, image deferred)",1676,8809,19.025996140311044,16.68413995297252,21.428571428571427,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,"entered deferral (text accepted, image deferred)",,,19.05059530872988,16.72833570518246,21.415469056003644,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,"left deferral (text deferred, image accepted)",1418,8809,16.09717334544216,14.009951068163298,18.397062036458248,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,"left deferral (text deferred, image accepted)",,,16.088734622839286,14.03394751991922,18.309769701725735,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,any change,3795,8809,43.08093994778068,40.07845466201075,46.22122844336782,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,any change,,,43.19717970017009,40.18236497443746,46.32557957877756,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,Cohen kappa of the two deferral sets,802,8809,0.10293195769308516,0.05855415814455339,0.14680149682184046,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,pairs deferred: text,2220,8809,25.201498467476448,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,pairs deferred: image,2478,8809,28.13032126234533,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,archive verdict,,expected pairs deferred in one format only under independence,,8809,3449.013735951867,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,selection reversed,701,8809,7.957770462027472,6.556422833377326,9.505266808217149,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,selection reversed,,,8.057849768600926,6.6627705482936825,9.597108253718115,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,"entered deferral (text accepted, image deferred)",1676,8809,19.025996140311044,16.68413995297252,21.428571428571427,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,"entered deferral (text accepted, image deferred)",,,19.05059530872988,16.72833570518246,21.415469056003644,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,"left deferral (text deferred, image accepted)",1418,8809,16.09717334544216,14.009951068163298,18.397062036458248,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,"left deferral (text deferred, image accepted)",,,16.088734622839286,14.03394751991922,18.309769701725735,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,any change,3795,8809,43.08093994778068,40.07845466201075,46.22122844336782,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,any change,,,43.19717970017009,40.18236497443746,46.32557957877756,,equal-weight language mean,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,Cohen kappa of the two deferral sets,802,8809,0.10293195769308516,0.05855415814455339,0.14680149682184046,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,pairs deferred: text,2220,8809,25.201498467476448,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,pairs deferred: image,2478,8809,28.13032126234533,,,,pooled pairs,,,
+1 RQ1 text to image,Qwen3-VL-8B,single-line,,expected pairs deferred in one format only under independence,,8809,3449.013735951867,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,matches rating -> matches rating,3x3 cell,998,2938,33.96868618107556,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,matches rating -> does not match,3x3 cell,75,2938,2.5527569775357386,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,matches rating -> deferred,3x3 cell,276,2938,9.394145677331519,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,does not match -> matches rating,3x3 cell,86,2938,2.92716133424098,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,does not match -> does not match,3x3 cell,477,2938,16.235534377127298,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,does not match -> deferred,3x3 cell,202,2938,6.875425459496256,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,deferred -> matches rating,3x3 cell,200,2938,6.807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,deferred -> does not match,3x3 cell,149,2938,5.071477195371001,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,deferred -> deferred,3x3 cell,475,2938,16.167460857726343,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,any change,988,2938,33.6283185840708,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,choice reversed,161,2938,5.479918311776719,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,entered deferral,478,2938,16.269571136827775,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,left deferral,349,2938,11.878829135466304,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,rating matches gained,286,2938,9.734513274336283,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,rating matches lost,351,2938,11.946902654867257,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,net change in rating matches,-65,2938,-2.2123893805309733,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,net change in deferred count,129,2938,4.39074200136147,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,accepted at both widths,1636,2938,55.68413886997958,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,deferred at 80: conflicting choices,824,2938,28.046289993192648,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,single-line,,deferred at 60: conflicting choices,953,2938,32.43703199455412,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,Fewer,reversed among pairs accepted at both widths (%),40,729,5.486968449931413,2.6062752735047314,9.220807290692017,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,Fewer,reversed among pairs accepted at both widths (%),,,5.399949285818852,2.573080500878658,9.04388037956812,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,Equal,reversed among pairs accepted at both widths (%),10,195,5.128205128205129,0.9301248923341947,11.764705882352942,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,Equal,reversed among pairs accepted at both widths (%),,,5.108134790368782,0.9006998069498071,11.62056200991181,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,1-2 more,reversed among pairs accepted at both widths (%),47,295,15.932203389830509,8.677279234723759,24.568041295592483,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,1-2 more,reversed among pairs accepted at both widths (%),,,16.428795222646226,9.229151437621832,24.771977751777428,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,3+ more,reversed among pairs accepted at both widths (%),64,417,15.347721822541967,8.768161666393,23.716584127538543,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,3+ more,reversed among pairs accepted at both widths (%),,,16.986734586676835,10.214316992234025,25.493455140033973,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,-0.35876332172628445,-5.81694364938189,6.520751165769682,0.8495150484951505,pooled pairs,exploratory,0.8759124087591241,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,-0.2918144954500699,-5.670831005486285,6.370666139084436,0.8765123487651235,equal-weight language mean,exploratory,1,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,10.445234939899095,2.717405293543597,19.330838472543764,0.0045995400459954,pooled pairs,exploratory,0.0137986201379862,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,11.028845936827373,3.4565153267504938,19.40812870376131,0.0031996800319968005,equal-weight language mean,exploratory,0.009599040095990401,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,9.860753372610553,2.33922639642764,18.865348893193776,0.0093990600939906,pooled pairs,exploratory,0.028197180281971802,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,11.586785300857983,3.8532746745510043,20.764255877797776,0.0023997600239976003,equal-weight language mean,exploratory,0.007199280071992801,5 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns,any change,988,2938,33.6283185840708,29.893903107645837,37.5414209097574,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns,choice reversed,161,1636,9.841075794621027,6.938991996365173,13.248200586505108,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns,"choice reversed, pairs accepted in all four displays",87,1306,6.66156202143951,4.083109858642789,9.792006485782805,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns,"choice reversed, share of all pairs",161,2938,5.479918311776719,3.879995474629819,7.304709056195732,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns,entered or left deferral,827,2938,28.14840027229408,24.929707560140585,31.420786395209035,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,Friendly theme,any change,668,2938,22.736555479918312,19.584242908916696,26.05663347490063,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,Friendly theme,choice reversed,39,1772,2.200902934537246,1.1124796384948985,3.5461095992083123,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,Friendly theme,"choice reversed, pairs accepted in all four displays",18,1306,1.3782542113323124,0.42084011253474346,2.743142144638404,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,Friendly theme,"choice reversed, share of all pairs",39,2938,1.3274336283185841,0.6715804039466152,2.139603951571774,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,Friendly theme,entered or left deferral,629,2938,21.40912185159973,18.395359301703714,24.60075313680258,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,monochrome theme,any change,706,2938,24.02995234853642,20.95585331798567,27.319075695072677,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,monochrome theme,choice reversed,35,1754,1.9954389965792474,0.9111237431120677,3.448323834743729,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,monochrome theme,"choice reversed, pairs accepted in all four displays",19,1306,1.454823889739663,0.47769750543453476,2.796184569910577,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,monochrome theme,"choice reversed, share of all pairs",35,2938,1.191286589516678,0.5470085470085471,2.055511209607287,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,monochrome theme,entered or left deferral,671,2938,22.83866575901974,19.857760601394325,26.01491925930654,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus Friendly theme,any change,,,10.891763104152485,6.8439680812336885,15.088667943934183,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus Friendly theme,choice reversed,,,7.640172860083781,4.5292214818720735,11.060913390664979,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,5.283307810107197,2.618636515539712,8.365383071572841,0.0005999400059994001,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,4.152484683458135,2.419347969445513,6.04263715624713,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus Friendly theme,entered or left deferral,,,6.739278420694351,2.995993657065699,10.556248767128315,0.0007999200079992001,pooled pairs,,0.003999600039996,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus monochrome theme,any change,,,9.598366235534378,5.492117401743964,13.70841575644225,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus monochrome theme,choice reversed,,,7.845636798041779,4.914836131782581,11.146896129624466,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,5.206738131699847,2.6454929265362765,8.143108128313953,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,4.288631722260041,2.639079685439092,6.085138311930387,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,single-line,60 columns minus monochrome theme,entered or left deferral,,,5.309734513274339,1.4482022186501773,9.125153031019371,0.0065993400659934,pooled pairs,,0.0197980201979802,10 contrasts (chosen for this check)
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,matches rating -> matches rating,3x3 cell,998,2938,33.96868618107556,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,matches rating -> does not match,3x3 cell,75,2938,2.5527569775357386,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,matches rating -> deferred,3x3 cell,276,2938,9.394145677331519,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,does not match -> matches rating,3x3 cell,86,2938,2.92716133424098,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,does not match -> does not match,3x3 cell,477,2938,16.235534377127298,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,does not match -> deferred,3x3 cell,202,2938,6.875425459496256,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,deferred -> matches rating,3x3 cell,200,2938,6.807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,deferred -> does not match,3x3 cell,149,2938,5.071477195371001,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,deferred -> deferred,3x3 cell,475,2938,16.167460857726343,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,any change,988,2938,33.6283185840708,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,choice reversed,161,2938,5.479918311776719,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,entered deferral,478,2938,16.269571136827775,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,left deferral,349,2938,11.878829135466304,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,rating matches gained,286,2938,9.734513274336283,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,rating matches lost,351,2938,11.946902654867257,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,net change in rating matches,-65,2938,-2.2123893805309733,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,net change in deferred count,129,2938,4.39074200136147,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,accepted at both widths,1636,2938,55.68413886997958,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,deferred at 80: conflicting choices,824,2938,28.046289993192648,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Qwen3-VL-8B,last-verdict,,deferred at 60: conflicting choices,953,2938,32.43703199455412,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),40,729,5.486968449931413,2.6062752735047314,9.220807290692017,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),,,5.399949285818852,2.573080500878658,9.04388037956812,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,Equal,reversed among pairs accepted at both widths (%),10,195,5.128205128205129,0.9301248923341947,11.764705882352942,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,Equal,reversed among pairs accepted at both widths (%),,,5.108134790368782,0.9006998069498071,11.62056200991181,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),47,295,15.932203389830509,8.677279234723759,24.568041295592483,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),,,16.428795222646226,9.229151437621832,24.771977751777428,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),64,417,15.347721822541967,8.768161666393,23.716584127538543,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),,,16.986734586676835,10.214316992234025,25.493455140033973,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,-0.35876332172628445,-5.81694364938189,6.520751165769682,0.8495150484951505,pooled pairs,exploratory,0.8495150484951505,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,-0.2918144954500699,-5.670831005486285,6.370666139084436,0.8765123487651235,equal-weight language mean,exploratory,0.9169083091690832,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,10.445234939899095,2.717405293543597,19.330838472543764,0.0045995400459954,pooled pairs,exploratory,0.0137986201379862,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,11.028845936827373,3.4565153267504938,19.40812870376131,0.0031996800319968005,equal-weight language mean,exploratory,0.009599040095990401,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,9.860753372610553,2.33922639642764,18.865348893193776,0.0093990600939906,pooled pairs,exploratory,0.028197180281971802,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Qwen3-VL-8B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,11.586785300857983,3.8532746745510043,20.764255877797776,0.0023997600239976003,equal-weight language mean,exploratory,0.007199280071992801,5 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns,any change,988,2938,33.6283185840708,29.893903107645837,37.5414209097574,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns,choice reversed,161,1636,9.841075794621027,6.938991996365173,13.248200586505108,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns,"choice reversed, pairs accepted in all four displays",87,1306,6.66156202143951,4.083109858642789,9.792006485782805,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns,"choice reversed, share of all pairs",161,2938,5.479918311776719,3.879995474629819,7.304709056195732,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns,entered or left deferral,827,2938,28.14840027229408,24.929707560140585,31.420786395209035,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,Friendly theme,any change,668,2938,22.736555479918312,19.584242908916696,26.05663347490063,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,Friendly theme,choice reversed,39,1772,2.200902934537246,1.1124796384948985,3.5461095992083123,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,Friendly theme,"choice reversed, pairs accepted in all four displays",18,1306,1.3782542113323124,0.42084011253474346,2.743142144638404,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,Friendly theme,"choice reversed, share of all pairs",39,2938,1.3274336283185841,0.6715804039466152,2.139603951571774,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,Friendly theme,entered or left deferral,629,2938,21.40912185159973,18.395359301703714,24.60075313680258,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,monochrome theme,any change,706,2938,24.02995234853642,20.95585331798567,27.319075695072677,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,monochrome theme,choice reversed,35,1754,1.9954389965792474,0.9111237431120677,3.448323834743729,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,monochrome theme,"choice reversed, pairs accepted in all four displays",19,1306,1.454823889739663,0.47769750543453476,2.796184569910577,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,monochrome theme,"choice reversed, share of all pairs",35,2938,1.191286589516678,0.5470085470085471,2.055511209607287,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,monochrome theme,entered or left deferral,671,2938,22.83866575901974,19.857760601394325,26.01491925930654,,pooled pairs,,,
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus Friendly theme,any change,,,10.891763104152485,6.8439680812336885,15.088667943934183,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus Friendly theme,choice reversed,,,7.640172860083781,4.5292214818720735,11.060913390664979,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,5.283307810107197,2.618636515539712,8.365383071572841,0.0005999400059994001,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,4.152484683458135,2.419347969445513,6.04263715624713,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus Friendly theme,entered or left deferral,,,6.739278420694351,2.995993657065699,10.556248767128315,0.0007999200079992001,pooled pairs,,0.0047995200479952005,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus monochrome theme,any change,,,9.598366235534378,5.492117401743964,13.70841575644225,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus monochrome theme,choice reversed,,,7.845636798041779,4.914836131782581,11.146896129624466,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,5.206738131699847,2.6454929265362765,8.143108128313953,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,4.288631722260041,2.639079685439092,6.085138311930387,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Qwen3-VL-8B,last-verdict,60 columns minus monochrome theme,entered or left deferral,,,5.309734513274339,1.4482022186501773,9.125153031019371,0.0065993400659934,pooled pairs,,0.0197980201979802,10 contrasts (chosen for this check)
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,selection reversed,825,8809,9.365421727778408,7.608047241520881,11.283169512668813,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,selection reversed,,,9.465092361852776,7.704470827244577,11.35958919250331,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,"entered deferral (text accepted, image deferred)",941,8809,10.682256782835736,9.156202497744811,12.360888196791683,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,"entered deferral (text accepted, image deferred)",,,10.705628733040625,9.181579874053991,12.35619530213385,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,"left deferral (text deferred, image accepted)",2589,8809,29.39039618571915,26.486878528365747,32.4812426330583,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,"left deferral (text deferred, image accepted)",,,29.34614137099007,26.461543610710113,32.39720475701198,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,any change,4355,8809,49.438074696333295,46.203371899890534,52.756829054501075,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,any change,,,49.51686246588347,46.303727244934635,52.80976410081569,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,Cohen kappa of the two deferral sets,939,8809,0.09536399126404205,0.05331939613242463,0.13996902358747793,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,pairs deferred: text,3528,8809,40.04994891588149,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,pairs deferred: image,1880,8809,21.34180951299807,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,archive verdict,,expected pairs deferred in one format only under independence,,8809,3902.1219207628565,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,selection reversed,825,8809,9.365421727778408,7.608047241520881,11.283169512668813,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,selection reversed,,,9.465092361852776,7.704470827244577,11.35958919250331,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,"entered deferral (text accepted, image deferred)",941,8809,10.682256782835736,9.156202497744811,12.360888196791683,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,"entered deferral (text accepted, image deferred)",,,10.705628733040625,9.181579874053991,12.35619530213385,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,"left deferral (text deferred, image accepted)",2589,8809,29.39039618571915,26.486878528365747,32.4812426330583,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,"left deferral (text deferred, image accepted)",,,29.34614137099007,26.461543610710113,32.39720475701198,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,any change,4355,8809,49.438074696333295,46.203371899890534,52.756829054501075,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,any change,,,49.51686246588347,46.303727244934635,52.80976410081569,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,Cohen kappa of the two deferral sets,939,8809,0.09536399126404205,0.05331939613242463,0.13996902358747793,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,pairs deferred: text,3528,8809,40.04994891588149,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,pairs deferred: image,1880,8809,21.34180951299807,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma-3-12B,single-line,,expected pairs deferred in one format only under independence,,8809,3902.1219207628565,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,matches rating -> matches rating,3x3 cell,1186,2938,40.367597004765145,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,matches rating -> does not match,3x3 cell,84,2938,2.859087814840027,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,matches rating -> deferred,3x3 cell,253,2938,8.611300204220559,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,does not match -> matches rating,3x3 cell,112,2938,3.8121170864533696,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,does not match -> does not match,3x3 cell,490,2938,16.678012253233494,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,does not match -> deferred,3x3 cell,200,2938,6.807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,deferred -> matches rating,3x3 cell,215,2938,7.317903335602451,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,deferred -> does not match,3x3 cell,156,2938,5.3097345132743365,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,deferred -> deferred,3x3 cell,242,2938,8.236895847515317,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,any change,1020,2938,34.717494894486045,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,choice reversed,196,2938,6.671204901293397,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,entered deferral,453,2938,15.41865214431586,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,left deferral,371,2938,12.627637848876788,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,rating matches gained,327,2938,11.13002042205582,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,rating matches lost,337,2938,11.470388019060586,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,net change in rating matches,-10,2938,-0.34036759700476515,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,net change in deferred count,82,2938,2.791014295439074,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,accepted at both widths,1872,2938,63.716814159292035,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,deferred at 80: conflicting choices,613,2938,20.864533696392105,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,single-line,,deferred at 60: conflicting choices,695,2938,23.655547991831178,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,Fewer,reversed among pairs accepted at both widths (%),42,974,4.312114989733059,2.1920460121933973,7.094613321747468,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,Fewer,reversed among pairs accepted at both widths (%),,,4.601531675805396,2.3010277984364933,7.728611640507819,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,Equal,reversed among pairs accepted at both widths (%),19,221,8.597285067873303,3.004184549356223,15.675732936326156,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,Equal,reversed among pairs accepted at both widths (%),,,9.272584424439392,3.272603470788703,16.973028947043804,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,1-2 more,reversed among pairs accepted at both widths (%),53,287,18.466898954703833,10.629740993914224,27.857435597189692,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,1-2 more,reversed among pairs accepted at both widths (%),,,18.33078950226658,10.735863458048136,27.60755430539492,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,3+ more,reversed among pairs accepted at both widths (%),82,390,21.025641025641026,12.820267686424476,30.90921309872923,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,3+ more,reversed among pairs accepted at both widths (%),,,22.53536177114105,13.693170430315954,32.939558447262044,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,4.2851700781402435,-2.0098610973400963,11.78436750241163,0.20377962203779623,pooled pairs,exploratory,0.8759124087591241,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,4.671052748633996,-2.181866931514067,12.760917751986234,0.20517948205179481,equal-weight language mean,exploratory,1,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,14.154783964970774,6.164249139171238,23.38335239076414,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,13.729257826461183,5.924111690070648,22.87816293196659,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,16.713526035907968,8.144579241684864,26.874478828760985,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,17.933830095335654,8.630618800712906,28.461353733848664,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns,any change,1020,2938,34.717494894486045,30.661211577860282,38.9201504357039,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,60 columns,choice reversed,196,1872,10.47008547008547,7.52732683982684,13.934602578934001,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,60 columns,"choice reversed, pairs accepted in all four displays",111,1557,7.129094412331407,4.518644175574653,10.327774984952557,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,60 columns,"choice reversed, share of all pairs",196,2938,6.671204901293397,4.835891046684861,8.766372416955662,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,60 columns,entered or left deferral,824,2938,28.046289993192648,24.696306781623985,31.497199222710375,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,Friendly theme,any change,714,2938,24.302246426140233,20.813555267212717,28.0561122244489,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,Friendly theme,choice reversed,69,1998,3.4534534534534536,2.0525016806856464,5.163883433642881,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,Friendly theme,"choice reversed, pairs accepted in all four displays",31,1557,1.9910083493898523,0.8425009402314984,3.586214171395315,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,Friendly theme,"choice reversed, share of all pairs",69,2938,2.3485364193328797,1.4109249242879531,3.464303658053658,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,Friendly theme,entered or left deferral,645,2938,21.953710006807352,18.7608688440958,25.422682577848995,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,monochrome theme,any change,729,2938,24.81279782164738,21.408837382726084,28.38491821498291,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,monochrome theme,choice reversed,85,1998,4.2542542542542545,2.6441819105691056,6.184114735002911,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,monochrome theme,"choice reversed, pairs accepted in all four displays",33,1557,2.1194605009633913,0.9380716463414634,3.6679667827765656,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,monochrome theme,"choice reversed, share of all pairs",85,2938,2.893124574540504,1.8229727909297904,4.166702549087151,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,monochrome theme,entered or left deferral,644,2938,21.919673247106875,18.88509497178088,25.11824504609252,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus Friendly theme,any change,,,10.415248468345812,6.416310922155116,14.351416380084927,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus Friendly theme,choice reversed,,,7.016632016632016,4.155798789935425,10.152636793987114,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,5.138086062941555,2.6344553929667223,8.043098170421596,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,4.322668481960517,2.4810192688723474,6.332947712111246,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus Friendly theme,entered or left deferral,,,6.092579986385296,2.4527630434297225,9.632288129140335,0.0005999400059994001,pooled pairs,,0.0035996400359964006,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus monochrome theme,any change,,,9.904697072838665,5.877990579925623,13.962328513545549,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus monochrome theme,choice reversed,,,6.215831215831216,3.2111959125617178,9.444128712826116,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,5.009633911368015,2.469830666240433,7.921491989250013,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,3.778080326752893,1.8317251472266556,5.804029625347645,0.00039996000399960006,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,single-line,60 columns minus monochrome theme,entered or left deferral,,,6.126616746085773,2.5320509048051725,9.729223866886857,0.0013998600139986002,pooled pairs,,0.005599440055994401,10 contrasts (chosen for this check)
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,matches rating -> matches rating,3x3 cell,1186,2938,40.367597004765145,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,matches rating -> does not match,3x3 cell,84,2938,2.859087814840027,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,matches rating -> deferred,3x3 cell,253,2938,8.611300204220559,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,does not match -> matches rating,3x3 cell,112,2938,3.8121170864533696,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,does not match -> does not match,3x3 cell,490,2938,16.678012253233494,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,does not match -> deferred,3x3 cell,200,2938,6.807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,deferred -> matches rating,3x3 cell,215,2938,7.317903335602451,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,deferred -> does not match,3x3 cell,156,2938,5.3097345132743365,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,deferred -> deferred,3x3 cell,242,2938,8.236895847515317,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,any change,1020,2938,34.717494894486045,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,choice reversed,196,2938,6.671204901293397,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,entered deferral,453,2938,15.41865214431586,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,left deferral,371,2938,12.627637848876788,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,rating matches gained,327,2938,11.13002042205582,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,rating matches lost,337,2938,11.470388019060586,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,net change in rating matches,-10,2938,-0.34036759700476515,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,net change in deferred count,82,2938,2.791014295439074,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,accepted at both widths,1872,2938,63.716814159292035,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,deferred at 80: conflicting choices,613,2938,20.864533696392105,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma-3-12B,last-verdict,,deferred at 60: conflicting choices,695,2938,23.655547991831178,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),42,974,4.312114989733059,2.1920460121933973,7.094613321747468,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),,,4.601531675805396,2.3010277984364933,7.728611640507819,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,Equal,reversed among pairs accepted at both widths (%),19,221,8.597285067873303,3.004184549356223,15.675732936326156,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,Equal,reversed among pairs accepted at both widths (%),,,9.272584424439392,3.272603470788703,16.973028947043804,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),53,287,18.466898954703833,10.629740993914224,27.857435597189692,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),,,18.33078950226658,10.735863458048136,27.60755430539492,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),82,390,21.025641025641026,12.820267686424476,30.90921309872923,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),,,22.53536177114105,13.693170430315954,32.939558447262044,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,4.2851700781402435,-2.0098610973400963,11.78436750241163,0.20377962203779623,pooled pairs,exploratory,0.8151184881511849,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,4.671052748633996,-2.181866931514067,12.760917751986234,0.20517948205179481,equal-weight language mean,exploratory,0.9169083091690832,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,14.154783964970774,6.164249139171238,23.38335239076414,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,13.729257826461183,5.924111690070648,22.87816293196659,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,16.713526035907968,8.144579241684864,26.874478828760985,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma-3-12B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,17.933830095335654,8.630618800712906,28.461353733848664,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns,any change,1020,2938,34.717494894486045,30.661211577860282,38.9201504357039,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns,choice reversed,196,1872,10.47008547008547,7.52732683982684,13.934602578934001,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns,"choice reversed, pairs accepted in all four displays",111,1557,7.129094412331407,4.518644175574653,10.327774984952557,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns,"choice reversed, share of all pairs",196,2938,6.671204901293397,4.835891046684861,8.766372416955662,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns,entered or left deferral,824,2938,28.046289993192648,24.696306781623985,31.497199222710375,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,Friendly theme,any change,714,2938,24.302246426140233,20.813555267212717,28.0561122244489,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,Friendly theme,choice reversed,69,1998,3.4534534534534536,2.0525016806856464,5.163883433642881,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,Friendly theme,"choice reversed, pairs accepted in all four displays",31,1557,1.9910083493898523,0.8425009402314984,3.586214171395315,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,Friendly theme,"choice reversed, share of all pairs",69,2938,2.3485364193328797,1.4109249242879531,3.464303658053658,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,Friendly theme,entered or left deferral,645,2938,21.953710006807352,18.7608688440958,25.422682577848995,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,monochrome theme,any change,729,2938,24.81279782164738,21.408837382726084,28.38491821498291,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,monochrome theme,choice reversed,85,1998,4.2542542542542545,2.6441819105691056,6.184114735002911,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,monochrome theme,"choice reversed, pairs accepted in all four displays",33,1557,2.1194605009633913,0.9380716463414634,3.6679667827765656,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,monochrome theme,"choice reversed, share of all pairs",85,2938,2.893124574540504,1.8229727909297904,4.166702549087151,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,monochrome theme,entered or left deferral,644,2938,21.919673247106875,18.88509497178088,25.11824504609252,,pooled pairs,,,
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus Friendly theme,any change,,,10.415248468345812,6.416310922155116,14.351416380084927,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus Friendly theme,choice reversed,,,7.016632016632016,4.155798789935425,10.152636793987114,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,5.138086062941555,2.6344553929667223,8.043098170421596,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,4.322668481960517,2.4810192688723474,6.332947712111246,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus Friendly theme,entered or left deferral,,,6.092579986385296,2.4527630434297225,9.632288129140335,0.0005999400059994001,pooled pairs,,0.004199580041995801,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus monochrome theme,any change,,,9.904697072838665,5.877990579925623,13.962328513545549,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus monochrome theme,choice reversed,,,6.215831215831216,3.2111959125617178,9.444128712826116,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,5.009633911368015,2.469830666240433,7.921491989250013,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,3.778080326752893,1.8317251472266556,5.804029625347645,0.00039996000399960006,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma-3-12B,last-verdict,60 columns minus monochrome theme,entered or left deferral,,,6.126616746085773,2.5320509048051725,9.729223866886857,0.0013998600139986002,pooled pairs,,0.005599440055994401,10 contrasts (chosen for this check)
+1 RQ1 text to image,Gemma4-12B,archive verdict,,selection reversed,1341,8809,15.223067317516177,13.095773771374843,17.570847149879906,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,selection reversed,,,15.38579170127764,13.189271243933746,17.722993731509938,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,"entered deferral (text accepted, image deferred)",1043,8809,11.840163469179249,10.346804303451272,13.43121850279364,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,"entered deferral (text accepted, image deferred)",,,11.810252758988964,10.329148881627754,13.383128483997686,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,"left deferral (text deferred, image accepted)",1184,8809,13.440799182654104,11.804240533794658,15.204843093649615,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,"left deferral (text deferred, image accepted)",,,13.447181677939957,11.818815425646594,15.184640116759091,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,any change,3568,8809,40.50402996934953,37.15206793748761,43.975367181550475,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,any change,,,40.64322613820656,37.269886592796354,44.062578118601984,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,Cohen kappa of the two deferral sets,298,8809,0.06104604093134569,0.019570889121524722,0.10317512263339011,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,pairs deferred: text,1482,8809,16.823703030991034,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,pairs deferred: image,1341,8809,15.223067317516175,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,archive verdict,,expected pairs deferred in one format only under independence,,8809,2371.788284708821,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,selection reversed,1272,8809,14.439777500283801,12.38093609536838,16.658914659912703,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,selection reversed,,,14.591926743404137,12.487525274081667,16.803465572027157,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,"entered deferral (text accepted, image deferred)",1069,8809,12.135316153933477,10.619303243211004,13.716870516147527,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,"entered deferral (text accepted, image deferred)",,,12.111985285392192,10.612580072050262,13.671204781017424,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,"left deferral (text deferred, image accepted)",1348,8809,15.302531501873084,13.633083937339256,17.048705212139666,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,"left deferral (text deferred, image accepted)",,,15.307934812705193,13.642372888203608,17.034388575772358,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,any change,3689,8809,41.87762515609036,38.62116621772776,45.226963329783246,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,any change,,,42.01184684150152,38.726190108255174,45.31379565631825,,equal-weight language mean,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,Cohen kappa of the two deferral sets,345,8809,0.05714373269150563,0.01656040703211465,0.09852439989966563,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,Gemma4-12B,single-line,,pairs deferred: text,1693,8809,19.218980588034963,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,pairs deferred: image,1414,8809,16.051765240095357,,,,pooled pairs,,,
+1 RQ1 text to image,Gemma4-12B,single-line,,expected pairs deferred in one format only under independence,,8809,2563.4872289703717,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,matches rating -> matches rating,3x3 cell,1434,2938,48.80871341048332,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,matches rating -> does not match,3x3 cell,108,2938,3.6759700476514636,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,matches rating -> deferred,3x3 cell,194,2938,6.603131381892444,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,does not match -> matches rating,3x3 cell,118,2938,4.016337644656229,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,does not match -> does not match,3x3 cell,467,2938,15.895166780122532,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,does not match -> deferred,3x3 cell,151,2938,5.1395507147719535,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,deferred -> matches rating,3x3 cell,194,2938,6.603131381892444,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,deferred -> does not match,3x3 cell,149,2938,5.071477195371001,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,deferred -> deferred,3x3 cell,123,2938,4.186521443158611,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,any change,914,2938,31.109598366235534,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,choice reversed,226,2938,7.6923076923076925,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,entered deferral,345,2938,11.742682096664398,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,left deferral,343,2938,11.674608577263445,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,rating matches gained,312,2938,10.619469026548673,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,rating matches lost,302,2938,10.279101429543907,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,net change in rating matches,10,2938,0.34036759700476515,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,net change in deferred count,2,2938,0.06807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,accepted at both widths,2127,2938,72.39618788291355,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,deferred at 80: unusable answer,28,2938,0.9530292716133424,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,deferred at 80: conflicting choices,438,2938,14.908100748808714,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,deferred at 60: unusable answer,38,2938,1.2933968686181077,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,single-line,,deferred at 60: conflicting choices,430,2938,14.635806671204902,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,Fewer,reversed among pairs accepted at both widths (%),50,1162,4.3029259896729775,2.4013379073756433,6.699830528284243,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,Fewer,reversed among pairs accepted at both widths (%),,,4.308159396408918,2.389421946494405,6.794812166279443,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,Equal,reversed among pairs accepted at both widths (%),20,227,8.810572687224669,3.0926839947458507,16.50173027011439,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,Equal,reversed among pairs accepted at both widths (%),,,8.183558235237822,2.927103542577795,15.112524705907184,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,1-2 more,reversed among pairs accepted at both widths (%),55,323,17.027863777089784,10.163804319542024,25.0,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,1-2 more,reversed among pairs accepted at both widths (%),,,17.30145411173159,10.54719665959718,25.17154534585883,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,3+ more,reversed among pairs accepted at both widths (%),101,415,24.337349397590362,16.666666666666668,33.407826111471344,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,3+ more,reversed among pairs accepted at both widths (%),,,27.64226406169492,19.6627845295897,36.880941879389496,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,4.507646697551691,-1.6053965567992468,12.522647819074608,0.17518248175182483,pooled pairs,exploratory,0.8759124087591241,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,3.875398838828904,-1.8526284185198667,11.028215525460482,0.2201779822017798,equal-weight language mean,exploratory,1,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,12.724937787416806,5.687413639669749,20.862635782866196,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,12.993294715322673,5.989404532864089,20.93174022026837,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,20.034423407917384,11.905126274374352,29.26127655687321,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,23.334104665286002,14.888055690241151,32.80531900954467,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns,any change,914,2938,31.109598366235534,27.48063435655917,34.85321125349321,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,60 columns,choice reversed,226,2127,10.625293841090738,8.17841989607592,13.394714616268736,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,60 columns,"choice reversed, pairs accepted in all four displays",150,1846,8.125677139761647,5.7863955899678725,10.90609136584242,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,60 columns,"choice reversed, share of all pairs",226,2938,7.6923076923076925,5.945715445889299,9.66668399168399,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,60 columns,entered or left deferral,688,2938,23.41729067392784,20.369724140658917,26.65742663561918,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,Friendly theme,any change,507,2938,17.256637168141594,14.72348263514131,19.966521174454254,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,Friendly theme,choice reversed,38,2238,1.6979445933869526,0.8624602814344077,2.7415939429288314,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,Friendly theme,"choice reversed, pairs accepted in all four displays",17,1846,0.9209100758396533,0.28569799641635446,1.8013497285242008,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,Friendly theme,"choice reversed, share of all pairs",38,2938,1.2933968686181077,0.6590128989726454,2.081236878692424,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,Friendly theme,entered or left deferral,469,2938,15.963240299523486,13.53632162785932,18.529328056127717,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,monochrome theme,any change,559,2938,19.02654867256637,16.332093148641214,21.875055763740185,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,monochrome theme,choice reversed,61,2230,2.7354260089686098,1.6150711642706914,4.073932038330345,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,monochrome theme,"choice reversed, pairs accepted in all four displays",23,1846,1.2459371614301191,0.47720042417815484,2.264817987564248,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,monochrome theme,"choice reversed, share of all pairs",61,2938,2.0762423417290674,1.2299033624372848,3.0839333089593226,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,monochrome theme,entered or left deferral,498,2938,16.950306330837304,14.446013355861291,19.620098240117876,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,single-line,60 columns minus Friendly theme,any change,,,13.85296119809394,10.429950337639944,17.36805961400674,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus Friendly theme,choice reversed,,,8.927349247703784,6.479932795057997,11.65241529108648,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,7.204767063921993,4.808661800970488,9.920881591885495,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,6.398910823689585,4.648615688859591,8.32465806773336,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus Friendly theme,entered or left deferral,,,7.454050374404355,4.482515357796296,10.555368709516692,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus monochrome theme,any change,,,12.083049693669164,8.56174586150773,15.701354725969331,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus monochrome theme,choice reversed,,,7.889867832122128,5.23949472141533,10.699528929512915,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,6.8797399783315285,4.481463075045568,9.614331892310158,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,5.616065350578625,3.6676364086534003,7.637875898903058,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,single-line,60 columns minus monochrome theme,entered or left deferral,,,6.466984343090537,3.3896811504155124,9.58915517508875,0.00039996000399960006,pooled pairs,,0.0027997200279972004,10 contrasts (chosen for this check)
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,matches rating -> matches rating,3x3 cell,1456,2938,49.557522123893804,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,matches rating -> does not match,3x3 cell,112,2938,3.8121170864533696,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,matches rating -> deferred,3x3 cell,176,2938,5.990469707283866,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,does not match -> matches rating,3x3 cell,121,2938,4.118447923757659,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,does not match -> does not match,3x3 cell,480,2938,16.337644656228726,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,does not match -> deferred,3x3 cell,143,2938,4.867256637168142,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,deferred -> matches rating,3x3 cell,188,2938,6.398910823689585,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,deferred -> does not match,3x3 cell,145,2938,4.935330156569095,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,deferred -> deferred,3x3 cell,117,2938,3.982300884955752,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,any change,885,2938,30.122532334921715,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,choice reversed,233,2938,7.930565010211028,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,entered deferral,319,2938,10.857726344452008,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,left deferral,333,2938,11.334240980258679,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,rating matches gained,309,2938,10.517358747447243,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,rating matches lost,288,2938,9.802586793737236,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,net change in rating matches,21,2938,0.7147719537100068,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,net change in deferred count,-14,2938,-0.4765146358066712,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,accepted at both widths,2169,2938,73.82573179033356,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,deferred at 80: unusable answer,3,2938,0.10211027910142954,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,deferred at 80: conflicting choices,447,2938,15.214431586113003,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,deferred at 60: unusable answer,2,2938,0.06807351940095303,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,Gemma4-12B,last-verdict,,deferred at 60: conflicting choices,434,2938,14.771953710006807,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),50,1182,4.230118443316413,2.3601200296980696,6.59343141050458,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),,,4.2295972147338246,2.350089573828663,6.6487604649071494,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,Equal,reversed among pairs accepted at both widths (%),21,234,8.974358974358974,3.3057851239669422,16.593886462882097,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,Equal,reversed among pairs accepted at both widths (%),,,8.418577307466196,3.1063156152433278,15.47168748911852,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),57,330,17.272727272727273,10.543770139634802,25.18804166905814,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),,,17.623593864870035,10.907167110723291,25.495096993724832,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),105,423,24.822695035460992,17.302798982188296,33.81193320544122,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),,,28.108598694730286,20.195376294821926,37.34693066505737,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,4.7442405310425615,-1.3568197688141375,12.632144781769432,0.14858514148585142,pooled pairs,exploratory,0.7429257074292571,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,4.188980092732371,-1.6334837184672704,11.49750342084763,0.18338166183381663,equal-weight language mean,exploratory,0.9169083091690832,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,13.04260882941086,6.144637711001462,21.06284638806638,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,13.39399665013621,6.490173010248981,21.36419084465372,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,20.592576592144578,12.502653920558041,29.8479397003693,0.00019998000199980003,pooled pairs,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,Gemma4-12B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,23.87900147999646,15.601068122133665,33.30670418058165,0.00019998000199980003,equal-weight language mean,exploratory,0.000999900009999,5 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns,any change,885,2938,30.122532334921715,26.588545122148997,33.85228186779925,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,60 columns,choice reversed,233,2169,10.7422775472568,8.34061112452963,13.452802794071681,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,60 columns,"choice reversed, pairs accepted in all four displays",155,1890,8.201058201058201,5.904208527543652,10.907170685908124,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,60 columns,"choice reversed, share of all pairs",233,2938,7.930565010211028,6.195234063965131,9.900033174549167,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,60 columns,entered or left deferral,652,2938,22.19196732471069,19.214744682059585,25.387875105028677,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,Friendly theme,any change,509,2938,17.324710687542545,14.752947979469404,20.05537201239621,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,Friendly theme,choice reversed,39,2258,1.7271922054915854,0.8829996430242004,2.789958210648573,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,Friendly theme,"choice reversed, pairs accepted in all four displays",18,1890,0.9523809523809523,0.3134755314011639,1.8585441404233352,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,Friendly theme,"choice reversed, share of all pairs",39,2938,1.3274336283185841,0.6802660219420624,2.1438261451224445,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,Friendly theme,entered or left deferral,470,2938,15.997277059223961,13.57862244913201,18.555686391048578,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,monochrome theme,any change,558,2938,18.992511912865893,16.25344212248131,21.907367926118727,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,monochrome theme,choice reversed,65,2249,2.8901734104046244,1.7395085909320096,4.300600670765247,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,monochrome theme,"choice reversed, pairs accepted in all four displays",24,1890,1.2698412698412698,0.5120327700972862,2.277677860457453,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,monochrome theme,"choice reversed, share of all pairs",65,2938,2.2123893805309733,1.3422645638969117,3.2690209877330987,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,monochrome theme,entered or left deferral,493,2938,16.78012253233492,14.300337748671483,19.480149493059205,,pooled pairs,,,
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus Friendly theme,any change,,,12.79782164737917,9.42302398461566,16.1929037967678,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus Friendly theme,choice reversed,,,9.015085341765214,6.568667072859966,11.699086102926227,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,7.248677248677248,4.903577173873,9.878203613061643,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,6.603131381892444,4.824239860612708,8.532099099308853,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus Friendly theme,entered or left deferral,,,6.194690265486727,3.3037304042321014,9.243993210623705,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus monochrome theme,any change,,,11.130020422055821,7.707829342177635,14.680640421200126,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus monochrome theme,choice reversed,,,7.852104136852175,5.226096848646363,10.640025112779723,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,6.931216931216931,4.580143661382984,9.584582058048316,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,5.718175629680054,3.7569895040049537,7.743093297101448,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,Gemma4-12B,last-verdict,60 columns minus monochrome theme,entered or left deferral,,,5.411844792375767,2.4059493960846425,8.493115136909037,0.0007999200079992001,pooled pairs,,0.0047995200479952005,10 contrasts (chosen for this check)
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,selection reversed,510,8809,5.789533431717562,4.575152694553092,7.119551359357935,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,selection reversed,,,5.861587753648986,4.635836661713924,7.179530658612845,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,"entered deferral (text accepted, image deferred)",1991,8809,22.601884436371893,19.55777976595234,25.709559816567857,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,"entered deferral (text accepted, image deferred)",,,22.600458842609072,19.61098623709474,25.674264188623226,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,"left deferral (text deferred, image accepted)",1583,8809,17.970257690997844,15.492864192976981,20.585621723206966,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,"left deferral (text deferred, image accepted)",,,17.95304378782485,15.520004764867238,20.475482548237633,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,any change,4084,8809,46.361675559087296,43.14818787620902,49.56143883062465,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,any change,,,46.41509038408291,43.213313158062654,49.575617959066285,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,Cohen kappa of the two deferral sets,891,8809,0.04366537358613998,-0.005255020153445699,0.09318474622448555,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,pairs deferred: text,2474,8809,28.084913156998525,,,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,pairs deferred: image,2882,8809,32.716539902372574,,,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,archive verdict,,expected pairs deferred in one format only under independence,,8809,3737.185605630605,,,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,selection reversed,510,8809,5.789533431717562,4.575152694553092,7.119551359357935,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,selection reversed,,,5.861587753648986,4.635836661713924,7.179530658612845,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,"entered deferral (text accepted, image deferred)",1991,8809,22.601884436371893,19.55777976595234,25.709559816567857,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,"entered deferral (text accepted, image deferred)",,,22.600458842609072,19.61098623709474,25.674264188623226,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,"left deferral (text deferred, image accepted)",1583,8809,17.970257690997844,15.492864192976981,20.585621723206966,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,"left deferral (text deferred, image accepted)",,,17.95304378782485,15.520004764867238,20.475482548237633,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,any change,4084,8809,46.361675559087296,43.14818787620902,49.56143883062465,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,any change,,,46.41509038408291,43.213313158062654,49.575617959066285,,equal-weight language mean,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,Cohen kappa of the two deferral sets,891,8809,0.04366537358613998,-0.005255020153445699,0.09318474622448555,,pooled pairs,numerator column = pairs deferred in both formats,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,pairs deferred: text,2474,8809,28.084913156998525,,,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,pairs deferred: image,2882,8809,32.716539902372574,,,,pooled pairs,,,
+1 RQ1 text to image,InternVL3.5-8B,single-line,,expected pairs deferred in one format only under independence,,8809,3737.185605630605,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,matches rating -> matches rating,3x3 cell,993,2938,33.798502382573176,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,matches rating -> does not match,3x3 cell,51,2938,1.7358747447243021,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,matches rating -> deferred,3x3 cell,363,2938,12.355343771272976,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,does not match -> matches rating,3x3 cell,47,2938,1.5997277059223962,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,does not match -> does not match,3x3 cell,361,2938,12.287270251872021,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,does not match -> deferred,3x3 cell,203,2938,6.909462219196732,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,deferred -> matches rating,3x3 cell,174,2938,5.922396187882914,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,deferred -> does not match,3x3 cell,111,2938,3.7780803267528933,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,deferred -> deferred,3x3 cell,635,2938,21.613342409802588,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,any change,949,2938,32.30088495575221,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,choice reversed,98,2938,3.3356024506466984,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,entered deferral,566,2938,19.264805990469707,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,left deferral,285,2938,9.700476514635806,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,rating matches gained,221,2938,7.522123893805309,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,rating matches lost,414,2938,14.091218515997276,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,net change in rating matches,-193,2938,-6.569094622191967,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,net change in deferred count,281,2938,9.564329475833901,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,accepted at both widths,1452,2938,49.4213750850919,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,deferred at 80: conflicting choices,920,2938,31.313818924438394,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,single-line,,deferred at 60: conflicting choices,1201,2938,40.878148400272295,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,Fewer,reversed among pairs accepted at both widths (%),36,627,5.741626794258373,2.583540850331417,10.066034287992556,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,Fewer,reversed among pairs accepted at both widths (%),,,5.722976230504156,2.601121791972029,9.894808710833107,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,Equal,reversed among pairs accepted at both widths (%),6,192,3.125,0.0,8.522727272727273,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,Equal,reversed among pairs accepted at both widths (%),,,3.0218582637937477,0.0,7.94977747774777,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,1-2 more,reversed among pairs accepted at both widths (%),26,283,9.187279151943462,3.9145520656042083,16.11379303591712,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,1-2 more,reversed among pairs accepted at both widths (%),,,9.177570543868528,3.984668796600227,15.89181603128284,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,3+ more,reversed among pairs accepted at both widths (%),30,350,8.571428571428571,3.7878366066005267,15.140845070422536,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,3+ more,reversed among pairs accepted at both widths (%),,,9.647183042473506,4.451765366865717,16.703222202793803,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,-2.616626794258373,-8.066968166334684,3.5141148291413784,0.3601639836016398,pooled pairs,exploratory,0.8759124087591241,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,Equal minus Fewer,difference in reversal rate (pp),,,-2.7011179667104086,-8.044729373156335,3.100723708607048,0.3187681231876812,equal-weight language mean,exploratory,1,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,3.4456523576850895,-3.177479567235463,11.042056227632125,0.32996700329967005,pooled pairs,exploratory,0.32996700329967005,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,1-2 more minus Fewer,difference in reversal rate (pp),,,3.454594313364372,-3.0677123809606814,10.67789411112395,0.3183681631836816,equal-weight language mean,exploratory,0.3183681631836816,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,2.829801777170198,-3.4939565812936255,10.184962241441903,0.38996100389961,pooled pairs,exploratory,0.51994800519948,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,single-line,3+ more minus Fewer,difference in reversal rate (pp),,,3.9242068119693494,-2.558554535622019,11.69233809840637,0.24737526247375263,equal-weight language mean,exploratory,0.49475052494750527,5 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns,any change,949,2938,32.30088495575221,28.86449601222805,35.85502093595187,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,60 columns,choice reversed,98,1452,6.74931129476584,4.433081325993564,9.596678365739141,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,60 columns,"choice reversed, pairs accepted in all four displays",60,1250,4.8,2.6586466897340353,7.495447275994676,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,60 columns,"choice reversed, share of all pairs",98,2938,3.3356024506466984,2.168730764052613,4.773609150167753,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,60 columns,entered or left deferral,851,2938,28.965282505105513,25.80989225638239,32.304580135318886,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,Friendly theme,any change,477,2938,16.235534377127298,13.826779251583824,18.76286889411115,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,Friendly theme,choice reversed,12,1780,0.6741573033707865,0.11918596401611897,1.494429276963523,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,Friendly theme,"choice reversed, pairs accepted in all four displays",4,1250,0.32,0.0,1.011820801353275,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,Friendly theme,"choice reversed, share of all pairs",12,2938,0.4084411164057182,0.07091947441383883,0.9084635637068154,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,Friendly theme,entered or left deferral,465,2938,15.827093260721579,13.434318181818181,18.3546604393018,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,monochrome theme,any change,527,2938,17.937372362151123,15.336909674461257,20.689683803066917,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,monochrome theme,choice reversed,17,1733,0.9809578765147143,0.3010144292156773,1.8868211798772776,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,monochrome theme,"choice reversed, pairs accepted in all four displays",3,1250,0.24,0.0,0.8410573717377411,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,monochrome theme,"choice reversed, share of all pairs",17,2938,0.5786249149081008,0.1753094295221595,1.1175419568579064,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,monochrome theme,entered or left deferral,510,2938,17.358747447243022,14.823324976457956,20.067488455387437,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus Friendly theme,any change,,,16.065350578624912,12.300451049453706,19.966912663569786,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus Friendly theme,choice reversed,,,6.075153991395053,3.6921396437296004,8.906642489335193,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,4.4799999999999995,2.3236496668356885,7.18368526601392,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,2.92716133424098,1.715410119648263,4.365131141513933,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus Friendly theme,entered or left deferral,,,13.138189244383934,9.52206912743177,16.806806110928814,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus monochrome theme,any change,,,14.363512593601087,10.511297082268468,18.381207263811312,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus monochrome theme,choice reversed,,,5.768353418251126,3.310690022563249,8.681444009442316,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,4.56,2.376951919723109,7.282185417129963,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,2.7569775357385975,1.5100612227584647,4.2331972343423985,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,single-line,60 columns minus monochrome theme,entered or left deferral,,,11.60653505786249,7.886749051045416,15.4874207638667,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,matches rating -> matches rating,3x3 cell,993,2938,33.798502382573176,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,matches rating -> does not match,3x3 cell,51,2938,1.7358747447243021,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,matches rating -> deferred,3x3 cell,363,2938,12.355343771272976,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,does not match -> matches rating,3x3 cell,47,2938,1.5997277059223962,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,does not match -> does not match,3x3 cell,361,2938,12.287270251872021,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,does not match -> deferred,3x3 cell,203,2938,6.909462219196732,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,deferred -> matches rating,3x3 cell,174,2938,5.922396187882914,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,deferred -> does not match,3x3 cell,111,2938,3.7780803267528933,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,deferred -> deferred,3x3 cell,635,2938,21.613342409802588,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,any change,949,2938,32.30088495575221,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,choice reversed,98,2938,3.3356024506466984,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,entered deferral,566,2938,19.264805990469707,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,left deferral,285,2938,9.700476514635806,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,rating matches gained,221,2938,7.522123893805309,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,rating matches lost,414,2938,14.091218515997276,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,net change in rating matches,-193,2938,-6.569094622191967,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,net change in deferred count,281,2938,9.564329475833901,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,accepted at both widths,1452,2938,49.4213750850919,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,deferred at 80: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,deferred at 80: conflicting choices,920,2938,31.313818924438394,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,deferred at 60: unusable answer,0,2938,0.0,,,,pooled pairs,,,
+2 RQ4 80 to 60 columns,InternVL3.5-8B,last-verdict,,deferred at 60: conflicting choices,1201,2938,40.878148400272295,,,,pooled pairs,,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),36,627,5.741626794258373,2.583540850331417,10.066034287992556,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,Fewer,reversed among pairs accepted at both widths (%),,,5.722976230504156,2.601121791972029,9.894808710833107,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,Equal,reversed among pairs accepted at both widths (%),6,192,3.125,0.0,8.522727272727273,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,Equal,reversed among pairs accepted at both widths (%),,,3.0218582637937477,0.0,7.94977747774777,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),26,283,9.187279151943462,3.9145520656042083,16.11379303591712,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,1-2 more,reversed among pairs accepted at both widths (%),,,9.177570543868528,3.984668796600227,15.89181603128284,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),30,350,8.571428571428571,3.7878366066005267,15.140845070422536,,pooled pairs,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,3+ more,reversed among pairs accepted at both widths (%),,,9.647183042473506,4.451765366865717,16.703222202793803,,equal-weight language mean,exploratory,,
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,-2.616626794258373,-8.066968166334684,3.5141148291413784,0.3601639836016398,pooled pairs,exploratory,0.8151184881511849,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,Equal minus Fewer,difference in reversal rate (pp),,,-2.7011179667104086,-8.044729373156335,3.100723708607048,0.3187681231876812,equal-weight language mean,exploratory,0.9169083091690832,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,3.4456523576850895,-3.177479567235463,11.042056227632125,0.32996700329967005,pooled pairs,exploratory,0.32996700329967005,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,1-2 more minus Fewer,difference in reversal rate (pp),,,3.454594313364372,-3.0677123809606814,10.67789411112395,0.3183681631836816,equal-weight language mean,exploratory,0.3183681631836816,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,2.829801777170198,-3.4939565812936255,10.184962241441903,0.38996100389961,pooled pairs,exploratory,0.51994800519948,5 contrasts (chosen for this check)
+3 Row gain of the snippet chosen at 80 columns,InternVL3.5-8B,last-verdict,3+ more minus Fewer,difference in reversal rate (pp),,,3.9242068119693494,-2.558554535622019,11.69233809840637,0.24737526247375263,equal-weight language mean,exploratory,0.49475052494750527,5 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns,any change,949,2938,32.30088495575221,28.86449601222805,35.85502093595187,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns,choice reversed,98,1452,6.74931129476584,4.433081325993564,9.596678365739141,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns,"choice reversed, pairs accepted in all four displays",60,1250,4.8,2.6586466897340353,7.495447275994676,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns,"choice reversed, share of all pairs",98,2938,3.3356024506466984,2.168730764052613,4.773609150167753,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns,entered or left deferral,851,2938,28.965282505105513,25.80989225638239,32.304580135318886,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,Friendly theme,any change,477,2938,16.235534377127298,13.826779251583824,18.76286889411115,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,Friendly theme,choice reversed,12,1780,0.6741573033707865,0.11918596401611897,1.494429276963523,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,Friendly theme,"choice reversed, pairs accepted in all four displays",4,1250,0.32,0.0,1.011820801353275,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,Friendly theme,"choice reversed, share of all pairs",12,2938,0.4084411164057182,0.07091947441383883,0.9084635637068154,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,Friendly theme,entered or left deferral,465,2938,15.827093260721579,13.434318181818181,18.3546604393018,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,monochrome theme,any change,527,2938,17.937372362151123,15.336909674461257,20.689683803066917,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,monochrome theme,choice reversed,17,1733,0.9809578765147143,0.3010144292156773,1.8868211798772776,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,monochrome theme,"choice reversed, pairs accepted in all four displays",3,1250,0.24,0.0,0.8410573717377411,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,monochrome theme,"choice reversed, share of all pairs",17,2938,0.5786249149081008,0.1753094295221595,1.1175419568579064,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,monochrome theme,entered or left deferral,510,2938,17.358747447243022,14.823324976457956,20.067488455387437,,pooled pairs,,,
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus Friendly theme,any change,,,16.065350578624912,12.300451049453706,19.966912663569786,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus Friendly theme,choice reversed,,,6.075153991395053,3.6921396437296004,8.906642489335193,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus Friendly theme,"choice reversed, pairs accepted in all four displays",,,4.4799999999999995,2.3236496668356885,7.18368526601392,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus Friendly theme,"choice reversed, share of all pairs",,,2.92716133424098,1.715410119648263,4.365131141513933,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus Friendly theme,entered or left deferral,,,13.138189244383934,9.52206912743177,16.806806110928814,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus monochrome theme,any change,,,14.363512593601087,10.511297082268468,18.381207263811312,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus monochrome theme,choice reversed,,,5.768353418251126,3.310690022563249,8.681444009442316,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus monochrome theme,"choice reversed, pairs accepted in all four displays",,,4.56,2.376951919723109,7.282185417129963,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus monochrome theme,"choice reversed, share of all pairs",,,2.7569775357385975,1.5100612227584647,4.2331972343423985,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)
+4 Theme and width,InternVL3.5-8B,last-verdict,60 columns minus monochrome theme,entered or left deferral,,,11.60653505786249,7.886749051045416,15.4874207638667,0.00019998000199980003,pooled pairs,,0.001999800019998,10 contrasts (chosen for this check)

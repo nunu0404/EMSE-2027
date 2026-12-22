@@ -1,0 +1,7 @@
+significance at 0.05 depends on the seed: ('Qwen2.5-VL-7B', 'B', 'against 50%', 'shuffle vs 50%', 'java') Holm p 0.0436 vs 0.0504
+significance at 0.05 depends on the seed: ('Gemma4-12B', 'A', 'screen contrast', 'shuffle - original', 'python') Holm p 0.0508 vs 0.044
+significance at 0.05 depends on the seed: ('Gemma4-12B', 'B', 'screen contrast', 'shuffle - original', 'cuda') Holm p 0.0588 vs 0.045
+significance at 0.05 depends on the seed: ('Gemma4-12B', 'C', 'screen contrast', 'shuffle - original', 'cuda') Holm p 0.0618 vs 0.0486
+counts and estimates compared 648, different 0; largest interval difference 0.46 pp; Holm decisions that differ 4
+
+E16_E10_CHECK_OK
