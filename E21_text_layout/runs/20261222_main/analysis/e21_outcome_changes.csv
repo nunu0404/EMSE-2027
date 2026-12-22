@@ -1,0 +1,341 @@
+model,parser,contrast,quantity,n,of,scope,point,lo,hi
+Qwen2.5-VL-7B,strict,TM vs I,outcome changed,425.0,883,pooled,48.131370328425824,42.012439180114924,54.1206629888081
+Qwen2.5-VL-7B,strict,TM vs I,outcome changed,425.0,883,language_mean,48.29681978798586,42.16926106999061,54.25994113534462
+Qwen2.5-VL-7B,strict,TM vs I,reversed among accepted in both,38.0,332,pooled,11.44578313253012,5.806341517119894,18.519131714495945
+Qwen2.5-VL-7B,strict,TM vs I,reversed among accepted in both,38.0,332,language_mean,12.091648772683255,6.15377091609486,19.61737962244519
+Qwen2.5-VL-7B,strict,TM vs I,accepted in one only,387.0,883,pooled,43.82785956964892,37.96092228200595,49.70427946037702
+Qwen2.5-VL-7B,strict,TM vs I,accepted in one only,387.0,883,language_mean,43.96780526109148,38.10358206278294,49.78506572109308
+Qwen2.5-VL-7B,strict,T0d vs I,outcome changed,465.0,883,pooled,52.66138165345413,46.26983669852522,59.106175576685914
+Qwen2.5-VL-7B,strict,T0d vs I,outcome changed,465.0,883,language_mean,52.72791519434629,46.375594527908966,59.14266280868213
+Qwen2.5-VL-7B,strict,T0d vs I,reversed among accepted in both,89.0,394,pooled,22.588832487309645,15.01337236853209,31.008639564471256
+Qwen2.5-VL-7B,strict,T0d vs I,reversed among accepted in both,89.0,394,language_mean,22.33538101301839,14.885790577182323,30.612737759643995
+Qwen2.5-VL-7B,strict,T0d vs I,accepted in one only,376.0,883,pooled,42.582106455266135,36.67369682691146,48.645601251195316
+Qwen2.5-VL-7B,strict,T0d vs I,accepted in one only,376.0,883,language_mean,42.592069100903025,36.697225022485064,48.68206046733091
+Qwen2.5-VL-7B,strict,T0 vs I,outcome changed,460.0,883,pooled,52.09513023782559,45.81064856748591,58.324375229694965
+Qwen2.5-VL-7B,strict,T0 vs I,outcome changed,460.0,883,language_mean,52.15233608166471,45.90285517960028,58.31326645507533
+Qwen2.5-VL-7B,strict,T0 vs I,reversed among accepted in both,90.0,399,pooled,22.55639097744361,15.037549123405173,30.927972508591065
+Qwen2.5-VL-7B,strict,T0 vs I,reversed among accepted in both,90.0,399,language_mean,22.329146712448424,14.867533220989543,30.461716583665165
+Qwen2.5-VL-7B,strict,T0 vs I,accepted in one only,370.0,883,pooled,41.90260475651189,36.018282065060355,47.85555009167977
+Qwen2.5-VL-7B,strict,T0 vs I,accepted in one only,370.0,883,language_mean,41.91205339615234,36.073695404134725,47.89028056904055
+Qwen2.5-VL-7B,strict,T0d vs TM,outcome changed,306.0,883,pooled,34.65458663646659,28.83711786400073,40.38054968287527
+Qwen2.5-VL-7B,strict,T0d vs TM,outcome changed,306.0,883,language_mean,34.54063604240283,28.833616591429678,40.21936262662955
+Qwen2.5-VL-7B,strict,T0d vs TM,reversed among accepted in both,31.0,481,pooled,6.4449064449064455,2.8823982534014836,10.947517881925908
+Qwen2.5-VL-7B,strict,T0d vs TM,reversed among accepted in both,31.0,481,language_mean,6.389717722837927,2.871478129682151,10.77272117468411
+Qwen2.5-VL-7B,strict,T0d vs TM,accepted in one only,275.0,883,pooled,31.14382785956965,25.643930428825016,36.67456295237967
+Qwen2.5-VL-7B,strict,T0d vs TM,accepted in one only,275.0,883,language_mean,31.056144483706323,25.582889024507633,36.6367229231094
+Qwen2.5-VL-7B,strict,T0 vs T0d,outcome changed,44.0,883,pooled,4.983012457531144,2.6868785405263282,7.6923076923076925
+Qwen2.5-VL-7B,strict,T0 vs T0d,outcome changed,44.0,883,language_mean,4.982332155477032,2.6846556511215987,7.712667829737774
+Qwen2.5-VL-7B,strict,T0 vs T0d,reversed among accepted in both,0.0,655,pooled,0.0,0.0,0.0
+Qwen2.5-VL-7B,strict,T0 vs T0d,reversed among accepted in both,0.0,655,language_mean,0.0,0.0,0.0
+Qwen2.5-VL-7B,strict,T0 vs T0d,accepted in one only,44.0,883,pooled,4.983012457531144,2.6868785405263282,7.6923076923076925
+Qwen2.5-VL-7B,strict,T0 vs T0d,accepted in one only,44.0,883,language_mean,4.982332155477032,2.6846556511215987,7.712667829737774
+Qwen2.5-VL-7B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-4.530011325028305,-10.929175204918034,1.993459172711844
+Qwen2.5-VL-7B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-4.431095406360427,-10.837431800620708,2.0444823179655915
+Qwen2.5-VL-7B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,13.476783691959234,5.56146249848539,21.378912032434094
+Qwen2.5-VL-7B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,13.75618374558303,5.769183993015765,21.576871876572476
+Qwen2.5-VL-7B,lenient,TM vs I,outcome changed,425.0,883,pooled,48.131370328425824,42.012439180114924,54.1206629888081
+Qwen2.5-VL-7B,lenient,TM vs I,outcome changed,425.0,883,language_mean,48.29681978798586,42.16926106999061,54.25994113534462
+Qwen2.5-VL-7B,lenient,TM vs I,reversed among accepted in both,38.0,332,pooled,11.44578313253012,5.806341517119894,18.519131714495945
+Qwen2.5-VL-7B,lenient,TM vs I,reversed among accepted in both,38.0,332,language_mean,12.091648772683255,6.15377091609486,19.61737962244519
+Qwen2.5-VL-7B,lenient,TM vs I,accepted in one only,387.0,883,pooled,43.82785956964892,37.96092228200595,49.70427946037702
+Qwen2.5-VL-7B,lenient,TM vs I,accepted in one only,387.0,883,language_mean,43.96780526109148,38.10358206278294,49.78506572109308
+Qwen2.5-VL-7B,lenient,T0d vs I,outcome changed,465.0,883,pooled,52.66138165345413,46.26983669852522,59.106175576685914
+Qwen2.5-VL-7B,lenient,T0d vs I,outcome changed,465.0,883,language_mean,52.72791519434629,46.375594527908966,59.14266280868213
+Qwen2.5-VL-7B,lenient,T0d vs I,reversed among accepted in both,89.0,394,pooled,22.588832487309645,15.01337236853209,31.008639564471256
+Qwen2.5-VL-7B,lenient,T0d vs I,reversed among accepted in both,89.0,394,language_mean,22.33538101301839,14.885790577182323,30.612737759643995
+Qwen2.5-VL-7B,lenient,T0d vs I,accepted in one only,376.0,883,pooled,42.582106455266135,36.67369682691146,48.645601251195316
+Qwen2.5-VL-7B,lenient,T0d vs I,accepted in one only,376.0,883,language_mean,42.592069100903025,36.697225022485064,48.68206046733091
+Qwen2.5-VL-7B,lenient,T0 vs I,outcome changed,460.0,883,pooled,52.09513023782559,45.81064856748591,58.324375229694965
+Qwen2.5-VL-7B,lenient,T0 vs I,outcome changed,460.0,883,language_mean,52.15233608166471,45.90285517960028,58.31326645507533
+Qwen2.5-VL-7B,lenient,T0 vs I,reversed among accepted in both,90.0,399,pooled,22.55639097744361,15.037549123405173,30.927972508591065
+Qwen2.5-VL-7B,lenient,T0 vs I,reversed among accepted in both,90.0,399,language_mean,22.329146712448424,14.867533220989543,30.461716583665165
+Qwen2.5-VL-7B,lenient,T0 vs I,accepted in one only,370.0,883,pooled,41.90260475651189,36.018282065060355,47.85555009167977
+Qwen2.5-VL-7B,lenient,T0 vs I,accepted in one only,370.0,883,language_mean,41.91205339615234,36.073695404134725,47.89028056904055
+Qwen2.5-VL-7B,lenient,T0d vs TM,outcome changed,306.0,883,pooled,34.65458663646659,28.83711786400073,40.38054968287527
+Qwen2.5-VL-7B,lenient,T0d vs TM,outcome changed,306.0,883,language_mean,34.54063604240283,28.833616591429678,40.21936262662955
+Qwen2.5-VL-7B,lenient,T0d vs TM,reversed among accepted in both,31.0,481,pooled,6.4449064449064455,2.8823982534014836,10.947517881925908
+Qwen2.5-VL-7B,lenient,T0d vs TM,reversed among accepted in both,31.0,481,language_mean,6.389717722837927,2.871478129682151,10.77272117468411
+Qwen2.5-VL-7B,lenient,T0d vs TM,accepted in one only,275.0,883,pooled,31.14382785956965,25.643930428825016,36.67456295237967
+Qwen2.5-VL-7B,lenient,T0d vs TM,accepted in one only,275.0,883,language_mean,31.056144483706323,25.582889024507633,36.6367229231094
+Qwen2.5-VL-7B,lenient,T0 vs T0d,outcome changed,44.0,883,pooled,4.983012457531144,2.6868785405263282,7.6923076923076925
+Qwen2.5-VL-7B,lenient,T0 vs T0d,outcome changed,44.0,883,language_mean,4.982332155477032,2.6846556511215987,7.712667829737774
+Qwen2.5-VL-7B,lenient,T0 vs T0d,reversed among accepted in both,0.0,655,pooled,0.0,0.0,0.0
+Qwen2.5-VL-7B,lenient,T0 vs T0d,reversed among accepted in both,0.0,655,language_mean,0.0,0.0,0.0
+Qwen2.5-VL-7B,lenient,T0 vs T0d,accepted in one only,44.0,883,pooled,4.983012457531144,2.6868785405263282,7.6923076923076925
+Qwen2.5-VL-7B,lenient,T0 vs T0d,accepted in one only,44.0,883,language_mean,4.982332155477032,2.6846556511215987,7.712667829737774
+Qwen2.5-VL-7B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-4.530011325028305,-10.929175204918034,1.993459172711844
+Qwen2.5-VL-7B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-4.431095406360427,-10.837431800620708,2.0444823179655915
+Qwen2.5-VL-7B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,13.476783691959234,5.56146249848539,21.378912032434094
+Qwen2.5-VL-7B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,13.75618374558303,5.769183993015765,21.576871876572476
+Gemma4-12B,strict,TM vs I,outcome changed,380.0,883,pooled,43.03510758776897,36.71736962097464,49.46239443444552
+Gemma4-12B,strict,TM vs I,outcome changed,380.0,883,language_mean,43.19670200235572,36.92530439087827,49.63835440640998
+Gemma4-12B,strict,TM vs I,reversed among accepted in both,147.0,618,pooled,23.78640776699029,17.665400909417126,30.503597122302157
+Gemma4-12B,strict,TM vs I,reversed among accepted in both,147.0,618,language_mean,23.741788495703954,17.626008946212437,30.38707307610169
+Gemma4-12B,strict,TM vs I,accepted in one only,233.0,883,pooled,26.387315968289922,21.484792598599594,31.596119480636986
+Gemma4-12B,strict,TM vs I,accepted in one only,233.0,883,language_mean,26.382803297997647,21.473654669990747,31.587214926742302
+Gemma4-12B,strict,T0d vs I,outcome changed,381.0,883,pooled,43.14835787089468,36.87235333431941,49.52960239651416
+Gemma4-12B,strict,T0d vs I,outcome changed,381.0,883,language_mean,43.24106792304672,36.9459754735235,49.65086046393502
+Gemma4-12B,strict,T0d vs I,reversed among accepted in both,129.0,603,pooled,21.393034825870647,15.63506343980884,27.85611887809019
+Gemma4-12B,strict,T0d vs I,reversed among accepted in both,129.0,603,language_mean,21.317732453115248,15.63235368269394,27.660579942677423
+Gemma4-12B,strict,T0d vs I,accepted in one only,252.0,883,pooled,28.53907134767837,23.12003027803664,34.18907527817695
+Gemma4-12B,strict,T0d vs I,accepted in one only,252.0,883,language_mean,28.473890851982723,23.06281397121641,34.086053891893464
+Gemma4-12B,strict,T0 vs I,outcome changed,375.0,883,pooled,42.46885617214043,36.13194217083384,49.03967397171543
+Gemma4-12B,strict,T0 vs I,outcome changed,375.0,883,language_mean,42.561052218296034,36.233177111124284,49.1031409050509
+Gemma4-12B,strict,T0 vs I,reversed among accepted in both,128.0,609,pooled,21.01806239737274,15.291853615097443,27.377207129318652
+Gemma4-12B,strict,T0 vs I,reversed among accepted in both,128.0,609,language_mean,21.002828992293434,15.387575418701811,27.2395481981117
+Gemma4-12B,strict,T0 vs I,accepted in one only,247.0,883,pooled,27.97281993204983,22.562231768461306,33.692410598144534
+Gemma4-12B,strict,T0 vs I,accepted in one only,247.0,883,language_mean,27.91833529642717,22.56487877908312,33.63614416399197
+Gemma4-12B,strict,T0d vs TM,outcome changed,169.0,883,pooled,19.13929784824462,14.781509872509746,23.940792715922925
+Gemma4-12B,strict,T0d vs TM,outcome changed,169.0,883,language_mean,19.07145661562623,14.752165448701954,23.87052470488704
+Gemma4-12B,strict,T0d vs TM,reversed among accepted in both,10.0,630,pooled,1.5873015873015872,0.31200033048050896,3.5200872483221466
+Gemma4-12B,strict,T0d vs TM,reversed among accepted in both,10.0,630,language_mean,1.5780242208452522,0.30441400304414,3.4680146666417504
+Gemma4-12B,strict,T0d vs TM,accepted in one only,159.0,883,pooled,18.006795016987542,13.776506936555473,22.675263377139938
+Gemma4-12B,strict,T0d vs TM,accepted in one only,159.0,883,language_mean,17.940321947389084,13.750254762889073,22.587369267294044
+Gemma4-12B,strict,T0 vs T0d,outcome changed,21.0,883,pooled,2.378255945639864,0.9478548266400599,4.26230452519453
+Gemma4-12B,strict,T0 vs T0d,outcome changed,21.0,883,language_mean,2.3733804475853946,0.9378279139044985,4.269790189008469
+Gemma4-12B,strict,T0 vs T0d,reversed among accepted in both,0.0,697,pooled,0.0,0.0,0.0
+Gemma4-12B,strict,T0 vs T0d,reversed among accepted in both,0.0,697,language_mean,0.0,0.0,0.0
+Gemma4-12B,strict,T0 vs T0d,accepted in one only,21.0,883,pooled,2.378255945639864,0.9478548266400599,4.26230452519453
+Gemma4-12B,strict,T0 vs T0d,accepted in one only,21.0,883,language_mean,2.3733804475853946,0.9378279139044985,4.269790189008469
+Gemma4-12B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-0.1132502831257085,-4.447038582080939,4.258133814627287
+Gemma4-12B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-0.04436592069099987,-4.297499231720132,4.280118241837045
+Gemma4-12B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,23.89580973952435,16.97285679344503,30.862905094840855
+Gemma4-12B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,24.125245386729492,17.265319567399338,30.94882101624388
+Gemma4-12B,lenient,TM vs I,outcome changed,376.0,883,pooled,42.582106455266135,36.238405811744734,49.0690223897705
+Gemma4-12B,lenient,TM vs I,outcome changed,376.0,883,language_mean,42.745583038869256,36.42153616453865,49.1856096903545
+Gemma4-12B,lenient,TM vs I,reversed among accepted in both,152.0,630,pooled,24.126984126984127,18.014648794300328,30.825751393032025
+Gemma4-12B,lenient,TM vs I,reversed among accepted in both,152.0,630,language_mean,24.096972032335593,18.003879034741114,30.736821687608124
+Gemma4-12B,lenient,TM vs I,accepted in one only,224.0,883,pooled,25.36806342015855,20.52395557932052,30.45425915329364
+Gemma4-12B,lenient,TM vs I,accepted in one only,224.0,883,language_mean,25.356105221829605,20.51049665651965,30.449491993334977
+Gemma4-12B,lenient,T0d vs I,outcome changed,372.0,883,pooled,42.12910532276331,35.82413735622604,48.449308120624075
+Gemma4-12B,lenient,T0d vs I,outcome changed,372.0,883,language_mean,42.2277188849627,35.923941021022394,48.588228400151415
+Gemma4-12B,lenient,T0d vs I,reversed among accepted in both,135.0,619,pooled,21.809369951534734,16.01790559505988,28.26095304882121
+Gemma4-12B,lenient,T0d vs I,reversed among accepted in both,135.0,619,language_mean,21.669803293769764,15.997315496056114,28.023841535406916
+Gemma4-12B,lenient,T0d vs I,accepted in one only,237.0,883,pooled,26.840317100792753,21.61849361927899,32.32438176431465
+Gemma4-12B,lenient,T0d vs I,accepted in one only,237.0,883,language_mean,26.767177071063998,21.591308955033576,32.223480489344084
+Gemma4-12B,lenient,T0 vs I,outcome changed,366.0,883,pooled,41.449603624009065,35.05870348139256,47.908943282636244
+Gemma4-12B,lenient,T0 vs I,outcome changed,366.0,883,language_mean,41.54770318021201,35.20185485099634,47.97413359264485
+Gemma4-12B,lenient,T0 vs I,reversed among accepted in both,133.0,624,pooled,21.314102564102562,15.614452128717945,27.624392348149257
+Gemma4-12B,lenient,T0 vs I,reversed among accepted in both,133.0,624,language_mean,21.258490700238273,15.67549649739799,27.528634545492118
+Gemma4-12B,lenient,T0 vs I,accepted in one only,233.0,883,pooled,26.387315968289922,21.160346685827196,31.87294633077766
+Gemma4-12B,lenient,T0 vs I,accepted in one only,233.0,883,language_mean,26.329407145661566,21.13461850661749,31.815592314185142
+Gemma4-12B,lenient,T0d vs TM,outcome changed,147.0,883,pooled,16.64779161947905,12.538612760705103,21.146620377382554
+Gemma4-12B,lenient,T0d vs TM,outcome changed,147.0,883,language_mean,16.586965056929724,12.503837854316432,21.094524306006733
+Gemma4-12B,lenient,T0d vs TM,reversed among accepted in both,10.0,654,pooled,1.529051987767584,0.30119349578766197,3.3871651175505737
+Gemma4-12B,lenient,T0d vs TM,reversed among accepted in both,10.0,654,language_mean,1.5250744895946267,0.2936738666369415,3.3539273933797653
+Gemma4-12B,lenient,T0d vs TM,accepted in one only,137.0,883,pooled,15.51528878822197,11.556486812267453,19.8898814031437
+Gemma4-12B,lenient,T0d vs TM,accepted in one only,137.0,883,language_mean,15.45583038869258,11.538398834573844,19.830570292946508
+Gemma4-12B,lenient,T0 vs T0d,outcome changed,22.0,883,pooled,2.491506228765572,1.0123450158617815,4.42896026129559
+Gemma4-12B,lenient,T0 vs T0d,outcome changed,22.0,883,language_mean,2.491166077738516,1.008463362645072,4.419771142646987
+Gemma4-12B,lenient,T0 vs T0d,reversed among accepted in both,0.0,710,pooled,0.0,0.0,0.0
+Gemma4-12B,lenient,T0 vs T0d,reversed among accepted in both,0.0,710,language_mean,0.0,0.0,0.0
+Gemma4-12B,lenient,T0 vs T0d,accepted in one only,22.0,883,pooled,2.491506228765572,1.0123450158617815,4.42896026129559
+Gemma4-12B,lenient,T0 vs T0d,accepted in one only,22.0,883,language_mean,2.491166077738516,1.008463362645072,4.419771142646987
+Gemma4-12B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,0.4530011325028269,-3.5595891421809105,4.398218894322191
+Gemma4-12B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,0.517864153906558,-3.416066378225552,4.482332335511529
+Gemma4-12B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,25.934314835787085,19.235225955967557,32.71905470619647
+Gemma4-12B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,26.158617981939532,19.42009159684537,32.91851861212132
+Gemma-3-12B,strict,TM vs I,outcome changed,418.0,883,pooled,47.33861834654587,41.0011620977354,53.828514449472785
+Gemma-3-12B,strict,TM vs I,outcome changed,418.0,883,language_mean,47.45229681978798,41.085011950589234,53.88655993161802
+Gemma-3-12B,strict,TM vs I,reversed among accepted in both,125.0,536,pooled,23.32089552238806,16.470327954190523,30.784708249496983
+Gemma-3-12B,strict,TM vs I,reversed among accepted in both,125.0,536,language_mean,23.60501048241702,16.922797618548593,30.98960282776797
+Gemma-3-12B,strict,TM vs I,accepted in one only,293.0,883,pooled,33.182332955832386,27.84785943286717,38.77791614777915
+Gemma-3-12B,strict,TM vs I,accepted in one only,293.0,883,language_mean,33.20298390263054,27.89051027620862,38.816800430183385
+Gemma-3-12B,strict,T0d vs I,outcome changed,429.0,883,pooled,48.58437146092866,42.19452315810045,54.88380835810457
+Gemma-3-12B,strict,T0d vs I,outcome changed,429.0,883,language_mean,48.63447192775814,42.245362154630385,54.94398777964099
+Gemma-3-12B,strict,T0d vs I,reversed among accepted in both,76.0,442,pooled,17.194570135746606,10.904856963025127,24.415659921473875
+Gemma-3-12B,strict,T0d vs I,reversed among accepted in both,76.0,442,language_mean,16.842539433671753,10.741651178585697,23.850227550710756
+Gemma-3-12B,strict,T0d vs I,accepted in one only,353.0,883,pooled,39.977349943374854,33.99499627382093,45.94594594594595
+Gemma-3-12B,strict,T0d vs I,accepted in one only,353.0,883,language_mean,39.94307027875932,33.91651270499072,45.90544255054002
+Gemma-3-12B,strict,T0 vs I,outcome changed,428.0,883,pooled,48.47112117780294,42.161758550585986,54.748014552522456
+Gemma-3-12B,strict,T0 vs I,outcome changed,428.0,883,language_mean,48.51668629760502,42.209863172362894,54.772596235655456
+Gemma-3-12B,strict,T0 vs I,reversed among accepted in both,73.0,438,pooled,16.666666666666664,10.515440854263245,23.869711279612343
+Gemma-3-12B,strict,T0 vs I,reversed among accepted in both,73.0,438,language_mean,16.33464757556893,10.41426834060475,23.31143934671052
+Gemma-3-12B,strict,T0 vs I,accepted in one only,355.0,883,pooled,40.20385050962628,34.28237933700315,46.200980392156865
+Gemma-3-12B,strict,T0 vs I,accepted in one only,355.0,883,language_mean,40.16529250098155,34.213038803810925,46.14150624841996
+Gemma-3-12B,strict,T0d vs TM,outcome changed,297.0,883,pooled,33.63533408833522,27.880594571245435,39.6425283449705
+Gemma-3-12B,strict,T0d vs TM,outcome changed,297.0,883,language_mean,33.667451904201016,27.895773674383317,39.601209608597486
+Gemma-3-12B,strict,T0d vs TM,reversed among accepted in both,9.0,450,pooled,2.0,0.22470650476142492,4.824603739077422
+Gemma-3-12B,strict,T0d vs TM,reversed among accepted in both,9.0,450,language_mean,2.0271968436497407,0.2251874357579056,4.952893518675443
+Gemma-3-12B,strict,T0d vs TM,accepted in one only,288.0,883,pooled,32.61608154020385,27.010416842793457,38.54420531367952
+Gemma-3-12B,strict,T0d vs TM,accepted in one only,288.0,883,language_mean,32.63407930899096,27.01569667579104,38.5015288475282
+Gemma-3-12B,strict,T0 vs T0d,outcome changed,8.0,883,pooled,0.9060022650056626,0.11135547787568964,2.214848185373649
+Gemma-3-12B,strict,T0 vs T0d,outcome changed,8.0,883,language_mean,0.9022379269729092,0.10822510822510822,2.210523338492857
+Gemma-3-12B,strict,T0 vs T0d,reversed among accepted in both,0.0,523,pooled,0.0,0.0,0.0
+Gemma-3-12B,strict,T0 vs T0d,reversed among accepted in both,0.0,523,language_mean,0.0,0.0,0.0
+Gemma-3-12B,strict,T0 vs T0d,accepted in one only,8.0,883,pooled,0.9060022650056626,0.11135547787568964,2.214848185373649
+Gemma-3-12B,strict,T0 vs T0d,accepted in one only,8.0,883,language_mean,0.9022379269729092,0.10822510822510822,2.210523338492857
+Gemma-3-12B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-1.2457531143827865,-6.917569861204445,4.357785882750379
+Gemma-3-12B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-1.18217510797016,-6.7622360788775335,4.380256544390101
+Gemma-3-12B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,13.703284258210651,6.46974714931089,21.21547989526068
+Gemma-3-12B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,13.784844915586966,6.641666916594631,21.24668201146047
+Gemma-3-12B,lenient,TM vs I,outcome changed,418.0,883,pooled,47.33861834654587,41.0011620977354,53.828514449472785
+Gemma-3-12B,lenient,TM vs I,outcome changed,418.0,883,language_mean,47.45229681978798,41.085011950589234,53.88655993161802
+Gemma-3-12B,lenient,TM vs I,reversed among accepted in both,125.0,536,pooled,23.32089552238806,16.470327954190523,30.784708249496983
+Gemma-3-12B,lenient,TM vs I,reversed among accepted in both,125.0,536,language_mean,23.60501048241702,16.922797618548593,30.98960282776797
+Gemma-3-12B,lenient,TM vs I,accepted in one only,293.0,883,pooled,33.182332955832386,27.84785943286717,38.77791614777915
+Gemma-3-12B,lenient,TM vs I,accepted in one only,293.0,883,language_mean,33.20298390263054,27.89051027620862,38.816800430183385
+Gemma-3-12B,lenient,T0d vs I,outcome changed,429.0,883,pooled,48.58437146092866,42.19452315810045,54.88380835810457
+Gemma-3-12B,lenient,T0d vs I,outcome changed,429.0,883,language_mean,48.63447192775814,42.245362154630385,54.94398777964099
+Gemma-3-12B,lenient,T0d vs I,reversed among accepted in both,76.0,442,pooled,17.194570135746606,10.904856963025127,24.415659921473875
+Gemma-3-12B,lenient,T0d vs I,reversed among accepted in both,76.0,442,language_mean,16.842539433671753,10.741651178585697,23.850227550710756
+Gemma-3-12B,lenient,T0d vs I,accepted in one only,353.0,883,pooled,39.977349943374854,33.99499627382093,45.94594594594595
+Gemma-3-12B,lenient,T0d vs I,accepted in one only,353.0,883,language_mean,39.94307027875932,33.91651270499072,45.90544255054002
+Gemma-3-12B,lenient,T0 vs I,outcome changed,428.0,883,pooled,48.47112117780294,42.161758550585986,54.748014552522456
+Gemma-3-12B,lenient,T0 vs I,outcome changed,428.0,883,language_mean,48.51668629760502,42.209863172362894,54.772596235655456
+Gemma-3-12B,lenient,T0 vs I,reversed among accepted in both,73.0,438,pooled,16.666666666666664,10.515440854263245,23.869711279612343
+Gemma-3-12B,lenient,T0 vs I,reversed among accepted in both,73.0,438,language_mean,16.33464757556893,10.41426834060475,23.31143934671052
+Gemma-3-12B,lenient,T0 vs I,accepted in one only,355.0,883,pooled,40.20385050962628,34.28237933700315,46.200980392156865
+Gemma-3-12B,lenient,T0 vs I,accepted in one only,355.0,883,language_mean,40.16529250098155,34.213038803810925,46.14150624841996
+Gemma-3-12B,lenient,T0d vs TM,outcome changed,297.0,883,pooled,33.63533408833522,27.880594571245435,39.6425283449705
+Gemma-3-12B,lenient,T0d vs TM,outcome changed,297.0,883,language_mean,33.667451904201016,27.895773674383317,39.601209608597486
+Gemma-3-12B,lenient,T0d vs TM,reversed among accepted in both,9.0,450,pooled,2.0,0.22470650476142492,4.824603739077422
+Gemma-3-12B,lenient,T0d vs TM,reversed among accepted in both,9.0,450,language_mean,2.0271968436497407,0.2251874357579056,4.952893518675443
+Gemma-3-12B,lenient,T0d vs TM,accepted in one only,288.0,883,pooled,32.61608154020385,27.010416842793457,38.54420531367952
+Gemma-3-12B,lenient,T0d vs TM,accepted in one only,288.0,883,language_mean,32.63407930899096,27.01569667579104,38.5015288475282
+Gemma-3-12B,lenient,T0 vs T0d,outcome changed,8.0,883,pooled,0.9060022650056626,0.11135547787568964,2.214848185373649
+Gemma-3-12B,lenient,T0 vs T0d,outcome changed,8.0,883,language_mean,0.9022379269729092,0.10822510822510822,2.210523338492857
+Gemma-3-12B,lenient,T0 vs T0d,reversed among accepted in both,0.0,523,pooled,0.0,0.0,0.0
+Gemma-3-12B,lenient,T0 vs T0d,reversed among accepted in both,0.0,523,language_mean,0.0,0.0,0.0
+Gemma-3-12B,lenient,T0 vs T0d,accepted in one only,8.0,883,pooled,0.9060022650056626,0.11135547787568964,2.214848185373649
+Gemma-3-12B,lenient,T0 vs T0d,accepted in one only,8.0,883,language_mean,0.9022379269729092,0.10822510822510822,2.210523338492857
+Gemma-3-12B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-1.2457531143827865,-6.917569861204445,4.357785882750379
+Gemma-3-12B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-1.18217510797016,-6.7622360788775335,4.380256544390101
+Gemma-3-12B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,13.703284258210651,6.46974714931089,21.21547989526068
+Gemma-3-12B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,13.784844915586966,6.641666916594631,21.24668201146047
+Qwen3-VL-8B,strict,TM vs I,outcome changed,427.0,883,pooled,48.357870894677234,42.03660187099364,54.91334378367787
+Qwen3-VL-8B,strict,TM vs I,outcome changed,427.0,883,language_mean,48.45897133883,42.17471509183419,54.914758261195594
+Qwen3-VL-8B,strict,TM vs I,reversed among accepted in both,74.0,432,pooled,17.12962962962963,10.855384481558804,24.48546987202682
+Qwen3-VL-8B,strict,TM vs I,reversed among accepted in both,74.0,432,language_mean,17.088513566346077,10.868210418207099,24.316307770591514
+Qwen3-VL-8B,strict,TM vs I,accepted in one only,353.0,883,pooled,39.977349943374854,34.12570557038898,46.12593948130834
+Qwen3-VL-8B,strict,TM vs I,accepted in one only,353.0,883,language_mean,39.98979191205339,34.18160934002389,46.08936024012799
+Qwen3-VL-8B,strict,T0d vs I,outcome changed,372.0,883,pooled,42.12910532276331,35.811754614183435,48.53712690241088
+Qwen3-VL-8B,strict,T0d vs I,outcome changed,372.0,883,language_mean,42.234393404004706,35.94540689401061,48.616780571315346
+Qwen3-VL-8B,strict,T0d vs I,reversed among accepted in both,81.0,514,pooled,15.758754863813229,10.300409091639743,22.202344546381237
+Qwen3-VL-8B,strict,T0d vs I,reversed among accepted in both,81.0,514,language_mean,15.824639915137654,10.371366294121302,22.16086403833207
+Qwen3-VL-8B,strict,T0d vs I,accepted in one only,291.0,883,pooled,32.955832389580976,27.330491836010292,38.88919413919414
+Qwen3-VL-8B,strict,T0d vs I,accepted in one only,291.0,883,language_mean,32.95406360424028,27.383213215817406,38.86086283624159
+Qwen3-VL-8B,strict,T0 vs I,outcome changed,378.0,883,pooled,42.80860702151755,36.48637644158816,49.25571757450491
+Qwen3-VL-8B,strict,T0 vs I,outcome changed,378.0,883,language_mean,42.901060070671384,36.63066606025132,49.25968242982
+Qwen3-VL-8B,strict,T0 vs I,reversed among accepted in both,81.0,512,pooled,15.8203125,10.323656606551344,22.284852930651965
+Qwen3-VL-8B,strict,T0 vs I,reversed among accepted in both,81.0,512,language_mean,15.870151216305064,10.415392608879413,22.13607442594842
+Qwen3-VL-8B,strict,T0 vs I,accepted in one only,297.0,883,pooled,33.63533408833522,27.927531927531927,39.54943679599499
+Qwen3-VL-8B,strict,T0 vs I,accepted in one only,297.0,883,language_mean,33.61405575186494,27.952696205546683,39.51200749571613
+Qwen3-VL-8B,strict,T0d vs TM,outcome changed,320.0,883,pooled,36.2400906002265,30.510222201495214,42.12916145673264
+Qwen3-VL-8B,strict,T0d vs TM,outcome changed,320.0,883,language_mean,36.149587750294465,30.477094016567825,41.95971901359484
+Qwen3-VL-8B,strict,T0d vs TM,reversed among accepted in both,8.0,476,pooled,1.680672268907563,0.19157088122605362,4.241222249034747
+Qwen3-VL-8B,strict,T0d vs TM,reversed among accepted in both,8.0,476,language_mean,1.5628941635133584,0.16835016835016836,3.907047205946919
+Qwen3-VL-8B,strict,T0d vs TM,accepted in one only,312.0,883,pooled,35.334088335220834,29.726651480637813,41.183715236976106
+Qwen3-VL-8B,strict,T0d vs TM,accepted in one only,312.0,883,language_mean,35.22732626619553,29.654079682309668,40.97932972190981
+Qwen3-VL-8B,strict,T0 vs T0d,outcome changed,10.0,883,pooled,1.1325028312570782,0.2176219425651701,2.5756010185911236
+Qwen3-VL-8B,strict,T0 vs T0d,outcome changed,10.0,883,language_mean,1.1311346682371417,0.20833333333333334,2.5811322997761166
+Qwen3-VL-8B,strict,T0 vs T0d,reversed among accepted in both,0.0,679,pooled,0.0,0.0,0.0
+Qwen3-VL-8B,strict,T0 vs T0d,reversed among accepted in both,0.0,679,language_mean,0.0,0.0,0.0
+Qwen3-VL-8B,strict,T0 vs T0d,accepted in one only,10.0,883,pooled,1.1325028312570782,0.2176219425651701,2.5756010185911236
+Qwen3-VL-8B,strict,T0 vs T0d,accepted in one only,10.0,883,language_mean,1.1311346682371417,0.20833333333333334,2.5811322997761166
+Qwen3-VL-8B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,6.228765571913925,-0.23585601791005092,12.704089388871994
+Qwen3-VL-8B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,6.224577934825291,-0.20446342983898577,12.656932160631735
+Qwen3-VL-8B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,12.117780294450732,5.29130972892955,19.199103469643074
+Qwen3-VL-8B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,12.309383588535532,5.584872146528828,19.369163407348537
+Qwen3-VL-8B,lenient,TM vs I,outcome changed,427.0,883,pooled,48.357870894677234,42.03660187099364,54.91334378367787
+Qwen3-VL-8B,lenient,TM vs I,outcome changed,427.0,883,language_mean,48.45897133883,42.17471509183419,54.914758261195594
+Qwen3-VL-8B,lenient,TM vs I,reversed among accepted in both,74.0,432,pooled,17.12962962962963,10.855384481558804,24.48546987202682
+Qwen3-VL-8B,lenient,TM vs I,reversed among accepted in both,74.0,432,language_mean,17.088513566346077,10.868210418207099,24.316307770591514
+Qwen3-VL-8B,lenient,TM vs I,accepted in one only,353.0,883,pooled,39.977349943374854,34.12570557038898,46.12593948130834
+Qwen3-VL-8B,lenient,TM vs I,accepted in one only,353.0,883,language_mean,39.98979191205339,34.18160934002389,46.08936024012799
+Qwen3-VL-8B,lenient,T0d vs I,outcome changed,372.0,883,pooled,42.12910532276331,35.811754614183435,48.53712690241088
+Qwen3-VL-8B,lenient,T0d vs I,outcome changed,372.0,883,language_mean,42.234393404004706,35.94540689401061,48.616780571315346
+Qwen3-VL-8B,lenient,T0d vs I,reversed among accepted in both,81.0,514,pooled,15.758754863813229,10.300409091639743,22.202344546381237
+Qwen3-VL-8B,lenient,T0d vs I,reversed among accepted in both,81.0,514,language_mean,15.824639915137654,10.371366294121302,22.16086403833207
+Qwen3-VL-8B,lenient,T0d vs I,accepted in one only,291.0,883,pooled,32.955832389580976,27.330491836010292,38.88919413919414
+Qwen3-VL-8B,lenient,T0d vs I,accepted in one only,291.0,883,language_mean,32.95406360424028,27.383213215817406,38.86086283624159
+Qwen3-VL-8B,lenient,T0 vs I,outcome changed,378.0,883,pooled,42.80860702151755,36.48637644158816,49.25571757450491
+Qwen3-VL-8B,lenient,T0 vs I,outcome changed,378.0,883,language_mean,42.901060070671384,36.63066606025132,49.25968242982
+Qwen3-VL-8B,lenient,T0 vs I,reversed among accepted in both,81.0,512,pooled,15.8203125,10.323656606551344,22.284852930651965
+Qwen3-VL-8B,lenient,T0 vs I,reversed among accepted in both,81.0,512,language_mean,15.870151216305064,10.415392608879413,22.13607442594842
+Qwen3-VL-8B,lenient,T0 vs I,accepted in one only,297.0,883,pooled,33.63533408833522,27.927531927531927,39.54943679599499
+Qwen3-VL-8B,lenient,T0 vs I,accepted in one only,297.0,883,language_mean,33.61405575186494,27.952696205546683,39.51200749571613
+Qwen3-VL-8B,lenient,T0d vs TM,outcome changed,320.0,883,pooled,36.2400906002265,30.510222201495214,42.12916145673264
+Qwen3-VL-8B,lenient,T0d vs TM,outcome changed,320.0,883,language_mean,36.149587750294465,30.477094016567825,41.95971901359484
+Qwen3-VL-8B,lenient,T0d vs TM,reversed among accepted in both,8.0,476,pooled,1.680672268907563,0.19157088122605362,4.241222249034747
+Qwen3-VL-8B,lenient,T0d vs TM,reversed among accepted in both,8.0,476,language_mean,1.5628941635133584,0.16835016835016836,3.907047205946919
+Qwen3-VL-8B,lenient,T0d vs TM,accepted in one only,312.0,883,pooled,35.334088335220834,29.726651480637813,41.183715236976106
+Qwen3-VL-8B,lenient,T0d vs TM,accepted in one only,312.0,883,language_mean,35.22732626619553,29.654079682309668,40.97932972190981
+Qwen3-VL-8B,lenient,T0 vs T0d,outcome changed,10.0,883,pooled,1.1325028312570782,0.2176219425651701,2.5756010185911236
+Qwen3-VL-8B,lenient,T0 vs T0d,outcome changed,10.0,883,language_mean,1.1311346682371417,0.20833333333333334,2.5811322997761166
+Qwen3-VL-8B,lenient,T0 vs T0d,reversed among accepted in both,0.0,679,pooled,0.0,0.0,0.0
+Qwen3-VL-8B,lenient,T0 vs T0d,reversed among accepted in both,0.0,679,language_mean,0.0,0.0,0.0
+Qwen3-VL-8B,lenient,T0 vs T0d,accepted in one only,10.0,883,pooled,1.1325028312570782,0.2176219425651701,2.5756010185911236
+Qwen3-VL-8B,lenient,T0 vs T0d,accepted in one only,10.0,883,language_mean,1.1311346682371417,0.20833333333333334,2.5811322997761166
+Qwen3-VL-8B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,6.228765571913925,-0.23585601791005092,12.704089388871994
+Qwen3-VL-8B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,6.224577934825291,-0.20446342983898577,12.656932160631735
+Qwen3-VL-8B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,12.117780294450732,5.29130972892955,19.199103469643074
+Qwen3-VL-8B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,12.309383588535532,5.584872146528828,19.369163407348537
+InternVL3.5-8B,strict,TM vs I,outcome changed,394.0,883,pooled,44.620611551528874,38.235052509503255,51.1135268204782
+InternVL3.5-8B,strict,TM vs I,outcome changed,394.0,883,language_mean,44.61209265802905,38.31497550424971,51.0412351286514
+InternVL3.5-8B,strict,TM vs I,reversed among accepted in both,67.0,453,pooled,14.79028697571744,8.920113034897282,21.73913043478261
+InternVL3.5-8B,strict,TM vs I,reversed among accepted in both,67.0,453,language_mean,14.634996340172782,8.903647822701329,21.399127118711196
+InternVL3.5-8B,strict,TM vs I,accepted in one only,327.0,883,pooled,37.032842582106454,31.366058122205665,43.116025129637016
+InternVL3.5-8B,strict,TM vs I,accepted in one only,327.0,883,language_mean,36.967412642324305,31.32679192940405,42.99625931010061
+InternVL3.5-8B,strict,T0d vs I,outcome changed,398.0,883,pooled,45.07361268403171,38.660369988643,51.82962597084071
+InternVL3.5-8B,strict,T0d vs I,outcome changed,398.0,883,language_mean,45.116607773851584,38.75138475416403,51.90845256829738
+InternVL3.5-8B,strict,T0d vs I,reversed among accepted in both,69.0,479,pooled,14.40501043841336,8.686440677966102,21.40178478981155
+InternVL3.5-8B,strict,T0d vs I,reversed among accepted in both,69.0,479,language_mean,14.071813428702843,8.3945187642018,21.18299462543805
+InternVL3.5-8B,strict,T0d vs I,accepted in one only,329.0,883,pooled,37.25934314835787,31.32508682416499,43.63254340839752
+InternVL3.5-8B,strict,T0d vs I,accepted in one only,329.0,883,language_mean,37.216332940714565,31.290982268399425,43.523936507448596
+InternVL3.5-8B,strict,T0 vs I,outcome changed,396.0,883,pooled,44.8471121177803,38.48576560520629,51.606105736017525
+InternVL3.5-8B,strict,T0 vs I,outcome changed,396.0,883,language_mean,44.887711032587355,38.55040976761563,51.62737457912611
+InternVL3.5-8B,strict,T0 vs I,reversed among accepted in both,69.0,478,pooled,14.435146443514643,8.763991439272337,21.446037021649815
+InternVL3.5-8B,strict,T0 vs I,reversed among accepted in both,69.0,478,language_mean,14.021495670778592,8.416363597101432,20.942368117464248
+InternVL3.5-8B,strict,T0 vs I,accepted in one only,327.0,883,pooled,37.032842582106454,31.14369198450898,43.36687835857352
+InternVL3.5-8B,strict,T0 vs I,accepted in one only,327.0,883,language_mean,36.98076168040832,31.062869709747865,43.27272369964721
+InternVL3.5-8B,strict,T0d vs TM,outcome changed,299.0,883,pooled,33.86183465458664,28.21113060608859,39.76438217730822
+InternVL3.5-8B,strict,T0d vs TM,outcome changed,299.0,883,language_mean,33.76953278366705,28.202400960389316,39.670522908604816
+InternVL3.5-8B,strict,T0d vs TM,reversed among accepted in both,5.0,494,pooled,1.0121457489878543,0.0,3.0304467828186974
+InternVL3.5-8B,strict,T0d vs TM,reversed among accepted in both,5.0,494,language_mean,1.0004190236748376,0.0,2.9721077951743187
+InternVL3.5-8B,strict,T0d vs TM,accepted in one only,294.0,883,pooled,33.2955832389581,27.733627772147127,39.0782138990625
+InternVL3.5-8B,strict,T0d vs TM,accepted in one only,294.0,883,language_mean,33.2139772281115,27.698229532330437,38.97190890614265
+InternVL3.5-8B,strict,T0 vs T0d,outcome changed,16.0,883,pooled,1.8120045300113252,0.5399422415138827,3.6817433512894464
+InternVL3.5-8B,strict,T0 vs T0d,outcome changed,16.0,883,language_mean,1.817824892029839,0.5348058260757528,3.6720930161667438
+InternVL3.5-8B,strict,T0 vs T0d,reversed among accepted in both,0.0,658,pooled,0.0,0.0,0.0
+InternVL3.5-8B,strict,T0 vs T0d,reversed among accepted in both,0.0,658,language_mean,0.0,0.0,0.0
+InternVL3.5-8B,strict,T0 vs T0d,accepted in one only,16.0,883,pooled,1.8120045300113252,0.5399422415138827,3.6817433512894464
+InternVL3.5-8B,strict,T0 vs T0d,accepted in one only,16.0,883,language_mean,1.817824892029839,0.5348058260757528,3.6720930161667438
+InternVL3.5-8B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-0.453001132502834,-7.000246440306674,5.968625459091982
+InternVL3.5-8B,strict,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-0.5045151158225352,-6.983018740452664,5.81208290386336
+InternVL3.5-8B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,10.758776896942237,3.2657419360109787,18.1411219013701
+InternVL3.5-8B,strict,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,10.842559874361996,3.2950162009823405,18.2418488470875
+InternVL3.5-8B,lenient,TM vs I,outcome changed,394.0,883,pooled,44.620611551528874,38.235052509503255,51.1135268204782
+InternVL3.5-8B,lenient,TM vs I,outcome changed,394.0,883,language_mean,44.61209265802905,38.31497550424971,51.0412351286514
+InternVL3.5-8B,lenient,TM vs I,reversed among accepted in both,67.0,453,pooled,14.79028697571744,8.920113034897282,21.73913043478261
+InternVL3.5-8B,lenient,TM vs I,reversed among accepted in both,67.0,453,language_mean,14.634996340172782,8.903647822701329,21.399127118711196
+InternVL3.5-8B,lenient,TM vs I,accepted in one only,327.0,883,pooled,37.032842582106454,31.366058122205665,43.116025129637016
+InternVL3.5-8B,lenient,TM vs I,accepted in one only,327.0,883,language_mean,36.967412642324305,31.32679192940405,42.99625931010061
+InternVL3.5-8B,lenient,T0d vs I,outcome changed,398.0,883,pooled,45.07361268403171,38.660369988643,51.82962597084071
+InternVL3.5-8B,lenient,T0d vs I,outcome changed,398.0,883,language_mean,45.116607773851584,38.75138475416403,51.90845256829738
+InternVL3.5-8B,lenient,T0d vs I,reversed among accepted in both,69.0,479,pooled,14.40501043841336,8.686440677966102,21.40178478981155
+InternVL3.5-8B,lenient,T0d vs I,reversed among accepted in both,69.0,479,language_mean,14.071813428702843,8.3945187642018,21.18299462543805
+InternVL3.5-8B,lenient,T0d vs I,accepted in one only,329.0,883,pooled,37.25934314835787,31.32508682416499,43.63254340839752
+InternVL3.5-8B,lenient,T0d vs I,accepted in one only,329.0,883,language_mean,37.216332940714565,31.290982268399425,43.523936507448596
+InternVL3.5-8B,lenient,T0 vs I,outcome changed,396.0,883,pooled,44.8471121177803,38.48576560520629,51.606105736017525
+InternVL3.5-8B,lenient,T0 vs I,outcome changed,396.0,883,language_mean,44.887711032587355,38.55040976761563,51.62737457912611
+InternVL3.5-8B,lenient,T0 vs I,reversed among accepted in both,69.0,478,pooled,14.435146443514643,8.763991439272337,21.446037021649815
+InternVL3.5-8B,lenient,T0 vs I,reversed among accepted in both,69.0,478,language_mean,14.021495670778592,8.416363597101432,20.942368117464248
+InternVL3.5-8B,lenient,T0 vs I,accepted in one only,327.0,883,pooled,37.032842582106454,31.14369198450898,43.36687835857352
+InternVL3.5-8B,lenient,T0 vs I,accepted in one only,327.0,883,language_mean,36.98076168040832,31.062869709747865,43.27272369964721
+InternVL3.5-8B,lenient,T0d vs TM,outcome changed,299.0,883,pooled,33.86183465458664,28.21113060608859,39.76438217730822
+InternVL3.5-8B,lenient,T0d vs TM,outcome changed,299.0,883,language_mean,33.76953278366705,28.202400960389316,39.670522908604816
+InternVL3.5-8B,lenient,T0d vs TM,reversed among accepted in both,5.0,494,pooled,1.0121457489878543,0.0,3.0304467828186974
+InternVL3.5-8B,lenient,T0d vs TM,reversed among accepted in both,5.0,494,language_mean,1.0004190236748376,0.0,2.9721077951743187
+InternVL3.5-8B,lenient,T0d vs TM,accepted in one only,294.0,883,pooled,33.2955832389581,27.733627772147127,39.0782138990625
+InternVL3.5-8B,lenient,T0d vs TM,accepted in one only,294.0,883,language_mean,33.2139772281115,27.698229532330437,38.97190890614265
+InternVL3.5-8B,lenient,T0 vs T0d,outcome changed,16.0,883,pooled,1.8120045300113252,0.5399422415138827,3.6817433512894464
+InternVL3.5-8B,lenient,T0 vs T0d,outcome changed,16.0,883,language_mean,1.817824892029839,0.5348058260757528,3.6720930161667438
+InternVL3.5-8B,lenient,T0 vs T0d,reversed among accepted in both,0.0,658,pooled,0.0,0.0,0.0
+InternVL3.5-8B,lenient,T0 vs T0d,reversed among accepted in both,0.0,658,language_mean,0.0,0.0,0.0
+InternVL3.5-8B,lenient,T0 vs T0d,accepted in one only,16.0,883,pooled,1.8120045300113252,0.5399422415138827,3.6817433512894464
+InternVL3.5-8B,lenient,T0 vs T0d,accepted in one only,16.0,883,language_mean,1.817824892029839,0.5348058260757528,3.6720930161667438
+InternVL3.5-8B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,pooled,-0.453001132502834,-7.000246440306674,5.968625459091982
+InternVL3.5-8B,lenient,(TM vs I) - (T0d vs I),outcome changed,,883,language_mean,-0.5045151158225352,-6.983018740452664,5.81208290386336
+InternVL3.5-8B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,pooled,10.758776896942237,3.2657419360109787,18.1411219013701
+InternVL3.5-8B,lenient,(TM vs I) - (T0d vs TM),outcome changed,,883,language_mean,10.842559874361996,3.2950162009823405,18.2418488470875

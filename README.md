@@ -46,6 +46,8 @@ value is computed from the archives and how to rebuild the ratings alone.
 | `E14_cpu_reanalyses/` | E14: reanalyses of existing outputs (noise floors, margin strata, cue references, tie rule, and others; CPU only) |
 | `E15_supplement/` | E15: repeated identical requests, prompt wording × width, Java results with all supplied snippets, and recounts of agreement, coverage, rater split-half and width reversals |
 | `E16_scoring_rules/` | E16: four rules for tied and missing scores applied to E10, E1 and E3, and a second count of four main results from the raw outputs |
+| `E20_row_gain_controls/` | E20: whether the row-gain effect of a narrower canvas (E15) also appears for changes that keep the rows, and among pairs with a similar score difference |
+| `E21_text_layout/` | E21: source text sent in the layout of the image request, compared with the text and image requests of E1 (883 pairs, five judges) |
 | `RQ3a_source_forest/` | RQ3a: forest trained on 27 source features compared with the image judges at equal coverage; folds, pair predictions, intervals and sensitivity to seeds and versions |
 | `input_pipeline_audit/` | what each model's image processor passes to the model (CPU only, no model call) |
 | `E2_E6/common/` | shared runner (`run_calls.py`) and statistics (`stats.py`: bootstrap over snippet source groups) |
@@ -73,7 +75,7 @@ wrote are shipped (`raw/FROZEN*.json`, `calls/`).
 
 ## 3. Recompute the analyses (CPU)
 
-Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the tokenizer of
+Python 3.13 with the versions in `requirements-analysis.txt` (`pip install -r requirements-analysis.txt`). The shipped results were made with a numpy that uses MKL; numpy from pip uses OpenBLAS, so a rerun can differ from the shipped files in the last digits (about 1e-14). E3 also needs the tokenizer of
 `Qwen/Qwen2.5-VL-7B-Instruct` (revision `cc594898137f460bfe9f0759e9844b3ce807cfb5`) in the Hugging Face cache
 (`HF_HOME`). Set `PYTHON` if the interpreter is not `python3`. Scripts find the package root from their own location
 (or from `REPRO_ROOT`) and can be started from any folder.
@@ -105,6 +107,8 @@ Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the 
 | `bash E14_cpu_reanalyses/runs/20261221_reduction/code/job.sh`, then `job_extra.sh` in the same folder | E14, five-judge tables | 1 min |
 | `bash E15_supplement/runs/20261221_main/code/run_all.sh` | E15, all supplementary analyses and their recounts | 15 min |
 | `bash E16_scoring_rules/runs/20261222_main/code/run_all.sh` | E16 | 1 min |
+| `bash E20_row_gain_controls/runs/20261222_main/code/run_all.sh` | E20 | 1 min |
+| `bash E21_text_layout/runs/20261222_main/code/run_all.sh` | E21 | < 1 min |
 | `bash RQ3a_source_forest/runs/20261222_main/run_all.sh` | RQ3a, source forest | 2 min |
 | see `E12_brown_comparisons/runs/20261218_main/README.md` (downloads the OSF data first) | E12 | 1 min |
 | see `E12_brown_comparisons/runs/20261219_three_models/README.md` (after the main run's data step) | E12, three more judges and five-judge table | 1 min |

@@ -1,0 +1,46 @@
+{
+ "sessions": [
+  {
+   "session_id": "local_1797941454",
+   "calls": 3532,
+   "seconds": 1728.5,
+   "peak_mib": 16861,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "<mig-uuid>",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "cuda_total_memory_mib": 24192,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], 580.95.05"
+    ],
+    "slurm_job_id": null,
+    "slurm_job_name": null,
+    "model_snapshot": "<hf-cache>/hub/models--OpenGVLab--InternVL3_5-8B-HF/snapshots/741a7d03020411e666c6109218ab71e08151ef86",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "model_class": "InternVLForConditionalGeneration",
+    "generation_config": {
+     "_from_model_config": true,
+     "bos_token_id": 151643,
+     "eos_token_id": 151645,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "finished": "2026-12-22T12:39:42.602741+00:00"
+  }
+ ],
+ "model_id": "OpenGVLab/InternVL3_5-8B-HF",
+ "model_revision": "741a7d03020411e666c6109218ab71e08151ef86",
+ "runner_sha256": "f6a6eef18ea49a72ac8308b1172418823f685a2ac6a3def49ad391cbe2056ade",
+ "e1_runner_sha256": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b",
+ "protocol_sha256": "b5d5b736df55e79aea79d996fb98fc7a42c912bb4fc71d00a03bebe0f041bee9",
+ "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1"
+}

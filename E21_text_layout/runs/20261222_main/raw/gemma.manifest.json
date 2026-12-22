@@ -1,0 +1,59 @@
+{
+ "sessions": [
+  {
+   "session_id": "local_1797942547",
+   "calls": 3532,
+   "seconds": 3564.1,
+   "peak_mib": 23620,
+   "environment": {
+    "python_executable": "<HOME>/miniconda3/bin/python3.13",
+    "python": "3.13.11",
+    "platform": "Linux-5.15.0-163-generic-x86_64-with-glibc2.35",
+    "hostname": "<host>",
+    "torch": "2.11.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.9.0",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pillow": "12.1.1",
+    "cuda_visible_devices": "0",
+    "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "cuda_total_memory_mib": 24192,
+    "nvidia_smi": [
+     "0, <gpu-uuid>, NVIDIA RTX PRO 6000 Blackwell Server Edition, [Insufficient Permissions], 580.95.05"
+    ],
+    "slurm_job_id": null,
+    "slurm_job_name": null,
+    "model_snapshot": "<hf-cache>/hub/models--google--gemma-3-12b-it/snapshots/96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "tokenizer_class": "GemmaTokenizer",
+    "model_class": "Gemma3ForConditionalGeneration",
+    "generation_config": {
+     "bos_token_id": 2,
+     "cache_implementation": "hybrid",
+     "do_sample": true,
+     "eos_token_id": [
+      1,
+      106
+     ],
+     "pad_token_id": 0,
+     "top_k": 64,
+     "top_p": 0.95,
+     "transformers_version": "5.9.0"
+    }
+   },
+   "kept_on_cpu": [
+    "model.vision_tower",
+    "model.multi_modal_projector"
+   ],
+   "skipped": [],
+   "alloc_conf": "expandable_segments:True",
+   "finished": "2026-12-22T13:28:32.412402+00:00"
+  }
+ ],
+ "model_id": "google/gemma-3-12b-it",
+ "model_revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+ "runner_sha256": "be22fbd37031a70effb1742b2bdecc63abf33a4934a5da9c4001096d49544c23",
+ "e1_runner_sha256": "de3b2ec7430002a8001e0cbb0335c41fb15036abfa2e18f9a00a89e36b97146b",
+ "protocol_sha256": "b5d5b736df55e79aea79d996fb98fc7a42c912bb4fc71d00a03bebe0f041bee9",
+ "p0_sha256": "1eb486ba7a7f1908b4279446aec106117fd209d410f7309ca2c5a64bcb978ae1"
+}

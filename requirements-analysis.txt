@@ -8,6 +8,7 @@ threadpoolctl==3.6.0
 matplotlib==3.10.9
 rapidfuzz==3.14.5
 pillow==12.1.1
+orjson==3.11.7
 # E15 only (renders the Java snippets)
 pygments==2.19.2
 # E3 only (token counts with the Qwen2.5-VL-7B-Instruct tokenizer)

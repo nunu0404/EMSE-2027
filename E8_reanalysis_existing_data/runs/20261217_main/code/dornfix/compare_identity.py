@@ -4,6 +4,7 @@ existing E8 outputs. Every CSV cell of analysis/ is compared with analysis_dornf
 text: equal); validation.log and report/independent_check.log are compared as text. Writes
 analysis_dornfix_original/identity_test.txt and prints IDENTITY_OK."""
 import math
+import re
 from pathlib import Path
 import pandas as pd
 RUN = Path(__file__).resolve().parents[2]
@@ -39,6 +40,14 @@ for a, b in ((A / "validation.log", B / "validation.log"),
              (RUN / "report/independent_check.log", RUN / "report_dornfix_original/independent_check.log")):
     same = a.read_text() == b.read_text()
     lines.append(f"{a.relative_to(RUN)} vs {b.relative_to(RUN)}: text identical = {same}")
+    if not same and a.name == "independent_check.log":
+        # The last number of a line is a floating-point residue (0 or about 1e-14) that depends on the BLAS library
+        # behind numpy (MKL or OpenBLAS). It may differ by up to 1e-12; everything else must be equal.
+        cut = lambda t: [re.split(r"(?:dev=|max deviation \(pp\): )(?=\S+$)", l) for l in t.splitlines()]
+        x, y = cut(a.read_text()), cut(b.read_text())
+        same = len(x) == len(y) and all(len(p) == len(q) and p[0] == q[0] and
+                                        (len(p) == 1 or abs(float(p[1]) - float(q[1])) <= 1e-12) for p, q in zip(x, y))
+        lines.append(f"{a.relative_to(RUN)}: equal apart from floating-point residues up to 1e-12 = {same}")
     if not same: bad.append(f"{a.name} differs")
 lines.append(f"TOTAL numeric values compared = {n_num}, text cells compared = {n_txt}, max |deviation| = {worst:.3e}, mismatches = {len(bad)}")
 lines += bad[:50]
