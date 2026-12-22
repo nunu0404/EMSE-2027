@@ -13,9 +13,9 @@ This run measures how often a model picks the same Java method as the participan
 | `code/infer_job.sh`, `code/e12_throughput.py`, `code/e12_freeze.py` | model calls, a 40-call throughput pilot (`logs/throughput.json`) and the freeze (`raw/FROZEN.json`) |
 | `raw/` | model outputs and manifests, one pair of files per model |
 | `code/e12_analyze.py`, `code/e12_independent_check.py` | analysis, plus a separate pandas reimplementation that checks every number |
-| `analysis/` | per-call, summary, per-participant and leave-one-method-out tables, plus `validation.log` and `independent_check.log` |
+| `analysis/` | per-call and summary tables, ranges over the participants and over the leave-one-method-out recomputations, plus `validation.log` and `independent_check.log` |
 
-The OSF decision files have no licence, so they are not shipped. `comparisons.py --prepare` downloads them into `private-cache/` and writes `code.json`, `pairs.csv` and `heldout.csv` there. `blinded_inputs/` holds copies of `code.json` and `pairs.csv`, which are the only inputs to rendering and to the calls. The analysis reads `heldout.csv` only after `raw/FROZEN.json` matches the raw files. For the same reason `analysis/pair_outcomes.csv` is not shipped.
+The OSF decision files have no licence, so they are not shipped. `comparisons.py --prepare` downloads them into `private-cache/` and writes `code.json`, `pairs.csv` and `heldout.csv` there. `blinded_inputs/` holds copies of `code.json` and `pairs.csv`, which are the only inputs to rendering and to the calls. The analysis reads `heldout.csv` only after `raw/FROZEN.json` matches the raw files. For the same reason three result tables are not shipped: `analysis/pair_outcomes.csv`, `analysis/per_participant.csv` and `analysis/leave_one_method_out.csv`. Together with the shipped model choices, the last one is enough to compute the participants' individual choices. The analysis writes all three again; their ranges are in `per_participant_spread.csv` and `leave_one_method_out_range.csv`.
 
 ## Rerun
 

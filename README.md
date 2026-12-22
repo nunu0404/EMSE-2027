@@ -3,17 +3,20 @@
 Code, model outputs and analysis outputs of the experiments on vision-language models (VLMs) that judge the
 readability of code shown as an image. Every analysis runs on a CPU from the files in this package.
 
-## 1. Unpack the large files and restore the benchmark code (required first, about 2 minutes)
+## 1. Unpack the large files and restore the benchmark code and ratings (required first, about 2 minutes)
 
-The benchmark snippets (Buse and Weimer; Dorn; Scalabrino et al.) are not redistributed. Files that contain benchmark
-code (prompts of the source-code conditions, transcriptions of code images, the `raw_code` column of the snippet
-tables) store it as references into the snippets. One command downloads the three archives from the publishers'
-site, checks their SHA-256, rebuilds 660 snippets (552 of the main experiments and 108 further Java snippets of E15) and
-writes every such file back, byte for byte:
+The snippets and the reader ratings of the benchmarks (Buse and Weimer; Dorn; Scalabrino et al.) are not redistributed.
+Files that contain benchmark code (prompts of the source-code conditions, transcriptions of code images, the `raw_code`
+column of the snippet tables) store it as references into the snippets. Cells with a mean rating, a standardised score or the
+score difference of a pair hold a reference such as `<r:z:rq0_0000>` (standardised score of snippet `rq0_0000`). One command
+downloads the three archives from the site that hosts them, checks their SHA-256, rebuilds 660 snippets (552 of the main
+experiments and 108 further Java snippets of E15) and their ratings, and writes every such file back, byte for byte:
 
 ```bash
-bash benchmarks/fetch_benchmarks.sh        # needs curl and Python 3; ends with RESTORE_OK
+bash benchmarks/fetch_benchmarks.sh        # needs curl and Python 3; ends with RATINGS_OK and RESTORE_OK
 ```
+
+Run it before any analysis: until then the analyses find references where they expect numbers.
 
 The command first unpacks the 228 files above 8 MB (mostly raw model outputs), which are shipped gzip-compressed as
 `large_files/<path>.gz`, and writes each one to `<path>`. `LARGE_FILES.csv` gives the size and SHA-256 of each file before
@@ -22,7 +25,9 @@ and after compression; the unpacked package takes about 5 GB. To unpack without 
 name the unpacked files, so a raw file that is missing from its folder is in `large_files/`.
 
 `benchmark_text/RESTORE_MANIFEST.csv` lists the restored files with the SHA-256 of the shipped and of the restored
-version; `python3 benchmark_text/bench_text.py check .` reports their state.
+version; `python3 benchmark_text/bench_text.py check .` reports their state. `benchmark_ratings/RESTORE_RATINGS.csv` does the
+same for the 65 files with ratings (`python3 benchmark_ratings/ratings.py check .`). `benchmark_ratings/README.md` describes how each
+value is computed from the archives and how to rebuild the ratings alone.
 
 ## 2. Layout
 
@@ -41,6 +46,7 @@ version; `python3 benchmark_text/bench_text.py check .` reports their state.
 | `E14_cpu_reanalyses/` | E14: reanalyses of existing outputs (noise floors, margin strata, cue references, tie rule, and others; CPU only) |
 | `E15_supplement/` | E15: repeated identical requests, prompt wording × width, Java results with all supplied snippets, and recounts of agreement, coverage, rater split-half and width reversals |
 | `E16_scoring_rules/` | E16: four rules for tied and missing scores applied to E10, E1 and E3, and a second count of four main results from the raw outputs |
+| `RQ3a_source_forest/` | RQ3a: forest trained on 27 source features compared with the image judges at equal coverage; folds, pair predictions, intervals and sensitivity to seeds and versions |
 | `input_pipeline_audit/` | what each model's image processor passes to the model (CPU only, no model call) |
 | `E2_E6/common/` | shared runner (`run_calls.py`) and statistics (`stats.py`: bootstrap over snippet source groups) |
 | `labels_dorn_corrected/` | the human reference labels used by every analysis (see its README) |
@@ -48,7 +54,7 @@ version; `python3 benchmark_text/bench_text.py check .` reports their state.
 | `results/dorn_java_realign/tables/` | tables of the Dorn-Java label realignment, read by E3, E8 and E9 |
 | `results/*/code/`, `experiments/rq0_viability/scripts/` | original inference scripts whose prompt and model-loading functions the E1 runner reuses |
 | `large_files/` | the files above 8 MB, compressed (section 1) |
-| `benchmarks/`, `benchmark_text/` | download and restore scripts (section 1) |
+| `benchmarks/`, `benchmark_text/`, `benchmark_ratings/` | download and restore scripts (section 1) |
 
 A run folder (`runs/<date>_<name>/`) holds `protocol.md`, written and hashed before the model calls (later changes are
 in `protocol_amendment_*.md`), `README.md`, `code/`, `raw/` (one JSON line per model call, with a manifest of model
@@ -79,7 +85,7 @@ Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the 
 | `bash E2_E6/E2/runs/20261216_main/code/dornfix/analyze_job.sh` | E2 | 1 min |
 | `bash E2_E6/E2/runs/20261217_p0_unchanged/code/dornfix/analyze_job.sh` | E2, unmodified prompt | 1 min |
 | `bash E2_E6/E3/runs/20261216_main/code/dornfix/dornfix_job.sh` | E3 | < 1 min |
-| `bash E2_E6/E3/runs/20261216_main/code/dornfix/dornfix_rf_job.sh` | E3, forest baseline refit | 90 min |
+| `bash E2_E6/E3/runs/20261216_main/code/dornfix/dornfix_rf_job.sh` | E3, forest baseline refit | 90 min, or 10 min on one hardware thread (below) |
 | `bash E2_E6/E3/runs/20261219_gemma4/code/post/run_all_job.sh` (refuses to overwrite; see the run's README) | E3, Gemma4-12B, with the forest refit | 1 h or more |
 | `bash E2_E6/E3/runs/20261220_qwen3/code/post/run_all_job.sh` (same) | E3, Qwen3-VL-8B, with the forest refit | 1 h or more |
 | `bash E2_E6/E5/runs/20261216_main/code/analyze_job.sh` | E5 | < 1 min |
@@ -99,8 +105,12 @@ Python 3.13 with the versions in `requirements-analysis.txt`. E3 also needs the 
 | `bash E14_cpu_reanalyses/runs/20261221_reduction/code/job.sh`, then `job_extra.sh` in the same folder | E14, five-judge tables | 1 min |
 | `bash E15_supplement/runs/20261221_main/code/run_all.sh` | E15, all supplementary analyses and their recounts | 15 min |
 | `bash E16_scoring_rules/runs/20261222_main/code/run_all.sh` | E16 | 1 min |
+| `bash RQ3a_source_forest/runs/20261222_main/run_all.sh` | RQ3a, source forest | 2 min |
 | see `E12_brown_comparisons/runs/20261218_main/README.md` (downloads the OSF data first) | E12 | 1 min |
 | see `E12_brown_comparisons/runs/20261219_three_models/README.md` (after the main run's data step) | E12, three more judges and five-judge table | 1 min |
+
+The E3 forests predict one snippet per call, where starting threads takes most of the time: the three E3 jobs with a forest refit
+run faster on one hardware thread (`taskset -c 0 bash <script>`: 10 to 15 minutes each).
 
 Each script writes into the shipped folders, so `git status` in a clone, or `MANIFEST.csv`, shows any difference
 (for the unpacked large files: `python3 unpack_large_files.py check`).
@@ -135,9 +145,12 @@ Anthropic and OpenAI APIs (`setup/set_keys.sh` stores the keys); its main run co
 Source code: MIT (`LICENSE`). Data, model outputs, analysis outputs and documentation produced for the study:
 CC BY 4.0 (`LICENSE-DATA`). Third-party material keeps its original terms:
 
-- Buse and Weimer; Dorn; Scalabrino et al.: the snippet code is not redistributed (section 1). The human ratings of
-  these benchmarks are included, as published, in the label files.
-- Brown et al. (OSF project cyudn): not redistributed (no licence); E12 downloads it.
+- Buse and Weimer; Dorn; Scalabrino et al.: neither the snippet code nor the reader ratings are redistributed, because we
+  found no licence or terms of use for them; section 1 restores both from the archives. The package does contain what the study derived
+  from the ratings: which snippet of a pair is rated higher, the difficulty stratum of a pair, class labels, and the
+  correctness of model choices.
+- Brown et al. (OSF project cyudn): not redistributed (no licence); E12 downloads it. The E12 result tables from which individual
+  choices could be read or computed are left out as well; the E12 analysis writes them.
 - `original_archive/data/features_and_baseline_predictions/python_cuda/`: the rows of one further Java study in
   `source_features_27.csv` and `oof_predictions.csv` are left out; no analysis in this package reads them.
 - `original_archive/code/01_rendering/fonts/DejaVuSansMono.ttf`: DejaVu font licence (`LICENSE_DEJAVU` next to it).

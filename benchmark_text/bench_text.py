@@ -112,15 +112,18 @@ def main() -> int:
     n_done = n_new = 0
     for e in entries:
         p = root / e["path"]
+        if code is None and not p.exists():  # still packed in large_files/
+            continue
         data = p.read_bytes()
         h = hashlib.sha256(data).hexdigest()
         if h == e["original_sha256"]:
             n_done += 1
             continue
-        if h != e["shipped_sha256"]:
-            raise SystemExit(f"{e['path']}: neither the shipped nor the original file (modified?)")
         if code is None:
             continue
+        if h != e["shipped_sha256"]:
+            raise SystemExit(f"{e['path']}: neither the encoded nor the original file (modified, or its ratings are not "
+                             "restored yet: run benchmarks/fetch_benchmarks.sh)")
         text = restore_text(data.decode("utf-8"), e["format"], json.loads(e["info"]), code)
         out = text.encode("utf-8")
         if hashlib.sha256(out).hexdigest() != e["original_sha256"]:

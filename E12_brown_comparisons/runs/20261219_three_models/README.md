@@ -13,10 +13,10 @@ This run repeats `../20261218_main` for Gemma4-12B, Gemma-3-12B and Qwen3-VL-8B,
 | `code/e12_five_models.py` | joins the main run's two models and this run's three models into one table after checking both runs' `raw/FROZEN.json` |
 | `code/diff_vs_20261218_main.txt` | diff of the call-side copies against the main run |
 | `raw/` | model outputs and manifests, one pair of files per model |
-| `analysis/` | per-call, summary, per-participant and leave-one-method-out tables; `five_models_*.csv`; `validation.log`, `independent_check.log`, `five_models.log` |
+| `analysis/` | per-call and summary tables, ranges over the participants and over the leave-one-method-out recomputations; `five_models_*.csv`; `validation.log`, `independent_check.log`, `five_models.log` |
 | `logs/analysis_code_before_results.sha256` | hashes of the analysis code, written before the raw files were frozen |
 
-The held-out choices are read from the main run's `private-cache/`, which is not shipped (see `../20261218_main/README.md`). For the same reason `analysis/pair_outcomes.csv` is not shipped.
+The held-out choices are read from the main run's `private-cache/`, which is not shipped (see `../20261218_main/README.md`). For the same reason three result tables are not shipped: `analysis/pair_outcomes.csv`, `analysis/per_participant.csv` and `analysis/leave_one_method_out.csv`. Together with the shipped model choices, the last one is enough to compute the participants' individual choices. The analysis writes all three again; their ranges are in `per_participant_spread.csv` and `leave_one_method_out_range.csv`.
 
 ## Rerun
 

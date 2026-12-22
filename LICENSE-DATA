@@ -6,10 +6,9 @@ Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 The source code (*.py, *.sh) is licensed under the MIT licence (LICENSE).
 
 Not covered by either licence (third-party material, under its original terms):
-- the human readability ratings of the Buse and Weimer, Dorn, and Scalabrino et al. benchmarks, which the label files
-  contain as published (with standardised scores and pairs derived from them);
-- the benchmark snippets, which are not included and are restored from the publishers' archives
-  (benchmarks/fetch_benchmarks.sh);
+- the snippets and the reader ratings of the Buse and Weimer, Dorn, and Scalabrino et al. benchmarks. No licence or terms of
+  use were found for them, so neither is included; both are restored from the archives on the page that hosts them
+  (benchmarks/fetch_benchmarks.sh, benchmark_ratings/README.md);
 - the data of OSF project cyudn (Brown et al.), which are not included and are downloaded by
   E12_brown_comparisons/runs/20261218_main/code/comparisons.py;
 - the font original_archive/code/01_rendering/fonts/DejaVuSansMono.ttf (LICENSE_DEJAVU in the same folder).

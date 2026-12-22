@@ -6,7 +6,7 @@ the compressed files are in large_files/, under their package path).
   python3 unpack_large_files.py check    # report the state of the unpacked files; writes nothing
 
 `benchmarks/fetch_benchmarks.sh` runs the first command. A file that is already there is kept if it is the packed
-file or its version with the benchmark code restored; any other content is reported and never overwritten.
+file or its version with the ratings or the benchmark code restored; any other content is reported and never overwritten.
 """
 import csv
 import gzip
@@ -35,8 +35,9 @@ def main():
         print(__doc__)
         return 2
     check = sys.argv[1:] == ["check"]
-    restored = {r["path"]: r["original_sha256"] for r in rows("benchmark_text/RESTORE_MANIFEST.csv")}
-    n = {"unpacked": 0, "present": 0, "present, benchmark code restored": 0, "missing": 0}
+    restored = {(r["path"], r["original_sha256"]) for r in rows("benchmark_text/RESTORE_MANIFEST.csv")}
+    restored |= {(r["path"], r["restored_sha256"]) for r in rows("benchmark_ratings/RESTORE_RATINGS.csv")}
+    n = {"unpacked": 0, "present": 0, "present, code or ratings restored": 0, "missing": 0}
     changed = []
     for r in rows("LARGE_FILES.csv"):
         out = ROOT / r["path"]
@@ -44,8 +45,8 @@ def main():
             have = sha(out)
             if have == r["sha256"]:
                 n["present"] += 1
-            elif have == restored.get(r["path"]):
-                n["present, benchmark code restored"] += 1
+            elif (r["path"], have) in restored:
+                n["present, code or ratings restored"] += 1
             else:
                 changed.append(r["path"])
             continue

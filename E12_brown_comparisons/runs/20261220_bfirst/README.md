@@ -19,10 +19,10 @@ The main run (`../20261218_main`) and `../20261219_three_models` print label A f
 | `code/e12_label_position.py` | letter-A and first-printed answers and the pair outcomes per model for A-first (earlier runs) and the three conditions of this run, and their differences |
 | `code/analyze_job.sh` | runs the three scripts (`primary` or `all`) |
 | `raw/` | model outputs and manifests, one pair of files per condition and model |
-| `analysis/<condition>/` | per-call, summary, per-participant and leave-one-method-out tables, `validation.log` |
+| `analysis/<condition>/` | per-call and summary tables, ranges over the participants and over the leave-one-method-out recomputations, `validation.log` |
 | `analysis/label_position_*.csv`, `analysis/*.log` | label vs position table, differences, check logs |
 
-The held-out choices are read from the main run's `private-cache/`, which is not shipped (see `../20261218_main/README.md`); for the same reason `analysis/*/pair_outcomes.csv` is not shipped.
+The held-out choices are read from the main run's `private-cache/`, which is not shipped (see `../20261218_main/README.md`); for the same reason three result tables are not shipped: `analysis/*/pair_outcomes.csv`, `analysis/*/per_participant.csv` and `analysis/*/leave_one_method_out.csv`. Together with the shipped model choices, the last one is enough to compute the participants' individual choices. The analysis writes all three again; their ranges are in `per_participant_spread.csv` and `leave_one_method_out_range.csv`.
 
 ## Rerun
 From the package root, after the main run's `private-cache/` and `blinded_inputs/` have been prepared (first two commands of `../20261218_main/README.md`):
