@@ -50,6 +50,7 @@ value is computed from the archives and how to rebuild the ratings alone.
 | `E20_row_gain_controls/` | E20: whether the row-gain effect of a narrower canvas (E15) also appears for changes that keep the rows, and among pairs with a similar score difference |
 | `E21_text_layout/` | E21: source text sent in the layout of the image request, compared with the text and image requests of E1 (883 pairs, five judges) |
 | `E22_transcript_forest/` | E22: the source forest of RQ3a applied to the transcripts of E3; replaces the forest values of the E3 folders |
+| `E23_api_and_open_models/` | E23: outcomes changed and reversed by text against image, width, blur and label swap, for the three API models and the five open judges on the same 883 pairs |
 | `E24_additional_tables/` | E24: deferral and yield of the layout-matched text request, overlap of the forest's and the judges' decisions, deferral by prompt wording |
 | `RQ3a_source_forest/` | RQ3a: forest trained on 27 source features compared with the image judges at equal coverage; folds, pair predictions, intervals and sensitivity to seeds and versions |
 | `input_pipeline_audit/` | what each model's image processor passes to the model (CPU only, no model call) |
@@ -114,6 +115,7 @@ Python 3.13 with the versions in `requirements-analysis.txt` (`pip install -r re
 | `bash E20_row_gain_controls/runs/20261222_main/code/run_all.sh` | E20 | 1 min |
 | `bash E21_text_layout/runs/20261222_main/code/run_all.sh` | E21 | < 1 min |
 | `bash E22_transcript_forest/runs/20261222_main/code/run_all.sh` | E22 | 2 min |
+| `bash E23_api_and_open_models/runs/20261222_main/code/run_all.sh` | E23 | 1 min |
 | `bash E24_additional_tables/runs/20261222_main/code/run_all.sh` | E24 | < 1 min |
 | `bash RQ3a_source_forest/runs/20261222_main/run_all.sh` | RQ3a, source forest | 2 min |
 | see `E12_brown_comparisons/runs/20261218_main/README.md` (downloads the OSF data first) | E12 | 1 min |

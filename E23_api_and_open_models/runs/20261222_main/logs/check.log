@@ -1,0 +1,14 @@
+rows without a value (no pair accepted in both in a language): 4
+rows 1010 different 0 | largest difference of an interval end with another seed (all languages): 0.45 points
+E21 T0 vs I {'Qwen2.5-VL-7B': 460, 'Gemma4-12B': 375, 'Gemma-3-12B': 428, 'Qwen3-VL-8B': 378, 'InternVL3.5-8B': 396} here {'Qwen2.5-VL-7B': 460, 'Qwen3-VL-8B': 378, 'Gemma-3-12B': 428, 'Gemma4-12B': 375, 'InternVL3.5-8B': 396}
+A11 80 vs 60 Qwen2.5-VL-7B lenient 8 / 394 equal
+A11 80 vs 60 Gemma4-12B lenient 63 / 656 equal
+A11 80 vs 60 Gemma-3-12B lenient 50 / 561 equal
+A11 80 vs 60 Qwen3-VL-8B lenient 44 / 491 equal
+A11 80 vs 60 InternVL3.5-8B lenient 32 / 447 equal
+A11 80 vs 60 Qwen2.5-VL-7B strict 8 / 394 equal
+A11 80 vs 60 Gemma4-12B strict 61 / 645 equal
+A11 80 vs 60 Gemma-3-12B strict 50 / 561 equal
+A11 80 vs 60 Qwen3-VL-8B strict 44 / 491 equal
+A11 80 vs 60 InternVL3.5-8B strict 32 / 447 equal
+E23_CHECK_OK

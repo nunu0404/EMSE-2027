@@ -1,0 +1,85 @@
+Claude Opus 5.5 pairs with a refusal: 58
+Claude Haiku 5.5 pairs with a refusal: 0
+GPT-6.2 Sol pairs with a refusal: 0
+           model                          comparison       parser                        pairs  changed  reversed  accepted_in_both  entered_deferral  left_deferral  denominator
+ Claude Opus 5.5                      base vs repeat last-verdict                    all pairs       38         2               749                16             20          883
+ Claude Opus 5.5                      source vs base last-verdict                    all pairs      245        74               647                53            118          883
+ Claude Opus 5.5                      base vs wrap60 last-verdict                    all pairs      175        58               714                51             66          883
+ Claude Opus 5.5                       base vs blur4 last-verdict                    all pairs      156        39               706                59             58          883
+ Claude Opus 5.5                   base vs labelswap last-verdict                    all pairs       89         1               720                45             43          883
+ Claude Opus 5.5                      base vs repeat last-verdict without pairs with a refusal       35         2               741                14             19          825
+ Claude Opus 5.5                      source vs base last-verdict without pairs with a refusal      235        74               647                53            108          825
+ Claude Opus 5.5                      base vs wrap60 last-verdict without pairs with a refusal      161        58               705                50             53          825
+ Claude Opus 5.5                       base vs blur4 last-verdict without pairs with a refusal      138        38               698                57             43          825
+ Claude Opus 5.5                   base vs labelswap last-verdict without pairs with a refusal       78         1               716                39             38          825
+ Claude Opus 5.5                      base vs repeat  single-line                    all pairs       94         2               637                45             47          883
+ Claude Opus 5.5                      source vs base  single-line                    all pairs      562        13               172                39            510          883
+ Claude Opus 5.5                      base vs wrap60  single-line                    all pairs      331        49               501               181            101          883
+ Claude Opus 5.5                       base vs blur4  single-line                    all pairs      282        34               534               148            100          883
+ Claude Opus 5.5                   base vs labelswap  single-line                    all pairs      180         1               580               102             77          883
+ Claude Opus 5.5                      base vs repeat  single-line without pairs with a refusal       91         2               632                44             45          825
+ Claude Opus 5.5                      source vs base  single-line without pairs with a refusal      556        13               172                39            504          825
+ Claude Opus 5.5                      base vs wrap60  single-line without pairs with a refusal      319        49               500               176             94          825
+ Claude Opus 5.5                       base vs blur4  single-line without pairs with a refusal      267        34               533               143             90          825
+ Claude Opus 5.5                   base vs labelswap  single-line without pairs with a refusal      171         1               579                97             73          825
+Claude Haiku 5.5                      base vs repeat last-verdict                    all pairs      145         7               632                81             57          883
+Claude Haiku 5.5                      source vs base last-verdict                    all pairs      323        92               601               119            112          883
+Claude Haiku 5.5                      base vs wrap60 last-verdict                    all pairs      293        48               583               130            115          883
+Claude Haiku 5.5                       base vs blur4 last-verdict                    all pairs      315        69               588               125            121          883
+Claude Haiku 5.5                   base vs labelswap last-verdict                    all pairs      246        16               590               123            107          883
+Claude Haiku 5.5                      base vs repeat  single-line                    all pairs       32         0                21                18             14          883
+Claude Haiku 5.5                      source vs base  single-line                    all pairs      699         7                32               685              7          883
+Claude Haiku 5.5                      base vs wrap60  single-line                    all pairs       48         3                13                26             19          883
+Claude Haiku 5.5                       base vs blur4  single-line                    all pairs      491         2                22                17            472          883
+Claude Haiku 5.5                   base vs labelswap  single-line                    all pairs       69         0                21                18             51          883
+     GPT-6.2 Sol                      base vs repeat last-verdict                    all pairs       50         0               759                31             19          883
+     GPT-6.2 Sol                      source vs base last-verdict                    all pairs      259        80               672                61            118          883
+     GPT-6.2 Sol                      base vs wrap60 last-verdict                    all pairs      203        73               728                62             68          883
+     GPT-6.2 Sol                       base vs blur4 last-verdict                    all pairs      149        32               735                55             62          883
+     GPT-6.2 Sol                   base vs labelswap last-verdict                    all pairs       57         0               756                34             23          883
+     GPT-6.2 Sol                      base vs repeat  single-line                    all pairs       50         0               759                31             19          883
+     GPT-6.2 Sol                      source vs base  single-line                    all pairs      259        80               672                61            118          883
+     GPT-6.2 Sol                      base vs wrap60  single-line                    all pairs      203        73               728                62             68          883
+     GPT-6.2 Sol                       base vs blur4  single-line                    all pairs      149        32               735                55             62          883
+     GPT-6.2 Sol                   base vs labelswap  single-line                    all pairs       57         0               756                34             23          883
+   Qwen2.5-VL-7B          identical request repeated last-verdict                    all pairs        0         0               495                 0              0          883
+   Qwen2.5-VL-7B                       text vs image last-verdict                    all pairs      460        90               399               280             90          883
+   Qwen2.5-VL-7B                    80 vs 60 columns last-verdict                    all pairs      207         8               394                95            104          883
+   Qwen2.5-VL-7B identical request, two earlier runs last-verdict                    all pairs        0         0               489                 0              0          883
+   Qwen2.5-VL-7B          identical request repeated  single-line                    all pairs        0         0               495                 0              0          883
+   Qwen2.5-VL-7B                       text vs image  single-line                    all pairs      460        90               399               280             90          883
+   Qwen2.5-VL-7B                    80 vs 60 columns  single-line                    all pairs      207         8               394                95            104          883
+   Qwen2.5-VL-7B identical request, two earlier runs  single-line                    all pairs        0         0               489                 0              0          883
+     Qwen3-VL-8B          identical request repeated last-verdict                    all pairs        0         0               628                 0              0          883
+     Qwen3-VL-8B                       text vs image last-verdict                    all pairs      378        81               512               173            124          883
+     Qwen3-VL-8B                    80 vs 60 columns last-verdict                    all pairs      295        44               491               137            114          883
+     Qwen3-VL-8B identical request, two earlier runs last-verdict                    all pairs       70         0               597                39             31          883
+     Qwen3-VL-8B          identical request repeated  single-line                    all pairs        0         0               628                 0              0          883
+     Qwen3-VL-8B                       text vs image  single-line                    all pairs      378        81               512               173            124          883
+     Qwen3-VL-8B                    80 vs 60 columns  single-line                    all pairs      295        44               491               137            114          883
+     Qwen3-VL-8B identical request, two earlier runs  single-line                    all pairs       70         0               597                39             31          883
+     Gemma-3-12B          identical request repeated last-verdict                    all pairs        0         0               707                 0              0          883
+     Gemma-3-12B                       text vs image last-verdict                    all pairs      428        73               438                86            269          883
+     Gemma-3-12B                    80 vs 60 columns last-verdict                    all pairs      305        50               561               146            109          883
+     Gemma-3-12B identical request, two earlier runs last-verdict                    all pairs        0         0               707                 0              0          883
+     Gemma-3-12B          identical request repeated  single-line                    all pairs        0         0               707                 0              0          883
+     Gemma-3-12B                       text vs image  single-line                    all pairs      428        73               438                86            269          883
+     Gemma-3-12B                    80 vs 60 columns  single-line                    all pairs      305        50               561               146            109          883
+     Gemma-3-12B identical request, two earlier runs  single-line                    all pairs        0         0               707                 0              0          883
+      Gemma4-12B          identical request repeated last-verdict                    all pairs        0         0               754                 0              0          883
+      Gemma4-12B                       text vs image last-verdict                    all pairs      366       133               624               100            133          883
+      Gemma4-12B                    80 vs 60 columns last-verdict                    all pairs      253        63               656               101             89          883
+      Gemma4-12B identical request, two earlier runs last-verdict                    all pairs        0         0               757                 0              0          883
+      Gemma4-12B          identical request repeated  single-line                    all pairs        0         0               751                 0              0          883
+      Gemma4-12B                       text vs image  single-line                    all pairs      375       128               609               102            145          883
+      Gemma4-12B                    80 vs 60 columns  single-line                    all pairs      258        61               645               109             88          883
+      Gemma4-12B identical request, two earlier runs  single-line                    all pairs        0         0               754                 0              0          883
+  InternVL3.5-8B          identical request repeated last-verdict                    all pairs        0         0               624                 0              0          883
+  InternVL3.5-8B                       text vs image last-verdict                    all pairs      396        69               478               186            141          883
+  InternVL3.5-8B                    80 vs 60 columns last-verdict                    all pairs      282        32               447               172             78          883
+  InternVL3.5-8B identical request, two earlier runs last-verdict                    all pairs        0         0               619                 0              0          883
+  InternVL3.5-8B          identical request repeated  single-line                    all pairs        0         0               624                 0              0          883
+  InternVL3.5-8B                       text vs image  single-line                    all pairs      396        69               478               186            141          883
+  InternVL3.5-8B                    80 vs 60 columns  single-line                    all pairs      282        32               447               172             78          883
+  InternVL3.5-8B identical request, two earlier runs  single-line                    all pairs        0         0               619                 0              0          883
+E23_OK 1010
